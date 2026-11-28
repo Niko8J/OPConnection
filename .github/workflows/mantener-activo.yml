@@ -1,0 +1,29 @@
+# Evita que GitHub pause los flujos programados por inactividad (60 dias sin
+# actividad en el repositorio). Una vez al mes anota la fecha en un archivo
+# pequeno, lo que cuenta como actividad.
+name: Mantener activo
+
+on:
+  schedule:
+    - cron: "17 5 1 * *"   # el dia 1 de cada mes
+  workflow_dispatch:        # tambien se puede lanzar a mano
+
+permissions:
+  contents: write
+
+jobs:
+  keepalive:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Anotar la fecha
+        run: |
+          mkdir -p .github
+          date -u +"Ultima comprobacion: %Y-%m-%d" > .github/keepalive.txt
+      - name: Guardar el cambio
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .github/keepalive.txt
+          git diff --cached --quiet || git commit -m "Mantener activo el repositorio"
+          git push
