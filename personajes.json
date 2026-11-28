@@ -40,7 +40,8 @@
       "Marcas": [
         {"val": "Personajes con cicatrices", "dif": "dificil"},
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
-        {"val": "Personajes a los que Moriah robó su sombra", "dif": "dificil"}
+        {"val": "Personajes a los que Moriah robó su sombra", "dif": "dificil"},
+        {"val": "Personajes que han llevado el sombrero de paja", "dif": "dificil"}
       ],
       "Peleas": [
         {"val": "Participantes del Coliseo Corrida", "dif": "dificil"}
@@ -109,7 +110,8 @@
         {"val": "Recompensa: entre 100M y 499M", "dif": "dificil"}
       ],
       "Marcas": [
-        {"val": "Personajes con tatuajes", "dif": "dificil"}
+        {"val": "Personajes con tatuajes", "dif": "dificil"},
+        {"val": "Personajes que han llevado el sombrero de paja", "dif": "dificil"}
       ]
     }
   },
@@ -141,7 +143,8 @@
       ],
       "Marcas": [
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
-        {"val": "Personajes con gafas", "dif": "dificil"}
+        {"val": "Personajes con gafas", "dif": "dificil"},
+        {"val": "Personajes que han llevado el sombrero de paja", "dif": "dificil"}
       ]
     }
   },
@@ -256,7 +259,8 @@
         {"val": "Personajes a los que Moriah robó su sombra", "dif": "dificil"},
         {"val": "Personajes con gafas", "dif": "dificil"},
         {"val": "Personajes con alas", "dif": "dificil"},
-        {"val": "Personajes con cuernos", "dif": "dificil"}
+        {"val": "Personajes con cuernos", "dif": "dificil"},
+        {"val": "Personajes que han llevado el sombrero de paja", "dif": "dificil"}
       ]
     }
   },
@@ -610,7 +614,8 @@
       "Marcas": [
         {"val": "Personajes con cicatrices", "dif": "dificil"},
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
-        {"val": "Personajes con tatuajes", "dif": "dificil"}
+        {"val": "Personajes con tatuajes", "dif": "dificil"},
+        {"val": "Personajes que han llevado el sombrero de paja", "dif": "dificil"}
       ]
     }
   },
@@ -2721,7 +2726,8 @@
         {"val": "Personajes fallecidos", "dif": "media"}
       ],
       "Marcas": [
-        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
+        {"val": "Personajes que han llevado el sombrero de paja", "dif": "dificil"}
       ]
     }
   },
@@ -8917,6 +8923,9 @@
       ],
       "Edad": [
         {"val": "Menores de edad", "dif": "dificil"}
+      ],
+      "Marcas": [
+        {"val": "Personajes que han llevado el sombrero de paja", "dif": "dificil"}
       ]
     }
   },
@@ -10648,6 +10657,9 @@
       ],
       "Especialidad": [
         {"val": "Tiradores", "dif": "dificil"}
+      ],
+      "Marcas": [
+        {"val": "Personajes que han llevado el sombrero de paja", "dif": "dificil"}
       ]
     }
   },
