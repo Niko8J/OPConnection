@@ -14712,5 +14712,25 @@
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
       ]
     }
+  },
+  {
+    "id": "charlotte_compote",
+    "name": "Charlotte Compote",
+    "img": "imagenes/CharlotteCompote.webp",
+    "tags": {
+      "Banda": [
+        {"val": "Piratas de Big Mom", "dif": "media"},
+        {"val": "Familia Charlotte", "dif": "media"}
+      ],
+      "Origen": [
+        {"val": "Origen: Grand Line", "dif": "dificil"}
+      ],
+      "Marcas": [
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+      ],
+      "Fruta": [
+        {"val": "Sin fruta del diablo", "dif": "dificil"}
+      ]
+    }
   }
 ]
