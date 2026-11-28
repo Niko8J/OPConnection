@@ -12412,6 +12412,9 @@
       "Marcas": [
         {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"},
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+      ],
+      "Especialidad": [
+        {"val": "Espadachines", "dif": "dificil"}
       ]
     }
   },
