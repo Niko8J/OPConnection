@@ -259,7 +259,7 @@
        también puede llegar a tocar el límite estándar (85vh) y dejar poco hueco alrededor en
        móvil para pulsar fuera y cerrarlo. */
     .modal-content.ranking-modal-content { max-width: 560px; text-align: left; }
-    .ranking-subtitle { color: #94a3b8; font-size: 0.85rem; margin-bottom: 4px; }
+    .ranking-subtitle { color: #94a3b8; font-size: 0.85rem; margin-bottom: 10px; text-align: center; }
     .ranking-list { max-height: var(--ranking-list-max-h); overflow-y: auto; }
     .ranking-row { display: flex; align-items: center; gap: 14px; padding: 12px 6px; border-bottom: 1px solid #1e293b; cursor: pointer; border-radius: 8px; }
 
@@ -297,6 +297,10 @@
        contra el borde del calendario. */
     .history-calendar-grid { margin-bottom: 14px; padding: 0 3px; }
     .history-day-filler { aspect-ratio: 1; }
+    /* Mientras llegan los resultados, los días "sin jugar" (grises) son provisionales — todavía
+       no se sabe si son de verdad grises o van a pasar a verde/rojo. Un pulso suave lo deja ver. */
+    @keyframes historyPulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.55; } }
+    .history-calendar-grid.history-loading .history-day.history-none { animation: historyPulse 1s ease-in-out infinite; }
     .history-day {
       aspect-ratio: 1; border-radius: 6px; display: flex; align-items: center; justify-content: center;
       font-size: 0.75rem; font-weight: bold; background: transparent; color: #334155; border: none;
@@ -1891,6 +1895,11 @@
   // terminar ya no coincide con el número más reciente, significa que otra más nueva la ha
   // adelantado — así que la descarta en silencio, sin tocar nada de lo que ya se ve en pantalla.
   let difficultySwitchRequestId = 0;
+  // Dificultad diaria cuyo panel se está pidiendo a Firestore en este momento (null si ninguna).
+  // Mientras tanto, currentDifficulty ya dice la nueva pero el tablero en pantalla sigue siendo
+  // el de la anterior: setDifficulty lo mira para no tratar ese tablero ajeno como si fuera el
+  // de esta dificultad (ver el primer "if" de setDifficulty).
+  let dailyLoadPendingFor = null;
   // Qué día del reto diario está mostrando el tablero ahora mismo — no siempre es "hoy": puede
   // ser un día pasado, si se ha entrado desde el calendario de "Paneles pasados". Solo tiene
   // sentido en los modos diarios (Novato/Supernova/Yonko), nunca en Infinito. Se usa para saber
@@ -2960,42 +2969,130 @@
     }
     for (let i = firstWeekday + daysInMonth; i < 42; i++) addFiller();
 
-    // FASE 2: la consulta a Firestore, y el recoloreado de los días que sí tengan resultado —
-    // esto es lo único que de verdad necesita esperar a la red.
-    let resultsByDate = {};
-    try {
-      // OJO: antes esto combinaba una igualdad (difficulty) con un rango (date) en la misma
-      // consulta, lo que exige un índice compuesto en Firestore que no existía — la consulta
-      // fallaba en silencio (atrapada por el catch), así que nunca llegaba a pintarse nada en
-      // verde/rojo, sin que se notara el motivo real. Pedimos solo por igualdad (nunca necesita
-      // índice compuesto) y filtramos el mes nosotros mismos, aquí abajo.
-      //
-      // "source: server" a propósito: esto puede leerse justo después de escribir un resultado
-      // (p. ej. acabas de terminar el panel de hoy y abres el calendario al momento), así que
-      // forzamos ir al servidor de verdad en vez de fiarnos de la caché local.
-      const snap = await db.collection("users").doc(currentUser.uid).collection("gameHistory")
-        .where("difficulty", "==", historyModalDifficulty)
-        .get({ source: "server" });
-      snap.forEach(doc => {
-        const data = doc.data();
-        if (data.date >= monthStartKey && data.date <= monthEndKey) {
-          resultsByDate[data.date] = data.result;
-        }
-      });
-    } catch (e) {
-      console.error("No se pudo cargar el historial de este mes:", e);
-    }
+    // FASE 2: los resultados. Se pintan ya lo que haya en memoria (si el calendario ya se abrió
+    // antes en esta sesión), o en la caché local de Firestore, y en paralelo se piden al
+    // servidor y se repinta cuando llegan — así los colores aparecen al momento en vez de
+    // esperar a que conteste el servidor (la primera conexión de Firestore puede tardar
+    // bastante, y antes no se pintaba nada hasta que acababa).
+    const stale = () =>
+      historyModalYear !== requestedYear || historyModalMonth !== requestedMonth || historyModalDifficulty !== requestedDifficulty;
 
-    // Si mientras tanto se ha cambiado de mes o de dificultad (el jugador no ha esperado a que
-    // esta consulta termine), esta respuesta ya no corresponde a lo que se está viendo ahora
-    // mismo — la descartamos, en vez de colorear encima del mes/dificultad equivocados.
-    if (historyModalYear !== requestedYear || historyModalMonth !== requestedMonth || historyModalDifficulty !== requestedDifficulty) {
-      return;
+    let known = getHistoryResults(requestedDifficulty);
+    if (!known) {
+      known = await readHistoryFromLocalCache(requestedDifficulty);
+      if (stale()) return;
     }
-    Object.entries(resultsByDate).forEach(([dateKey, result]) => {
+    paintHistoryResults(grid, known);
+
+    if (historyNeedsRefresh(requestedDifficulty)) {
+      grid.classList.add("history-loading");
+      const fresh = await fetchHistoryFromServer(requestedDifficulty);
+      if (stale()) return; // otra vista tomó el relevo: ella se encarga de quitar la animación
+      grid.classList.remove("history-loading");
+      if (fresh) paintHistoryResults(grid, fresh);
+    } else {
+      grid.classList.remove("history-loading");
+    }
+  }
+
+  // ---- Resultados del historial: caché en memoria ----
+  //
+  // La consulta trae TODO el historial de una dificultad (no solo el mes que se ve), así que se
+  // guarda entera: cambiar de mes no necesita volver a pedir nada, y volver a abrir el
+  // calendario pinta al instante. Se vuelve a pedir al servidor como mucho una vez por minuto.
+  const HISTORY_REFRESH_MS = 60000;
+  let historyCacheUid = null;
+  const historyResults = {};       // { dificultad: { "2026-11-28": "win" | "lose" } }
+  const historyFetchedAt = {};     // { dificultad: instante (ms) de la última respuesta del servidor }
+  const historyFetchInFlight = {}; // { dificultad: Promise } para no lanzar dos consultas iguales
+
+  function ensureHistoryCacheOwner() {
+    const uid = currentUser ? currentUser.uid : null;
+    if (uid === historyCacheUid) return;
+    historyCacheUid = uid; // otra cuenta (o cierre de sesión): nada de lo guardado vale
+    [historyResults, historyFetchedAt, historyFetchInFlight].forEach(o => Object.keys(o).forEach(k => delete o[k]));
+  }
+
+  function getHistoryResults(difficulty) {
+    ensureHistoryCacheOwner();
+    return historyResults[difficulty] || null;
+  }
+
+  function historyNeedsRefresh(difficulty) {
+    ensureHistoryCacheOwner();
+    return !historyFetchedAt[difficulty] || Date.now() - historyFetchedAt[difficulty] > HISTORY_REFRESH_MS;
+  }
+
+  function historyRowsToMap(snap) {
+    const map = {};
+    snap.forEach(doc => {
+      const data = doc.data();
+      if (data.date && data.result) map[data.date] = data.result;
+    });
+    return map;
+  }
+
+  // Lee de la caché local de Firestore (sin red): instantáneo si ya se vieron esos documentos
+  // en este dispositivo. Si no hay caché (p. ej. modo incógnito) o falla, simplemente no hay datos.
+  async function readHistoryFromLocalCache(difficulty) {
+    ensureHistoryCacheOwner();
+    try {
+      const snap = await db.collection("users").doc(currentUser.uid).collection("gameHistory")
+        .where("difficulty", "==", difficulty)
+        .get({ source: "cache" });
+      const map = historyRowsToMap(snap);
+      // Solo se usa como punto de partida: no sustituye a lo que ya hubiera en memoria.
+      if (!historyResults[difficulty]) historyResults[difficulty] = map;
+      return historyResults[difficulty];
+    } catch (e) {
+      return historyResults[difficulty] || {};
+    }
+  }
+
+  // Pide el historial de esta dificultad al servidor. Devuelve el resultado, o null si falla.
+  // OJO: antes esto combinaba una igualdad (difficulty) con un rango (date) en la misma
+  // consulta, lo que exige un índice compuesto en Firestore que no existía — la consulta
+  // fallaba en silencio, así que nunca llegaba a pintarse nada en verde/rojo. Se pide solo por
+  // igualdad (nunca necesita índice compuesto) y el mes se filtra al pintar.
+  // "source: server" a propósito: se puede leer justo después de escribir un resultado, así que
+  // se fuerza ir al servidor de verdad en vez de fiarse de la caché local.
+  function fetchHistoryFromServer(difficulty) {
+    ensureHistoryCacheOwner();
+    if (!currentUser) return Promise.resolve(null);
+    if (historyFetchInFlight[difficulty]) return historyFetchInFlight[difficulty];
+    const uid = currentUser.uid;
+    const promise = db.collection("users").doc(uid).collection("gameHistory")
+      .where("difficulty", "==", difficulty)
+      .get({ source: "server" })
+      .then(snap => {
+        if (!currentUser || currentUser.uid !== uid) return null; // se cambió de cuenta mientras tanto
+        historyResults[difficulty] = historyRowsToMap(snap);
+        historyFetchedAt[difficulty] = Date.now();
+        return historyResults[difficulty];
+      })
+      .catch(e => {
+        console.error("No se pudo cargar el historial de este mes:", e);
+        return null;
+      })
+      .finally(() => { delete historyFetchInFlight[difficulty]; });
+    historyFetchInFlight[difficulty] = promise;
+    return promise;
+  }
+
+  // Pide el historial por adelantado (sin esperar a que se abra el calendario), para que cuando
+  // se abra ya esté en memoria — también calienta la conexión con Firestore.
+  function prefetchHistory(difficulty) {
+    if (!currentUser || !difficulty || difficulty === "infinito") return;
+    if (historyNeedsRefresh(difficulty) && !historyFetchInFlight[difficulty]) fetchHistoryFromServer(difficulty);
+  }
+
+  // Colorea (o recolorea) los días con resultado. Se puede llamar varias veces sobre la misma
+  // rejilla: solo toca los días que tengan resultado.
+  function paintHistoryResults(grid, results) {
+    Object.entries(results || {}).forEach(([dateKey, result]) => {
       const cell = grid.querySelector(`[data-date="${dateKey}"]`);
       if (!cell || cell.classList.contains("history-day-empty")) return;
-      cell.classList.remove("history-none");
+      cell.classList.remove("history-none", "history-win", "history-lose");
       cell.classList.add(result === "win" ? "history-win" : "history-lose");
       cell.onclick = () => openPastDailyPanel(dateKey);
     });
@@ -5389,6 +5486,12 @@
       .then(async data => {
         database = data;
 
+        // Número de petición propio para la carga de arranque: mientras espera a la sesión (hasta
+        // 4 s), el jugador ya puede pulsar otra dificultad. Si lo hace, esta carga de arranque se
+        // abandona en vez de pisar su elección (antes volvía a poner la dificultad guardada y
+        // cargaba su panel por encima de lo que acababa de elegir).
+        const bootRequestId = ++difficultySwitchRequestId;
+
         let lastDifficulty = null;
         try { lastDifficulty = localStorage.getItem(STORAGE_KEY_LAST_DIFFICULTY); } catch (e) {}
 
@@ -5404,6 +5507,7 @@
           // Firebase ya había confirmado la sesión. Con un límite de tiempo, por si Firebase no
           // llega a responder nunca.
           await withTimeout(authReadyPromise, 4000);
+          if (bootRequestId !== difficultySwitchRequestId) { hideBoardLoading(); return; }
 
           currentDifficulty = lastDifficulty;
           isInfiniteMode = false;
@@ -5415,7 +5519,7 @@
           // quedado sin la misma llamada, así que el "🔥 Racha actual" nunca llegaba a mostrarse
           // al recargar, aunque el panel sí se cargara bien.
           updateInfiniteScoreDisplay();
-          await loadDailyChallenge(lastDifficulty);
+          await loadDailyChallenge(lastDifficulty, bootRequestId);
           hideBoardLoading();
           return;
         }
@@ -5425,6 +5529,7 @@
         // tiempo, por si Firebase no llega a responder nunca.
         await withTimeout(authReadyPromise, 4000);
         const { state: saved } = await loadInfiniteState();
+        if (bootRequestId !== difficultySwitchRequestId) { hideBoardLoading(); return; }
 
         if (saved) {
           currentDifficulty = "infinito";
@@ -5440,7 +5545,7 @@
           // curso, seguirá ahí la próxima vez que pulses Infinito a mano.
           // currentDifficulty conserva su valor por defecto ("facil") y no estamos en Infinito.
           updateInfiniteScoreDisplay(); // mismo motivo que en la otra rama de arriba
-          await loadDailyChallenge(currentDifficulty);
+          await loadDailyChallenge(currentDifficulty, bootRequestId);
         }
         hideBoardLoading();
       })
@@ -5453,7 +5558,12 @@
   async function setDifficulty(level, event) {
     const myRequestId = ++difficultySwitchRequestId;
 
-    if (!isInfiniteMode && currentDifficulty === level && currentCategories && currentCategories.length > 0) {
+    // OJO: "dailyLoadPendingFor !== level" — si has cambiado a esta dificultad hace un instante y
+    // su panel todavía está cargando, currentCategories sigue siendo el de la dificultad
+    // ANTERIOR. Antes, volver a pulsar el mismo botón en ese momento entraba aquí, barajaba ese
+    // tablero ajeno (dejándolo en pantalla bajo esta dificultad) y, al sumar una petición más,
+    // descartaba la carga real que estaba en curso: quedaba el panel de otra dificultad.
+    if (!isInfiniteMode && currentDifficulty === level && dailyLoadPendingFor !== level && currentCategories && currentCategories.length > 0) {
       if (gameOver) {
         // El reto de hoy en esta dificultad ya está resuelto (ganado o perdido) y ya lo
         // estás viendo: no hacemos nada. Antes, volver a pulsar el mismo botón pasaba otra
@@ -5598,6 +5708,10 @@
       const current = getEffectiveCurrentStreak(streakData);
       el.style.visibility = "visible";
       el.innerHTML = `🔥 Racha: ${current} ${current === 1 ? "día" : "días"} · <button class="return-today-btn" onclick="openHistoryModal()">🗓️ Paneles pasados</button>`;
+      // Se aprovecha para ir pidiendo ya el historial de esta dificultad en segundo plano, así
+      // cuando se abra el calendario los colores ya están. El try/catch es por si esto se
+      // ejecutara antes de que se haya definido todo lo del calendario (no debería romper nada).
+      try { prefetchHistory(currentDifficulty); } catch (e) { /* no es crítico */ }
     } else {
       el.style.visibility = "hidden";
     }
@@ -6185,7 +6299,8 @@
   // posición exacta): es la misma gracia de siempre de ver el panel desde otro orden al volver
   // a pulsar la dificultad, que ya existía antes de este arreglo y que solo queríamos
   // conservar para las categorías acertadas y las vidas, no para la disposición del tablero.
-  async function resumeDailyFromSaved(difficulty, saved) {
+  async function resumeDailyFromSaved(difficulty, saved, requestId) {
+    if (requestId === undefined) requestId = difficultySwitchRequestId;
     currentDifficulty = difficulty;
     isInfiniteMode = false;
     // Antes esto asumía que un progreso a medias solo podía ser el de hoy — ya no: puede ser
@@ -6205,6 +6320,8 @@
       } catch (e) {
         console.error("No se pudo recuperar el panel real tras un progreso guardado vacío:", e);
       }
+      // Si mientras esperábamos se ha cambiado de dificultad, este panel ya no toca pintarlo.
+      if (requestId !== difficultySwitchRequestId) return;
     }
     solvedOrder = saved.solvedOrder || [];
     lives = (typeof saved.lives === "number") ? saved.lives : MAX_LIVES;
@@ -6332,6 +6449,12 @@
       };
       await db.collection("users").doc(currentUser.uid).collection("gameHistory")
         .doc(`${entry.date}_${difficulty}`).set(historyEntry);
+      // Si el calendario ya tenía el historial de esta dificultad en memoria, se añade este
+      // resultado ahí también (si no, no aparecería hasta la próxima actualización).
+      try {
+        ensureHistoryCacheOwner();
+        if (historyResults[difficulty]) historyResults[difficulty][entry.date] = entry.result;
+      } catch (e) { /* no es crítico */ }
     } catch (e) {
       console.error("No se pudo guardar el historial de esta partida:", e);
     }
@@ -6845,11 +6968,20 @@
       const snap = await transaction.get(docRef);
       if (snap.exists) return snap.data(); // alguien se adelantó justo ahora, entre la lectura de arriba y esta transacción
 
-      let result = buildBoardGroups(difficulty, false, shuffle, excludedGroupNames, excludedCharIds);
-      if (result.error) {
-        // No se pudo evitar del todo (o no había nada que evitar): se genera como siempre,
-        // permitiendo repeticiones, antes que dejar a alguien sin panel jugable hoy.
-        result = buildBoardGroups(difficulty, false, shuffle);
+      // De más a menos exigente: si no se puede evitar todo a la vez, se relaja primero lo de los
+      // últimos días (repetir una categoría de hace unos días es lo menos grave) y se sigue
+      // evitando solapar con las otras dificultades de hoy; solo si ni así hay forma, se va
+      // soltando lo demás, antes que dejar a alguien sin panel jugable hoy. (Antes se soltaba
+      // todo de golpe a la primera que no cuadraba.)
+      let result = null;
+      for (const [names, chars] of [
+        [excludedGroupNames, excludedCharIds],
+        [siblingGroupNames, excludedCharIds],
+        [new Set(), excludedCharIds],
+        [new Set(), new Set()]
+      ]) {
+        result = buildBoardGroups(difficulty, false, shuffle, names, chars);
+        if (!result.error) break;
       }
       if (result.error || !result.groups) {
         throw new Error("No se pudo generar el panel diario (" + (result.error || "desconocido") + ")");
@@ -6869,6 +7001,11 @@
   // modos). Si ya jugaste hoy esa dificultad, muestra directamente el resultado guardado en
   // vez de dejar reintentarlo; si no, carga (o genera) el panel compartido del día.
   async function loadDailyChallenge(difficulty, myRequestId) {
+    // Quien llama desde un cambio de dificultad (setDifficulty) ya trae su número de petición.
+    // Los demás (carga inicial de la página, "Volver a hoy"...) no: se les da uno ahora, así que
+    // si el jugador cambia de dificultad mientras cargan, también se descartan en vez de pintar
+    // su panel encima de la dificultad nueva (antes, sin número, nunca se consideraban viejos).
+    if (myRequestId === undefined) myRequestId = ++difficultySwitchRequestId;
     const todayKey = getMadridDailyKey();
     // Con sesión iniciada, el "ya jugaste hoy" vive en tu cuenta (currentUserProfile, ya
     // cargada de Firestore), así que se ve igual en cualquier dispositivo. Como invitado,
@@ -6878,7 +7015,7 @@
       : loadDailyProgressState()[difficulty];
 
     if (stored && stored.date === todayKey) {
-      renderFinishedDailyPanel(difficulty, stored);
+      renderFinishedDailyPanel(difficulty, stored, myRequestId);
       return;
     }
 
@@ -6886,13 +7023,14 @@
     // lo dejaste, en vez de generar uno nuevo y perder las categorías acertadas y las vidas.
     const inProgress = loadDailyInProgress(todayKey, difficulty);
     if (inProgress && inProgress.date === todayKey) {
-      resumeDailyFromSaved(difficulty, inProgress);
+      resumeDailyFromSaved(difficulty, inProgress, myRequestId);
       return;
     }
 
+    dailyLoadPendingFor = difficulty;
     try {
       const groups = await getOrCreateDailyPuzzle(difficulty, todayKey);
-      if (myRequestId !== undefined && myRequestId !== difficultySwitchRequestId) {
+      if (myRequestId !== difficultySwitchRequestId) {
         // Mientras esperábamos a Firestore, ya se ha pedido otra dificultad distinta más
         // reciente — descartamos este resultado en silencio, para no pisar lo que esa otra
         // petición (más nueva) ya haya puesto en pantalla.
@@ -6907,6 +7045,8 @@
       document.getElementById("warning-msg").innerText =
         "⚠️ No se pudo cargar el reto diario. Comprueba tu conexión e inténtalo de nuevo.";
       console.error("Error cargando el reto diario:", e);
+    } finally {
+      if (dailyLoadPendingFor === difficulty) dailyLoadPendingFor = null;
     }
   }
 
@@ -6920,7 +7060,8 @@
   // ni más ni menos que como se ve justo después de terminar una partida en vivo. El modal de
   // resultados NO se abre solo: se deja preparado (con el título/solución ya rellenos) para
   // que se abra al pulsar "Resultados", igual que si acabaras de cerrarlo tú mismo.
-  async function renderFinishedDailyPanel(difficulty, storedEntry) {
+  async function renderFinishedDailyPanel(difficulty, storedEntry, requestId) {
+    if (requestId === undefined) requestId = difficultySwitchRequestId;
     currentDifficulty = difficulty;
     isInfiniteMode = false;
     currentViewedDailyDate = storedEntry.date;
@@ -6936,6 +7077,8 @@
       } catch (e) {
         console.error("No se pudo recuperar el panel real tras un resultado guardado vacío:", e);
       }
+      // Si mientras esperábamos se ha cambiado de dificultad, este panel ya no toca pintarlo.
+      if (requestId !== difficultySwitchRequestId) return;
     }
 
     const won = storedEntry.result === "win";

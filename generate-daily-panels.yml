@@ -1,0 +1,40 @@
+# Deja listos por adelantado los paneles del reto diario (Novato / Supernova / Yonko), para que
+# no dependan de que un jugador sea el primero en abrirlos ese día. Ver scripts/generate-daily-panels.mjs.
+#
+# Necesita un secreto del repositorio llamado FIREBASE_SERVICE_ACCOUNT con la clave de cuenta de
+# servicio de Firebase (el archivo .json completo, pegado como texto).
+name: Generar paneles diarios
+
+on:
+  schedule:
+    - cron: "0 18 * * *"   # cada tarde (19:00 en invierno / 20:00 en verano, hora de España): deja listos hoy, mañana y pasado
+    - cron: "30 3 * * *"   # repaso de madrugada, por si el de la tarde hubiera fallado
+  push:                     # al subir cambios a los personajes o a las reglas de generación, se revisan los paneles ya preparados de días futuros
+    paths:
+      - personajes.json
+      - index.html
+      - scripts/generate-daily-panels.mjs
+  workflow_dispatch:        # también se puede lanzar a mano desde la pestaña "Actions"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: daily-panels
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Instalar firebase-admin
+        run: npm install --no-save --no-package-lock firebase-admin
+      - name: Generar los paneles que falten
+        run: node scripts/generate-daily-panels.mjs
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
