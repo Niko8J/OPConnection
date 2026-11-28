@@ -7405,22 +7405,6 @@
     }
   },
   {
-    "id": "eikon",
-    "name": "Eikon",
-    "img": "imagenes/Eikon.webp",
-    "tags": {
-      "Banda": [
-        {"val": "Miembros de la Gran Flota de Sombrero de Paja", "dif": "media"}
-      ],
-      "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"}
-      ],
-      "Raza": [
-        {"val": "Tontattas", "dif": "media"}
-      ]
-    }
-  },
-  {
     "id": "chicory",
     "name": "Chicory",
     "img": "imagenes/Chicory.webp",
