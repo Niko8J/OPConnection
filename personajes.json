@@ -3740,6 +3740,9 @@
       ],
       "Titulo": [
         {"val": "Caballeros de Dios", "dif": "dificil"}
+      ],
+      "Despertar": [
+        {"val": "Fruta despertada", "dif": "dificil"}
       ]
     }
   },
@@ -4356,6 +4359,9 @@
       ],
       "Raza": [
         {"val": "Objetos que han consumido una fruta", "dif": "media"}
+      ],
+      "Despertar": [
+        {"val": "Fruta despertada", "dif": "dificil"}
       ]
     }
   },
@@ -9420,6 +9426,9 @@
       ],
       "Marcas": [
         {"val": "Personajes con tatuajes", "dif": "dificil"}
+      ],
+      "Despertar": [
+        {"val": "Fruta despertada", "dif": "dificil"}
       ]
     }
   },
