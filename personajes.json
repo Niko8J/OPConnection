@@ -3660,7 +3660,8 @@
     "img": "imagenes/Orochi.webp",
     "tags": {
       "Banda": [
-        {"val": "Origen: Wano", "dif": "facil"}
+        {"val": "Origen: Wano", "dif": "facil"},
+        {"val": "Familia Kurozumi", "dif": "dificil"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -8910,7 +8911,8 @@
     "img": "imagenes/Tama.webp",
     "tags": {
       "Banda": [
-        {"val": "Origen: Wano", "dif": "facil"}
+        {"val": "Origen: Wano", "dif": "facil"},
+        {"val": "Familia Kurozumi", "dif": "dificil"}
       ],
       "Luffy": [
         {"val": "Personajes a los que Luffy ha invitado a unirse a su banda", "dif": "dificil"}
@@ -8964,7 +8966,8 @@
     "img": "imagenes/Kanjuro.webp",
     "tags": {
       "Banda": [
-        {"val": "Origen: Wano", "dif": "facil"}
+        {"val": "Origen: Wano", "dif": "facil"},
+        {"val": "Familia Kurozumi", "dif": "dificil"}
       ],
       "Titulo": [
         {"val": "Vainas Rojas", "dif": "facil"}
@@ -9582,17 +9585,11 @@
     "name": "Hoisassa",
     "img": "imagenes/Hoisassa.webp",
     "tags": {
-      "Banda": [
-        {"val": "Piratas Bestia", "dif": "media"}
-      ],
       "Fruta": [
         {"val": "Fruta del diablo: Zoan", "dif": "dificil"}
       ],
       "SMILE": [
         {"val": "Consumidores de una fruta del diablo artificial", "dif": "media"}
-      ],
-      "Titulo": [
-        {"val": "Gifters de los Piratas Bestia", "dif": "dificil"}
       ]
     }
   },
@@ -14730,6 +14727,40 @@
       ],
       "Fruta": [
         {"val": "Sin fruta del diablo", "dif": "dificil"}
+      ]
+    }
+  },
+  {
+    "id": "higurashi",
+    "name": "Kurozumi Higurashi",
+    "img": "imagenes/Higurashi.webp",
+    "tags": {
+      "Banda": [
+        {"val": "Origen: Wano", "dif": "facil"},
+        {"val": "Familia Kurozumi", "dif": "dificil"}
+      ],
+      "Origen": [
+        {"val": "Origen: Grand Line", "dif": "dificil"}
+      ],
+      "Fruta": [
+        {"val": "Fruta del diablo: Paramecia", "dif": "dificil"}
+      ]
+    }
+  },
+  {
+    "id": "semimaru",
+    "name": "Kurozumi Semimaru",
+    "img": "imagenes/Semimaru.webp",
+    "tags": {
+      "Banda": [
+        {"val": "Origen: Wano", "dif": "facil"},
+        {"val": "Familia Kurozumi", "dif": "dificil"}
+      ],
+      "Origen": [
+        {"val": "Origen: Grand Line", "dif": "dificil"}
+      ],
+      "Fruta": [
+        {"val": "Fruta del diablo: Paramecia", "dif": "dificil"}
       ]
     }
   }
