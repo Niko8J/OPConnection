@@ -14778,5 +14778,24 @@
         {"val": "Fruta del diablo: Paramecia", "dif": "dificil"}
       ]
     }
+  },
+  {
+    "id": "minochihuahua",
+    "name": "Minochihuahua",
+    "img": "imagenes/Minochihuahua.webp",
+    "tags": {
+      "Banda": [
+        {"val": "Trabajadores de Impel Down", "dif": "media"}
+      ],
+      "Fruta": [
+        {"val": "Fruta del diablo: Zoan", "dif": "dificil"}
+      ],
+      "Despertar": [
+        {"val": "Fruta despertada", "dif": "dificil"}
+      ],
+      "Titulo": [
+        {"val": "Bestias carceleras", "dif": "facil"}
+      ]
+    }
   }
 ]
