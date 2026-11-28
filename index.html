@@ -260,16 +260,25 @@
        móvil para pulsar fuera y cerrarlo. */
     .modal-content.ranking-modal-content { max-width: 560px; text-align: left; }
     .ranking-subtitle { color: #94a3b8; font-size: 0.85rem; margin-bottom: 4px; }
-    .ranking-tiebreak-note { color: #64748b; font-size: 0.75rem; font-style: italic; margin-bottom: 10px; }
     .ranking-list { max-height: var(--ranking-list-max-h); overflow-y: auto; }
     .ranking-row { display: flex; align-items: center; gap: 14px; padding: 12px 6px; border-bottom: 1px solid #1e293b; cursor: pointer; border-radius: 8px; }
 
     /* Modal del calendario de paneles pasados. Más estrecho que el resto (es una rejilla de 7
        columnas de solo un dígito o dos por casilla, no necesita mucho ancho), y con su propio
        tope de alto con scroll, para que en pantallas bajas no empuje la leyenda fuera de vista. */
-    .modal-content.history-modal-content { max-width: 360px; text-align: left; }
-    .history-modal-header { display: flex; align-items: center; justify-content: space-between; margin-top: 18px; margin-bottom: 14px; }
-    .history-modal-title { font-weight: bold; color: #f8fafc; font-size: 1rem; text-align: center; flex: 1; }
+    .modal-content.history-modal-content { max-width: 360px; text-align: left; padding-top: 12px; }
+    /* La cabecera (flecha · mes · flecha) va en la misma fila que la X de cerrar (que está
+       arriba a la izquierda): por eso el modal tiene menos padding arriba y las flechas se
+       pegan al nombre del mes, en un grupo centrado, en vez de irse a los extremos (la de la
+       izquierda taparía la X). El título tiene ancho fijo (el del más largo, "Septiembre 2026 ·
+       Supernova") para que las flechas no se muevan de sitio al cambiar de mes. */
+    .history-modal-header { display: flex; align-items: center; justify-content: center; gap: 6px; margin-top: 0; margin-bottom: 14px; }
+    .history-modal-title { font-weight: bold; color: #f8fafc; font-size: 0.88rem; text-align: center; flex: 0 1 15em; white-space: nowrap; }
+    /* En móvil la X está un poco más arriba y es más pequeña (ver .close-btn en el @media de
+       480px): menos padding arriba para que la cabecera siga en su misma fila. En pantallas muy
+       estrechas, el título un poco más pequeño para que el grupo no llegue a tapar la X. */
+    @media (max-width: 480px) { .modal-content.history-modal-content { padding-top: 5px; } }
+    @media (max-width: 360px) { .history-modal-title { font-size: 0.75rem; } }
     .history-nav-btn {
       width: 32px; height: 32px; border-radius: 8px; border: 2px solid #334155; background: #1e293b;
       color: #f8fafc; font-size: 1.1rem; line-height: 1; cursor: pointer; flex-shrink: 0;
@@ -287,6 +296,7 @@
        columnas, pero las de los extremos no tenían ningún margen de sobra y el aro se cortaba
        contra el borde del calendario. */
     .history-calendar-grid { margin-bottom: 14px; padding: 0 3px; }
+    .history-day-filler { aspect-ratio: 1; }
     .history-day {
       aspect-ratio: 1; border-radius: 6px; display: flex; align-items: center; justify-content: center;
       font-size: 0.75rem; font-weight: bold; background: transparent; color: #334155; border: none;
@@ -1544,7 +1554,6 @@
     <div class="modal-scroll-area">
       <h2>🏆 Ranking</h2>
       <p class="ranking-subtitle">Mejor racha de paneles resueltos en modo Infinito</p>
-      <p class="ranking-tiebreak-note">En caso de empate, queda primero quien logró esa racha antes.</p>
       <div id="ranking-list" class="ranking-list"></div>
     </div>
   </div>
@@ -2902,9 +2911,16 @@
     // momento en su estado neutro "sin jugar" (gris) — la FASE 2, más abajo, los recolorea en
     // verde/rojo en cuanto llega la respuesta, sin reconstruir la rejilla entera de nuevo.
     grid.innerHTML = "";
-    for (let i = 0; i < firstWeekday; i++) {
-      grid.appendChild(document.createElement("div"));
-    }
+    // Todas las casillas vacías (antes del día 1 y después del último día) son "relleno" con la
+    // misma forma cuadrada que un día, y se completa siempre hasta 42 (6 semanas): así el
+    // calendario ocupa siempre el mismo alto, tenga el mes 4, 5 o 6 semanas, y el modal no
+    // cambia de tamaño al navegar de un mes a otro.
+    const addFiller = () => {
+      const filler = document.createElement("div");
+      filler.className = "history-day-filler";
+      grid.appendChild(filler);
+    };
+    for (let i = 0; i < firstWeekday; i++) addFiller();
     for (let day = 1; day <= daysInMonth; day++) {
       const dateKey = `${historyModalYear}-${monthStr}-${pad2(day)}`;
       const cell = document.createElement("div");
@@ -2942,6 +2958,7 @@
       }
       grid.appendChild(cell);
     }
+    for (let i = firstWeekday + daysInMonth; i < 42; i++) addFiller();
 
     // FASE 2: la consulta a Firestore, y el recoloreado de los días que sí tengan resultado —
     // esto es lo único que de verdad necesita esperar a la red.
