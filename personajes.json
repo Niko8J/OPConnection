@@ -10468,25 +10468,6 @@
     }
   },
   {
-    "id": "chochinman",
-    "name": "Chochinman",
-    "img": "imagenes/Chochinman.webp",
-    "tags": {
-      "Banda": [
-        {"val": "Piratas Bestia", "dif": "media"}
-      ],
-      "Fruta": [
-        {"val": "Fruta del diablo: Zoan", "dif": "dificil"}
-      ],
-      "Titulo": [
-        {"val": "Gifters de los Piratas Bestia", "dif": "dificil"}
-      ],
-      "SMILE": [
-        {"val": "Consumidores de una fruta del diablo artificial", "dif": "media"}
-      ]
-    }
-  },
-  {
     "id": "caucasusman",
     "name": "Caucasusman",
     "img": "imagenes/Caucasusman.webp",
