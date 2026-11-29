@@ -11628,6 +11628,9 @@
       "Estado": [
         {"val": "Personajes fallecidos", "dif": "media"}
       ],
+      "Marcas": [
+        {"val": "Personajes con alas", "dif": "dificil"}
+      ],
       "Peleas": [
         {"val": "Peleas de Zoro", "dif": "dificil"}
       ]
