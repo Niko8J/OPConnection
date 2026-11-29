@@ -432,7 +432,8 @@
       ],
       "Marcas": [
         {"val": "Personajes con alas", "dif": "dificil"},
-        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
+        {"val": "Personajes con gafas", "dif": "dificil"}
       ]
     }
   },
@@ -14613,7 +14614,8 @@
       ],
       "Marcas": [
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
-        {"val": "Personajes con gafas", "dif": "dificil"}
+        {"val": "Personajes con gafas", "dif": "dificil"},
+        {"val": "Personajes con alas", "dif": "dificil"}
       ]
     }
   },
@@ -14635,7 +14637,8 @@
       ],
       "Marcas": [
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
-        {"val": "Personajes con cuernos", "dif": "dificil"}
+        {"val": "Personajes con cuernos", "dif": "dificil"},
+        {"val": "Personajes con alas", "dif": "dificil"}
       ]
     }
   },
@@ -14657,7 +14660,8 @@
       ],
       "Marcas": [
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
-        {"val": "Personajes que fuman", "dif": "dificil"}
+        {"val": "Personajes que fuman", "dif": "dificil"},
+        {"val": "Personajes con alas", "dif": "dificil"}
       ]
     }
   },
@@ -14678,7 +14682,8 @@
         {"val": "Animales", "dif": "media"}
       ],
       "Marcas": [
-        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
+        {"val": "Personajes con alas", "dif": "dificil"}
       ]
     }
   },
@@ -14700,7 +14705,8 @@
       ],
       "Marcas": [
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
-        {"val": "Personajes con gafas", "dif": "dificil"}
+        {"val": "Personajes con gafas", "dif": "dificil"},
+        {"val": "Personajes con alas", "dif": "dificil"}
       ]
     }
   },
@@ -14721,7 +14727,8 @@
         {"val": "Animales", "dif": "media"}
       ],
       "Marcas": [
-        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
+        {"val": "Personajes con alas", "dif": "dificil"}
       ]
     }
   },
