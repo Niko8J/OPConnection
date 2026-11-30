@@ -457,6 +457,11 @@
     @media (min-width: 600px) {
       .profile-stat-card-metrics { grid-template-columns: repeat(4, 1fr); }
     }
+    /* Tarjeta que ocupa todo el ancho de la rejilla (la de Sudoku, que al ser la quinta se
+       quedaba sola en la última fila con un hueco al lado): con el ancho de sobra, sus 4
+       cifras van siempre en una sola línea, también en móvil. */
+    .profile-stat-card-full { grid-column: 1 / -1; }
+    .profile-stat-card-full .profile-stat-card-metrics { grid-template-columns: repeat(4, 1fr); }
     .profile-stat-metric-icon { font-size: 0.95rem; }
     .profile-stat-metric-value { font-size: 1.1rem; font-weight: bold; color: #f8fafc; }
     .profile-stat-metric-label { font-size: 0.6rem; color: #94a3b8; text-transform: uppercase; letter-spacing: 0.03em; }
@@ -3088,6 +3093,20 @@
     return promise;
   }
 
+  // Igual que prefetchHistory, pero sin competir con la carga del panel: pedir el historial
+  // entero (crece con los días jugados) justo al arrancar, a la vez que el panel del día,
+  // compartía la misma conexión con Firestore y podía retrasar el panel. Se espera a que no
+  // haya ninguna carga de panel en marcha (con un tope, por si algo se quedara colgado).
+  function prefetchHistoryWhenIdle(difficulty, tries) {
+    tries = tries || 0;
+    setTimeout(() => {
+      const loadingEl = document.getElementById("board-loading");
+      const busy = dailyLoadPendingFor || (loadingEl && loadingEl.style.display !== "none");
+      if (busy && tries < 20) { prefetchHistoryWhenIdle(difficulty, tries + 1); return; }
+      try { prefetchHistory(difficulty); } catch (e) { /* no es crítico */ }
+    }, 1000);
+  }
+
   // Pide el historial por adelantado (sin esperar a que se abra el calendario), para que cuando
   // se abra ya esté en memoria — también calienta la conexión con Firestore.
   function prefetchHistory(difficulty) {
@@ -4345,7 +4364,7 @@
     }
 
     const cardsHtml = modes.map(m => `
-      <div class="profile-stat-card">
+      <div class="profile-stat-card${m.key === "sudoku" ? " profile-stat-card-full" : ""}">
         <div class="profile-stat-card-name">${escapeHtml(m.name)}</div>
         <div class="profile-stat-card-metrics">
           <div class="profile-stat-metric">
@@ -5017,6 +5036,23 @@
       }
       resolveAuthReady();
       return;
+    }
+
+    // Al iniciar o cerrar sesión con la página ya abierta, refrescamos la racha del modo diario
+    // en curso: al entrar aparece la de tu cuenta, y al salir se oculta (antes se quedaba como
+    // estaba hasta que cambiabas de dificultad). En Infinito este hueco muestra otra cosa, y
+    // ya lo gestionan las dos ramas de debajo.
+    if (!isInfiniteMode) updateInfiniteScoreDisplay();
+
+    // Al INICIAR sesión (venías de invitado) con un reto diario en pantalla: el tablero tiene que
+    // reflejar lo que dice tu cuenta, no lo que jugaste como invitado. Los puentes de arriba ya
+    // pasaron a la cuenta tu partida de invitado (resultado o progreso a medias) SOLO si la
+    // cuenta no tenía nada guardado de hoy para esta dificultad; si ya lo había jugado, se
+    // conserva lo suyo y no se pisa. Volver a cargar el reto diario ahora enseña el resultado de
+    // la cuenta (o su progreso a medias) y no deja el tablero jugable otra vez, así nadie puede
+    // jugar dos veces el mismo panel entrando y saliendo de la sesión.
+    if (user && !wasLoggedIn && currentUserProfile && !pendingGoogleUser && !isInfiniteMode) {
+      loadDailyChallenge(currentDifficulty);
     }
 
     // Si el usuario inicia sesión durante la partida, recuperamos su progreso Infinito guardado en la nube.
@@ -5751,7 +5787,7 @@
       // Se aprovecha para ir pidiendo ya el historial de esta dificultad en segundo plano, así
       // cuando se abra el calendario los colores ya están. El try/catch es por si esto se
       // ejecutara antes de que se haya definido todo lo del calendario (no debería romper nada).
-      try { prefetchHistory(currentDifficulty); } catch (e) { /* no es crítico */ }
+      prefetchHistoryWhenIdle(currentDifficulty);
     } else {
       el.style.visibility = "hidden";
     }
@@ -7325,6 +7361,39 @@
   // Duración mínima (ms) para considerar una pulsación "mantenida" en vez de un toque normal.
   const LONG_PRESS_MS = 450;
 
+  // Si una foto no llega (red lenta o una petición que se queda colgada), antes la carta
+  // se quedaba en blanco hasta recargar la página. Ahora se reintenta sola: si da error, o si
+  // a los 6 segundos sigue sin cargar, se vuelve a pedir (hasta 2 veces, con una marca en la
+  // dirección para que el navegador no reutilice la petición fallida); solo si tampoco así
+  // llega, se pone el cuadro con el nombre. No retrasa nada: el tablero se pinta igual desde
+  // el primer momento, esto solo actúa si una foto se atasca.
+  function setupImageRetry(img, fallbackSrc) {
+    const baseSrc = img.getAttribute("src");
+    let retries = 0;
+    let timer = null;
+    const arm = () => {
+      clearTimeout(timer);
+      timer = setTimeout(() => {
+        if (!img.complete || img.naturalWidth === 0) retry();
+      }, 6000);
+    };
+    function retry() {
+      clearTimeout(timer);
+      if (retries >= 2) {
+        img.onerror = null;
+        img.onload = null;
+        img.src = fallbackSrc;
+        return;
+      }
+      retries++;
+      img.src = baseSrc + (baseSrc.includes("?") ? "&" : "?") + "r=" + Date.now();
+      arm();
+    }
+    img.onload = () => clearTimeout(timer);
+    img.onerror = retry;
+    arm();
+  }
+
   // Añade el mecanismo de "mantener pulsado para ver el nombre" a una tarjeta o foto (sirve
   // igual para las tarjetas sin resolver y para las fotos ya resueltas). Solo hace falta en
   // pantallas táctiles: en ordenador no pasa nada de esto, el "title" nativo del navegador ya
@@ -7416,10 +7485,7 @@
       img.draggable = false;
       img.oncontextmenu = () => false; // mismo refuerzo que en las cartas sin resolver
       img.className = "solved-img";
-      img.onerror = function () {
-        this.onerror = null;
-        this.src = "https://dummyimage.com/100x100/334155/ffffff.png&text=?";
-      };
+      setupImageRetry(img, "https://dummyimage.com/100x100/334155/ffffff.png&text=?");
       wrap.appendChild(img);
       attachLongPressName(wrap, item.name, null); // sin toque rápido: la foto no es clicable
       imgsWrap.appendChild(wrap);
@@ -7479,10 +7545,7 @@
       // ("Guardar imagen como...", "Abrir imagen en pestaña nueva"), nada más.
       imgEl.oncontextmenu = () => false;
       
-      imgEl.onerror = function() {
-        this.onerror = null;
-        this.src = "https://dummyimage.com/200x200/334155/ffffff.png&text=" + encodeURIComponent(card.name);
-      };
+      setupImageRetry(imgEl, "https://dummyimage.com/200x200/334155/ffffff.png&text=" + encodeURIComponent(card.name));
 
       cardEl.appendChild(imgEl);
       cardEl.onclick = () => toggleSelect(index);
@@ -7944,10 +8007,7 @@
         img.className = "solution-img";
         img.draggable = false;
         img.oncontextmenu = () => false;
-        img.onerror = function () {
-          this.onerror = null;
-          this.src = "https://dummyimage.com/100x100/334155/ffffff.png&text=?";
-        };
+        setupImageRetry(img, "https://dummyimage.com/100x100/334155/ffffff.png&text=?");
         wrap.appendChild(img);
         attachLongPressName(wrap, item.name, null);
         itemsEl.appendChild(wrap);
