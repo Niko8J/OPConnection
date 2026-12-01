@@ -754,6 +754,11 @@
     .achievement-badge.locked .achievement-coins { color: #92702f; }
     .achievement-coins-icon { width: 12px; height: 12px; object-fit: contain; }
 
+    .auth-benefits { margin: 0 0 12px; padding: 8px 10px; background: rgba(245, 158, 11, 0.1); border: 1px solid rgba(245, 158, 11, 0.4); border-radius: 8px; text-align: left; font-size: 0.82rem; }
+    .auth-benefits-title { font-weight: 700; color: #f59e0b; margin-bottom: 4px; }
+    .auth-benefits ul { margin: 0; padding: 0; list-style: none; }
+    .auth-benefits li { margin: 2px 0; line-height: 1.35; }
+    .modal-signup-hint { margin: 10px 0 0; font-size: 0.85rem; color: #f59e0b; font-weight: 600; text-align: center; }
     .install-steps-list { margin: 6px 0 10px 22px; padding: 0; list-style: decimal; }
     .install-steps-list li { margin: 4px 0; }
     .modal-content.howto-modal-content { max-width: 440px; text-align: left; }
@@ -1534,6 +1539,7 @@
       <p id="modal-text"></p>
       <div id="solutions-container" class="solutions-list"></div>
       <div id="community-stats-container"></div>
+      <p id="modal-signup-hint" class="modal-signup-hint" style="display: none;">Regístrate para guardar tu racha y jugar paneles anteriores</p>
       <div class="gameover-actions">
         <button class="action-btn" id="modal-action-btn" onclick="closeModal()">Entendido</button>
         <button class="action-btn" id="share-result-btn" onclick="shareResult()" style="display: none;">Compartir</button>
@@ -1552,6 +1558,18 @@
       <div id="auth-success" class="auth-success" style="display: none;"></div>
 
       <div id="auth-step-form">
+        <div id="auth-benefits" class="auth-benefits" style="display:none;">
+          <div class="auth-benefits-title">Ventajas de tener cuenta</div>
+          <ul>
+            <li>🔥 Acumula rachas en cada dificultad</li>
+            <li>🪙 Gana Berries por cada panel resuelto</li>
+            <li>🏆 Entra en el Ranking del modo Infinito</li>
+            <li>🛍️ Compra avatares exclusivos, marcos y títulos</li>
+            <li>🎖️ Consigue logros</li>
+            <li>🗓️ Juega paneles de días anteriores</li>
+            <li>☁️ Guarda tu progreso en cualquier dispositivo</li>
+          </ul>
+        </div>
         <div id="auth-credentials">
           <input type="email" id="auth-email" class="auth-input" placeholder="Correo electrónico" autocomplete="email">
           <input type="password" id="auth-password" class="auth-input" placeholder="Contraseña" autocomplete="current-password">
@@ -1740,7 +1758,7 @@
     <div class="modal-scroll-area">
       <h2>📲 Instalar OPConnection</h2>
       <div class="howto-content">
-        <p>Instálala y tendrás el juego como una app más en tu pantalla de inicio, a pantalla completa.</p>
+        <p>Instálala y tendrás el juego como una app más en tu <span id="install-place">pantalla de inicio</span>, a pantalla completa.</p>
         <div id="install-steps-ios" style="display:none">
           <p><strong>En iPhone / iPad:</strong></p>
           <ol class="install-steps-list">
@@ -1780,6 +1798,7 @@
           <li><strong>🗓️ Reto diario:</strong> hay tres niveles de dificultad, <strong>Novato</strong> (fácil), <strong>Supernova</strong> (normal) y <strong>Yonko</strong> (difícil). En cada uno de ellos hay un panel nuevo cada día, igual para todos los jugadores, con un único intento por dificultad. Encadena días seguidos ganando y construye una racha.</li>
           <li><strong>♾️ Infinito:</strong> panel tras panel sin parar, mezclando todas las dificultades, hasta que te quedes sin vidas. Tienes una <strong>pista</strong> (💡) por panel que colorea los 4 personajes que hayas seleccionado según su categoría real, sin gastar ningún intento y dejándote ver las conexiones que hay entre ellos. Si estás registrado, tu progreso se guarda automáticamente y tu mejor racha entra en el <strong>Ranking</strong>.</li>
         </ul>
+        <p><strong>👤 Cuenta:</strong> puedes jugar como invitado, pero si te registras (es gratis) guardas tu racha y tu progreso en cualquier dispositivo, puedes jugar paneles de días anteriores y entras en el <strong>Ranking</strong>.</p>
         <p><strong>🏆 Logros:</strong> en tu perfil hay una sección con logros por racha en cada dificultad diaria, en Infinito y por posición en el <strong>Ranking</strong>. Se desbloquean solos a medida que juegas y te recompensan con Berries la primera vez que lo consigues.</p>
         <p><strong><img src="berries.webp" alt="Berries" class="howto-berries-icon" onerror="this.style.display='none'"> Berries:</strong> es la moneda del juego. Ganas unos pocos por cada panel que superes (en las distintas dificultades y en el modo Infinito), y bastantes más al conseguir un logro. Puedes gastarlos en la <strong>Tienda</strong> (dentro de tu perfil) en avatares exclusivos, marcos brillantes para tu foto y títulos.</p>
         <p>¿Todavía tienes dudas? Échale un vistazo también a las <button type="button" class="inline-link" onclick="closeHowToModal(); openFaqModal();">Preguntas frecuentes</button>.</p>
@@ -1848,6 +1867,7 @@
         <ul class="faq-list">
           <li><strong>¿Es gratis?</strong> Sí, jugar es totalmente gratis. El sitio se financia con publicidad para cubrir los gastos de mantenimiento.</li>
           <li><strong>¿Necesito crear una cuenta para jugar?</strong> No, puedes jugar como invitado sin registrarte. Sin cuenta puedes jugar a los retos diarios y a Infinito con normalidad, pero tu progreso solo se guarda en ese navegador. Si registras una cuenta, tu racha, tus logros y tu posición en el Ranking se guardan de forma permanente y puedes acceder desde cualquier dispositivo.</li>
+          <li><strong>¿Qué ventajas tiene registrarme?</strong> Es gratis y, además de guardar tu progreso en cualquier dispositivo, te permite acumular rachas en cada dificultad, ganar Berries por cada panel resuelto, entrar en el Ranking del modo Infinito, comprar avatares exclusivos, marcos y títulos en la Tienda, conseguir logros y jugar paneles de días anteriores.</li>
           <li><strong>¿Cuántos intentos tengo en el reto diario?</strong> Uno por dificultad y por día (Novato, Supernova y Yonko). Si pierdes, puedes ver la solución, pero tendrás que esperar al panel del día siguiente para volver a intentarlo en esa dificultad. En el modo Infinito no hay ese límite: en cuanto pierdes, puedes empezar un panel nuevo al momento.</li>
           <li><strong>¿Cómo funciona el Ranking?</strong> El Ranking ordena a los jugadores registrados por su mejor racha conseguida en el modo Infinito (cuántos paneles seguidos han resuelto sin perder). Solo cuenta la mejor racha histórica, no la racha actual.</li>
           <li><strong>¿Puedo jugar los paneles de días anteriores?</strong> Si tienes una cuenta registrada, sí: junto a la racha de cada dificultad diaria hay un enlace a "Paneles pasados", con un calendario desde el que puedes volver a ver (y repasar la solución de) cualquier día anterior que hayas jugado.</li>
@@ -2403,6 +2423,7 @@
     document.getElementById("auth-password").style.display = isForgotPassword ? "none" : "block";
     document.getElementById("auth-forgot-password-link").style.display = isLogin ? "block" : "none";
     document.getElementById("auth-register-extra").style.display = isRegister ? "block" : "none";
+    document.getElementById("auth-benefits").style.display = isRegister ? "block" : "none";
     // Solo el nombre de usuario aquí — el selector de avatares ahora es su propio paso 2,
     // aparte (ver showAvatarStep), que solo se muestra una vez la cuenta ya existe.
     document.getElementById("auth-username-section").style.display = (isRegister || isGoogleSetup) ? "block" : "none";
@@ -5002,6 +5023,7 @@
     document.getElementById("install-steps-ios").style.display = isIOS ? "block" : "none";
     document.getElementById("install-steps-mac").style.display = isMacSafari ? "block" : "none";
     const isAndroid = /Android/.test(ua);
+    document.getElementById("install-place").innerText = isMobileDevice() ? "pantalla de inicio" : "escritorio";
     document.getElementById("install-steps-android").style.display = isAndroid ? "block" : "none";
     document.getElementById("install-steps-other").style.display = (isIOS || isMacSafari || isAndroid) ? "none" : "block";
     document.getElementById("install-modal").style.display = "flex";
@@ -7928,6 +7950,7 @@
     // nada que compartir aquí, ni estadísticas de la comunidad que mostrar.
     document.getElementById("share-result-btn").style.display = "none";
     document.getElementById("community-stats-container").innerHTML = "";
+    document.getElementById("modal-signup-hint").style.display = "none";
 
     renderModalSolutions();
   }
@@ -8107,6 +8130,9 @@
     shareBtn.onclick = shareResult;
     shareBtn.style.display = "inline-block";
 
+    // Solo reto diario (Novato/Supernova/Yonko) y solo para invitados.
+    document.getElementById("modal-signup-hint").style.display = currentUser ? "none" : "block";
+
     await renderModalSolutions(silent);
   }
 
@@ -8167,6 +8193,7 @@
       shareBtn.onclick = shareResultInfinite;
       shareBtn.style.display = "inline-block";
       document.getElementById("community-stats-container").innerHTML = "";
+      document.getElementById("modal-signup-hint").style.display = "none";
       renderModalSolutions();
     } else {
       showResultsControl();
