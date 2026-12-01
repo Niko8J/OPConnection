@@ -103,7 +103,14 @@
        inconsistente entre dispositivos. Lo desactivamos a nivel global, por si afecta a algo
        más aparte de los logros. */
     html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
-    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+    /* Letra de repuesto: la fuente Inter se carga desde internet con "display=optional" (sin
+       parpadeos ni saltos de diseño), así que si tarda en llegar (conexión móvil lenta, primera
+       visita), el navegador usa la de repuesto durante toda esa visita. Antes la cadena acababa
+       en Verdana, que en iPhone es mucho más ancha que Inter (~13 %): los botones y textos
+       crecían y, por ejemplo, "Sudoku" saltaba a una segunda fila. Ahora el repuesto es la
+       letra del propio sistema (San Francisco en iPhone, Roboto en Android), casi igual de
+       ancha que Inter, y la diferencia apenas se nota. */
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
     html { height: 100%; }
     /* Pulsar dos veces seguidas (p. ej. las flechas del calendario) no hace zoom en el móvil.
        "manipulation" quita solo el zoom por doble toque; el pellizco para ampliar y el scroll
@@ -181,7 +188,7 @@
     }
     .site-logo-fallback {
       color: #f59e0b; font-size: 2.2rem; text-transform: uppercase; letter-spacing: 1px; cursor: pointer;
-      font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; font-weight: bold;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-weight: bold;
       text-shadow: 2px 2px 0 #000, -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000;
     }
     p { margin-bottom: var(--v-gap-md); color: #94a3b8; flex-shrink: 0; }
@@ -222,15 +229,14 @@
       position: absolute; top: calc(var(--icon-size) + 6px); left: 4px; z-index: 25;
       display: none; align-items: center; gap: 6px; width: max-content; max-width: calc(100vw - 16px);
       padding: 4px 5px 4px 10px; border-radius: 12px; white-space: nowrap;
-      background: rgba(245, 158, 11, 0.82); color: #0f172a;
-      -webkit-backdrop-filter: blur(3px); backdrop-filter: blur(3px);
+      background: #f59e0b; color: #0f172a;
       font-size: 0.78rem; font-weight: 700; line-height: 1.25; cursor: pointer;
       box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4);
       animation: signupBubblePop 0.35s ease-out;
     }
     .signup-bubble::before {
       content: ""; position: absolute; top: -7px; left: calc(var(--icon-size) / 2 - 6px);
-      border: 7px solid transparent; border-top: 0; border-bottom-color: rgba(245, 158, 11, 0.82);
+      border: 7px solid transparent; border-top: 0; border-bottom-color: #f59e0b;
     }
     .signup-bubble-x {
       flex: none; width: 20px; height: 20px; border-radius: 50%; border: 0; padding: 0;
@@ -1403,6 +1409,7 @@
       <div class="auth-dropdown-separator"></div>
 
       <a class="auth-dropdown-item" href="como-jugar.html" onclick="openHowToPlayModal(); return false;">❓ Cómo jugar</a>
+      <button id="install-menu-item" class="auth-dropdown-item" onclick="installApp()">📲 Instalar</button>
       <button class="auth-dropdown-item auth-dropdown-item-disabled" disabled title="Disponible próximamente">🌐 Idioma (próximamente)</button>
     </div>
   </div>
@@ -1719,6 +1726,36 @@
           <h3 class="shop-section-title">Títulos</h3>
           <p class="shop-unequip-link" id="shop-titles-unequip" style="visibility: hidden;" onclick="handleEquipClick('titles', null)">Quitar título</p>
           <div id="shop-titles-list" class="shop-titles-list"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="install-modal" class="modal-overlay" onclick="closeInstallModalOnOverlay(event)">
+  <div class="modal-content howto-modal-content">
+    <button class="close-btn" onclick="closeInstallModal()">&times;</button>
+    <div class="modal-scroll-area">
+      <h2>📲 Instalar OPConnection</h2>
+      <div class="howto-content">
+        <p>Instálala y tendrás el juego como una app más en tu pantalla de inicio, a pantalla completa.</p>
+        <div id="install-steps-ios" style="display:none">
+          <p><strong>En iPhone / iPad (Safari):</strong></p>
+          <ol>
+            <li>Abre esta página en <strong>Safari</strong> (si estás en otro navegador, no aparece la opción).</li>
+            <li>Pulsa el botón <strong>Compartir</strong> (el cuadrado con una flecha hacia arriba), abajo en el centro.</li>
+            <li>Desliza hacia abajo y elige <strong>Añadir a pantalla de inicio</strong>.</li>
+            <li>Pulsa <strong>Añadir</strong>.</li>
+          </ol>
+        </div>
+        <div id="install-steps-other" style="display:none">
+          <p><strong>En Android (Chrome):</strong></p>
+          <ol>
+            <li>Pulsa el menú <strong>⋮</strong> de arriba a la derecha.</li>
+            <li>Elige <strong>Instalar aplicación</strong> (o <strong>Añadir a la pantalla de inicio</strong>).</li>
+            <li>Confirma pulsando <strong>Instalar</strong>.</li>
+          </ol>
+          <p><strong>En ordenador (Chrome o Edge):</strong> pulsa el icono de instalar que aparece a la derecha de la barra de direcciones.</p>
         </div>
       </div>
     </div>
@@ -4899,6 +4936,52 @@
 
   // ---------- Cómo jugar ----------
 
+  // ---------- Instalar la PWA ----------
+
+  let deferredInstallPrompt = null;
+  function isRunningAsInstalledApp() {
+    return (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) ||
+      window.navigator.standalone === true;
+  }
+  function updateInstallMenuItem() {
+    const el = document.getElementById("install-menu-item");
+    if (el) el.style.display = isRunningAsInstalledApp() ? "none" : "";
+  }
+  window.addEventListener("beforeinstallprompt", e => {
+    e.preventDefault();
+    deferredInstallPrompt = e;
+  });
+  window.addEventListener("appinstalled", () => {
+    deferredInstallPrompt = null;
+    const el = document.getElementById("install-menu-item");
+    if (el) el.style.display = "none";
+  });
+  updateInstallMenuItem();
+
+  async function installApp() {
+    document.getElementById("auth-dropdown").style.display = "none";
+    if (deferredInstallPrompt) {
+      const p = deferredInstallPrompt;
+      deferredInstallPrompt = null; // solo se puede usar una vez
+      try {
+        p.prompt();
+        await p.userChoice;
+        return;
+      } catch (e) { /* si falla, se enseñan las instrucciones */ }
+    }
+    const ua = navigator.userAgent || "";
+    const isIOS = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+    document.getElementById("install-steps-ios").style.display = isIOS ? "block" : "none";
+    document.getElementById("install-steps-other").style.display = isIOS ? "none" : "block";
+    document.getElementById("install-modal").style.display = "flex";
+  }
+  function closeInstallModal() {
+    document.getElementById("install-modal").style.display = "none";
+  }
+  function closeInstallModalOnOverlay(event) {
+    if (event.target.id === "install-modal") closeInstallModal();
+  }
+
   function openHowToPlayModal() {
     document.getElementById("auth-dropdown").style.display = "none";
     document.getElementById("howto-modal").style.display = "flex";
@@ -7088,7 +7171,34 @@
     return { excludedGroupNames, excludedCharIds };
   }
 
+  // Paneles de otras dificultades ya leídos en segundo plano (solo lectura, nunca se generan aquí).
+  const dailyPrefetchCache = {};
+  let dailyPrefetchedFor = null;
+  function prefetchOtherDifficultiesWhenIdle(tries) {
+    tries = tries || 0;
+    setTimeout(async () => {
+      const loadingEl = document.getElementById("board-loading");
+      const busy = dailyLoadPendingFor || (loadingEl && loadingEl.style.display !== "none");
+      if (busy && tries < 20) { prefetchOtherDifficultiesWhenIdle(tries + 1); return; }
+      const dateKey = getMadridDailyKey();
+      if (dailyPrefetchedFor === dateKey) return;
+      dailyPrefetchedFor = dateKey;
+      try {
+        const others = DAILY_DIFFICULTIES.filter(d => d !== currentDifficulty);
+        const snaps = await Promise.all(others.map(d =>
+          db.collection("dailyPuzzles").doc(`${dateKey}_${d}`).get().catch(() => null)));
+        snaps.forEach((snap, i) => {
+          if (!snap || !snap.exists) return;
+          const groups = hydrateBoardGroups(snap.data().groups);
+          dailyPrefetchCache[`${dateKey}_${others[i]}`] = groups;
+          groups.forEach(g => g.items.forEach(c => { if (c.img) { const im = new Image(); im.src = c.img; } }));
+        });
+      } catch (e) { /* no es crítico */ }
+    }, 800);
+  }
+
   async function getOrCreateDailyPuzzle(difficulty, dateKey) {
+    if (dailyPrefetchCache[`${dateKey}_${difficulty}`]) return dailyPrefetchCache[`${dateKey}_${difficulty}`];
     const docRef = db.collection("dailyPuzzles").doc(`${dateKey}_${difficulty}`);
 
     // Primero miramos si ya existe, SIN transacción (más barato): la inmensa mayoría de visitas
@@ -7187,6 +7297,7 @@
       currentViewedDailyDate = todayKey;
       recordPanelSeen(currentCategories);
       initGame();
+      prefetchOtherDifficultiesWhenIdle();
     } catch (e) {
       document.getElementById("warning-msg").innerText =
         "⚠️ No se pudo cargar el reto diario. Comprueba tu conexión e inténtalo de nuevo.";
@@ -8170,6 +8281,7 @@
       { id: "edit-profile-modal", close: closeEditProfileModal },
       { id: "profile-modal", close: closeProfileModal },
       { id: "howto-modal", close: closeHowToModal },
+      { id: "install-modal", close: closeInstallModal },
       { id: "contact-modal", close: closeContactModal },
       { id: "about-modal", close: closeAboutModal },
       { id: "privacy-modal", close: closePrivacyModal },
@@ -8184,6 +8296,12 @@
     }
   });
 
+</script>
+<script>
+  // Guarda las fotos en el dispositivo (ver sw.js). Si falla, el juego funciona igual.
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => { navigator.serviceWorker.register("sw.js").catch(() => {}); });
+  }
 </script>
 </body>
 </html>
