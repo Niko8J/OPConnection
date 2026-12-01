@@ -1351,6 +1351,18 @@
 
   
     /* Crear cuenta en móvil: que quepa de alto sin scroll (compacta los espacios y la lista de ventajas). */
+    /* Modal de resultados: se compacta por niveles SOLO si hace falta para que no haya scroll
+       (ver fitResultModal): en pantallas donde cabe, mantiene su tamaño normal. */
+    #gameover-modal.fit-1 #modal-title { font-size: 1.05rem; margin-bottom: 2px; }
+    #gameover-modal.fit-2 #modal-title { font-size: 0.95rem; margin-bottom: 2px; }
+    #gameover-modal.fit-2 #modal-text { font-size: 0.8rem; }
+    #gameover-modal.fit-3 #modal-title { font-size: 0.9rem; margin-bottom: 0; }
+    #gameover-modal.fit-3 #modal-text { font-size: 0.75rem; }
+    #gameover-modal.fit-3 .solution-img { width: 46px; height: 46px; }
+    #gameover-modal.fit-3 .solutions-list { gap: 4px; margin-top: 6px; margin-bottom: 8px; }
+    #gameover-modal.fit-4 .solution-img { width: 40px; height: 40px; }
+    #gameover-modal.fit-4 .solution-row { padding: 2px 6px; }
+    #gameover-modal.fit-4 .modal-content { padding: 12px; }
     @media (max-height: 760px) {
       #auth-modal .auth-benefits { padding: 4px 8px; margin-bottom: 6px; font-size: 0.7rem; }
       #auth-modal .auth-benefits-title { margin-bottom: 1px; font-size: 0.72rem; }
@@ -8313,6 +8325,34 @@
       }
     }
   }
+
+
+  // Quita el scroll del modal de resultados: prueba, por niveles, un diseño cada vez más
+  // compacto hasta que todo quepa (o se agoten los niveles). Si ya cabe, no cambia nada.
+  function fitResultModal() {
+    const modal = document.getElementById("gameover-modal");
+    const area = modal && modal.querySelector(".modal-scroll-area");
+    if (!area || modal.style.display === "none" || !modal.style.display) return;
+    let level = 0;
+    for (; level <= 4; level++) {
+      for (let i = 1; i <= 4; i++) modal.classList.toggle("fit-" + i, i <= level);
+      if (area.scrollHeight <= area.clientHeight) break;
+    }
+  }
+  (function setupResultModalFit() {
+    const modal = document.getElementById("gameover-modal");
+    if (!modal) return;
+    let queued = false;
+    const schedule = () => {
+      if (queued) return;
+      queued = true;
+      requestAnimationFrame(() => { queued = false; fitResultModal(); });
+    };
+    new MutationObserver(schedule).observe(modal, {
+      attributes: true, attributeFilter: ["style"], childList: true, subtree: true, characterData: true
+    });
+    window.addEventListener("resize", schedule);
+  })();
 
   function closeModal() {
     document.getElementById("gameover-modal").style.display = "none";
