@@ -757,9 +757,11 @@
     .auth-benefits { margin: 0 0 12px; padding: 8px 10px; background: rgba(245, 158, 11, 0.1); border: 1px solid rgba(245, 158, 11, 0.4); border-radius: 8px; text-align: left; font-size: 0.82rem; }
     .auth-benefits-title { font-weight: 700; color: #f59e0b; margin-bottom: 4px; }
     .auth-benefits ul { margin: 0; padding: 0; list-style: none; }
-    .auth-benefits-berries { width: 1.1em; height: 1.1em; object-fit: contain; vertical-align: -0.2em; }
+    .auth-benefits li { display: flex; align-items: center; gap: 6px; }
+    .auth-benefits .ab-ico { flex: none; width: 1.3em; display: inline-flex; align-items: center; justify-content: center; }
+    .auth-benefits-berries { width: 1.1em; height: 1.1em; object-fit: contain; display: block; }
     .auth-benefits li { margin: 2px 0; line-height: 1.35; }
-    .modal-signup-hint { margin: 12px 0 18px; font-size: clamp(0.6rem, calc((100vw - 72px) / 30), 0.85rem); color: #f59e0b; font-weight: 600; text-align: center; }
+    .modal-content p.modal-signup-hint { margin: 8px 0 12px; font-size: clamp(0.6rem, calc((100vw - 72px) / 30), 0.85rem); line-height: 1.3; color: #f59e0b; font-weight: 600; text-align: center; }
     .install-steps-list { margin: 6px 0 10px 22px; padding: 0; list-style: decimal; }
     .install-steps-list li { margin: 4px 0; }
     .modal-content.howto-modal-content { max-width: 440px; text-align: left; }
@@ -1574,13 +1576,13 @@
         <div id="auth-benefits" class="auth-benefits" style="display:none;">
           <div class="auth-benefits-title">Ventajas de registrarse</div>
           <ul>
-            <li>🔥 Acumula rachas en cada dificultad</li>
-            <li><img src="berries.webp" alt="" class="auth-benefits-berries" onerror="this.style.display='none'"> Gana Berries por cada panel resuelto</li>
-            <li>🏆 Entra en el Ranking del modo Infinito</li>
-            <li>🛍️ Compra avatares exclusivos, marcos y títulos</li>
-            <li>🎖️ Consigue logros</li>
-            <li>🗓️ Juega paneles de días anteriores</li>
-            <li>☁️ Guarda tu progreso en cualquier dispositivo</li>
+            <li><span class="ab-ico">🔥</span><span>Acumula rachas en cada dificultad</span></li>
+            <li><span class="ab-ico"><img src="berries.webp" alt="" class="auth-benefits-berries" onerror="this.style.display='none'"></span><span>Gana Berries por cada panel resuelto</span></li>
+            <li><span class="ab-ico">🏆</span><span>Entra en el Ranking del modo Infinito</span></li>
+            <li><span class="ab-ico">🛍️</span><span>Compra avatares exclusivos, marcos y títulos</span></li>
+            <li><span class="ab-ico">🎖️</span><span>Consigue logros</span></li>
+            <li><span class="ab-ico">🗓️</span><span>Juega paneles de días anteriores</span></li>
+            <li><span class="ab-ico">☁️</span><span>Guarda tu progreso en cualquier dispositivo</span></li>
           </ul>
         </div>
         <div id="auth-credentials">
