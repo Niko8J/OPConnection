@@ -216,6 +216,31 @@
       border-radius: 50%;
     }
 
+    /* Burbuja que invita a registrarse, colgando de la foto de perfil vacía. Semitransparente
+       (con un leve desenfoque del fondo) para no tapar del todo lo que queda detrás. */
+    .signup-bubble {
+      position: absolute; top: calc(var(--icon-size) + 6px); left: 4px; z-index: 25;
+      display: none; align-items: center; gap: 6px; width: max-content; max-width: calc(100vw - 16px);
+      padding: 4px 5px 4px 10px; border-radius: 12px; white-space: nowrap;
+      background: rgba(245, 158, 11, 0.82); color: #0f172a;
+      -webkit-backdrop-filter: blur(3px); backdrop-filter: blur(3px);
+      font-size: 0.78rem; font-weight: 700; line-height: 1.25; cursor: pointer;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4);
+      animation: signupBubblePop 0.35s ease-out;
+    }
+    .signup-bubble::before {
+      content: ""; position: absolute; top: -7px; left: calc(var(--icon-size) / 2 - 6px);
+      border: 7px solid transparent; border-top: 0; border-bottom-color: rgba(245, 158, 11, 0.82);
+    }
+    .signup-bubble-x {
+      flex: none; width: 20px; height: 20px; border-radius: 50%; border: 0; padding: 0;
+      background: rgba(15, 23, 42, 0.2); color: #0f172a; font-size: 0.75rem; font-weight: 800;
+      line-height: 1; cursor: pointer;
+    }
+    @keyframes signupBubblePop {
+      from { opacity: 0; transform: translateY(-4px) scale(0.96); }
+      to { opacity: 1; transform: none; }
+    }
     .auth-dropdown {
       display: none; position: absolute; top: calc(var(--icon-size) + 8px); left: 0; min-width: 210px;
       background: #1e293b; border: 1px solid #334155; border-radius: 8px; padding: 6px;
@@ -1349,6 +1374,10 @@
     </button>
     <span id="email-verify-badge" class="email-verify-badge" title="Debes verificar tu cuenta"
           style="display: none;" onclick="event.stopPropagation(); showVerifyWarningBubble(this);">⚠️</span>
+    <div id="signup-bubble" class="signup-bubble" role="button" onclick="openSignupFromBubble(event)">
+      <span>Regístrate y gana recompensas</span>
+      <button class="signup-bubble-x" onclick="dismissSignupBubble(event)" aria-label="Cerrar" title="Cerrar">✕</button>
+    </div>
     <div id="auth-dropdown" class="auth-dropdown">
       <div id="auth-dropdown-guest">
         <button class="auth-dropdown-item" onclick="openAuthModal('login')">Iniciar sesión</button>
@@ -2132,6 +2161,40 @@
 
   // ---------- Autenticación (registro / login / logout) ----------
 
+  // Burbuja de "Regístrate y gana recompensas" junto a la foto de perfil vacía. Solo se ve si
+  // ya se sabe que NO hay sesión (no antes, para que quien sí la tiene no la vea parpadear),
+  // si no se ha cerrado hoy, y mientras no haya abierto el menú de cuenta ni el modal de
+  // registro. Al cerrarla con la ✕, o al abrir cualquiera de esos dos, no vuelve a salir hasta
+  // el día siguiente.
+  const STORAGE_KEY_SIGNUP_BUBBLE = "opConnectionsSignupBubbleDismissed";
+  function updateSignupBubble() {
+    const el = document.getElementById("signup-bubble");
+    if (!el) return;
+    let dismissedToday = false;
+    try { dismissedToday = localStorage.getItem(STORAGE_KEY_SIGNUP_BUBBLE) === getMadridDailyKey(); } catch (e) {}
+    const menuOpen = document.getElementById("auth-dropdown").style.display === "block";
+    const authModal = document.getElementById("auth-modal");
+    const modalOpen = authModal && authModal.style.display && authModal.style.display !== "none";
+    // Abrir el menú de cuenta o el modal de registro cuenta como haber atendido la invitación
+    // (igual que pulsar la burbuja): se recuerda como cerrada hoy, así que no vuelve a salir al
+    // cerrarlos.
+    if ((menuOpen || modalOpen) && authListenerFired && !currentUser && !dismissedToday) {
+      try { localStorage.setItem(STORAGE_KEY_SIGNUP_BUBBLE, getMadridDailyKey()); } catch (e) {}
+      dismissedToday = true;
+    }
+    const show = authListenerFired && !currentUser && !pendingGoogleUser && !dismissedToday && !menuOpen && !modalOpen;
+    el.style.display = show ? "flex" : "none";
+  }
+  function dismissSignupBubble(event) {
+    event.stopPropagation();
+    try { localStorage.setItem(STORAGE_KEY_SIGNUP_BUBBLE, getMadridDailyKey()); } catch (e) {}
+    updateSignupBubble();
+  }
+  function openSignupFromBubble(event) {
+    event.stopPropagation();
+    openAuthModal("register");
+  }
+
   function updateAuthUI() {
     const emptyIcon = document.getElementById("auth-icon-empty");
     const avatarIcon = document.getElementById("auth-icon-avatar");
@@ -2167,6 +2230,7 @@
       dropdownGuest.style.display = "block";
       dropdownUser.style.display = "none";
     }
+    updateSignupBubble();
   }
 
   // Burbuja de "Debes verificar tu cuenta" al tocar la señal sobre el icono de cuenta — mismo
@@ -2212,6 +2276,7 @@
 
     const dropdown = document.getElementById("auth-dropdown");
     dropdown.style.display = (dropdown.style.display === "block") ? "none" : "block";
+    updateSignupBubble();
   }
 
   // Cierra el menú de cuenta si el clic/toque fue fuera de él, y evita que ese mismo
@@ -2237,6 +2302,7 @@
     if (event.type === "click") {
       if (isOpen && outside) {
         dropdown.style.display = "none";
+        updateSignupBubble();
         event.stopPropagation();
         event.preventDefault();
       }
@@ -2252,6 +2318,7 @@
     }
     if (event.type === "touchend" && suppressNextTouchEnd) {
       dropdown.style.display = "none";
+      updateSignupBubble();
       event.stopPropagation();
       event.preventDefault();
       suppressNextTouchEnd = false;
@@ -2273,6 +2340,7 @@
     selectedAvatarImg = null;
     applyAuthModeUI();
     document.getElementById("auth-modal").style.display = "flex";
+    updateSignupBubble();
   }
 
   function applyAuthModeUI() {
@@ -2426,6 +2494,7 @@
 
   function closeAuthModal() {
     document.getElementById("auth-modal").style.display = "none";
+    updateSignupBubble();
   }
 
   function closeAuthModalOnOverlay(event) {
