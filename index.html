@@ -757,8 +757,9 @@
     .auth-benefits { margin: 0 0 12px; padding: 8px 10px; background: rgba(245, 158, 11, 0.1); border: 1px solid rgba(245, 158, 11, 0.4); border-radius: 8px; text-align: left; font-size: 0.82rem; }
     .auth-benefits-title { font-weight: 700; color: #f59e0b; margin-bottom: 4px; }
     .auth-benefits ul { margin: 0; padding: 0; list-style: none; }
+    .auth-benefits-berries { width: 1.1em; height: 1.1em; object-fit: contain; vertical-align: -0.2em; }
     .auth-benefits li { margin: 2px 0; line-height: 1.35; }
-    .modal-signup-hint { margin: 10px 0 0; font-size: 0.85rem; color: #f59e0b; font-weight: 600; text-align: center; }
+    .modal-signup-hint { margin: 12px 0 18px; font-size: 0.85rem; color: #f59e0b; font-weight: 600; text-align: center; }
     .install-steps-list { margin: 6px 0 10px 22px; padding: 0; list-style: decimal; }
     .install-steps-list li { margin: 4px 0; }
     .modal-content.howto-modal-content { max-width: 440px; text-align: left; }
@@ -1559,10 +1560,10 @@
 
       <div id="auth-step-form">
         <div id="auth-benefits" class="auth-benefits" style="display:none;">
-          <div class="auth-benefits-title">Ventajas de tener cuenta</div>
+          <div class="auth-benefits-title">Ventajas de registrarse</div>
           <ul>
             <li>🔥 Acumula rachas en cada dificultad</li>
-            <li>🪙 Gana Berries por cada panel resuelto</li>
+            <li><img src="berries.webp" alt="" class="auth-benefits-berries" onerror="this.style.display='none'"> Gana Berries por cada panel resuelto</li>
             <li>🏆 Entra en el Ranking del modo Infinito</li>
             <li>🛍️ Compra avatares exclusivos, marcos y títulos</li>
             <li>🎖️ Consigue logros</li>
@@ -1798,8 +1799,8 @@
           <li><strong>🗓️ Reto diario:</strong> hay tres niveles de dificultad, <strong>Novato</strong> (fácil), <strong>Supernova</strong> (normal) y <strong>Yonko</strong> (difícil). En cada uno de ellos hay un panel nuevo cada día, igual para todos los jugadores, con un único intento por dificultad. Encadena días seguidos ganando y construye una racha.</li>
           <li><strong>♾️ Infinito:</strong> panel tras panel sin parar, mezclando todas las dificultades, hasta que te quedes sin vidas. Tienes una <strong>pista</strong> (💡) por panel que colorea los 4 personajes que hayas seleccionado según su categoría real, sin gastar ningún intento y dejándote ver las conexiones que hay entre ellos. Si estás registrado, tu progreso se guarda automáticamente y tu mejor racha entra en el <strong>Ranking</strong>.</li>
         </ul>
-        <p><strong>🧩 Sudoku:</strong> es un modo aparte, que se abre en su propia pestaña desde el botón <strong>Sudoku</strong>. Tiene su propia racha y sus propios logros, que se guardan en tu perfil si estás registrado.</p>
-        <p><strong>👤 Cuenta:</strong> puedes jugar como invitado, pero si te registras (es gratis) guardas tu racha y tu progreso en cualquier dispositivo, puedes jugar paneles de días anteriores y entras en el <strong>Ranking</strong>.</p>
+        <p><strong>🧩 Sudoku:</strong> un modo aparte, que se abre en su propia pestaña desde el botón <strong>Sudoku</strong>. Es un sudoku de 9×9 en el que, en lugar de números, colocas a los nueve primeros tripulantes de Luffy. Toca una casilla vacía, elige quién va en ella y consigue que cada fila, columna y caja de 3×3 tenga a los nueve sin repetir ninguno; las casillas repetidas se marcan en rojo. Cada panel resuelto suma a tu racha de sudokus y da Berries, y si abandonas uno sin resolver, la racha vuelve a 0.</p>
+        <p><strong>👤 Cuenta:</strong> puedes jugar como invitado, pero si te registras (es gratis) guardas tu racha y tu progreso en cualquier dispositivo, puedes jugar paneles de días anteriores y pasas a formar parte del <strong>Ranking</strong>.</p>
         <p><strong>🏆 Logros:</strong> en tu perfil hay una sección con logros por racha en cada dificultad diaria, en Infinito y por posición en el <strong>Ranking</strong>. Se desbloquean solos a medida que juegas y te recompensan con Berries la primera vez que lo consigues.</p>
         <p><strong><img src="berries.webp" alt="Berries" class="howto-berries-icon" onerror="this.style.display='none'"> Berries:</strong> es la moneda del juego. Ganas unos pocos por cada panel que superes (en las distintas dificultades y en el modo Infinito), y bastantes más al conseguir un logro. Puedes gastarlos en la <strong>Tienda</strong> (dentro de tu perfil) en avatares exclusivos, marcos brillantes para tu foto y títulos.</p>
         <p>¿Todavía tienes dudas? Échale un vistazo también a las <button type="button" class="inline-link" onclick="closeHowToModal(); openFaqModal();">Preguntas frecuentes</button>.</p>
