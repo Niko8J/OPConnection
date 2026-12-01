@@ -1347,7 +1347,19 @@
       .footer-link { font-size: 0.7rem; padding: 1px 2px; }
     }
 
-  </style>
+  
+    /* Crear cuenta en móvil: que quepa de alto sin scroll (compacta los espacios y la lista de ventajas). */
+    @media (max-height: 760px) {
+      #auth-modal .auth-benefits { padding: 4px 8px; margin-bottom: 6px; font-size: 0.7rem; }
+      #auth-modal .auth-benefits-title { margin-bottom: 1px; font-size: 0.72rem; }
+      #auth-modal .auth-benefits li { margin: 0; line-height: 1.25; }
+      #auth-modal .auth-input { padding: 6px 10px; margin-bottom: 5px; }
+      #auth-modal .auth-divider { margin: 6px 0; }
+      #auth-modal .auth-google-btn { padding: 7px; }
+      #auth-modal .auth-switch { margin-top: 6px; }
+      #auth-modal h2 { margin-top: 0; margin-bottom: 6px; }
+    }
+</style>
   <!-- Google AdSense: ID de editor ya puesto (ca-pub-5804898129171496). Solo falta
        sustituir los "data-ad-slot" de cada bloque por sus IDs reales, en cuanto los
        crees uno por uno en Anuncios → Por bloque de anuncios. -->
