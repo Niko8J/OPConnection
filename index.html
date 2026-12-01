@@ -754,6 +754,8 @@
     .achievement-badge.locked .achievement-coins { color: #92702f; }
     .achievement-coins-icon { width: 12px; height: 12px; object-fit: contain; }
 
+    .install-steps-list { margin: 6px 0 10px 22px; padding: 0; list-style: decimal; }
+    .install-steps-list li { margin: 4px 0; }
     .modal-content.howto-modal-content { max-width: 440px; text-align: left; }
     .howto-content p { margin-bottom: 10px; color: #cbd5e1; font-size: 0.9rem; line-height: 1.5; }
     .howto-content ul { margin: 0 0 10px 18px; color: #cbd5e1; font-size: 0.9rem; line-height: 1.6; }
@@ -1740,22 +1742,26 @@
       <div class="howto-content">
         <p>Instálala y tendrás el juego como una app más en tu pantalla de inicio, a pantalla completa.</p>
         <div id="install-steps-ios" style="display:none">
-          <p><strong>En iPhone / iPad (Safari):</strong></p>
-          <ol>
-            <li>Abre esta página en <strong>Safari</strong> (si estás en otro navegador, no aparece la opción).</li>
-            <li>Pulsa el botón <strong>Compartir</strong> (el cuadrado con una flecha hacia arriba), abajo en el centro.</li>
-            <li>Desliza hacia abajo y elige <strong>Añadir a pantalla de inicio</strong>.</li>
-            <li>Pulsa <strong>Añadir</strong>.</li>
+          <p><strong>En iPhone / iPad:</strong></p>
+          <ol class="install-steps-list">
+            <li>Pulsa <strong>Compartir</strong>.</li>
+            <li>Elige <strong>Añadir a pantalla de inicio</strong>.</li>
+            <li>Confirma con <strong>Añadir</strong>.</li>
+          </ol>
+        </div>
+        <div id="install-steps-mac" style="display:none">
+          <p><strong>En Mac:</strong> elige <strong>Añadir al Dock</strong> y confirma con <strong>Añadir</strong>.</p>
+        </div>
+        <div id="install-steps-android" style="display:none">
+          <p><strong>En Android:</strong></p>
+          <ol class="install-steps-list">
+            <li>Abre el menú del navegador.</li>
+            <li>Elige <strong>Instalar aplicación</strong> (o <strong>Añadir a la pantalla de inicio</strong>).</li>
+            <li>Confirma con <strong>Instalar</strong>.</li>
           </ol>
         </div>
         <div id="install-steps-other" style="display:none">
-          <p><strong>En Android (Chrome):</strong></p>
-          <ol>
-            <li>Pulsa el menú <strong>⋮</strong> de arriba a la derecha.</li>
-            <li>Elige <strong>Instalar aplicación</strong> (o <strong>Añadir a la pantalla de inicio</strong>).</li>
-            <li>Confirma pulsando <strong>Instalar</strong>.</li>
-          </ol>
-          <p><strong>En ordenador (Chrome o Edge):</strong> pulsa el icono de instalar que aparece a la derecha de la barra de direcciones.</p>
+          <p><strong>En ordenador:</strong> busca la opción <strong>Instalar</strong> del navegador y confirma.</p>
         </div>
       </div>
     </div>
@@ -4943,13 +4949,34 @@
     return (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) ||
       window.navigator.standalone === true;
   }
+  function isMobileDevice() {
+    const ua = navigator.userAgent || "";
+    return /Android|iPhone|iPad|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  }
+  function isDesktopSafari() {
+    const ua = navigator.userAgent || "";
+    const m = ua.match(/Version\/(\d+)/);
+    return /Macintosh/.test(ua) && /Safari\//.test(ua) && !/Chrome|Chromium|Edg\//.test(ua) && m && parseInt(m[1], 10) >= 17;
+  }
+  function isDesktopChromium() {
+    const ua = navigator.userAgent || "";
+    return /Chrome\//.test(ua) && !/Firefox/.test(ua);
+  }
+  // En móvil siempre se ofrece. En escritorio solo si el navegador puede instalar webs
+  // (Chrome/Edge y otros Chromium, o Safari 17+ en Mac); en Firefox y similares no sale.
+  function canOfferInstall() {
+    if (isRunningAsInstalledApp()) return false;
+    if (deferredInstallPrompt || isMobileDevice()) return true;
+    return isDesktopChromium() || isDesktopSafari();
+  }
   function updateInstallMenuItem() {
     const el = document.getElementById("install-menu-item");
-    if (el) el.style.display = isRunningAsInstalledApp() ? "none" : "";
+    if (el) el.style.display = canOfferInstall() ? "" : "none";
   }
   window.addEventListener("beforeinstallprompt", e => {
     e.preventDefault();
     deferredInstallPrompt = e;
+    updateInstallMenuItem();
   });
   window.addEventListener("appinstalled", () => {
     deferredInstallPrompt = null;
@@ -4971,8 +4998,12 @@
     }
     const ua = navigator.userAgent || "";
     const isIOS = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+    const isMacSafari = !isIOS && isDesktopSafari();
     document.getElementById("install-steps-ios").style.display = isIOS ? "block" : "none";
-    document.getElementById("install-steps-other").style.display = isIOS ? "none" : "block";
+    document.getElementById("install-steps-mac").style.display = isMacSafari ? "block" : "none";
+    const isAndroid = /Android/.test(ua);
+    document.getElementById("install-steps-android").style.display = isAndroid ? "block" : "none";
+    document.getElementById("install-steps-other").style.display = (isIOS || isMacSafari || isAndroid) ? "none" : "block";
     document.getElementById("install-modal").style.display = "flex";
   }
   function closeInstallModal() {
