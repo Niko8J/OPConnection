@@ -5852,6 +5852,9 @@
     "name": "Haredas",
     "img": "imagenes/Haredas.webp",
     "tags": {
+      "Banda": [
+        {"val": "Miembros de MADS", "dif": "dificil"}
+      ],
       "Origen": [
         {"val": "Origen: Islas del Cielo", "dif": "facil"}
       ],
@@ -14805,6 +14808,21 @@
       ],
       "Titulo": [
         {"val": "Bestias carceleras", "dif": "facil"}
+      ]
+    }
+  },
+  {
+    "id": "lu_feld",
+    "name": "Lu Feld",
+    "img": "imagenes/LuFeld.webp",
+    "tags": {
+      "Banda": [
+        {"val": "Miembros de MADS", "dif": "dificil"}
+      ],
+      "Marcas": [
+        {"val": "Personajes con cicatrices", "dif": "dificil"},
+        {"val": "Personajes con gafas", "dif": "dificil"},
+        {"val": "Personajes que fuman", "dif": "dificil"}
       ]
     }
   }
