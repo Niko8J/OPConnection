@@ -1236,7 +1236,9 @@
         {"val": "Galley-La Company", "dif": "media"}
       ],
       "Afiliacion": [
-        {"val": "Gobierno Mundial", "dif": "dificil"}
+        {"val": "Gobierno Mundial", "dif": "dificil"},
+        {"val": "Brókers del Inframundo", "dif": "dificil"},
+        {"val": "Miembros del Inframundo", "dif": "dificil"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -1711,6 +1713,10 @@
       ],
       "Peleas": [
         {"val": "Peleas de Luffy", "dif": "dificil"}
+      ],
+      "Afiliacion": [
+        {"val": "Brókers del Inframundo", "dif": "dificil"},
+        {"val": "Miembros del Inframundo", "dif": "dificil"}
       ]
     }
   },
@@ -2189,7 +2195,9 @@
         {"val": "CP0", "dif": "facil"}
       ],
       "Afiliacion": [
-        {"val": "Gobierno Mundial", "dif": "dificil"}
+        {"val": "Gobierno Mundial", "dif": "dificil"},
+        {"val": "Miembros del Inframundo", "dif": "dificil"},
+        {"val": "Emperadores del Inframundo", "dif": "dificil"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -5439,6 +5447,10 @@
       ],
       "Marcas": [
         {"val": "Personajes con cuernos", "dif": "dificil"}
+      ],
+      "Afiliacion": [
+        {"val": "Miembros del Inframundo", "dif": "dificil"},
+        {"val": "Proveedores del Inframundo", "dif": "dificil"}
       ]
     }
   },
@@ -5728,6 +5740,10 @@
     "name": "Duval",
     "img": "imagenes/Duval.webp",
     "tags": {
+      "Afiliacion": [
+        {"val": "Miembros del Inframundo", "dif": "dificil"},
+        {"val": "Proveedores del Inframundo", "dif": "dificil"}
+      ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
       ],
@@ -6250,6 +6266,10 @@
       ],
       "Marcas": [
         {"val": "Personajes con gafas", "dif": "dificil"}
+      ],
+      "Afiliacion": [
+        {"val": "Brókers del Inframundo", "dif": "dificil"},
+        {"val": "Miembros del Inframundo", "dif": "dificil"}
       ]
     }
   },
@@ -6979,6 +6999,10 @@
       ],
       "Peleas": [
         {"val": "Participantes del Coliseo Corrida", "dif": "dificil"}
+      ],
+      "Afiliacion": [
+        {"val": "Miembros del Inframundo", "dif": "dificil"},
+        {"val": "Mercenarios del Inframundo", "dif": "dificil"}
       ]
     }
   },
@@ -8233,6 +8257,10 @@
       ],
       "Marcas": [
         {"val": "Personajes con gafas", "dif": "dificil"}
+      ],
+      "Afiliacion": [
+        {"val": "Brókers del Inframundo", "dif": "dificil"},
+        {"val": "Miembros del Inframundo", "dif": "dificil"}
       ]
     }
   },
@@ -10939,6 +10967,10 @@
       ],
       "Marcas": [
         {"val": "Personajes que fuman", "dif": "dificil"}
+      ],
+      "Afiliacion": [
+        {"val": "Brókers del Inframundo", "dif": "dificil"},
+        {"val": "Miembros del Inframundo", "dif": "dificil"}
       ]
     }
   },
@@ -11563,6 +11595,10 @@
       ],
       "Peleas": [
         {"val": "Participantes del Coliseo Corrida", "dif": "dificil"}
+      ],
+      "Afiliacion": [
+        {"val": "Miembros del Inframundo", "dif": "dificil"},
+        {"val": "Mercenarios del Inframundo", "dif": "dificil"}
       ]
     }
   },
@@ -11585,6 +11621,10 @@
       ],
       "Peleas": [
         {"val": "Participantes del Coliseo Corrida", "dif": "dificil"}
+      ],
+      "Afiliacion": [
+        {"val": "Miembros del Inframundo", "dif": "dificil"},
+        {"val": "Mercenarios del Inframundo", "dif": "dificil"}
       ]
     }
   },
@@ -12706,6 +12746,10 @@
       ],
       "Marcas": [
         {"val": "Personajes con alas", "dif": "dificil"}
+      ],
+      "Afiliacion": [
+        {"val": "Miembros del Inframundo", "dif": "dificil"},
+        {"val": "Emperadores del Inframundo", "dif": "dificil"}
       ]
     }
   },
@@ -14823,6 +14867,121 @@
         {"val": "Personajes con cicatrices", "dif": "dificil"},
         {"val": "Personajes con gafas", "dif": "dificil"},
         {"val": "Personajes que fuman", "dif": "dificil"}
+      ],
+      "Afiliacion": [
+        {"val": "Miembros del Inframundo", "dif": "dificil"},
+        {"val": "Emperadores del Inframundo", "dif": "dificil"}
+      ]
+    }
+  },
+  {
+    "id": "drug_peclo",
+    "name": "Drug Peclo",
+    "img": "imagenes/DrugPeclo.webp",
+    "tags": {
+      "Afiliacion": [
+        {"val": "Miembros del Inframundo", "dif": "dificil"},
+        {"val": "Emperadores del Inframundo", "dif": "dificil"}
+      ],
+      "Marcas": [
+        {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"}
+      ]
+    }
+  },
+  {
+    "id": "umit",
+    "name": "Umit",
+    "img": "imagenes/Umit.webp",
+    "tags": {
+      "Afiliacion": [
+        {"val": "Miembros del Inframundo", "dif": "dificil"},
+        {"val": "Emperadores del Inframundo", "dif": "dificil"}
+      ],
+      "Marcas": [
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+      ]
+    }
+  },
+  {
+    "id": "giberson",
+    "name": "Giberson",
+    "img": "imagenes/Giberson.webp",
+    "tags": {
+      "Afiliacion": [
+        {"val": "Miembros del Inframundo", "dif": "dificil"},
+        {"val": "Emperadores del Inframundo", "dif": "dificil"}
+      ],
+      "Marcas": [
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+      ]
+    }
+  },
+  {
+    "id": "yeti_cool_brothers",
+    "name": "Yeti Cool Brothers",
+    "img": "imagenes/YetiCoolBrothers.webp",
+    "tags": {
+      "Afiliacion": [
+        {"val": "Miembros del Inframundo", "dif": "dificil"},
+        {"val": "Mercenarios del Inframundo", "dif": "dificil"}
+      ],
+      "Marcas": [
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+      ]
+    }
+  },
+  {
+    "id": "disco",
+    "name": "Disco",
+    "img": "imagenes/Disco.webp",
+    "tags": {
+      "Banda": [
+        {"val": "Donquixote Family", "dif": "facil"}
+      ],
+      "Afiliacion": [
+        {"val": "Miembros del Inframundo", "dif": "dificil"},
+        {"val": "Proveedores del Inframundo", "dif": "dificil"}
+      ],
+      "Origen": [
+        {"val": "Origen: Grand Line", "dif": "dificil"}
+      ],
+      "Marcas": [
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
+        {"val": "Personajes con gafas", "dif": "dificil"}
+      ]
+    }
+  },
+  {
+    "id": "ibusu",
+    "name": "Ibusu",
+    "img": "imagenes/Ibusu.webp",
+    "tags": {
+      "Afiliacion": [
+        {"val": "Miembros del Inframundo", "dif": "dificil"},
+        {"val": "Proveedores del Inframundo", "dif": "dificil"}
+      ],
+      "Especialidad": [
+        {"val": "Capitanes pirata", "dif": "dificil"}
+      ],
+      "Marcas": [
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+      ]
+    }
+  },
+  {
+    "id": "peterman",
+    "name": "Peterman",
+    "img": "imagenes/Peterman.webp",
+    "tags": {
+      "Afiliacion": [
+        {"val": "Miembros del Inframundo", "dif": "dificil"},
+        {"val": "Proveedores del Inframundo", "dif": "dificil"}
+      ],
+      "Especialidad": [
+        {"val": "Tiradores", "dif": "dificil"}
+      ],
+      "Marcas": [
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
       ]
     }
   }
