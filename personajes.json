@@ -68,9 +68,6 @@
         {"val": "Usuarios de haki de armadura", "dif": "dificil"},
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
       ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Especialidad": [
         {"val": "Espadachines", "dif": "dificil"}
       ],
@@ -96,12 +93,6 @@
       "Origen": [
         {"val": "Origen: East Blue", "dif": "dificil"},
         {"val": "Origen: Villa Cocoyasi", "dif": "media"}
-      ],
-      "Haki": [
-        {"val": "Sin haki", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ],
       "Especialidad": [
         {"val": "Navegantes", "dif": "dificil"}
@@ -131,9 +122,6 @@
       ],
       "Haki": [
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ],
       "Especialidad": [
         {"val": "Tiradores", "dif": "dificil"}
@@ -167,9 +155,6 @@
         {"val": "Usuarios de haki de armadura", "dif": "dificil"},
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
       ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Especialidad": [
         {"val": "Cocineros", "dif": "dificil"},
         {"val": "Príncipes", "dif": "media"}
@@ -200,9 +185,6 @@
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
-      ],
-      "Haki": [
-        {"val": "Sin haki", "dif": "dificil"}
       ],
       "Fruta": [
         {"val": "Fruta del diablo: Zoan", "dif": "dificil"}
@@ -237,9 +219,6 @@
       ],
       "Origen": [
         {"val": "Origen: West Blue", "dif": "dificil"}
-      ],
-      "Haki": [
-        {"val": "Sin haki", "dif": "dificil"}
       ],
       "Fruta": [
         {"val": "Fruta del diablo: Paramecia", "dif": "dificil"}
@@ -278,12 +257,6 @@
       "Origen": [
         {"val": "Origen: South Blue", "dif": "dificil"}
       ],
-      "Haki": [
-        {"val": "Sin haki", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Especialidad": [
         {"val": "Carpinteros", "dif": "dificil"}
       ],
@@ -313,9 +286,6 @@
       ],
       "Origen": [
         {"val": "Origen: West Blue", "dif": "dificil"}
-      ],
-      "Haki": [
-        {"val": "Sin haki", "dif": "dificil"}
       ],
       "Fruta": [
         {"val": "Fruta del diablo: Paramecia", "dif": "dificil"}
@@ -355,9 +325,6 @@
         {"val": "Usuarios de haki de armadura", "dif": "dificil"},
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
       ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Especialidad": [
         {"val": "Timoneles", "dif": "dificil"}
       ],
@@ -388,12 +355,6 @@
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
-      ],
-      "Haki": [
-        {"val": "Sin haki", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ],
       "Especialidad": [
         {"val": "Princesas", "dif": "media"}
@@ -486,9 +447,6 @@
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
       ],
-      "Haki": [
-        {"val": "Sin haki", "dif": "dificil"}
-      ],
       "Estado": [
         {"val": "Personajes fallecidos", "dif": "media"}
       ],
@@ -557,9 +515,6 @@
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
       ],
-      "Haki": [
-        {"val": "Sin haki", "dif": "dificil"}
-      ],
       "Fruta": [
         {"val": "Fruta del diablo: Paramecia", "dif": "dificil"}
       ],
@@ -602,9 +557,6 @@
         {"val": "Usuarios de haki de armadura", "dif": "dificil"},
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
       ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Especialidad": [
         {"val": "Capitanes pirata", "dif": "dificil"},
         {"val": "Espadachines", "dif": "dificil"}
@@ -634,9 +586,6 @@
       ],
       "Haki": [
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ],
       "Especialidad": [
         {"val": "Tiradores", "dif": "dificil"}
@@ -730,9 +679,6 @@
       "Haki": [
         {"val": "Usuarios de haki de armadura", "dif": "dificil"},
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ],
       "Especialidad": [
         {"val": "Espadachines", "dif": "dificil"}
@@ -1078,9 +1024,6 @@
       "Haki": [
         {"val": "Usuarios de haki de armadura", "dif": "dificil"},
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ],
       "Especialidad": [
         {"val": "Espadachines", "dif": "dificil"}
@@ -1792,9 +1735,6 @@
         {"val": "Usuarios de haki de armadura", "dif": "dificil"},
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
       ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Especialidad": [
         {"val": "Espadachines", "dif": "dificil"}
       ],
@@ -1889,9 +1829,6 @@
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
       ],
-      "Haki": [
-        {"val": "Sin haki", "dif": "dificil"}
-      ],
       "Fruta": [
         {"val": "Fruta del diablo: Zoan", "dif": "dificil"}
       ],
@@ -1918,9 +1855,6 @@
       ],
       "Origen": [
         {"val": "Origen: North Blue", "dif": "dificil"}
-      ],
-      "Haki": [
-        {"val": "Sin haki", "dif": "dificil"}
       ],
       "Fruta": [
         {"val": "Fruta del diablo: Paramecia", "dif": "dificil"}
@@ -1951,12 +1885,6 @@
       "Origen": [
         {"val": "Origen: South Blue", "dif": "dificil"}
       ],
-      "Haki": [
-        {"val": "Sin haki", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Habilidades": [
         {"val": "Usuarios de rokushiki", "dif": "dificil"}
       ],
@@ -1981,12 +1909,6 @@
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
       ],
-      "Haki": [
-        {"val": "Sin haki", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Habilidades": [
         {"val": "Usuarios de rokushiki", "dif": "dificil"}
       ],
@@ -2010,9 +1932,6 @@
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
-      ],
-      "Haki": [
-        {"val": "Sin haki", "dif": "dificil"}
       ],
       "Fruta": [
         {"val": "Fruta del diablo: Paramecia", "dif": "dificil"}
@@ -2044,12 +1963,6 @@
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
       ],
-      "Haki": [
-        {"val": "Sin haki", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Habilidades": [
         {"val": "Usuarios de rokushiki", "dif": "dificil"}
       ],
@@ -2080,9 +1993,6 @@
         {"val": "Usuarios de haki de armadura", "dif": "dificil"},
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
       ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Habilidades": [
         {"val": "Usuarios de rokushiki", "dif": "dificil"}
       ],
@@ -2109,9 +2019,6 @@
       "Haki": [
         {"val": "Usuarios de haki de armadura", "dif": "dificil"},
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ],
       "Especialidad": [
         {"val": "Espadachines", "dif": "dificil"}
@@ -2168,9 +2075,6 @@
       "Haki": [
         {"val": "Usuarios de haki de armadura", "dif": "dificil"},
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ],
       "Habilidades": [
         {"val": "Usuarios de rokushiki", "dif": "dificil"}
@@ -2270,9 +2174,6 @@
         {"val": "Usuarios de haki de armadura", "dif": "dificil"},
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
       ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Habilidades": [
         {"val": "Usuarios de rokushiki", "dif": "dificil"}
       ],
@@ -2303,9 +2204,6 @@
         {"val": "Usuarios de haki de armadura", "dif": "dificil"},
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
       ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Habilidades": [
         {"val": "Usuarios de rokushiki", "dif": "dificil"}
       ],
@@ -2329,9 +2227,6 @@
       "Afiliacion": [
         {"val": "Gobierno Mundial", "dif": "dificil"}
       ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Marcas": [
         {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"}
       ]
@@ -2354,9 +2249,6 @@
       "Haki": [
         {"val": "Usuarios de haki de armadura", "dif": "dificil"},
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ],
       "Habilidades": [
         {"val": "Usuarios de rokushiki", "dif": "dificil"}
@@ -2384,9 +2276,6 @@
         {"val": "Usuarios de haki de armadura", "dif": "dificil"},
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
       ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Habilidades": [
         {"val": "Usuarios de rokushiki", "dif": "dificil"}
       ],
@@ -2411,9 +2300,6 @@
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ],
       "Habilidades": [
         {"val": "Usuarios de rokushiki", "dif": "dificil"}
@@ -2466,12 +2352,6 @@
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
       ],
-      "Haki": [
-        {"val": "Sin haki", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Habilidades": [
         {"val": "Usuarios de rokushiki", "dif": "dificil"}
       ]
@@ -2488,12 +2368,6 @@
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
-      ],
-      "Haki": [
-        {"val": "Sin haki", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ],
       "Habilidades": [
         {"val": "Usuarios de rokushiki", "dif": "dificil"}
@@ -2541,12 +2415,6 @@
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
       ],
-      "Haki": [
-        {"val": "Sin haki", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Habilidades": [
         {"val": "Usuarios de rokushiki", "dif": "dificil"}
       ],
@@ -2573,9 +2441,6 @@
       "Haki": [
         {"val": "Usuarios de haki de armadura", "dif": "dificil"},
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ],
       "Habilidades": [
         {"val": "Usuarios de rokushiki", "dif": "dificil"}
@@ -2638,9 +2503,6 @@
         {"val": "Usuarios de haki de armadura", "dif": "dificil"},
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
       ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Habilidades": [
         {"val": "Usuarios de rokushiki", "dif": "dificil"}
       ],
@@ -2688,9 +2550,6 @@
       "Origen": [
         {"val": "Origen: East Blue", "dif": "dificil"}
       ],
-      "Haki": [
-        {"val": "Sin haki", "dif": "dificil"}
-      ],
       "Fruta": [
         {"val": "Fruta del diablo: Paramecia", "dif": "dificil"}
       ],
@@ -2720,9 +2579,6 @@
         {"val": "Usuarios de haki del conquistador", "dif": "dificil"},
         {"val": "Usuarios de haki de armadura", "dif": "dificil"},
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ],
       "Especialidad": [
         {"val": "Capitanes pirata", "dif": "dificil"},
@@ -2886,9 +2742,6 @@
       "Origen": [
         {"val": "Origen: East Blue", "dif": "dificil"}
       ],
-      "Haki": [
-        {"val": "Sin haki", "dif": "dificil"}
-      ],
       "Fruta": [
         {"val": "Fruta del diablo: Paramecia", "dif": "dificil"}
       ],
@@ -2918,12 +2771,6 @@
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
       ],
-      "Haki": [
-        {"val": "Sin haki", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Recompensa": [
         {"val": "Recompensa: menos de 100M", "dif": "dificil"}
       ],
@@ -2944,9 +2791,6 @@
       ],
       "Origen": [
         {"val": "Origen: South Blue", "dif": "dificil"}
-      ],
-      "Haki": [
-        {"val": "Sin haki", "dif": "dificil"}
       ],
       "Fruta": [
         {"val": "Fruta del diablo: Paramecia", "dif": "dificil"}
@@ -2970,9 +2814,6 @@
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
-      ],
-      "Haki": [
-        {"val": "Sin haki", "dif": "dificil"}
       ],
       "Fruta": [
         {"val": "Fruta del diablo: Paramecia", "dif": "dificil"}
@@ -3000,12 +2841,6 @@
       "Origen": [
         {"val": "Origen: North Blue", "dif": "dificil"}
       ],
-      "Haki": [
-        {"val": "Sin haki", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Recompensa": [
         {"val": "Recompensa: menos de 100M", "dif": "dificil"}
       ],
@@ -3025,9 +2860,6 @@
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
-      ],
-      "Haki": [
-        {"val": "Sin haki", "dif": "dificil"}
       ],
       "Fruta": [
         {"val": "Fruta del diablo: Zoan", "dif": "dificil"}
@@ -3056,9 +2888,6 @@
       "Origen": [
         {"val": "Origen: West Blue", "dif": "dificil"}
       ],
-      "Haki": [
-        {"val": "Sin haki", "dif": "dificil"}
-      ],
       "Fruta": [
         {"val": "Fruta del diablo: Paramecia", "dif": "dificil"}
       ],
@@ -3078,12 +2907,6 @@
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
-      ],
-      "Haki": [
-        {"val": "Sin haki", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ]
     }
   },
@@ -3098,12 +2921,6 @@
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
-      ],
-      "Haki": [
-        {"val": "Sin haki", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ]
     }
   },
@@ -3119,12 +2936,6 @@
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
       ],
-      "Haki": [
-        {"val": "Sin haki", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Especialidad": [
         {"val": "Músicos", "dif": "dificil"}
       ]
@@ -3139,12 +2950,6 @@
         {"val": "Agentes de Baroque Works", "dif": "facil"},
         {"val": "Agentes de Baroque Works", "dif": "media"}
       ],
-      "Haki": [
-        {"val": "Sin haki", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Marcas": [
         {"val": "Personajes con gafas", "dif": "dificil"}
       ]
@@ -3158,12 +2963,6 @@
       "Banda": [
         {"val": "Agentes de Baroque Works", "dif": "facil"},
         {"val": "Agentes de Baroque Works", "dif": "media"}
-      ],
-      "Haki": [
-        {"val": "Sin haki", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ]
     }
   },
@@ -3181,12 +2980,6 @@
       ],
       "Raza": [
         {"val": "Animales", "dif": "media"}
-      ],
-      "Haki": [
-        {"val": "Sin haki", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ],
       "Marcas": [
         {"val": "Personajes con gafas", "dif": "dificil"},
@@ -3211,12 +3004,6 @@
       ],
       "Raza": [
         {"val": "Animales", "dif": "media"}
-      ],
-      "Haki": [
-        {"val": "Sin haki", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ],
       "Marcas": [
         {"val": "Personajes con gafas", "dif": "dificil"}
@@ -3307,9 +3094,6 @@
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
       ],
-      "Haki": [
-        {"val": "Sin haki", "dif": "dificil"}
-      ],
       "Fruta": [
         {"val": "Fruta del diablo: Paramecia", "dif": "dificil"}
       ],
@@ -3336,12 +3120,6 @@
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
-      ],
-      "Haki": [
-        {"val": "Sin haki", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ],
       "Especialidad": [
         {"val": "Capitanes pirata", "dif": "dificil"}
@@ -3376,12 +3154,6 @@
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
       ],
-      "Haki": [
-        {"val": "Sin haki", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Raza": [
         {"val": "Gyojins", "dif": "media"}
       ],
@@ -3405,12 +3177,6 @@
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
-      ],
-      "Haki": [
-        {"val": "Sin haki", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ],
       "Raza": [
         {"val": "Gyojins", "dif": "media"}
@@ -3455,12 +3221,6 @@
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
-      ],
-      "Haki": [
-        {"val": "Sin haki", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ],
       "Especialidad": [
         {"val": "Espadachines", "dif": "dificil"}
@@ -3830,12 +3590,6 @@
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
       ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
-      "Haki": [
-        {"val": "Sin haki", "dif": "dificil"}
-      ],
       "Especialidad": [
         {"val": "Espadachines", "dif": "dificil"}
       ]
@@ -3851,12 +3605,6 @@
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
-      "Haki": [
-        {"val": "Sin haki", "dif": "dificil"}
       ]
     }
   },
@@ -4133,9 +3881,6 @@
         {"val": "Shichibukais", "dif": "facil"},
         {"val": "Shichibukais", "dif": "dificil"}
       ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Haki": [
         {"val": "Usuarios de haki de armadura", "dif": "dificil"},
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
@@ -4176,9 +3921,6 @@
       "Origen": [
         {"val": "Origen: North Blue", "dif": "dificil"}
       ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Marcas": [
         {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"}
       ],
@@ -4204,9 +3946,6 @@
       "Origen": [
         {"val": "Origen: North Blue", "dif": "dificil"}
       ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Especialidad": [
         {"val": "Princesas", "dif": "media"}
       ],
@@ -4225,9 +3964,6 @@
       ],
       "Origen": [
         {"val": "Origen: North Blue", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ],
       "Especialidad": [
         {"val": "Príncipes", "dif": "media"}
@@ -4251,9 +3987,6 @@
       "Origen": [
         {"val": "Origen: North Blue", "dif": "dificil"}
       ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Especialidad": [
         {"val": "Príncipes", "dif": "media"}
       ],
@@ -4275,9 +4008,6 @@
       ],
       "Origen": [
         {"val": "Origen: North Blue", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ],
       "Especialidad": [
         {"val": "Príncipes", "dif": "media"}
@@ -4730,9 +4460,6 @@
       "Origen": [
         {"val": "Origen: West Blue", "dif": "dificil"}
       ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Especialidad": [
         {"val": "Capitanes pirata", "dif": "dificil"},
         {"val": "Capitanes pirata", "dif": "dificil"}
@@ -4763,9 +4490,6 @@
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
       ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Especialidad": [
         {"val": "Capitanes pirata", "dif": "dificil"},
         {"val": "Capitanes pirata", "dif": "dificil"}
@@ -4792,9 +4516,6 @@
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
       ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Especialidad": [
         {"val": "Capitanes pirata", "dif": "dificil"},
         {"val": "Capitanes pirata", "dif": "dificil"}
@@ -4817,9 +4538,6 @@
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ],
       "Especialidad": [
         {"val": "Capitanes pirata", "dif": "dificil"},
@@ -4872,9 +4590,6 @@
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ],
       "Raza": [
         {"val": "Tribu de piernas largas", "dif": "media"}
@@ -5299,9 +5014,6 @@
         {"val": "Usuarios de haki de armadura", "dif": "dificil"},
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
       ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Especialidad": [
         {"val": "Tiradores", "dif": "dificil"}
       ],
@@ -5337,9 +5049,6 @@
       "Haki": [
         {"val": "Usuarios de haki de armadura", "dif": "dificil"},
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ],
       "Especialidad": [
         {"val": "Tiradores", "dif": "dificil"}
@@ -5400,12 +5109,6 @@
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
-      ],
-      "Haki": [
-        {"val": "Sin haki", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ],
       "Especialidad": [
         {"val": "Navegantes", "dif": "dificil"}
@@ -5507,12 +5210,6 @@
     "tags": {
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
-      ],
-      "Haki": [
-        {"val": "Sin haki", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ],
       "Raza": [
         {"val": "Gyojins", "dif": "media"}
@@ -5747,12 +5444,6 @@
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
       ],
-      "Haki": [
-        {"val": "Sin haki", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Marcas": [
         {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"}
       ]
@@ -5800,9 +5491,6 @@
         {"val": "Usuarios de haki de armadura", "dif": "dificil"},
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
       ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "D": [
         {"val": "Voluntad de la D.", "dif": "media"}
       ],
@@ -5828,9 +5516,6 @@
       "Haki": [
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
       ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Marcas": [
         {"val": "Personajes con alas", "dif": "dificil"}
       ],
@@ -5854,9 +5539,6 @@
       "Haki": [
         {"val": "Usuarios de haki de armadura", "dif": "dificil"},
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ],
       "Titulo": [
         {"val": "Emperatrices de Amazon Lilly", "dif": "media"}
@@ -5889,12 +5571,6 @@
     "tags": {
       "Origen": [
         {"val": "Origen: South Blue", "dif": "dificil"}
-      ],
-      "Haki": [
-        {"val": "Sin haki", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ]
     }
   },
@@ -5908,12 +5584,6 @@
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
-      ],
-      "Haki": [
-        {"val": "Sin haki", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ],
       "Especialidad": [
         {"val": "Capitanes pirata", "dif": "dificil"}
@@ -5944,9 +5614,6 @@
       "Haki": [
         {"val": "Usuarios de haki de armadura", "dif": "dificil"},
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ],
       "Especialidad": [
         {"val": "Espadachines", "dif": "dificil"}
@@ -6072,12 +5739,6 @@
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
       ],
-      "Haki": [
-        {"val": "Sin haki", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Marcas": [
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
         {"val": "Personajes con gafas", "dif": "dificil"}
@@ -6145,9 +5806,6 @@
       ],
       "Haki": [
         {"val": "Usuarios de haki de armadura", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ]
     }
   },
@@ -6183,9 +5841,6 @@
         {"val": "Usuarios de haki de armadura", "dif": "dificil"},
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
       ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Raza": [
         {"val": "Minks", "dif": "media"}
       ],
@@ -6209,9 +5864,6 @@
       ],
       "Haki": [
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ],
       "Especialidad": [
         {"val": "Espadachines", "dif": "dificil"}
@@ -6283,9 +5935,6 @@
       ],
       "Origen": [
         {"val": "Origen: West Blue", "dif": "dificil"}
-      ],
-      "Haki": [
-        {"val": "Sin haki", "dif": "dificil"}
       ],
       "Fruta": [
         {"val": "Fruta del diablo: Paramecia", "dif": "dificil"}
@@ -6377,9 +6026,6 @@
       "Haki": [
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
       ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Marcas": [
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
         {"val": "Personajes con gafas", "dif": "dificil"},
@@ -6432,9 +6078,6 @@
       "Haki": [
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
       ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Marcas": [
         {"val": "Personajes con alas", "dif": "dificil"}
       ]
@@ -6451,9 +6094,6 @@
       "Haki": [
         {"val": "Usuarios de haki de armadura", "dif": "dificil"},
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ],
       "Especialidad": [
         {"val": "Espadachines", "dif": "dificil"}
@@ -6481,12 +6121,6 @@
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
       ],
-      "Haki": [
-        {"val": "Sin haki", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Marcas": [
         {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"}
       ],
@@ -6505,9 +6139,6 @@
       ],
       "Origen": [
         {"val": "Origen: North Blue", "dif": "dificil"}
-      ],
-      "Haki": [
-        {"val": "Sin haki", "dif": "dificil"}
       ],
       "Fruta": [
         {"val": "Fruta del diablo: Paramecia", "dif": "dificil"}
@@ -6595,12 +6226,6 @@
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
       ],
-      "Haki": [
-        {"val": "Sin haki", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Raza": [
         {"val": "Gyojins", "dif": "media"}
       ],
@@ -6616,9 +6241,6 @@
     "tags": {
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ],
       "Raza": [
         {"val": "Minks", "dif": "media"}
@@ -7502,9 +7124,6 @@
       "Haki": [
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
       ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Marcas": [
         {"val": "Personajes con gafas", "dif": "dificil"},
         {"val": "Personajes con alas", "dif": "dificil"},
@@ -7528,9 +7147,6 @@
       ],
       "Haki": [
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ],
       "Marcas": [
         {"val": "Personajes con gafas", "dif": "dificil"},
@@ -7952,9 +7568,6 @@
       "Banda": [
         {"val": "Piratas de Thriller Bark", "dif": "facil"}
       ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Especialidad": [
         {"val": "Médicos", "dif": "dificil"}
       ],
@@ -8032,9 +7645,6 @@
       "Banda": [
         {"val": "Piratas de Kid", "dif": "facil"}
       ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Origen": [
         {"val": "Origen: South Blue", "dif": "dificil"}
       ]
@@ -8047,9 +7657,6 @@
     "tags": {
       "Banda": [
         {"val": "Piratas de Kid", "dif": "facil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ],
       "Origen": [
         {"val": "Origen: South Blue", "dif": "dificil"}
@@ -8439,9 +8046,6 @@
         {"val": "Piratas Bliking", "dif": "facil"},
         {"val": "Reino de Sakura", "dif": "facil"}
       ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Raza": [
         {"val": "Animales", "dif": "media"}
       ]
@@ -8492,9 +8096,6 @@
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
       ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Raza": [
         {"val": "Tribu de piernas largas", "dif": "media"}
       ],
@@ -8517,9 +8118,6 @@
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ],
       "Raza": [
         {"val": "Tribu de piernas largas", "dif": "media"}
@@ -8552,9 +8150,6 @@
     "tags": {
       "Banda": [
         {"val": "Piratas Heart", "dif": "facil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ]
     }
   },
@@ -8648,9 +8243,6 @@
       "Especialidad": [
         {"val": "Carpinteros", "dif": "dificil"}
       ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
       ],
@@ -8671,9 +8263,6 @@
       "Especialidad": [
         {"val": "Carpinteros", "dif": "dificil"}
       ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
       ]
@@ -8691,9 +8280,6 @@
         {"val": "Carpinteros", "dif": "dificil"},
         {"val": "Espadachines", "dif": "dificil"}
       ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
       ]
@@ -8706,9 +8292,6 @@
     "tags": {
       "Banda": [
         {"val": "Franky Family", "dif": "media"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -8726,9 +8309,6 @@
     "tags": {
       "Banda": [
         {"val": "Franky Family", "dif": "media"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -8750,9 +8330,6 @@
       "Banda": [
         {"val": "Franky Family", "dif": "media"}
       ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
       ]
@@ -8766,9 +8343,6 @@
       "Banda": [
         {"val": "Franky Family", "dif": "media"}
       ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
       ]
@@ -8781,9 +8355,6 @@
     "tags": {
       "Banda": [
         {"val": "Franky Family", "dif": "media"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -8841,9 +8412,6 @@
       ],
       "Origen": [
         {"val": "Origen: East Blue", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ]
     }
   },
@@ -8915,9 +8483,6 @@
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ],
       "Especialidad": [
         {"val": "Médicos", "dif": "dificil"}
@@ -9065,9 +8630,6 @@
         {"val": "Usuarios de haki de armadura", "dif": "dificil"},
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
       ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Especialidad": [
         {"val": "Espadachines", "dif": "dificil"}
       ],
@@ -9095,9 +8657,6 @@
         {"val": "Usuarios de haki de armadura", "dif": "dificil"},
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
       ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Marcas": [
         {"val": "Personajes con tatuajes", "dif": "dificil"}
       ],
@@ -9123,9 +8682,6 @@
       "Haki": [
         {"val": "Usuarios de haki de armadura", "dif": "dificil"},
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ],
       "Estado": [
         {"val": "Personajes fallecidos", "dif": "media"}
@@ -9155,9 +8711,6 @@
       "Haki": [
         {"val": "Usuarios de haki de armadura", "dif": "dificil"},
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ],
       "Raza": [
         {"val": "Gyojins", "dif": "media"}
@@ -9249,9 +8802,6 @@
       "Afiliacion": [
         {"val": "Gobierno Mundial", "dif": "dificil"}
       ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Origen": [
         {"val": "Origen: Red Line", "dif": "dificil"}
       ]
@@ -9267,9 +8817,6 @@
       ],
       "Afiliacion": [
         {"val": "Gobierno Mundial", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ],
       "Origen": [
         {"val": "Origen: Red Line", "dif": "dificil"}
@@ -9292,9 +8839,6 @@
       ],
       "Afiliacion": [
         {"val": "Gobierno Mundial", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ],
       "Origen": [
         {"val": "Origen: Red Line", "dif": "dificil"}
@@ -9342,9 +8886,6 @@
       "Afiliacion": [
         {"val": "Gobierno Mundial", "dif": "dificil"}
       ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Estado": [
         {"val": "Personajes fallecidos", "dif": "media"}
       ],
@@ -9364,9 +8905,6 @@
       "Afiliacion": [
         {"val": "Gobierno Mundial", "dif": "dificil"}
       ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Origen": [
         {"val": "Origen: Red Line", "dif": "dificil"}
       ]
@@ -9382,9 +8920,6 @@
       ],
       "Afiliacion": [
         {"val": "Gobierno Mundial", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ],
       "Origen": [
         {"val": "Origen: Red Line", "dif": "dificil"}
@@ -9425,9 +8960,6 @@
         {"val": "Usuarios de haki de armadura", "dif": "dificil"},
         {"val": "Usuarios de haki del conquistador", "dif": "dificil"},
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ],
       "Especialidad": [
         {"val": "Espadachines", "dif": "dificil"}
@@ -9490,9 +9022,6 @@
       ],
       "Origen": [
         {"val": "Origen: Calm Belt", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ],
       "Titulo": [
         {"val": "Emperatrices de Amazon Lilly", "dif": "media"}
@@ -10370,9 +9899,6 @@
       "Raza": [
         {"val": "Minks", "dif": "media"}
       ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Recompensa": [
         {"val": "Recompensa: entre 100M y 499M", "dif": "dificil"}
       ],
@@ -10662,9 +10188,6 @@
       "Haki": [
         {"val": "Usuarios de haki de armadura", "dif": "dificil"}
       ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Especialidad": [
         {"val": "Espadachines", "dif": "dificil"}
       ],
@@ -10686,9 +10209,6 @@
       ],
       "Haki": [
         {"val": "Usuarios de haki de armadura", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ],
       "Especialidad": [
         {"val": "Tiradores", "dif": "dificil"}
@@ -10712,9 +10232,6 @@
       "Haki": [
         {"val": "Usuarios de haki de armadura", "dif": "dificil"}
       ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Especialidad": [
         {"val": "Tiradores", "dif": "dificil"}
       ]
@@ -10734,9 +10251,6 @@
       "Haki": [
         {"val": "Usuarios de haki de armadura", "dif": "dificil"}
       ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Especialidad": [
         {"val": "Médicos", "dif": "dificil"}
       ]
@@ -10755,9 +10269,6 @@
       ],
       "Haki": [
         {"val": "Usuarios de haki de armadura", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ],
       "Estado": [
         {"val": "Personajes fallecidos", "dif": "media"}
@@ -11540,9 +11051,6 @@
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
       ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Sugar": [
         {"val": "Personajes que fueron convertidos en juguetes por Sugar", "dif": "dificil"}
       ],
@@ -11561,9 +11069,6 @@
     "tags": {
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ],
       "Sugar": [
         {"val": "Personajes que fueron convertidos en juguetes por Sugar", "dif": "dificil"}
@@ -11643,9 +11148,6 @@
         {"val": "Usuarios de haki de armadura", "dif": "dificil"},
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
       ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Especialidad": [
         {"val": "Espadachines", "dif": "dificil"}
       ],
@@ -11689,9 +11191,6 @@
       ],
       "Afiliacion": [
         {"val": "Gobierno Mundial", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -11884,9 +11383,6 @@
       "Haki": [
         {"val": "Usuarios de haki de armadura", "dif": "dificil"}
       ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Especialidad": [
         {"val": "Espadachines", "dif": "dificil"}
       ],
@@ -11934,9 +11430,6 @@
       ],
       "Raza": [
         {"val": "Gyojins", "dif": "media"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ],
       "Marcas": [
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
@@ -12806,12 +12299,6 @@
       "Banda": [
         {"val": "Piratas del Gato Negro", "dif": "facil"}
       ],
-      "Haki": [
-        {"val": "Sin haki", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Especialidad": [
         {"val": "Capitanes pirata", "dif": "dificil"}
       ],
@@ -12834,12 +12321,6 @@
     "name": "Don Krieg",
     "img": "imagenes/DonKrieg.webp",
     "tags": {
-      "Haki": [
-        {"val": "Sin haki", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Especialidad": [
         {"val": "Capitanes pirata", "dif": "dificil"}
       ],
@@ -12861,9 +12342,6 @@
     "tags": {
       "Banda": [
         {"val": "Piratas de Foxy", "dif": "media"}
-      ],
-      "Haki": [
-        {"val": "Sin haki", "dif": "dificil"}
       ],
       "Fruta": [
         {"val": "Fruta del diablo: Paramecia", "dif": "dificil"}
@@ -12887,12 +12365,6 @@
     "name": "Gin",
     "img": "imagenes/Gin.webp",
     "tags": {
-      "Haki": [
-        {"val": "Sin haki", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Origen": [
         {"val": "Origen: East Blue", "dif": "dificil"}
       ],
@@ -12909,14 +12381,8 @@
     "name": "Pearl",
     "img": "imagenes/Pearl.webp",
     "tags": {
-      "Haki": [
-        {"val": "Sin haki", "dif": "dificil"}
-      ],
       "Origen": [
         {"val": "Origen: East Blue", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ],
       "Marcas": [
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
@@ -12930,12 +12396,6 @@
     "tags": {
       "Banda": [
         {"val": "Piratas del Gato Negro", "dif": "facil"}
-      ],
-      "Haki": [
-        {"val": "Sin haki", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ],
       "Origen": [
         {"val": "Origen: East Blue", "dif": "dificil"}
@@ -12955,12 +12415,6 @@
     "tags": {
       "Banda": [
         {"val": "Piratas del Gato Negro", "dif": "facil"}
-      ],
-      "Haki": [
-        {"val": "Sin haki", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ],
       "Origen": [
         {"val": "Origen: East Blue", "dif": "dificil"}
@@ -12987,12 +12441,6 @@
       ],
       "Recompensa": [
         {"val": "Recompensa: menos de 100M", "dif": "dificil"}
-      ],
-      "Haki": [
-        {"val": "Sin haki", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ],
       "Marcas": [
         {"val": "Personajes con gafas", "dif": "dificil"},
@@ -13190,9 +12638,6 @@
       "Origen": [
         {"val": "Origen: West Blue", "dif": "dificil"}
       ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Especialidad": [
         {"val": "Cocineros", "dif": "dificil"}
       ],
@@ -13252,9 +12697,6 @@
       ],
       "Afiliacion": [
         {"val": "Gobierno Mundial", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ],
       "Origen": [
         {"val": "Origen: North Blue", "dif": "dificil"}
@@ -13365,9 +12807,6 @@
       "Haki": [
         {"val": "Usuarios de haki de armadura", "dif": "dificil"},
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ],
       "Titulo": [
         {"val": "Vicealmirantes de la marina", "dif": "media"}
@@ -13663,9 +13102,6 @@
       "Haki": [
         {"val": "Usuarios de haki de armadura", "dif": "dificil"}
       ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Marcas": [
         {"val": "Personajes con cicatrices", "dif": "dificil"},
         {"val": "Personajes con tatuajes", "dif": "dificil"}
@@ -13754,9 +13190,6 @@
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ],
       "Marcas": [
         {"val": "Personajes con gafas", "dif": "dificil"}
@@ -14314,9 +13747,6 @@
     "name": "Mocha",
     "img": "imagenes/Mocha.webp",
     "tags": {
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
-      ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
       ],
@@ -14640,9 +14070,6 @@
         {"val": "Usuarios de haki de armadura", "dif": "dificil"},
         {"val": "Usuarios de haki de observación", "dif": "dificil"},
         {"val": "Usuarios de haki del conquistador", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ]
     }
   },
@@ -14796,9 +14223,6 @@
       ],
       "Marcas": [
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
-      ],
-      "Fruta": [
-        {"val": "Sin fruta del diablo", "dif": "dificil"}
       ]
     }
   },
@@ -14927,6 +14351,15 @@
       ],
       "Marcas": [
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+      ],
+      "Origen": [
+        {"val": "Origen: Grand Line", "dif": "dificil"}
+      ],
+      "Recompensa": [
+        {"val": "Recompensa: menos de 100M", "dif": "dificil"}
+      ],
+      "Especialidad": [
+        {"val": "Tiradores", "dif": "dificil"}
       ]
     }
   },
