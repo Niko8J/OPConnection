@@ -9773,7 +9773,8 @@
         {"val": "Consumidores de una fruta del diablo artificial", "dif": "media"}
       ],
       "Marcas": [
-        {"val": "Personajes con gafas", "dif": "dificil"}
+        {"val": "Personajes con gafas", "dif": "dificil"},
+        {"val": "Personajes con tatuajes", "dif": "dificil"}
       ]
     }
   },
