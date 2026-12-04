@@ -10125,25 +10125,6 @@
     }
   },
   {
-    "id": "hermanos_doubt",
-    "name": "Hermanos Doubt",
-    "img": "imagenes/HermanosDoubt.webp",
-    "tags": {
-      "Banda": [
-        {"val": "Piratas Bestia", "dif": "media"}
-      ],
-      "Fruta": [
-        {"val": "Fruta del diablo: Zoan", "dif": "dificil"}
-      ],
-      "Titulo": [
-        {"val": "Shinuchis de los Piratas Bestia", "dif": "dificil"}
-      ],
-      "SMILE": [
-        {"val": "Consumidores de una fruta del diablo artificial", "dif": "media"}
-      ]
-    }
-  },
-  {
     "id": "hawkman",
     "name": "Hawkman",
     "img": "imagenes/Hawkman.webp",
