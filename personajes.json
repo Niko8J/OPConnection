@@ -931,7 +931,8 @@
       ],
       "Especialidad": [
         {"val": "Capitanes pirata", "dif": "dificil"},
-        {"val": "Tiradores", "dif": "dificil"}
+        {"val": "Tiradores", "dif": "dificil"},
+        {"val": "Gángsters", "dif": "dificil"}
       ],
       "Recompensa": [
         {"val": "Recompensa: entre 100M y 499M", "dif": "dificil"}
@@ -4436,7 +4437,8 @@
       ],
       "Especialidad": [
         {"val": "Capitanes pirata", "dif": "dificil"},
-        {"val": "Capitanes pirata", "dif": "dificil"}
+        {"val": "Capitanes pirata", "dif": "dificil"},
+        {"val": "Gángsters", "dif": "dificil"}
       ],
       "Recompensa": [
         {"val": "Recompensa: entre 100M y 499M", "dif": "dificil"}
@@ -5616,7 +5618,8 @@
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
       ],
       "Especialidad": [
-        {"val": "Espadachines", "dif": "dificil"}
+        {"val": "Espadachines", "dif": "dificil"},
+        {"val": "Samurais", "dif": "dificil"}
       ],
       "Raza": [
         {"val": "Minks", "dif": "media"}
@@ -5714,7 +5717,8 @@
         {"val": "Fruta del diablo: Paramecia", "dif": "dificil"}
       ],
       "Especialidad": [
-        {"val": "Espadachines", "dif": "dificil"}
+        {"val": "Espadachines", "dif": "dificil"},
+        {"val": "Samurais", "dif": "dificil"}
       ],
       "Luffy": [
         {"val": "Personajes a los que Luffy ha invitado a unirse a su banda", "dif": "dificil"}
@@ -5848,6 +5852,9 @@
         {"val": "Personajes con tatuajes", "dif": "dificil"},
         {"val": "Personajes con cicatrices", "dif": "dificil"},
         {"val": "Personajes que fuman", "dif": "dificil"}
+      ],
+      "Especialidad": [
+        {"val": "Yakuzas", "dif": "dificil"}
       ]
     }
   },
@@ -6415,7 +6422,8 @@
       ],
       "Especialidad": [
         {"val": "Capitanes pirata", "dif": "dificil"},
-        {"val": "Timoneles", "dif": "dificil"}
+        {"val": "Timoneles", "dif": "dificil"},
+        {"val": "Gángsters", "dif": "dificil"}
       ],
       "Fruta": [
         {"val": "Fruta del diablo: Paramecia", "dif": "dificil"}
@@ -6524,6 +6532,9 @@
       "Marcas": [
         {"val": "Personajes con gafas", "dif": "dificil"},
         {"val": "Personajes con tatuajes", "dif": "dificil"}
+      ],
+      "Especialidad": [
+        {"val": "Gángsters", "dif": "dificil"}
       ]
     }
   },
@@ -6570,6 +6581,9 @@
       ],
       "Estado": [
         {"val": "Personajes fallecidos", "dif": "media"}
+      ],
+      "Especialidad": [
+        {"val": "Gángsters", "dif": "dificil"}
       ]
     }
   },
@@ -7711,6 +7725,9 @@
       "Marcas": [
         {"val": "Personajes con gafas", "dif": "dificil"},
         {"val": "Personajes con tatuajes", "dif": "dificil"}
+      ],
+      "Especialidad": [
+        {"val": "Gángsters", "dif": "dificil"}
       ]
     }
   },
@@ -7730,6 +7747,9 @@
       ],
       "Origen": [
         {"val": "Origen: West Blue", "dif": "dificil"}
+      ],
+      "Especialidad": [
+        {"val": "Gángsters", "dif": "dificil"}
       ]
     }
   },
@@ -8539,7 +8559,8 @@
         {"val": "Fruta del diablo: Zoan mitológica", "dif": "dificil"}
       ],
       "Especialidad": [
-        {"val": "Espadachines", "dif": "dificil"}
+        {"val": "Espadachines", "dif": "dificil"},
+        {"val": "Samurais", "dif": "dificil"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -8578,6 +8599,9 @@
       ],
       "Marcas": [
         {"val": "Personajes que han llevado el sombrero de paja", "dif": "dificil"}
+      ],
+      "Especialidad": [
+        {"val": "Ninjas", "dif": "dificil"}
       ]
     }
   },
@@ -8607,6 +8631,9 @@
       ],
       "Viaje": [
         {"val": "Personajes que viajaron con los Sombrero de Paja", "dif": "dificil"}
+      ],
+      "Especialidad": [
+        {"val": "Ninjas", "dif": "dificil"}
       ]
     }
   },
@@ -8662,7 +8689,8 @@
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
       ],
       "Especialidad": [
-        {"val": "Espadachines", "dif": "dificil"}
+        {"val": "Espadachines", "dif": "dificil"},
+        {"val": "Samurais", "dif": "dificil"}
       ],
       "Marcas": [
         {"val": "Personajes con tatuajes", "dif": "dificil"},
@@ -8692,7 +8720,9 @@
         {"val": "Personajes con tatuajes", "dif": "dificil"}
       ],
       "Especialidad": [
-        {"val": "Espadachines", "dif": "dificil"}
+        {"val": "Espadachines", "dif": "dificil"},
+        {"val": "Yakuzas", "dif": "dificil"},
+        {"val": "Samurais", "dif": "dificil"}
       ]
     }
   },
@@ -8718,7 +8748,8 @@
         {"val": "Personajes fallecidos", "dif": "media"}
       ],
       "Especialidad": [
-        {"val": "Espadachines", "dif": "dificil"}
+        {"val": "Espadachines", "dif": "dificil"},
+        {"val": "Yakuzas", "dif": "dificil"}
       ],
       "Marcas": [
         {"val": "Personajes con tatuajes", "dif": "dificil"}
@@ -8749,6 +8780,9 @@
       "Marcas": [
         {"val": "Personajes con tatuajes", "dif": "dificil"},
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+      ],
+      "Especialidad": [
+        {"val": "Samurais", "dif": "dificil"}
       ]
     }
   },
@@ -9040,6 +9074,9 @@
       ],
       "Fruta": [
         {"val": "Fruta del diablo: Paramecia", "dif": "dificil"}
+      ],
+      "Especialidad": [
+        {"val": "Ninjas", "dif": "dificil"}
       ]
     }
   },
@@ -10771,6 +10808,9 @@
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
+      ],
+      "Especialidad": [
+        {"val": "Samurais", "dif": "dificil"}
       ]
     }
   },
@@ -12231,7 +12271,9 @@
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
       ],
       "Especialidad": [
-        {"val": "Espadachines", "dif": "dificil"}
+        {"val": "Espadachines", "dif": "dificil"},
+        {"val": "Yakuzas", "dif": "dificil"},
+        {"val": "Samurais", "dif": "dificil"}
       ],
       "Marcas": [
         {"val": "Personajes con gafas", "dif": "dificil"},
@@ -13456,7 +13498,8 @@
         {"val": "Espías de Orochi", "dif": "dificil"}
       ],
       "Especialidad": [
-        {"val": "Tiradores", "dif": "dificil"}
+        {"val": "Tiradores", "dif": "dificil"},
+        {"val": "Ninjas", "dif": "dificil"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -13477,6 +13520,9 @@
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
+      ],
+      "Especialidad": [
+        {"val": "Ninjas", "dif": "dificil"}
       ]
     }
   },
@@ -13494,6 +13540,9 @@
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
+      ],
+      "Especialidad": [
+        {"val": "Ninjas", "dif": "dificil"}
       ]
     }
   },
@@ -13514,6 +13563,9 @@
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
+      ],
+      "Especialidad": [
+        {"val": "Ninjas", "dif": "dificil"}
       ]
     }
   },
