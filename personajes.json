@@ -504,7 +504,7 @@
     "tags": {
       "Banda": [
         {"val": "Banda: Cross Guild", "dif": "facil"},
-        {"val": "Piratas de Roger", "dif": "facil"},
+        {"val": "Piratas de Roger", "dif": "media"},
         {"val": "Piratas de Buggy", "dif": "facil"}
       ],
       "Titulo": [
@@ -542,7 +542,7 @@
     "tags": {
       "Banda": [
         {"val": "Piratas del Pelirrojo", "dif": "media"},
-        {"val": "Piratas de Roger", "dif": "facil"}
+        {"val": "Piratas de Roger", "dif": "media"}
       ],
       "Titulo": [
         {"val": "Yonko", "dif": "facil"},
@@ -1726,7 +1726,7 @@
     "img": "imagenes/Rayleigh.webp",
     "tags": {
       "Banda": [
-        {"val": "Piratas de Roger", "dif": "facil"}
+        {"val": "Piratas de Roger", "dif": "media"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -2422,6 +2422,9 @@
       "Marcas": [
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
         {"val": "Personajes con gafas", "dif": "dificil"}
+      ],
+      "Especialidad": [
+        {"val": "Médicos", "dif": "dificil"}
       ]
     }
   },
@@ -2518,7 +2521,7 @@
     "img": "imagenes/DouglasBullet.webp",
     "tags": {
       "Banda": [
-        {"val": "Piratas de Roger", "dif": "facil"}
+        {"val": "Piratas de Roger", "dif": "media"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -2571,7 +2574,7 @@
     "img": "imagenes/Roger.webp",
     "tags": {
       "Banda": [
-        {"val": "Piratas de Roger", "dif": "facil"}
+        {"val": "Piratas de Roger", "dif": "media"}
       ],
       "Origen": [
         {"val": "Origen: East Blue", "dif": "dificil"}
@@ -2801,6 +2804,9 @@
       ],
       "Marcas": [
         {"val": "Personajes con gafas", "dif": "dificil"}
+      ],
+      "Especialidad": [
+        {"val": "Tiradores", "dif": "dificil"}
       ]
     }
   },
@@ -2953,6 +2959,9 @@
       ],
       "Marcas": [
         {"val": "Personajes con gafas", "dif": "dificil"}
+      ],
+      "Especialidad": [
+        {"val": "Tiradores", "dif": "dificil"}
       ]
     }
   },
@@ -2964,6 +2973,9 @@
       "Banda": [
         {"val": "Agentes de Baroque Works", "dif": "facil"},
         {"val": "Agentes de Baroque Works", "dif": "media"}
+      ],
+      "Especialidad": [
+        {"val": "Tiradores", "dif": "dificil"}
       ]
     }
   },
@@ -3187,6 +3199,9 @@
       ],
       "Peleas": [
         {"val": "Peleas de Usopp", "dif": "dificil"}
+      ],
+      "Especialidad": [
+        {"val": "Tiradores", "dif": "dificil"}
       ]
     }
   },
@@ -5604,7 +5619,7 @@
     "img": "imagenes/Inuarashi.webp",
     "tags": {
       "Banda": [
-        {"val": "Piratas de Roger", "dif": "facil"},
+        {"val": "Piratas de Roger", "dif": "media"},
         {"val": "Piratas de Barbablanca", "dif": "media"}
       ],
       "Titulo": [
@@ -5672,6 +5687,9 @@
       ],
       "Peleas": [
         {"val": "Participantes del Coliseo Corrida", "dif": "dificil"}
+      ],
+      "Especialidad": [
+        {"val": "Timoneles", "dif": "dificil"}
       ]
     }
   },
@@ -5810,6 +5828,9 @@
       ],
       "Haki": [
         {"val": "Usuarios de haki de armadura", "dif": "dificil"}
+      ],
+      "Especialidad": [
+        {"val": "Tiradores", "dif": "dificil"}
       ]
     }
   },
@@ -5832,7 +5853,7 @@
     "img": "imagenes/Nekomamushi.webp",
     "tags": {
       "Banda": [
-        {"val": "Piratas de Roger", "dif": "facil"},
+        {"val": "Piratas de Roger", "dif": "media"},
         {"val": "Piratas de Barbablanca", "dif": "media"}
       ],
       "Titulo": [
@@ -7334,6 +7355,9 @@
       ],
       "Marcas": [
         {"val": "Personajes con alas", "dif": "dificil"}
+      ],
+      "Raza": [
+        {"val": "Shandians", "dif": "media"}
       ]
     }
   },
@@ -7353,6 +7377,9 @@
         {"val": "Personajes con alas", "dif": "dificil"},
         {"val": "Personajes que fuman", "dif": "dificil"},
         {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"}
+      ],
+      "Raza": [
+        {"val": "Shandians", "dif": "media"}
       ]
     }
   },
@@ -7366,6 +7393,12 @@
       ],
       "Marcas": [
         {"val": "Personajes con alas", "dif": "dificil"}
+      ],
+      "Especialidad": [
+        {"val": "Tiradores", "dif": "dificil"}
+      ],
+      "Raza": [
+        {"val": "Shandians", "dif": "media"}
       ]
     }
   },
@@ -7385,6 +7418,9 @@
       ],
       "Marcas": [
         {"val": "Personajes con alas", "dif": "dificil"}
+      ],
+      "Raza": [
+        {"val": "Shandians", "dif": "media"}
       ]
     }
   },
@@ -7399,6 +7435,9 @@
       "Marcas": [
         {"val": "Personajes con gafas", "dif": "dificil"},
         {"val": "Personajes con alas", "dif": "dificil"}
+      ],
+      "Raza": [
+        {"val": "Shandians", "dif": "media"}
       ]
     }
   },
@@ -7412,6 +7451,12 @@
       ],
       "Marcas": [
         {"val": "Personajes con alas", "dif": "dificil"}
+      ],
+      "Especialidad": [
+        {"val": "Tiradores", "dif": "dificil"}
+      ],
+      "Raza": [
+        {"val": "Shandians", "dif": "media"}
       ]
     }
   },
@@ -7426,6 +7471,12 @@
       "Marcas": [
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
         {"val": "Personajes con alas", "dif": "dificil"}
+      ],
+      "Especialidad": [
+        {"val": "Tiradores", "dif": "dificil"}
+      ],
+      "Raza": [
+        {"val": "Shandians", "dif": "media"}
       ]
     }
   },
@@ -7999,6 +8050,9 @@
       ],
       "Peleas": [
         {"val": "Peleas de Chopper", "dif": "dificil"}
+      ],
+      "Especialidad": [
+        {"val": "Tiradores", "dif": "dificil"}
       ]
     }
   },
@@ -8527,7 +8581,7 @@
     "img": "imagenes/Crocus.webp",
     "tags": {
       "Banda": [
-        {"val": "Piratas de Roger", "dif": "facil"}
+        {"val": "Piratas de Roger", "dif": "media"}
       ],
       "Luffy": [
         {"val": "Personajes a los que Luffy ha invitado a unirse a su banda", "dif": "dificil"}
@@ -9014,7 +9068,7 @@
     "tags": {
       "Banda": [
         {"val": "Origen: Wano", "dif": "facil"},
-        {"val": "Piratas de Roger", "dif": "facil"},
+        {"val": "Piratas de Roger", "dif": "media"},
         {"val": "Piratas de Barbablanca", "dif": "media"},
         {"val": "Familia Kozuki", "dif": "media"}
       ],
@@ -9983,6 +10037,9 @@
       ],
       "Marcas": [
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+      ],
+      "Especialidad": [
+        {"val": "Tiradores", "dif": "dificil"}
       ]
     }
   },
@@ -10770,7 +10827,7 @@
         {"val": "Fruta del diablo: Paramecia", "dif": "dificil"}
       ],
       "Banda": [
-        {"val": "Piratas de Roger", "dif": "facil"},
+        {"val": "Piratas de Roger", "dif": "media"},
         {"val": "Piratas de Barbablanca", "dif": "media"},
         {"val": "Familia Kozuki", "dif": "media"},
         {"val": "Origen: Wano", "dif": "facil"}
@@ -11669,6 +11726,9 @@
       "Marcas": [
         {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"},
         {"val": "Personajes con gafas", "dif": "dificil"}
+      ],
+      "Especialidad": [
+        {"val": "Tiradores", "dif": "dificil"}
       ]
     }
   },
@@ -14288,7 +14348,7 @@
         {"val": "Navegantes", "dif": "dificil"}
       ],
       "Banda": [
-        {"val": "Piratas de Roger", "dif": "facil"}
+        {"val": "Piratas de Roger", "dif": "media"}
       ],
       "Haki": [
         {"val": "Usuarios de haki de armadura", "dif": "dificil"},
@@ -14642,6 +14702,19 @@
       ],
       "Marcas": [
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+      ]
+    }
+  },
+  {
+    "id": "donquino",
+    "name": "Donquino",
+    "img": "imagenes/Donquino.webp",
+    "tags": {
+      "Banda": [
+        {"val": "Piratas de Roger", "dif": "media"}
+      ],
+      "Especialidad": [
+        {"val": "Timoneles", "dif": "dificil"}
       ]
     }
   }
