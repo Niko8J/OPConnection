@@ -8593,7 +8593,8 @@
         {"val": "Médicos", "dif": "dificil"}
       ],
       "Marcas": [
-        {"val": "Personajes con gafas", "dif": "dificil"}
+        {"val": "Personajes con gafas", "dif": "dificil"},
+        {"val": "Personajes con cicatrices", "dif": "dificil"}
       ]
     }
   },
