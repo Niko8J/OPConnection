@@ -14,7 +14,7 @@
         {"val": "Supernovas", "dif": "media"}
       ],
       "Origen": [
-        {"val": "Origen: East Blue", "dif": "dificil"},
+        {"val": "Origen: East Blue", "dif": "facil"},
         {"val": "Origen: Reino de Goa", "dif": "media"}
       ],
       "Haki": [
@@ -45,6 +45,10 @@
       ],
       "Peleas": [
         {"val": "Participantes del Coliseo Corrida", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con el pelo moreno", "dif": "media"},
+        {"val": "Personajes con afro", "dif": "media"}
       ]
     }
   },
@@ -61,7 +65,7 @@
         {"val": "Supernovas", "dif": "media"}
       ],
       "Origen": [
-        {"val": "Origen: East Blue", "dif": "dificil"}
+        {"val": "Origen: East Blue", "dif": "facil"}
       ],
       "Haki": [
         {"val": "Usuarios de haki del conquistador", "dif": "dificil"},
@@ -77,6 +81,9 @@
       "Marcas": [
         {"val": "Personajes con cicatrices", "dif": "dificil"},
         {"val": "Personajes a los que Moriah robó su sombra", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con el pelo verde", "dif": "media"}
       ]
     }
   },
@@ -91,7 +98,7 @@
         {"val": "Piratas de Arlong", "dif": "media"}
       ],
       "Origen": [
-        {"val": "Origen: East Blue", "dif": "dificil"},
+        {"val": "Origen: East Blue", "dif": "facil"},
         {"val": "Origen: Villa Cocoyasi", "dif": "media"}
       ],
       "Especialidad": [
@@ -103,6 +110,9 @@
       "Marcas": [
         {"val": "Personajes con tatuajes", "dif": "dificil"},
         {"val": "Personajes que han llevado el sombrero de paja", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Pelirrojos", "dif": "media"}
       ]
     }
   },
@@ -117,7 +127,7 @@
         {"val": "Piratas de Usopp", "dif": "facil"}
       ],
       "Origen": [
-        {"val": "Origen: East Blue", "dif": "dificil"},
+        {"val": "Origen: East Blue", "dif": "facil"},
         {"val": "Origen: Villa Syrup", "dif": "media"}
       ],
       "Haki": [
@@ -133,6 +143,9 @@
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
         {"val": "Personajes con gafas", "dif": "dificil"},
         {"val": "Personajes que han llevado el sombrero de paja", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con el pelo moreno", "dif": "media"}
       ]
     }
   },
@@ -169,6 +182,9 @@
         {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"},
         {"val": "Personajes a los que Moriah robó su sombra", "dif": "dificil"},
         {"val": "Personajes que fuman", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Rubios", "dif": "media"}
       ]
     }
   },
@@ -203,7 +219,7 @@
         {"val": "Personajes con cuernos", "dif": "dificil"}
       ],
       "Edad": [
-        {"val": "Menores de edad", "dif": "dificil"}
+        {"val": "Menores de edad", "dif": "media"}
       ]
     }
   },
@@ -240,6 +256,9 @@
         {"val": "Personajes con alas", "dif": "dificil"},
         {"val": "Personajes con cuernos", "dif": "dificil"},
         {"val": "Personajes que han llevado el sombrero de paja", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con el pelo moreno", "dif": "media"}
       ]
     }
   },
@@ -251,7 +270,7 @@
       "Banda": [
         {"val": "Banda: Sombrero de Paja", "dif": "facil"},
         {"val": "Banda: Sombrero de Paja", "dif": "media"},
-        {"val": "Franky Family", "dif": "media"},
+        {"val": "Franky Family", "dif": "facil"},
         {"val": "Tom's Workers", "dif": "media"}
       ],
       "Origen": [
@@ -271,6 +290,9 @@
         {"val": "Personajes con tatuajes", "dif": "dificil"},
         {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"},
         {"val": "Personajes con gafas", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con el pelo azul", "dif": "media"}
       ]
     }
   },
@@ -301,6 +323,9 @@
         {"val": "Personajes con cicatrices", "dif": "dificil"},
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
         {"val": "Personajes a los que Moriah robó su sombra", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con afro", "dif": "media"}
       ]
     }
   },
@@ -367,6 +392,9 @@
       ],
       "Viaje": [
         {"val": "Personajes que viajaron con los Sombrero de Paja", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con el pelo azul", "dif": "media"}
       ]
     }
   },
@@ -433,6 +461,9 @@
       ],
       "Fruta": [
         {"val": "Fruta del diablo: Zoan", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con el pelo moreno", "dif": "media"}
       ]
     }
   },
@@ -455,6 +486,9 @@
       ],
       "Titulo": [
         {"val": "Monarcas", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con el pelo moreno", "dif": "media"}
       ]
     }
   },
@@ -532,6 +566,9 @@
       ],
       "Peleas": [
         {"val": "Peleas de Luffy", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con el pelo azul", "dif": "media"}
       ]
     }
   },
@@ -569,6 +606,9 @@
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
         {"val": "Personajes con tatuajes", "dif": "dificil"},
         {"val": "Personajes que han llevado el sombrero de paja", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Pelirrojos", "dif": "media"}
       ]
     }
   },
@@ -581,7 +621,7 @@
         {"val": "Piratas del Pelirrojo", "dif": "media"}
       ],
       "Origen": [
-        {"val": "Origen: East Blue", "dif": "dificil"},
+        {"val": "Origen: East Blue", "dif": "facil"},
         {"val": "Origen: Villa Syrup", "dif": "media"}
       ],
       "Haki": [
@@ -592,6 +632,9 @@
       ],
       "Familiares": [
         {"val": "Padres de los Sombrero de Paja", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Rubios", "dif": "media"}
       ]
     }
   },
@@ -619,7 +662,7 @@
       ],
       "Fruta": [
         {"val": "Fruta del diablo: Paramecia", "dif": "dificil"},
-        {"val": "Fruta del diablo: Logia", "dif": "dificil"}
+        {"val": "Fruta del diablo: Logia", "dif": "media"}
       ],
       "Especialidad": [
         {"val": "Capitanes pirata", "dif": "dificil"}
@@ -632,6 +675,9 @@
       ],
       "D": [
         {"val": "Voluntad de la D.", "dif": "media"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con el pelo moreno", "dif": "media"}
       ]
     }
   },
@@ -691,6 +737,9 @@
       ],
       "Peleas": [
         {"val": "Peleas de Zoro", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con el pelo moreno", "dif": "media"}
       ]
     }
   },
@@ -716,7 +765,7 @@
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
       ],
       "Fruta": [
-        {"val": "Fruta del diablo: Logia", "dif": "dificil"}
+        {"val": "Fruta del diablo: Logia", "dif": "media"}
       ],
       "Despertar": [
         {"val": "Fruta despertada", "dif": "dificil"}
@@ -733,6 +782,9 @@
       ],
       "Peleas": [
         {"val": "Peleas de Luffy", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con el pelo moreno", "dif": "media"}
       ]
     }
   },
@@ -837,6 +889,9 @@
       ],
       "Viaje": [
         {"val": "Personajes que viajaron con los Sombrero de Paja", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con el pelo moreno", "dif": "media"}
       ]
     }
   },
@@ -874,6 +929,9 @@
       "Marcas": [
         {"val": "Personajes con cicatrices", "dif": "dificil"},
         {"val": "Personajes con gafas", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Pelirrojos", "dif": "media"}
       ]
     }
   },
@@ -907,7 +965,10 @@
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
       ],
       "Edad": [
-        {"val": "Menores de edad", "dif": "dificil"}
+        {"val": "Menores de edad", "dif": "media"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con el pelo rosa", "dif": "media"}
       ]
     }
   },
@@ -972,6 +1033,9 @@
       ],
       "SMILE": [
         {"val": "Consumidores de una fruta del diablo artificial", "dif": "media"}
+      ],
+      "Pelo": [
+        {"val": "Rubios", "dif": "media"}
       ]
     }
   },
@@ -994,7 +1058,7 @@
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
       ],
       "Fruta": [
-        {"val": "Fruta del diablo: Logia", "dif": "dificil"}
+        {"val": "Fruta del diablo: Logia", "dif": "media"}
       ],
       "Marcas": [
         {"val": "Personajes con cicatrices", "dif": "dificil"},
@@ -1020,7 +1084,7 @@
         {"val": "Gobierno Mundial", "dif": "dificil"}
       ],
       "Origen": [
-        {"val": "Origen: East Blue", "dif": "dificil"}
+        {"val": "Origen: East Blue", "dif": "facil"}
       ],
       "Haki": [
         {"val": "Usuarios de haki de armadura", "dif": "dificil"},
@@ -1063,7 +1127,7 @@
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
       ],
       "Fruta": [
-        {"val": "Fruta del diablo: Logia", "dif": "dificil"}
+        {"val": "Fruta del diablo: Logia", "dif": "media"}
       ],
       "Marcas": [
         {"val": "Personajes con gafas", "dif": "dificil"}
@@ -1122,7 +1186,7 @@
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
       ],
       "Fruta": [
-        {"val": "Fruta del diablo: Logia", "dif": "dificil"}
+        {"val": "Fruta del diablo: Logia", "dif": "media"}
       ],
       "Recompensa": [
         {"val": "Recompensa: entre 500M y mil millones", "dif": "dificil"}
@@ -1133,6 +1197,9 @@
       ],
       "Peleas": [
         {"val": "Participantes del Coliseo Corrida", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Rubios", "dif": "media"}
       ]
     }
   },
@@ -1167,6 +1234,9 @@
       ],
       "Afiliacion": [
         {"val": "Comandantes de Barbablanca", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Rubios", "dif": "media"}
       ]
     }
   },
@@ -1208,6 +1278,9 @@
       ],
       "Peleas": [
         {"val": "Peleas de Luffy", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con el pelo moreno", "dif": "media"}
       ]
     }
   },
@@ -1289,6 +1362,9 @@
       ],
       "Peleas": [
         {"val": "Peleas de Luffy", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con el pelo moreno", "dif": "media"}
       ]
     }
   },
@@ -1494,7 +1570,7 @@
       "Banda": [
         {"val": "Piratas de Big Mom", "dif": "media"},
         {"val": "Piratas de Rocks", "dif": "media"},
-        {"val": "Familia Charlotte", "dif": "media"}
+        {"val": "Familia Charlotte", "dif": "facil"}
       ],
       "Titulo": [
         {"val": "Yonko", "dif": "facil"}
@@ -1531,7 +1607,7 @@
     "tags": {
       "Banda": [
         {"val": "Piratas de Big Mom", "dif": "media"},
-        {"val": "Familia Charlotte", "dif": "media"}
+        {"val": "Familia Charlotte", "dif": "facil"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -1591,6 +1667,9 @@
       ],
       "Marcas": [
         {"val": "Personajes con tatuajes", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con el pelo moreno", "dif": "media"}
       ]
     }
   },
@@ -1661,6 +1740,9 @@
       "Afiliacion": [
         {"val": "Brókers del Inframundo", "dif": "dificil"},
         {"val": "Miembros del Inframundo", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Rubios", "dif": "media"}
       ]
     }
   },
@@ -1683,7 +1765,7 @@
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
       ],
       "Fruta": [
-        {"val": "Fruta del diablo: Logia", "dif": "dificil"}
+        {"val": "Fruta del diablo: Logia", "dif": "media"}
       ],
       "Marcas": [
         {"val": "Personajes con tatuajes", "dif": "dificil"},
@@ -1712,7 +1794,7 @@
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
       ],
       "Fruta": [
-        {"val": "Fruta del diablo: Logia", "dif": "dificil"}
+        {"val": "Fruta del diablo: Logia", "dif": "media"}
       ],
       "Marcas": [
         {"val": "Personajes con cicatrices", "dif": "dificil"},
@@ -1770,6 +1852,9 @@
       ],
       "Familiares": [
         {"val": "Padres de los Sombrero de Paja", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con el pelo moreno", "dif": "media"}
       ]
     }
   },
@@ -1812,6 +1897,9 @@
       ],
       "Peleas": [
         {"val": "Peleas de Zoro", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Rubios", "dif": "media"}
       ]
     }
   },
@@ -1839,6 +1927,9 @@
       "Peleas": [
         {"val": "Peleas de Sanji", "dif": "dificil"},
         {"val": "Peleas de Usopp", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con el pelo moreno", "dif": "media"}
       ]
     }
   },
@@ -1988,7 +2079,7 @@
         {"val": "Gobierno Mundial", "dif": "dificil"}
       ],
       "Origen": [
-        {"val": "Origen: East Blue", "dif": "dificil"}
+        {"val": "Origen: East Blue", "dif": "facil"}
       ],
       "Haki": [
         {"val": "Usuarios de haki de armadura", "dif": "dificil"},
@@ -2000,6 +2091,9 @@
       "Marcas": [
         {"val": "Personajes con cicatrices", "dif": "dificil"},
         {"val": "Personajes con gafas", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con el pelo rosa", "dif": "media"}
       ]
     }
   },
@@ -2256,6 +2350,9 @@
       ],
       "Marcas": [
         {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con el pelo verde", "dif": "media"}
       ]
     }
   },
@@ -2338,6 +2435,9 @@
       "Marcas": [
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
         {"val": "Personajes con gafas", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con afro", "dif": "media"}
       ]
     }
   },
@@ -2552,7 +2652,7 @@
         {"val": "Piratas de Buggy", "dif": "facil"}
       ],
       "Origen": [
-        {"val": "Origen: East Blue", "dif": "dificil"}
+        {"val": "Origen: East Blue", "dif": "facil"}
       ],
       "Fruta": [
         {"val": "Fruta del diablo: Paramecia", "dif": "dificil"}
@@ -2577,7 +2677,7 @@
         {"val": "Piratas de Roger", "dif": "media"}
       ],
       "Origen": [
-        {"val": "Origen: East Blue", "dif": "dificil"}
+        {"val": "Origen: East Blue", "dif": "facil"}
       ],
       "Haki": [
         {"val": "Usuarios de haki del conquistador", "dif": "dificil"},
@@ -2600,6 +2700,9 @@
       "Marcas": [
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
         {"val": "Personajes que han llevado el sombrero de paja", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con el pelo moreno", "dif": "media"}
       ]
     }
   },
@@ -2630,6 +2733,9 @@
       ],
       "Recompensa": [
         {"val": "Recompensa: entre 100M y 499M", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Rubios", "dif": "media"}
       ]
     }
   },
@@ -2833,6 +2939,9 @@
       ],
       "Marcas": [
         {"val": "Personajes que fuman", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con el pelo azul", "dif": "media"}
       ]
     }
   },
@@ -2853,6 +2962,9 @@
       ],
       "Marcas": [
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Pelirrojos", "dif": "media"}
       ]
     }
   },
@@ -3967,6 +4079,9 @@
       ],
       "Familiares": [
         {"val": "Hermanos y hermanas de los Sombrero de Paja", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con el pelo rosa", "dif": "media"}
       ]
     }
   },
@@ -4198,7 +4313,7 @@
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
       ],
       "Fruta": [
-        {"val": "Fruta del diablo: Logia", "dif": "dificil"}
+        {"val": "Fruta del diablo: Logia", "dif": "media"}
       ],
       "D": [
         {"val": "Voluntad de la D.", "dif": "media"}
@@ -4221,6 +4336,9 @@
       ],
       "Afiliacion": [
         {"val": "Comandantes de Barbablanca", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con el pelo moreno", "dif": "media"}
       ]
     }
   },
@@ -4242,7 +4360,10 @@
         {"val": "Familia Neptune", "dif": "media"}
       ],
       "Edad": [
-        {"val": "Menores de edad", "dif": "dificil"}
+        {"val": "Menores de edad", "dif": "media"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con el pelo rosa", "dif": "media"}
       ]
     }
   },
@@ -4272,7 +4393,7 @@
     "img": "imagenes/Rebecca.webp",
     "tags": {
       "Edad": [
-        {"val": "Menores de edad", "dif": "dificil"}
+        {"val": "Menores de edad", "dif": "media"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -4288,6 +4409,9 @@
       ],
       "Peleas": [
         {"val": "Participantes del Coliseo Corrida", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con el pelo rosa", "dif": "media"}
       ]
     }
   },
@@ -4415,8 +4539,7 @@
       "Especialidad": [
         {"val": "Espadachines", "dif": "dificil"},
         {"val": "Capitanes pirata", "dif": "dificil"},
-        {"val": "Príncipes", "dif": "media"},
-        {"val": "Capitanes pirata", "dif": "dificil"}
+        {"val": "Príncipes", "dif": "media"}
       ],
       "Haki": [
         {"val": "Usuarios de haki de armadura", "dif": "dificil"},
@@ -4433,6 +4556,9 @@
       ],
       "Peleas": [
         {"val": "Participantes del Coliseo Corrida", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Rubios", "dif": "media"}
       ]
     }
   },
@@ -4452,7 +4578,6 @@
       ],
       "Especialidad": [
         {"val": "Capitanes pirata", "dif": "dificil"},
-        {"val": "Capitanes pirata", "dif": "dificil"},
         {"val": "Gángsters", "dif": "dificil"}
       ],
       "Recompensa": [
@@ -4463,6 +4588,9 @@
       ],
       "Peleas": [
         {"val": "Participantes del Coliseo Corrida", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con el pelo verde", "dif": "media"}
       ]
     }
   },
@@ -4478,7 +4606,6 @@
         {"val": "Origen: West Blue", "dif": "dificil"}
       ],
       "Especialidad": [
-        {"val": "Capitanes pirata", "dif": "dificil"},
         {"val": "Capitanes pirata", "dif": "dificil"}
       ],
       "Haki": [
@@ -4508,7 +4635,6 @@
         {"val": "Origen: Grand Line", "dif": "dificil"}
       ],
       "Especialidad": [
-        {"val": "Capitanes pirata", "dif": "dificil"},
         {"val": "Capitanes pirata", "dif": "dificil"}
       ],
       "Raza": [
@@ -4534,7 +4660,6 @@
         {"val": "Origen: Grand Line", "dif": "dificil"}
       ],
       "Especialidad": [
-        {"val": "Capitanes pirata", "dif": "dificil"},
         {"val": "Capitanes pirata", "dif": "dificil"}
       ],
       "Raza": [
@@ -4557,7 +4682,6 @@
         {"val": "Origen: Grand Line", "dif": "dificil"}
       ],
       "Especialidad": [
-        {"val": "Capitanes pirata", "dif": "dificil"},
         {"val": "Capitanes pirata", "dif": "dificil"}
       ],
       "Recompensa": [
@@ -4899,6 +5023,9 @@
       ],
       "Marcas": [
         {"val": "Personajes que fuman", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con el pelo moreno", "dif": "media"}
       ]
     }
   },
@@ -5012,6 +5139,9 @@
       ],
       "Recompensa": [
         {"val": "Recompensa: menos de 100M", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Pelirrojos", "dif": "media"}
       ]
     }
   },
@@ -5045,6 +5175,9 @@
       ],
       "Afiliacion": [
         {"val": "Comandantes de Barbablanca", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con el pelo moreno", "dif": "media"}
       ]
     }
   },
@@ -5054,7 +5187,7 @@
     "img": "imagenes/Hibari.webp",
     "tags": {
       "Edad": [
-        {"val": "Menores de edad", "dif": "dificil"}
+        {"val": "Menores de edad", "dif": "media"}
       ],
       "Banda": [
         {"val": "Marines", "dif": "facil"},
@@ -5151,7 +5284,7 @@
         {"val": "Origen: Grand Line", "dif": "dificil"}
       ],
       "Fruta": [
-        {"val": "Fruta del diablo: Logia", "dif": "dificil"}
+        {"val": "Fruta del diablo: Logia", "dif": "media"}
       ],
       "Especialidad": [
         {"val": "Científicos", "dif": "dificil"}
@@ -5233,6 +5366,9 @@
       ],
       "Viaje": [
         {"val": "Personajes que viajaron con los Sombrero de Paja", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Rubios", "dif": "media"}
       ]
     }
   },
@@ -5481,10 +5617,13 @@
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
       ],
       "Fruta": [
-        {"val": "Fruta del diablo: Logia", "dif": "dificil"}
+        {"val": "Fruta del diablo: Logia", "dif": "media"}
       ],
       "Peleas": [
         {"val": "Peleas de Luffy", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Rubios", "dif": "media"}
       ]
     }
   },
@@ -5500,7 +5639,7 @@
         {"val": "Gobierno Mundial", "dif": "dificil"}
       ],
       "Origen": [
-        {"val": "Origen: East Blue", "dif": "dificil"},
+        {"val": "Origen: East Blue", "dif": "facil"},
         {"val": "Origen: Reino de Goa", "dif": "media"}
       ],
       "Haki": [
@@ -5668,6 +5807,9 @@
       ],
       "Cárcel": [
         {"val": "Presos de Impel Down", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con afro", "dif": "media"}
       ]
     }
   },
@@ -5746,6 +5888,9 @@
       ],
       "Viaje": [
         {"val": "Personajes que viajaron con los Sombrero de Paja", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con el pelo moreno", "dif": "media"}
       ]
     }
   },
@@ -5764,6 +5909,9 @@
       "Marcas": [
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
         {"val": "Personajes con gafas", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Rubios", "dif": "media"}
       ]
     }
   },
@@ -5901,6 +6049,9 @@
       ],
       "Peleas": [
         {"val": "Peleas de Zoro", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Calvos", "dif": "media"}
       ]
     }
   },
@@ -5972,6 +6123,9 @@
       ],
       "Peleas": [
         {"val": "Peleas de Usopp", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con el pelo rosa", "dif": "media"}
       ]
     }
   },
@@ -6176,6 +6330,9 @@
       ],
       "Peleas": [
         {"val": "Peleas de Usopp", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con el pelo verde", "dif": "media"}
       ]
     }
   },
@@ -6566,6 +6723,9 @@
     "tags": {
       "Banda": [
         {"val": "Piratas de Rocks", "dif": "media"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con el pelo verde", "dif": "media"}
       ]
     }
   },
@@ -7414,7 +7574,7 @@
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
       ],
       "Edad": [
-        {"val": "Menores de edad", "dif": "dificil"}
+        {"val": "Menores de edad", "dif": "media"}
       ],
       "Marcas": [
         {"val": "Personajes con alas", "dif": "dificil"}
@@ -7812,13 +7972,16 @@
       "Banda": [
         {"val": "Piratas Fire Tank", "dif": "facil"},
         {"val": "Piratas de Big Mom", "dif": "media"},
-        {"val": "Familia Charlotte", "dif": "media"}
+        {"val": "Familia Charlotte", "dif": "facil"}
       ],
       "Especialidad": [
         {"val": "Cocineros", "dif": "dificil"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con el pelo rosa", "dif": "media"}
       ]
     }
   },
@@ -7916,7 +8079,7 @@
         {"val": "Gobierno Mundial", "dif": "dificil"}
       ],
       "Fruta": [
-        {"val": "Fruta del diablo: Logia", "dif": "dificil"}
+        {"val": "Fruta del diablo: Logia", "dif": "media"}
       ],
       "Haki": [
         {"val": "Usuarios de haki de armadura", "dif": "dificil"},
@@ -7928,6 +8091,9 @@
       "Marcas": [
         {"val": "Personajes con gafas", "dif": "dificil"},
         {"val": "Personajes con tatuajes", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con el pelo verde", "dif": "media"}
       ]
     }
   },
@@ -7990,6 +8156,9 @@
       ],
       "Luffy": [
         {"val": "Personajes a los que Luffy ha invitado a unirse a su banda", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con el pelo azul", "dif": "media"}
       ]
     }
   },
@@ -8070,6 +8239,9 @@
       ],
       "Peleas": [
         {"val": "Peleas de Chopper", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con afro", "dif": "media"}
       ]
     }
   },
@@ -8116,7 +8288,7 @@
         {"val": "Consumidores de una fruta del diablo artificial", "dif": "media"}
       ],
       "Edad": [
-        {"val": "Menores de edad", "dif": "dificil"}
+        {"val": "Menores de edad", "dif": "media"}
       ]
     }
   },
@@ -8163,7 +8335,7 @@
     "tags": {
       "Banda": [
         {"val": "Piratas de Big Mom", "dif": "media"},
-        {"val": "Familia Charlotte", "dif": "media"}
+        {"val": "Familia Charlotte", "dif": "facil"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -8396,7 +8568,7 @@
     "img": "imagenes/Zambai.webp",
     "tags": {
       "Banda": [
-        {"val": "Franky Family", "dif": "media"}
+        {"val": "Franky Family", "dif": "facil"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -8413,7 +8585,7 @@
     "img": "imagenes/Kiev.webp",
     "tags": {
       "Banda": [
-        {"val": "Franky Family", "dif": "media"}
+        {"val": "Franky Family", "dif": "facil"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -8433,7 +8605,7 @@
         {"val": "Personajes con gafas", "dif": "dificil"}
       ],
       "Banda": [
-        {"val": "Franky Family", "dif": "media"}
+        {"val": "Franky Family", "dif": "facil"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -8446,7 +8618,7 @@
     "img": "imagenes/Kiwi.webp",
     "tags": {
       "Banda": [
-        {"val": "Franky Family", "dif": "media"}
+        {"val": "Franky Family", "dif": "facil"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -8459,7 +8631,7 @@
     "img": "imagenes/Mozu.webp",
     "tags": {
       "Banda": [
-        {"val": "Franky Family", "dif": "media"}
+        {"val": "Franky Family", "dif": "facil"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -8475,7 +8647,7 @@
     "img": "imagenes/Sodom.webp",
     "tags": {
       "Banda": [
-        {"val": "Franky Family", "dif": "media"}
+        {"val": "Franky Family", "dif": "facil"}
       ],
       "Raza": [
         {"val": "Animales", "dif": "media"}
@@ -8494,7 +8666,7 @@
     "img": "imagenes/Gomorrah.webp",
     "tags": {
       "Banda": [
-        {"val": "Franky Family", "dif": "media"}
+        {"val": "Franky Family", "dif": "facil"}
       ],
       "Raza": [
         {"val": "Animales", "dif": "media"}
@@ -8516,7 +8688,11 @@
         {"val": "Personajes a los que Luffy ha invitado a unirse a su banda", "dif": "dificil"}
       ],
       "Origen": [
-        {"val": "Origen: East Blue", "dif": "dificil"}
+        {"val": "Origen: East Blue", "dif": "facil"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con el pelo verde", "dif": "media"},
+        {"val": "Personajes con afro", "dif": "media"}
       ]
     }
   },
@@ -8627,7 +8803,7 @@
         {"val": "Personajes que viajaron con los Sombrero de Paja", "dif": "dificil"}
       ],
       "Edad": [
-        {"val": "Menores de edad", "dif": "dificil"}
+        {"val": "Menores de edad", "dif": "media"}
       ]
     }
   },
@@ -8650,7 +8826,7 @@
         {"val": "Origen: Grand Line", "dif": "dificil"}
       ],
       "Edad": [
-        {"val": "Menores de edad", "dif": "dificil"}
+        {"val": "Menores de edad", "dif": "media"}
       ],
       "Marcas": [
         {"val": "Personajes que han llevado el sombrero de paja", "dif": "dificil"}
@@ -8722,6 +8898,9 @@
       ],
       "Viaje": [
         {"val": "Personajes que viajaron con los Sombrero de Paja", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Pelirrojos", "dif": "media"}
       ]
     }
   },
@@ -8778,6 +8957,9 @@
         {"val": "Espadachines", "dif": "dificil"},
         {"val": "Yakuzas", "dif": "dificil"},
         {"val": "Samurais", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con el pelo azul", "dif": "media"}
       ]
     }
   },
@@ -8858,6 +9040,9 @@
       ],
       "Origen": [
         {"val": "Origen: West Blue", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Pelirrojos", "dif": "media"}
       ]
     }
   },
@@ -8886,6 +9071,9 @@
         {"val": "Personajes con gafas", "dif": "dificil"},
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
         {"val": "Personajes con tatuajes", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con el pelo azul", "dif": "media"}
       ]
     }
   },
@@ -8952,7 +9140,7 @@
     "img": "imagenes/Shalria.webp",
     "tags": {
       "Edad": [
-        {"val": "Menores de edad", "dif": "dificil"}
+        {"val": "Menores de edad", "dif": "media"}
       ],
       "Titulo": [
         {"val": "Nobles mundiales", "dif": "dificil"}
@@ -8992,6 +9180,9 @@
       "Marcas": [
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
         {"val": "Personajes que fuman", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Rubios", "dif": "media"}
       ]
     }
   },
@@ -9089,6 +9280,9 @@
       ],
       "Afiliacion": [
         {"val": "Comandantes de Barbablanca", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con el pelo moreno", "dif": "media"}
       ]
     }
   },
@@ -10097,7 +10291,7 @@
         {"val": "Origen: North Blue", "dif": "dificil"}
       ],
       "Fruta": [
-        {"val": "Fruta del diablo: Logia", "dif": "dificil"}
+        {"val": "Fruta del diablo: Logia", "dif": "media"}
       ],
       "Recompensa": [
         {"val": "Recompensa: entre 100M y 499M", "dif": "dificil"}
@@ -10657,7 +10851,7 @@
         {"val": "Personajes que viajaron con los Sombrero de Paja", "dif": "dificil"}
       ],
       "Edad": [
-        {"val": "Menores de edad", "dif": "dificil"}
+        {"val": "Menores de edad", "dif": "media"}
       ]
     }
   },
@@ -10671,6 +10865,9 @@
       ],
       "Estado": [
         {"val": "Personajes fallecidos", "dif": "media"}
+      ],
+      "Pelo": [
+        {"val": "Pelirrojos", "dif": "media"}
       ]
     }
   },
@@ -10718,7 +10915,7 @@
     "img": "imagenes/Banchina.webp",
     "tags": {
       "Origen": [
-        {"val": "Origen: East Blue", "dif": "dificil"},
+        {"val": "Origen: East Blue", "dif": "facil"},
         {"val": "Origen: Villa Syrup", "dif": "media"}
       ],
       "Estado": [
@@ -11005,7 +11202,7 @@
     "img": "imagenes/CharlotteBrulee.webp",
     "tags": {
       "Banda": [
-        {"val": "Familia Charlotte", "dif": "media"},
+        {"val": "Familia Charlotte", "dif": "facil"},
         {"val": "Piratas de Big Mom", "dif": "media"}
       ],
       "Fruta": [
@@ -11019,7 +11216,7 @@
     "img": "imagenes/CharlottePerospero.webp",
     "tags": {
       "Banda": [
-        {"val": "Familia Charlotte", "dif": "media"},
+        {"val": "Familia Charlotte", "dif": "facil"},
         {"val": "Piratas de Big Mom", "dif": "media"}
       ],
       "Fruta": [
@@ -11039,7 +11236,7 @@
     "img": "imagenes/CharlotteOven.webp",
     "tags": {
       "Banda": [
-        {"val": "Familia Charlotte", "dif": "media"},
+        {"val": "Familia Charlotte", "dif": "facil"},
         {"val": "Piratas de Big Mom", "dif": "media"}
       ],
       "Fruta": [
@@ -11073,7 +11270,7 @@
     "img": "imagenes/CharlotteCracker.webp",
     "tags": {
       "Banda": [
-        {"val": "Familia Charlotte", "dif": "media"},
+        {"val": "Familia Charlotte", "dif": "facil"},
         {"val": "Piratas de Big Mom", "dif": "media"}
       ],
       "Fruta": [
@@ -11173,6 +11370,9 @@
       ],
       "Marcas": [
         {"val": "Personajes a los que Moriah robó su sombra", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con el pelo rosa", "dif": "media"}
       ]
     }
   },
@@ -11182,7 +11382,7 @@
     "img": "imagenes/CharlotteFlampe.webp",
     "tags": {
       "Edad": [
-        {"val": "Menores de edad", "dif": "dificil"}
+        {"val": "Menores de edad", "dif": "media"}
       ],
       "Banda": [
         {"val": "Familia Charlotte", "dif": "media"},
@@ -11329,6 +11529,9 @@
       ],
       "Peleas": [
         {"val": "Participantes del Coliseo Corrida", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Rubios", "dif": "media"}
       ]
     }
   },
@@ -11423,6 +11626,9 @@
       ],
       "Afiliacion": [
         {"val": "Comandantes de Barbablanca", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con el pelo moreno", "dif": "media"}
       ]
     }
   },
@@ -11438,7 +11644,7 @@
         {"val": "Origen: North Blue", "dif": "dificil"}
       ],
       "Fruta": [
-        {"val": "Fruta del diablo: Logia", "dif": "dificil"}
+        {"val": "Fruta del diablo: Logia", "dif": "media"}
       ],
       "Estado": [
         {"val": "Personajes fallecidos", "dif": "media"}
@@ -11448,6 +11654,9 @@
       ],
       "Peleas": [
         {"val": "Peleas de Zoro", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con el pelo verde", "dif": "media"}
       ]
     }
   },
@@ -11648,7 +11857,7 @@
         {"val": "Gobierno Mundial", "dif": "dificil"}
       ],
       "Origen": [
-        {"val": "Origen: East Blue", "dif": "dificil"}
+        {"val": "Origen: East Blue", "dif": "facil"}
       ],
       "Haki": [
         {"val": "Usuarios de haki de armadura", "dif": "dificil"}
@@ -11667,10 +11876,10 @@
     "img": "imagenes/Pudding.webp",
     "tags": {
       "Edad": [
-        {"val": "Menores de edad", "dif": "dificil"}
+        {"val": "Menores de edad", "dif": "media"}
       ],
       "Banda": [
-        {"val": "Familia Charlotte", "dif": "media"},
+        {"val": "Familia Charlotte", "dif": "facil"},
         {"val": "Piratas de Big Mom", "dif": "media"}
       ],
       "Fruta": [
@@ -11690,7 +11899,7 @@
     "img": "imagenes/Dellinger.webp",
     "tags": {
       "Edad": [
-        {"val": "Menores de edad", "dif": "dificil"}
+        {"val": "Menores de edad", "dif": "media"}
       ],
       "Banda": [
         {"val": "Donquixote Family", "dif": "facil"}
@@ -12148,7 +12357,7 @@
         {"val": "Origen: South Blue", "dif": "dificil"}
       ],
       "Fruta": [
-        {"val": "Fruta del diablo: Logia", "dif": "dificil"}
+        {"val": "Fruta del diablo: Logia", "dif": "media"}
       ],
       "Recompensa": [
         {"val": "Recompensa: entre 100M y 499M", "dif": "dificil"}
@@ -12279,7 +12488,7 @@
     "img": "imagenes/CharlotteNormande.webp",
     "tags": {
       "Edad": [
-        {"val": "Menores de edad", "dif": "dificil"}
+        {"val": "Menores de edad", "dif": "media"}
       ],
       "Banda": [
         {"val": "Piratas de Big Mom", "dif": "media"},
@@ -12313,6 +12522,9 @@
       ],
       "Origen": [
         {"val": "Origen: West Blue", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con el pelo rosa", "dif": "media"}
       ]
     }
   },
@@ -12699,6 +12911,9 @@
       ],
       "Peleas": [
         {"val": "Peleas de Zoro", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con el pelo verde", "dif": "media"}
       ]
     }
   },
@@ -12869,7 +13084,7 @@
     "img": "imagenes/Dadan.webp",
     "tags": {
       "Origen": [
-        {"val": "Origen: East Blue", "dif": "dificil"},
+        {"val": "Origen: East Blue", "dif": "facil"},
         {"val": "Origen: Reino de Goa", "dif": "media"}
       ],
       "Familiares": [
@@ -12877,6 +13092,9 @@
       ],
       "Marcas": [
         {"val": "Personajes que fuman", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Pelirrojos", "dif": "media"}
       ]
     }
   },
@@ -12996,6 +13214,9 @@
       ],
       "Origen": [
         {"val": "Origen: East Blue", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Rubios", "dif": "media"}
       ]
     }
   },
@@ -13444,7 +13665,7 @@
     "img": "imagenes/Kaya.webp",
     "tags": {
       "Origen": [
-        {"val": "Origen: East Blue", "dif": "dificil"},
+        {"val": "Origen: East Blue", "dif": "facil"},
         {"val": "Origen: Villa Syrup", "dif": "media"}
       ],
       "Especialidad": [
@@ -14040,7 +14261,7 @@
         {"val": "Gigantes artificiales", "dif": "dificil"}
       ],
       "Edad": [
-        {"val": "Menores de edad", "dif": "dificil"}
+        {"val": "Menores de edad", "dif": "media"}
       ]
     }
   },
@@ -14056,7 +14277,7 @@
         {"val": "Personajes fallecidos", "dif": "media"}
       ],
       "Edad": [
-        {"val": "Menores de edad", "dif": "dificil"}
+        {"val": "Menores de edad", "dif": "media"}
       ]
     }
   },
@@ -14073,7 +14294,7 @@
         {"val": "Origen: Villa Syrup", "dif": "media"}
       ],
       "Edad": [
-        {"val": "Menores de edad", "dif": "dificil"}
+        {"val": "Menores de edad", "dif": "media"}
       ]
     }
   },
@@ -14090,7 +14311,7 @@
         {"val": "Origen: Villa Syrup", "dif": "media"}
       ],
       "Edad": [
-        {"val": "Menores de edad", "dif": "dificil"}
+        {"val": "Menores de edad", "dif": "media"}
       ]
     }
   },
@@ -14107,7 +14328,7 @@
         {"val": "Origen: Villa Syrup", "dif": "media"}
       ],
       "Edad": [
-        {"val": "Menores de edad", "dif": "dificil"}
+        {"val": "Menores de edad", "dif": "media"}
       ]
     }
   },
@@ -14124,7 +14345,7 @@
         {"val": "Origen: Grand Line", "dif": "dificil"}
       ],
       "Edad": [
-        {"val": "Menores de edad", "dif": "dificil"}
+        {"val": "Menores de edad", "dif": "media"}
       ]
     }
   },
@@ -14220,6 +14441,9 @@
       "Origen": [
         {"val": "Origen: East Blue", "dif": "dificil"},
         {"val": "Origen: Reino de Goa", "dif": "media"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con el pelo verde", "dif": "media"}
       ]
     }
   },
@@ -14247,11 +14471,14 @@
         {"val": "Hermanos y hermanas de los Sombrero de Paja", "dif": "dificil"}
       ],
       "Origen": [
-        {"val": "Origen: East Blue", "dif": "dificil"},
+        {"val": "Origen: East Blue", "dif": "facil"},
         {"val": "Origen: Villa Cocoyasi", "dif": "media"}
       ],
       "Marcas": [
         {"val": "Personajes con tatuajes", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con el pelo azul", "dif": "media"}
       ]
     }
   },
@@ -14301,7 +14528,7 @@
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
       ],
       "Edad": [
-        {"val": "Menores de edad", "dif": "dificil"}
+        {"val": "Menores de edad", "dif": "media"}
       ]
     }
   },

@@ -366,6 +366,14 @@
     @media (hover: hover) and (pointer: fine) {
       .history-day.history-win:hover, .history-day.history-lose:hover { filter: brightness(1.15); }
     }
+    .history-today-btn {
+      margin-left: auto; padding: 5px 10px; border-radius: 8px; border: 2px solid #334155; background: #1e293b;
+      color: #f8fafc; font-size: 0.72rem; font-weight: bold; cursor: pointer; white-space: nowrap;
+    }
+    .history-today-btn:disabled { color: #475569; cursor: default; }
+    @media (hover: hover) and (pointer: fine) {
+      .history-today-btn:hover:not(:disabled) { border-color: #f59e0b; }
+    }
     .history-legend { display: flex; align-items: center; gap: 12px; font-size: 0.72rem; color: #94a3b8; flex-wrap: wrap; }
     /* El cuadradito lleva el símbolo (✓/✗) dentro, no solo el color — una réplica en miniatura
        de cómo se ve un día real, en vez de un color suelto con el símbolo aparte en el texto.
@@ -1677,6 +1685,7 @@
         <span><span class="history-legend-dot history-win">✓</span>Ganado</span>
         <span><span class="history-legend-dot history-lose">✗</span>Perdido</span>
         <span><span class="history-legend-dot history-none"></span>Sin jugar</span>
+        <button id="history-today-btn" class="history-today-btn" onclick="historyGoToToday()">Volver a hoy</button>
       </div>
     </div>
   </div>
@@ -3040,6 +3049,39 @@
     if (event.target.id === "history-modal") closeHistoryModal();
   }
 
+  // Cierra el calendario y vuelve al panel de HOY de la dificultad que se está mirando en él. Si
+  // en el calendario se había cambiado a otra dificultad distinta de la del tablero, también se
+  // pone esa en el tablero (antes, pulsar hoy en ese caso cargaba la del tablero, no la del
+  // calendario). Lo usan la casilla de hoy y el botón "Volver a hoy".
+  function goToTodayFromHistory() {
+    const difficulty = historyModalDifficulty || currentDifficulty;
+    closeHistoryModal();
+    if (difficulty !== currentDifficulty || isInfiniteMode) {
+      if (!isInfiniteMode && !gameOver && currentViewedDailyDate) saveDailyInProgress();
+      currentDifficulty = difficulty;
+      isInfiniteMode = false;
+      document.querySelectorAll('.diff-btn').forEach(btn => btn.classList.remove('active'));
+      const diffBtn = document.querySelector(`.diff-btn[onclick*="'${difficulty}'"]`);
+      if (diffBtn) diffBtn.classList.add('active');
+      try { localStorage.setItem(STORAGE_KEY_LAST_DIFFICULTY, difficulty); } catch (e) {}
+    }
+    returnToTodayPanel();
+  }
+
+  // Botón "Volver a hoy" del calendario. Si el tablero no está en el panel de hoy de esta
+  // dificultad, lleva a ese panel (y cierra el calendario). Si ya estás en él, solo falta
+  // recolocar el calendario en el mes de hoy (por si se ha navegado a otro mes).
+  function historyGoToToday() {
+    const todayKey = getMadridDailyKey();
+    const onTodayPanel = !isInfiniteMode && historyModalDifficulty === currentDifficulty &&
+      (!currentViewedDailyDate || currentViewedDailyDate === todayKey);
+    if (!onTodayPanel) { goToTodayFromHistory(); return; }
+    const [y, m] = todayKey.split("-").map(Number);
+    historyModalYear = y;
+    historyModalMonth = m - 1;
+    renderHistoryCalendar();
+  }
+
   function changeHistoryMonth(delta) {
     historyModalMonth += delta;
     if (historyModalMonth < 0) { historyModalMonth = 11; historyModalYear--; }
@@ -3077,6 +3119,16 @@
     // Tampoco tiene sentido ir más atrás del mes en el que empezó a existir el historial: no
     // podría haber ningún dato ahí, así que ni se deja intentarlo.
     prevBtn.disabled = historyModalYear === startYear && historyModalMonth === startMonth - 1;
+
+    // "Volver a hoy" solo tiene sentido si hay algo a lo que volver: otro mes del calendario, u
+    // otro panel (de un día pasado, o de otra dificultad) en el tablero.
+    const todayBtn = document.getElementById("history-today-btn");
+    if (todayBtn) {
+      const alreadyToday = historyModalYear === todayYear && historyModalMonth === todayMonth - 1 &&
+        !isInfiniteMode && historyModalDifficulty === currentDifficulty &&
+        (!currentViewedDailyDate || currentViewedDailyDate === todayKey);
+      todayBtn.disabled = alreadyToday;
+    }
 
     const pad2 = n => String(n).padStart(2, "0");
     const monthStr = pad2(historyModalMonth + 1);
@@ -3135,7 +3187,7 @@
         // resulta que sí hay resultado guardado, ese clic se sustituye por el de ver la solución.
         cell.style.cursor = "pointer";
         if (dateKey === todayKey) {
-          cell.onclick = () => { closeHistoryModal(); returnToTodayPanel(); };
+          cell.onclick = () => goToTodayFromHistory();
         } else {
           cell.onclick = () => openPastDailyPanelToPlay(dateKey);
         }
@@ -6248,8 +6300,9 @@
   // excludedGroupNames/excludedCharIds son opcionales (Infinito nunca los usa, no tiene
   // sentido "evitar repetir" ahí): sirven para que el reto diario pueda evitar repetir
   // categorías/personajes que ya usen las otras dificultades ese mismo día, si es posible.
-  function buildBoardGroups(difficulty, isInfinite, shuffleFn, excludedGroupNames, excludedCharIds) {
+  function buildBoardGroups(difficulty, isInfinite, shuffleFn, excludedGroupNames, excludedCharIds, similarExcludedNames) {
     excludedGroupNames = excludedGroupNames || new Set();
+    similarExcludedNames = similarExcludedNames || new Set();
     excludedCharIds = excludedCharIds || new Set();
 
     if (database.length === 0) return { error: "sin-datos" };
@@ -6274,8 +6327,47 @@
       }
     });
 
+    // Dos categorías con casi los mismos personajes (p. ej. "Piratas de Big Mom" y "Familia
+    // Charlotte", o "Piratas de Thriller Bark" y "Zombies") no pisan a nadie técnicamente — los 4
+    // elegidos de cada una son distintos —, pero parecen la misma categoría repetida. Se
+    // consideran "parecidas" si comparten al menos esta fracción de sus personajes (sobre el
+    // total de ambas). Se usa de dos formas: (1) no se juntan en un mismo panel (regla blanda,
+    // como la de la familia: se suelta en los últimos intentos antes que dejar sin panel), y
+    // (2) una categoría parecida a una de las excluidas (las de los últimos días de esta
+    // dificultad, o las de hoy en las otras) también se excluye, para que no parezca el mismo
+    // tag días después aunque tenga otro nombre.
+    const SIMILAR_GROUPS_MIN_OVERLAP = 0.75;
+    const similarityCache = new Map();
+    const groupsTooSimilar = (nameA, nameB) => {
+      const key = nameA < nameB ? nameA + "\u0000" + nameB : nameB + "\u0000" + nameA;
+      if (similarityCache.has(key)) return similarityCache.get(key);
+      const idsA = new Set(tagGroups[nameA].map(c => c.id));
+      let shared = 0;
+      tagGroups[nameB].forEach(c => { if (idsA.has(c.id)) shared++; });
+      const union = idsA.size + tagGroups[nameB].length - shared;
+      const result = union > 0 && shared / union >= SIMILAR_GROUPS_MIN_OVERLAP;
+      similarityCache.set(key, result);
+      return result;
+    };
+
+    // Además de las excluidas por nombre, se excluyen las PARECIDAS a las de "similarExcludedNames"
+    // (los últimos días de esta dificultad), para que no parezca el mismo tag unos días después.
+    // Solo se mira en los días más cercanos, no en toda la ventana de repetición: las categorías
+    // muy frecuentes taparían por completo a las parecidas menos frecuentes (con la ventana
+    // entera, "Banda: Piratas de Thriller Bark" casi nunca podía salir porque "Zombies" casi
+    // siempre estaba dentro).
+    const expandedExcludedNames = new Set(excludedGroupNames);
+    if (similarExcludedNames.size) {
+      Object.keys(tagGroups).forEach(name => {
+        if (expandedExcludedNames.has(name)) return;
+        for (const excluded of similarExcludedNames) {
+          if (tagGroups[excluded] && groupsTooSimilar(excluded, name)) { expandedExcludedNames.add(name); break; }
+        }
+      });
+    }
+
     let validGroupNames = Object.keys(tagGroups).filter(group =>
-      tagGroups[group].length >= 4 && !excludedGroupNames.has(group)
+      tagGroups[group].length >= 4 && !expandedExcludedNames.has(group)
     );
 
     if (validGroupNames.length < 4) {
@@ -6310,6 +6402,7 @@
         if (candidateGroups.length === 4) break;
 
         if (!relaxFamilyRule && usedFamilies.has(getCategoryFamily(groupName))) continue;
+        if (!relaxFamilyRule && candidateGroups.some(prev => groupsTooSimilar(prev.name, groupName))) continue;
 
         let exclusiveChars = tagGroups[groupName].filter(char => {
           if (usedCharIds.has(char.id)) return false;
@@ -7207,8 +7300,18 @@
   // los últimos días de ESTA MISMA dificultad, para evitar que una categoría se repita
   // demasiado seguido de un día para otro (antes no había ningún control sobre esto: cada día
   // se generaba sin ninguna memoria de lo usado en días anteriores).
+  // Cuántos días atrás se mira para no repetir categoría, según cuántas categorías hay en cada
+  // dificultad (cada día gasta 4): con pocas categorías (Novato, ~44) una ventana grande las
+  // agotaría; con muchas (Yonko, ~86) se puede mirar bastante más atrás. Si no queda margen, la
+  // generación va relajando esto sola (ver getOrCreateDailyPuzzle). Revisar al crecer el juego.
+  const RECENT_DAYS_TO_AVOID = { facil: 6, media: 8, dificil: 14 };
+
+  // Días más cercanos en los que además se evitan las categorías PARECIDAS (no solo las mismas).
+  const SIMILAR_CHECK_DAYS = 4;
+
   async function fetchRecentDailyUsage(difficulty, dateKey, daysBack) {
     const excludedGroupNames = new Set();
+    const nearNames = new Set();
     const dateKeys = [];
     let cursor = dateKey;
     for (let i = 0; i < daysBack; i++) {
@@ -7216,18 +7319,21 @@
       dateKeys.push(cursor);
     }
 
-    await Promise.all(dateKeys.map(async d => {
+    await Promise.all(dateKeys.map(async (d, index) => {
       try {
         const snap = await db.collection("dailyPuzzles").doc(`${d}_${difficulty}`).get();
         if (!snap.exists) return;
-        (snap.data().groups || []).forEach(g => excludedGroupNames.add(g.name));
+        (snap.data().groups || []).forEach(g => {
+          excludedGroupNames.add(g.name);
+          if (index < SIMILAR_CHECK_DAYS) nearNames.add(g.name);
+        });
       } catch (e) {
         console.error(`No se pudo comprobar el panel del ${d} (${difficulty}) para evitar repetir categoría:`, e);
         // Sin ese dato, sencillamente no se evita nada de ese día en concreto.
       }
     }));
 
-    return excludedGroupNames;
+    return { names: excludedGroupNames, nearNames };
   }
 
   async function fetchSiblingDailyUsage(difficulty, dateKey) {
@@ -7295,11 +7401,12 @@
     // dificultad, para evitar repetir categorías/personajes si se puede — sin garantías: si dos
     // dificultades se generan casi a la vez, ninguna verá todavía a la otra, y en ese caso
     // concreto sí podría repetirse algo, sin más.
-    const [{ excludedGroupNames: siblingGroupNames, excludedCharIds }, recentGroupNames] = await Promise.all([
+    const [{ excludedGroupNames: siblingGroupNames, excludedCharIds }, recentUsage] = await Promise.all([
       fetchSiblingDailyUsage(difficulty, dateKey),
-      fetchRecentDailyUsage(difficulty, dateKey, 4)
+      fetchRecentDailyUsage(difficulty, dateKey, RECENT_DAYS_TO_AVOID[difficulty] || 4)
     ]);
-    const excludedGroupNames = new Set([...siblingGroupNames, ...recentGroupNames]);
+    const excludedGroupNames = new Set([...siblingGroupNames, ...recentUsage.names]);
+    const similarNames = recentUsage.nearNames;
 
     const data = await db.runTransaction(async transaction => {
       const snap = await transaction.get(docRef);
@@ -7311,13 +7418,13 @@
       // soltando lo demás, antes que dejar a alguien sin panel jugable hoy. (Antes se soltaba
       // todo de golpe a la primera que no cuadraba.)
       let result = null;
-      for (const [names, chars] of [
-        [excludedGroupNames, excludedCharIds],
-        [siblingGroupNames, excludedCharIds],
-        [new Set(), excludedCharIds],
-        [new Set(), new Set()]
+      for (const [names, chars, similar] of [
+        [excludedGroupNames, excludedCharIds, similarNames],
+        [siblingGroupNames, excludedCharIds, new Set()],
+        [new Set(), excludedCharIds, new Set()],
+        [new Set(), new Set(), new Set()]
       ]) {
-        result = buildBoardGroups(difficulty, false, shuffle, names, chars);
+        result = buildBoardGroups(difficulty, false, shuffle, names, chars, similar);
         if (!result.error) break;
       }
       if (result.error || !result.groups) {
