@@ -6579,6 +6579,9 @@
       ],
       "Marcas": [
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+      ],
+      "Color": [
+        {"val": "Personajes con piel roja", "dif": "media"}
       ]
     }
   },
@@ -8626,6 +8629,9 @@
       ],
       "Peleas": [
         {"val": "Peleas de Usopp", "dif": "dificil"}
+      ],
+      "Color": [
+        {"val": "Personajes con piel roja", "dif": "media"}
       ]
     }
   },
@@ -10180,10 +10186,15 @@
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
       ],
       "Marcas": [
-        {"val": "Personajes con tatuajes", "dif": "dificil"}
+        {"val": "Personajes con tatuajes", "dif": "dificil"},
+        {"val": "Personajes con cuernos", "dif": "dificil"}
       ],
       "Despertar": [
         {"val": "Fruta despertada", "dif": "dificil"}
+      ],
+      "Color": [
+        {"val": "Personajes con piel roja", "dif": "media"},
+        {"val": "Personajes con pelo blanco", "dif": "media"}
       ]
     }
   },
@@ -12067,7 +12078,8 @@
         {"val": "Personajes fallecidos", "dif": "media"}
       ],
       "Color": [
-        {"val": "Personajes con pelo moreno", "dif": "media"}
+        {"val": "Personajes con pelo moreno", "dif": "media"},
+        {"val": "Personajes con piel roja", "dif": "media"}
       ],
       "Marcas": [
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
