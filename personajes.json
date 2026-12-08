@@ -47,7 +47,7 @@
         {"val": "Participantes del Coliseo Corrida", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes con el pelo moreno", "dif": "media"},
+        {"val": "Personajes con pelo moreno", "dif": "media"},
         {"val": "Personajes con afro", "dif": "media"}
       ]
     }
@@ -83,7 +83,7 @@
         {"val": "Personajes a los que Moriah robó su sombra", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes con el pelo verde", "dif": "media"}
+        {"val": "Personajes con pelo verde", "dif": "media"}
       ]
     }
   },
@@ -112,7 +112,7 @@
         {"val": "Personajes que han llevado el sombrero de paja", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes pelirrojos", "dif": "media"}
+        {"val": "Personajes con pelo rojo", "dif": "media"}
       ]
     }
   },
@@ -145,7 +145,7 @@
         {"val": "Personajes que han llevado el sombrero de paja", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes con el pelo moreno", "dif": "media"}
+        {"val": "Personajes con pelo moreno", "dif": "media"}
       ]
     }
   },
@@ -184,7 +184,7 @@
         {"val": "Personajes que fuman", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes rubios", "dif": "media"}
+        {"val": "Personajes con pelo rubio", "dif": "media"}
       ]
     }
   },
@@ -255,10 +255,11 @@
         {"val": "Personajes con gafas", "dif": "dificil"},
         {"val": "Personajes con alas", "dif": "dificil"},
         {"val": "Personajes con cuernos", "dif": "dificil"},
-        {"val": "Personajes que han llevado el sombrero de paja", "dif": "dificil"}
+        {"val": "Personajes que han llevado el sombrero de paja", "dif": "dificil"},
+        {"val": "Personajes con más de dos brazos", "dif": "media"}
       ],
       "Pelo": [
-        {"val": "Personajes con el pelo moreno", "dif": "media"}
+        {"val": "Personajes con pelo moreno", "dif": "media"}
       ]
     }
   },
@@ -292,7 +293,7 @@
         {"val": "Personajes con gafas", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes con el pelo azul", "dif": "media"}
+        {"val": "Personajes con pelo azul", "dif": "media"}
       ]
     }
   },
@@ -394,7 +395,7 @@
         {"val": "Personajes que viajaron con los Sombrero de Paja", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes con el pelo azul", "dif": "media"}
+        {"val": "Personajes con pelo azul", "dif": "media"}
       ]
     }
   },
@@ -459,7 +460,7 @@
         {"val": "Fruta del diablo: Zoan", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes con el pelo moreno", "dif": "media"}
+        {"val": "Personajes con pelo moreno", "dif": "media"}
       ]
     }
   },
@@ -482,7 +483,7 @@
         {"val": "Monarcas", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes con el pelo moreno", "dif": "media"}
+        {"val": "Personajes con pelo moreno", "dif": "media"}
       ]
     }
   },
@@ -562,7 +563,7 @@
         {"val": "Peleas de Luffy", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes con el pelo azul", "dif": "media"}
+        {"val": "Personajes con pelo azul", "dif": "media"}
       ]
     }
   },
@@ -602,7 +603,7 @@
         {"val": "Personajes que han llevado el sombrero de paja", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes pelirrojos", "dif": "media"}
+        {"val": "Personajes con pelo rojo", "dif": "media"}
       ]
     }
   },
@@ -628,7 +629,7 @@
         {"val": "Padres de los Sombrero de Paja", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes rubios", "dif": "media"}
+        {"val": "Personajes con pelo rubio", "dif": "media"}
       ]
     }
   },
@@ -671,7 +672,7 @@
         {"val": "Voluntad de la D.", "dif": "media"}
       ],
       "Pelo": [
-        {"val": "Personajes con el pelo moreno", "dif": "media"}
+        {"val": "Personajes con pelo moreno", "dif": "media"}
       ]
     }
   },
@@ -733,7 +734,7 @@
         {"val": "Peleas de Zoro", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes con el pelo moreno", "dif": "media"}
+        {"val": "Personajes con pelo moreno", "dif": "media"}
       ]
     }
   },
@@ -778,7 +779,7 @@
         {"val": "Peleas de Luffy", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes con el pelo moreno", "dif": "media"}
+        {"val": "Personajes con pelo moreno", "dif": "media"}
       ]
     }
   },
@@ -885,7 +886,7 @@
         {"val": "Personajes que viajaron con los Sombrero de Paja", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes con el pelo moreno", "dif": "media"}
+        {"val": "Personajes con pelo moreno", "dif": "media"}
       ]
     }
   },
@@ -925,7 +926,7 @@
         {"val": "Personajes con gafas", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes pelirrojos", "dif": "media"}
+        {"val": "Personajes con pelo rojo", "dif": "media"}
       ]
     }
   },
@@ -962,7 +963,7 @@
         {"val": "Menores de edad", "dif": "media"}
       ],
       "Pelo": [
-        {"val": "Personajes con el pelo rosa", "dif": "media"}
+        {"val": "Personajes con pelo rosa", "dif": "media"}
       ]
     }
   },
@@ -1029,7 +1030,7 @@
         {"val": "Consumidores de una fruta del diablo artificial", "dif": "media"}
       ],
       "Pelo": [
-        {"val": "Personajes rubios", "dif": "media"}
+        {"val": "Personajes con pelo rubio", "dif": "media"}
       ]
     }
   },
@@ -1063,6 +1064,9 @@
       ],
       "Titulo": [
         {"val": "Vicealmirantes de la marina", "dif": "media"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con pelo blanco", "dif": "media"}
       ]
     }
   },
@@ -1193,7 +1197,7 @@
         {"val": "Participantes del Coliseo Corrida", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes rubios", "dif": "media"}
+        {"val": "Personajes con pelo rubio", "dif": "media"}
       ]
     }
   },
@@ -1230,7 +1234,7 @@
         {"val": "Comandantes de Barbablanca", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes rubios", "dif": "media"}
+        {"val": "Personajes con pelo rubio", "dif": "media"}
       ]
     }
   },
@@ -1274,7 +1278,7 @@
         {"val": "Peleas de Luffy", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes con el pelo moreno", "dif": "media"}
+        {"val": "Personajes con pelo moreno", "dif": "media"}
       ]
     }
   },
@@ -1358,7 +1362,7 @@
         {"val": "Peleas de Luffy", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes con el pelo moreno", "dif": "media"}
+        {"val": "Personajes con pelo moreno", "dif": "media"}
       ]
     }
   },
@@ -1662,7 +1666,7 @@
         {"val": "Personajes con tatuajes", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes con el pelo moreno", "dif": "media"}
+        {"val": "Personajes con pelo moreno", "dif": "media"}
       ]
     }
   },
@@ -1735,7 +1739,7 @@
         {"val": "Miembros del Inframundo", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes rubios", "dif": "media"}
+        {"val": "Personajes con pelo rubio", "dif": "media"}
       ]
     }
   },
@@ -1847,7 +1851,7 @@
         {"val": "Padres de los Sombrero de Paja", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes con el pelo moreno", "dif": "media"}
+        {"val": "Personajes con pelo moreno", "dif": "media"}
       ]
     }
   },
@@ -1892,7 +1896,7 @@
         {"val": "Peleas de Zoro", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes rubios", "dif": "media"}
+        {"val": "Personajes con pelo rubio", "dif": "media"}
       ]
     }
   },
@@ -1922,7 +1926,7 @@
         {"val": "Peleas de Usopp", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes con el pelo moreno", "dif": "media"}
+        {"val": "Personajes con pelo moreno", "dif": "media"}
       ]
     }
   },
@@ -2086,7 +2090,7 @@
         {"val": "Personajes con gafas", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes con el pelo rosa", "dif": "media"}
+        {"val": "Personajes con pelo rosa", "dif": "media"}
       ]
     }
   },
@@ -2345,7 +2349,7 @@
         {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes con el pelo verde", "dif": "media"}
+        {"val": "Personajes con pelo verde", "dif": "media"}
       ]
     }
   },
@@ -2430,7 +2434,8 @@
         {"val": "Personajes con gafas", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes con afro", "dif": "media"}
+        {"val": "Personajes con afro", "dif": "media"},
+        {"val": "Personajes con pelo blanco", "dif": "media"}
       ]
     }
   },
@@ -2695,7 +2700,7 @@
         {"val": "Personajes que han llevado el sombrero de paja", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes con el pelo moreno", "dif": "media"}
+        {"val": "Personajes con pelo moreno", "dif": "media"}
       ]
     }
   },
@@ -2728,7 +2733,7 @@
         {"val": "Recompensa: entre 100M y 499M", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes rubios", "dif": "media"}
+        {"val": "Personajes con pelo rubio", "dif": "media"}
       ]
     }
   },
@@ -2934,7 +2939,7 @@
         {"val": "Personajes que fuman", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes con el pelo azul", "dif": "media"}
+        {"val": "Personajes con pelo azul", "dif": "media"}
       ]
     }
   },
@@ -2957,7 +2962,7 @@
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes pelirrojos", "dif": "media"}
+        {"val": "Personajes con pelo rojo", "dif": "media"}
       ]
     }
   },
@@ -3353,7 +3358,8 @@
         {"val": "Recompensa: menos de 100M", "dif": "dificil"}
       ],
       "Marcas": [
-        {"val": "Personajes con tatuajes", "dif": "dificil"}
+        {"val": "Personajes con tatuajes", "dif": "dificil"},
+        {"val": "Personajes con más de dos brazos", "dif": "media"}
       ],
       "Viaje": [
         {"val": "Personajes que viajaron con los Sombrero de Paja", "dif": "dificil"}
@@ -4064,7 +4070,7 @@
         {"val": "Hermanos y hermanas de los Sombrero de Paja", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes con el pelo rosa", "dif": "media"}
+        {"val": "Personajes con pelo rosa", "dif": "media"}
       ]
     }
   },
@@ -4321,7 +4327,7 @@
         {"val": "Comandantes de Barbablanca", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes con el pelo moreno", "dif": "media"}
+        {"val": "Personajes con pelo moreno", "dif": "media"}
       ]
     }
   },
@@ -4346,7 +4352,7 @@
         {"val": "Menores de edad", "dif": "media"}
       ],
       "Pelo": [
-        {"val": "Personajes con el pelo rosa", "dif": "media"}
+        {"val": "Personajes con pelo rosa", "dif": "media"}
       ]
     }
   },
@@ -4394,7 +4400,7 @@
         {"val": "Participantes del Coliseo Corrida", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes con el pelo rosa", "dif": "media"}
+        {"val": "Personajes con pelo rosa", "dif": "media"}
       ]
     }
   },
@@ -4541,7 +4547,7 @@
         {"val": "Participantes del Coliseo Corrida", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes rubios", "dif": "media"}
+        {"val": "Personajes con pelo rubio", "dif": "media"}
       ]
     }
   },
@@ -4573,7 +4579,7 @@
         {"val": "Participantes del Coliseo Corrida", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes con el pelo verde", "dif": "media"}
+        {"val": "Personajes con pelo verde", "dif": "media"}
       ]
     }
   },
@@ -5121,7 +5127,7 @@
         {"val": "Recompensa: menos de 100M", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes pelirrojos", "dif": "media"}
+        {"val": "Personajes con pelo rojo", "dif": "media"}
       ]
     }
   },
@@ -5157,7 +5163,7 @@
         {"val": "Comandantes de Barbablanca", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes con el pelo moreno", "dif": "media"}
+        {"val": "Personajes con pelo moreno", "dif": "media"}
       ]
     }
   },
@@ -5348,7 +5354,7 @@
         {"val": "Personajes que viajaron con los Sombrero de Paja", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes rubios", "dif": "media"}
+        {"val": "Personajes con pelo rubio", "dif": "media"}
       ]
     }
   },
@@ -5603,7 +5609,7 @@
         {"val": "Peleas de Luffy", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes rubios", "dif": "media"}
+        {"val": "Personajes con pelo rubio", "dif": "media"}
       ]
     }
   },
@@ -5635,6 +5641,9 @@
       ],
       "Titulo": [
         {"val": "Vicealmirantes de la marina", "dif": "media"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con pelo blanco", "dif": "media"}
       ]
     }
   },
@@ -5869,7 +5878,7 @@
         {"val": "Personajes que viajaron con los Sombrero de Paja", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes con el pelo moreno", "dif": "media"}
+        {"val": "Personajes con pelo moreno", "dif": "media"}
       ]
     }
   },
@@ -5890,7 +5899,7 @@
         {"val": "Personajes con gafas", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes rubios", "dif": "media"}
+        {"val": "Personajes con pelo rubio", "dif": "media"}
       ]
     }
   },
@@ -6103,7 +6112,7 @@
         {"val": "Peleas de Usopp", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes con el pelo rosa", "dif": "media"}
+        {"val": "Personajes con pelo rosa", "dif": "media"}
       ]
     }
   },
@@ -6310,7 +6319,7 @@
         {"val": "Peleas de Usopp", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes con el pelo verde", "dif": "media"}
+        {"val": "Personajes con pelo verde", "dif": "media"}
       ]
     }
   },
@@ -6701,7 +6710,7 @@
         {"val": "Piratas de Rocks", "dif": "media"}
       ],
       "Pelo": [
-        {"val": "Personajes con el pelo verde", "dif": "media"}
+        {"val": "Personajes con pelo verde", "dif": "media"}
       ]
     }
   },
@@ -7955,7 +7964,7 @@
         {"val": "Origen: Grand Line", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes con el pelo rosa", "dif": "media"}
+        {"val": "Personajes con pelo rosa", "dif": "media"}
       ]
     }
   },
@@ -8067,7 +8076,7 @@
         {"val": "Personajes con tatuajes", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes con el pelo verde", "dif": "media"}
+        {"val": "Personajes con pelo verde", "dif": "media"}
       ]
     }
   },
@@ -8132,7 +8141,7 @@
         {"val": "Personajes a los que Luffy ha invitado a unirse a su banda", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes con el pelo azul", "dif": "media"}
+        {"val": "Personajes con pelo azul", "dif": "media"}
       ]
     }
   },
@@ -8661,7 +8670,7 @@
         {"val": "Origen: East Blue", "dif": "facil"}
       ],
       "Pelo": [
-        {"val": "Personajes con el pelo verde", "dif": "media"},
+        {"val": "Personajes con pelo verde", "dif": "media"},
         {"val": "Personajes con afro", "dif": "media"}
       ]
     }
@@ -8868,7 +8877,7 @@
         {"val": "Personajes que viajaron con los Sombrero de Paja", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes pelirrojos", "dif": "media"}
+        {"val": "Personajes con pelo rojo", "dif": "media"}
       ]
     }
   },
@@ -8923,7 +8932,7 @@
         {"val": "Samurais", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes con el pelo azul", "dif": "media"}
+        {"val": "Personajes con pelo azul", "dif": "media"}
       ]
     }
   },
@@ -9002,7 +9011,7 @@
         {"val": "Origen: West Blue", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes pelirrojos", "dif": "media"}
+        {"val": "Personajes con pelo rojo", "dif": "media"}
       ]
     }
   },
@@ -9033,7 +9042,7 @@
         {"val": "Personajes con tatuajes", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes con el pelo azul", "dif": "media"}
+        {"val": "Personajes con pelo azul", "dif": "media"}
       ]
     }
   },
@@ -9142,7 +9151,7 @@
         {"val": "Personajes que fuman", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes rubios", "dif": "media"}
+        {"val": "Personajes con pelo rubio", "dif": "media"}
       ]
     }
   },
@@ -9242,7 +9251,7 @@
         {"val": "Comandantes de Barbablanca", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes con el pelo moreno", "dif": "media"}
+        {"val": "Personajes con pelo moreno", "dif": "media"}
       ]
     }
   },
@@ -10818,7 +10827,7 @@
         {"val": "Personajes fallecidos", "dif": "media"}
       ],
       "Pelo": [
-        {"val": "Personajes pelirrojos", "dif": "media"}
+        {"val": "Personajes con pelo rojo", "dif": "media"}
       ]
     }
   },
@@ -11323,7 +11332,7 @@
         {"val": "Personajes a los que Moriah robó su sombra", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes con el pelo rosa", "dif": "media"}
+        {"val": "Personajes con pelo rosa", "dif": "media"}
       ]
     }
   },
@@ -11482,7 +11491,7 @@
         {"val": "Participantes del Coliseo Corrida", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes rubios", "dif": "media"}
+        {"val": "Personajes con pelo rubio", "dif": "media"}
       ]
     }
   },
@@ -11579,7 +11588,7 @@
         {"val": "Comandantes de Barbablanca", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes con el pelo moreno", "dif": "media"}
+        {"val": "Personajes con pelo moreno", "dif": "media"}
       ]
     }
   },
@@ -11607,7 +11616,7 @@
         {"val": "Peleas de Zoro", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes con el pelo verde", "dif": "media"}
+        {"val": "Personajes con pelo verde", "dif": "media"}
       ]
     }
   },
@@ -12477,7 +12486,7 @@
         {"val": "Origen: West Blue", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes con el pelo rosa", "dif": "media"}
+        {"val": "Personajes con pelo rosa", "dif": "media"}
       ]
     }
   },
@@ -12703,6 +12712,9 @@
       ],
       "Titulo": [
         {"val": "Vicealmirantes de la marina", "dif": "media"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con pelo blanco", "dif": "media"}
       ]
     }
   },
@@ -12864,7 +12876,7 @@
         {"val": "Peleas de Zoro", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes con el pelo verde", "dif": "media"}
+        {"val": "Personajes con pelo verde", "dif": "media"}
       ]
     }
   },
@@ -13045,7 +13057,7 @@
         {"val": "Personajes que fuman", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes pelirrojos", "dif": "media"}
+        {"val": "Personajes con pelo rojo", "dif": "media"}
       ]
     }
   },
@@ -13167,7 +13179,7 @@
         {"val": "Origen: East Blue", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes rubios", "dif": "media"}
+        {"val": "Personajes con pelo rubio", "dif": "media"}
       ]
     }
   },
@@ -14392,7 +14404,7 @@
         {"val": "Origen: Reino de Goa", "dif": "media"}
       ],
       "Pelo": [
-        {"val": "Personajes con el pelo verde", "dif": "media"}
+        {"val": "Personajes con pelo verde", "dif": "media"}
       ]
     }
   },
@@ -14427,7 +14439,7 @@
         {"val": "Personajes con tatuajes", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Personajes con el pelo azul", "dif": "media"}
+        {"val": "Personajes con pelo azul", "dif": "media"}
       ]
     }
   },
@@ -14892,6 +14904,89 @@
       ],
       "Especialidad": [
         {"val": "Timoneles", "dif": "dificil"}
+      ],
+      "Marcas": [
+        {"val": "Personajes que fuman", "dif": "dificil"},
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
+        {"val": "Personajes con tatuajes", "dif": "dificil"}
+      ]
+    }
+  },
+  {
+    "id": "mr7_antiguo",
+    "name": "Mr. 7 (Antiguo)",
+    "img": "imagenes/Mr7Antiguo.webp",
+    "tags": {
+      "Banda": [
+        {"val": "Agentes de Baroque Works", "dif": "facil"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con pelo rojo", "dif": "media"}
+      ],
+      "Estado": [
+        {"val": "Personajes fallecidos", "dif": "media"}
+      ],
+      "Especialidad": [
+        {"val": "Espadachines", "dif": "dificil"}
+      ],
+      "Marcas": [
+        {"val": "Personajes con tatuajes", "dif": "dificil"}
+      ]
+    }
+  },
+  {
+    "id": "miss_thursday",
+    "name": "Miss Thursday",
+    "img": "imagenes/MissThursday.webp",
+    "tags": {
+      "Banda": [
+        {"val": "Agentes de Baroque Works", "dif": "facil"}
+      ],
+      "Especialidad": [
+        {"val": "Tiradores", "dif": "dificil"}
+      ]
+    }
+  },
+  {
+    "id": "mr11",
+    "name": "Mr. 11",
+    "img": "imagenes/Mr11.webp",
+    "tags": {
+      "Banda": [
+        {"val": "Agentes de Baroque Works", "dif": "facil"}
+      ],
+      "Origen": [
+        {"val": "Origen: Grand Line", "dif": "dificil"}
+      ],
+      "Estado": [
+        {"val": "Personajes fallecidos", "dif": "media"}
+      ],
+      "Especialidad": [
+        {"val": "Espadachines", "dif": "dificil"}
+      ],
+      "Marcas": [
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
+        {"val": "Personajes con tatuajes", "dif": "dificil"}
+      ]
+    }
+  },
+  {
+    "id": "banchi",
+    "name": "Banchi",
+    "img": "imagenes/Banchi.webp",
+    "tags": {
+      "Banda": [
+        {"val": "Agentes de Baroque Works", "dif": "facil"}
+      ],
+      "Origen": [
+        {"val": "Origen: West Blue", "dif": "dificil"}
+      ],
+      "Raza": [
+        {"val": "Animales", "dif": "media"}
+      ],
+      "Marcas": [
+        {"val": "Personajes que fuman", "dif": "dificil"},
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
       ]
     }
   }
