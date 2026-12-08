@@ -578,12 +578,15 @@
       color: #94a3b8; font-size: 0.8rem; text-align: right; margin: 0 0 8px; cursor: pointer;
       text-decoration: underline;
     }
-    /* Flex (no grid) para que la última fila, si queda incompleta, salga centrada y no pegada
-       a la izquierda. */
+    /* Ordenador: rejilla de siempre, que ocupa todo el ancho. */
     .shop-frames-grid {
-      display: flex; flex-wrap: wrap; justify-content: center; gap: 14px;
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 14px;
     }
-    .shop-frames-grid > .shop-item { width: 120px; box-sizing: border-box; }
+    /* Móvil: siempre 3 por fila, y la última fila, si queda con menos, centrada. */
+    @media (max-width: 700px) {
+      .shop-frames-grid { display: flex; flex-wrap: wrap; justify-content: center; }
+      .shop-frames-grid > .shop-item { width: calc((100% - 28px) / 3); box-sizing: border-box; }
+    }
     .shop-item {
       display: flex; flex-direction: column; align-items: center; gap: 8px;
       background: #0f172a; border: 2px solid #334155; border-radius: 10px; padding: 12px 8px;
@@ -726,7 +729,7 @@
     .achievement-badge.unlocked.tier-pandaman { border-color: #e2e8f0; }
     /* Más específico que ".shop-item .action-btn" (que fija 84px de ancho): si no, "No disponible"
        se quedaba apretado en 84px. Aquí el botón crece lo que necesite el texto. */
-    .shop-item .action-btn.shop-item-unavailable-btn { opacity: 0.6; cursor: pointer; font-size: 0.74rem; width: auto; min-width: 84px; padding: 6px 14px; }
+    .shop-item .action-btn.shop-item-unavailable-btn { opacity: 0.6; cursor: pointer; font-size: 0.62rem; width: 84px; padding: 6px 2px; white-space: nowrap; }
     /* Avatares exclusivos agrupados por personaje, en desplegables */
     .shop-avatar-group { margin-bottom: 10px; border: 1px solid #334155; border-radius: 10px; background: rgba(15, 23, 42, 0.5); }
     .shop-avatar-group > summary {
