@@ -362,7 +362,8 @@
       ],
       "Marcas": [
         {"val": "Personajes con cicatrices", "dif": "dificil"},
-        {"val": "Personajes con tatuajes", "dif": "dificil"}
+        {"val": "Personajes con tatuajes", "dif": "dificil"},
+        {"val": "Personajes con piel azul", "dif": "media"}
       ],
       "Cárcel": [
         {"val": "Presos de Impel Down", "dif": "dificil"}
@@ -3257,7 +3258,8 @@
         {"val": "Presos de Impel Down", "dif": "dificil"}
       ],
       "Marcas": [
-        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
+        {"val": "Personajes con piel azul", "dif": "media"}
       ],
       "Peleas": [
         {"val": "Peleas de Luffy", "dif": "dificil"}
@@ -3285,6 +3287,9 @@
       ],
       "Peleas": [
         {"val": "Peleas de Sanji", "dif": "dificil"}
+      ],
+      "Marcas": [
+        {"val": "Personajes con piel azul", "dif": "media"}
       ]
     }
   },
@@ -3312,6 +3317,9 @@
       ],
       "Especialidad": [
         {"val": "Tiradores", "dif": "dificil"}
+      ],
+      "Marcas": [
+        {"val": "Personajes con piel azul", "dif": "media"}
       ]
     }
   },
@@ -3359,7 +3367,8 @@
       ],
       "Marcas": [
         {"val": "Personajes con tatuajes", "dif": "dificil"},
-        {"val": "Personajes con más de dos brazos", "dif": "media"}
+        {"val": "Personajes con más de dos brazos", "dif": "media"},
+        {"val": "Personajes con piel rosa", "dif": "media"}
       ],
       "Viaje": [
         {"val": "Personajes que viajaron con los Sombrero de Paja", "dif": "dificil"}
@@ -6055,6 +6064,9 @@
       ],
       "Viaje": [
         {"val": "Personajes que viajaron con los Sombrero de Paja", "dif": "dificil"}
+      ],
+      "Marcas": [
+        {"val": "Personajes con piel roja", "dif": "media"}
       ]
     }
   },
@@ -7835,6 +7847,9 @@
       ],
       "Peleas": [
         {"val": "Peleas de Chopper", "dif": "dificil"}
+      ],
+      "Marcas": [
+        {"val": "Personajes con piel azul", "dif": "media"}
       ]
     }
   },
@@ -7851,6 +7866,9 @@
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
+      ],
+      "Marcas": [
+        {"val": "Personajes con piel azul", "dif": "media"}
       ]
     }
   },
@@ -7869,7 +7887,8 @@
         {"val": "Origen: Grand Line", "dif": "dificil"}
       ],
       "Marcas": [
-        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
+        {"val": "Personajes con piel roja", "dif": "media"}
       ],
       "Peleas": [
         {"val": "Peleas de Usopp", "dif": "dificil"}
@@ -8441,6 +8460,9 @@
       ],
       "Peleas": [
         {"val": "Peleas de Franky", "dif": "dificil"}
+      ],
+      "Marcas": [
+        {"val": "Personajes con más de dos brazos", "dif": "media"}
       ]
     }
   },
@@ -8485,6 +8507,9 @@
       ],
       "Peleas": [
         {"val": "Peleas de Robin", "dif": "dificil"}
+      ],
+      "Marcas": [
+        {"val": "Personajes con piel amarilla", "dif": "media"}
       ]
     }
   },
@@ -8635,7 +8660,8 @@
         {"val": "Origen: Grand Line", "dif": "dificil"}
       ],
       "Marcas": [
-        {"val": "Personajes con gafas", "dif": "dificil"}
+        {"val": "Personajes con gafas", "dif": "dificil"},
+        {"val": "Personajes con piel amarilla", "dif": "media"}
       ]
     }
   },
@@ -8654,7 +8680,8 @@
         {"val": "Origen: Grand Line", "dif": "dificil"}
       ],
       "Marcas": [
-        {"val": "Personajes con gafas", "dif": "dificil"}
+        {"val": "Personajes con gafas", "dif": "dificil"},
+        {"val": "Personajes con piel rosa", "dif": "media"}
       ]
     }
   },
@@ -8985,7 +9012,8 @@
       ],
       "Marcas": [
         {"val": "Personajes con tatuajes", "dif": "dificil"},
-        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
+        {"val": "Personajes con piel verde", "dif": "media"}
       ],
       "Especialidad": [
         {"val": "Samurais", "dif": "dificil"}
@@ -9461,7 +9489,17 @@
         {"val": "Consumidores de una fruta del diablo artificial", "dif": "media"}
       ],
       "Marcas": [
-        {"val": "Personajes con cuernos", "dif": "dificil"}
+        {"val": "Personajes con cuernos", "dif": "dificil"},
+        {"val": "Personajes con piel amarilla", "dif": "media"}
+      ],
+      "Titulo": [
+        {"val": "Numbers de los Piratas Bestia", "dif": "facil"}
+      ],
+      "Origen": [
+        {"val": "Origen: Grand Line", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con pelo rojo", "dif": "media"}
       ]
     }
   },
@@ -10946,6 +10984,9 @@
       ],
       "Estado": [
         {"val": "Personajes fallecidos", "dif": "media"}
+      ],
+      "Marcas": [
+        {"val": "Personajes con piel roja", "dif": "media"}
       ]
     }
   },
@@ -11920,7 +11961,8 @@
         {"val": "Participantes del Coliseo Corrida", "dif": "dificil"}
       ],
       "Marcas": [
-        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
+        {"val": "Personajes con tatuajes", "dif": "dificil"}
       ]
     }
   },
@@ -11987,7 +12029,8 @@
       ],
       "Marcas": [
         {"val": "Personajes con cicatrices", "dif": "dificil"},
-        {"val": "Personajes con cuernos", "dif": "dificil"}
+        {"val": "Personajes con cuernos", "dif": "dificil"},
+        {"val": "Personajes con piel rosa", "dif": "media"}
       ],
       "Raza": [
         {"val": "Zombies", "dif": "facil"},
@@ -12427,7 +12470,8 @@
         {"val": "Espadachines", "dif": "dificil"}
       ],
       "Marcas": [
-        {"val": "Personajes con cuernos", "dif": "dificil"}
+        {"val": "Personajes con cuernos", "dif": "dificil"},
+        {"val": "Personajes con piel verde", "dif": "media"}
       ]
     }
   },
@@ -12734,7 +12778,8 @@
       ],
       "Marcas": [
         {"val": "Personajes que fuman", "dif": "dificil"},
-        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
+        {"val": "Personajes con más de dos brazos", "dif": "media"}
       ],
       "Titulo": [
         {"val": "Vicealmirantes de la marina", "dif": "media"}
@@ -13706,7 +13751,18 @@
         {"val": "Gigantes artificiales", "dif": "dificil"}
       ],
       "Marcas": [
-        {"val": "Personajes con cuernos", "dif": "dificil"}
+        {"val": "Personajes con cuernos", "dif": "dificil"},
+        {"val": "Personajes con piel roja", "dif": "media"},
+        {"val": "Personajes con tatuajes", "dif": "dificil"}
+      ],
+      "Titulo": [
+        {"val": "Numbers de los Piratas Bestia", "dif": "facil"}
+      ],
+      "Origen": [
+        {"val": "Origen: Grand Line", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con pelo rubio", "dif": "media"}
       ]
     }
   },
@@ -13724,7 +13780,15 @@
         {"val": "Gigantes artificiales", "dif": "dificil"}
       ],
       "Marcas": [
-        {"val": "Personajes con cuernos", "dif": "dificil"}
+        {"val": "Personajes con cuernos", "dif": "dificil"},
+        {"val": "Personajes con piel azul", "dif": "media"},
+        {"val": "Personajes con gafas", "dif": "dificil"}
+      ],
+      "Titulo": [
+        {"val": "Numbers de los Piratas Bestia", "dif": "facil"}
+      ],
+      "Origen": [
+        {"val": "Origen: Grand Line", "dif": "dificil"}
       ]
     }
   },
@@ -13947,7 +14011,8 @@
         {"val": "Gyojins", "dif": "media"}
       ],
       "Marcas": [
-        {"val": "Personajes con tatuajes", "dif": "dificil"}
+        {"val": "Personajes con tatuajes", "dif": "dificil"},
+        {"val": "Personajes con piel azul", "dif": "media"}
       ],
       "Afiliacion": [
         {"val": "Comandantes de Barbablanca", "dif": "dificil"}
@@ -14987,6 +15052,204 @@
       "Marcas": [
         {"val": "Personajes que fuman", "dif": "dificil"},
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+      ]
+    }
+  },
+  {
+    "id": "jaki",
+    "name": "Jaki",
+    "img": "imagenes/Jaki.webp",
+    "tags": {
+      "Banda": [
+        {"val": "Piratas Bestia", "dif": "media"}
+      ],
+      "Raza": [
+        {"val": "Gigantes", "dif": "facil"},
+        {"val": "Gigantes ancestrales", "dif": "media"},
+        {"val": "Gigantes artificiales", "dif": "dificil"}
+      ],
+      "Marcas": [
+        {"val": "Personajes con cuernos", "dif": "dificil"},
+        {"val": "Personajes con tatuajes", "dif": "dificil"},
+        {"val": "Personajes con piel rosa", "dif": "media"}
+      ],
+      "Titulo": [
+        {"val": "Numbers de los Piratas Bestia", "dif": "facil"}
+      ],
+      "Origen": [
+        {"val": "Origen: Grand Line", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con pelo azul", "dif": "media"}
+      ]
+    }
+  },
+  {
+    "id": "goki",
+    "name": "Goki",
+    "img": "imagenes/Goki.webp",
+    "tags": {
+      "Banda": [
+        {"val": "Piratas Bestia", "dif": "media"}
+      ],
+      "Raza": [
+        {"val": "Gigantes", "dif": "facil"},
+        {"val": "Gigantes ancestrales", "dif": "media"},
+        {"val": "Gigantes artificiales", "dif": "dificil"}
+      ],
+      "Marcas": [
+        {"val": "Personajes con cuernos", "dif": "dificil"},
+        {"val": "Personajes con tatuajes", "dif": "dificil"},
+        {"val": "Personajes con piel verde", "dif": "media"}
+      ],
+      "Titulo": [
+        {"val": "Numbers de los Piratas Bestia", "dif": "facil"}
+      ],
+      "Origen": [
+        {"val": "Origen: Grand Line", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con pelo morado", "dif": "media"}
+      ]
+    }
+  },
+  {
+    "id": "rokki",
+    "name": "Rokki",
+    "img": "imagenes/Rokki.webp",
+    "tags": {
+      "Banda": [
+        {"val": "Piratas Bestia", "dif": "media"}
+      ],
+      "Raza": [
+        {"val": "Gigantes", "dif": "facil"},
+        {"val": "Gigantes ancestrales", "dif": "media"},
+        {"val": "Gigantes artificiales", "dif": "dificil"}
+      ],
+      "Marcas": [
+        {"val": "Personajes con cuernos", "dif": "dificil"},
+        {"val": "Personajes con tatuajes", "dif": "dificil"},
+        {"val": "Personajes con piel verde", "dif": "media"}
+      ],
+      "Titulo": [
+        {"val": "Numbers de los Piratas Bestia", "dif": "facil"}
+      ],
+      "Origen": [
+        {"val": "Origen: Grand Line", "dif": "dificil"}
+      ]
+    }
+  },
+  {
+    "id": "nangi",
+    "name": "Nangi",
+    "img": "imagenes/Nangi.webp",
+    "tags": {
+      "Banda": [
+        {"val": "Piratas Bestia", "dif": "media"}
+      ],
+      "Raza": [
+        {"val": "Gigantes", "dif": "facil"},
+        {"val": "Gigantes ancestrales", "dif": "media"},
+        {"val": "Gigantes artificiales", "dif": "dificil"}
+      ],
+      "Marcas": [
+        {"val": "Personajes con cuernos", "dif": "dificil"}
+      ],
+      "Titulo": [
+        {"val": "Numbers de los Piratas Bestia", "dif": "facil"}
+      ],
+      "Origen": [
+        {"val": "Origen: Grand Line", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con pelo verde", "dif": "media"}
+      ]
+    }
+  },
+  {
+    "id": "hatcha",
+    "name": "Hatcha",
+    "img": "imagenes/Hatcha.webp",
+    "tags": {
+      "Banda": [
+        {"val": "Piratas Bestia", "dif": "media"}
+      ],
+      "Raza": [
+        {"val": "Gigantes", "dif": "facil"},
+        {"val": "Gigantes ancestrales", "dif": "media"},
+        {"val": "Gigantes artificiales", "dif": "dificil"}
+      ],
+      "Marcas": [
+        {"val": "Personajes con cuernos", "dif": "dificil"},
+        {"val": "Personajes con gafas", "dif": "dificil"},
+        {"val": "Personajes con tatuajes", "dif": "dificil"}
+      ],
+      "Titulo": [
+        {"val": "Numbers de los Piratas Bestia", "dif": "facil"}
+      ],
+      "Origen": [
+        {"val": "Origen: Grand Line", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con pelo azul", "dif": "media"}
+      ]
+    }
+  },
+  {
+    "id": "kunyun",
+    "name": "Kunyun",
+    "img": "imagenes/Kunyun.webp",
+    "tags": {
+      "Banda": [
+        {"val": "Piratas Bestia", "dif": "media"}
+      ],
+      "Raza": [
+        {"val": "Gigantes", "dif": "facil"},
+        {"val": "Gigantes ancestrales", "dif": "media"},
+        {"val": "Gigantes artificiales", "dif": "dificil"}
+      ],
+      "Marcas": [
+        {"val": "Personajes con cuernos", "dif": "dificil"},
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
+        {"val": "Personajes con gafas", "dif": "dificil"}
+      ],
+      "Titulo": [
+        {"val": "Numbers de los Piratas Bestia", "dif": "facil"}
+      ],
+      "Origen": [
+        {"val": "Origen: Grand Line", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con pelo verde", "dif": "media"}
+      ]
+    }
+  },
+  {
+    "id": "juki",
+    "name": "Juki",
+    "img": "imagenes/Juki.webp",
+    "tags": {
+      "Banda": [
+        {"val": "Piratas Bestia", "dif": "media"}
+      ],
+      "Raza": [
+        {"val": "Gigantes", "dif": "facil"},
+        {"val": "Gigantes ancestrales", "dif": "media"},
+        {"val": "Gigantes artificiales", "dif": "dificil"}
+      ],
+      "Marcas": [
+        {"val": "Personajes con cuernos", "dif": "dificil"},
+        {"val": "Personajes con tatuajes", "dif": "dificil"},
+        {"val": "Personajes con piel rosa", "dif": "media"}
+      ],
+      "Titulo": [
+        {"val": "Numbers de los Piratas Bestia", "dif": "facil"}
+      ],
+      "Origen": [
+        {"val": "Origen: Grand Line", "dif": "dificil"}
+      ],
+      "Pelo": [
+        {"val": "Personajes con pelo rubio", "dif": "media"}
       ]
     }
   }
