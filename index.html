@@ -716,7 +716,7 @@
     .achievement-badge.unlocked.tier-marcos { border-color: #2dd4bf; }
     .achievement-badge.unlocked.tier-titulos { border-color: #a3e635; }
     .achievement-badge.unlocked.tier-pandaman { border-color: #e2e8f0; }
-    .shop-item-unavailable-btn { opacity: 0.6; cursor: pointer; }
+    .shop-item-unavailable-btn { opacity: 0.6; cursor: pointer; font-size: 0.72rem; padding-left: 8px; padding-right: 8px; white-space: nowrap; }
     .shop-hint-bubble {
       position: fixed; z-index: 10000; max-width: 220px; padding: 8px 12px; border-radius: 10px;
       background: #0f172a; color: #f8fafc; border: 1px solid #facc15; font-size: 0.82rem; text-align: center;
@@ -775,6 +775,10 @@
        (a propósito no la ocultamos) para que el jugador sepa cuánto ganaría al conseguirlo. */
     .achievement-badge.locked .achievement-coins { color: #92702f; }
     .achievement-coins-icon { width: 12px; height: 12px; object-fit: contain; }
+    /* Pandaman: sin barra de progreso (se encuentra o no, no hay "casi"). */
+    .achievement-badge.tier-pandaman .achievement-progress { display: none; }
+    /* Perfil de otro usuario: sin las Berries de cada logro. */
+    .achievements-compact .achievement-coins { display: none; }
 
     .auth-benefits { margin: 0 0 12px; padding: 8px 10px; background: rgba(245, 158, 11, 0.1); border: 1px solid rgba(245, 158, 11, 0.4); border-radius: 8px; text-align: left; font-size: 0.82rem; }
     .auth-benefits-title { font-weight: 700; color: #f59e0b; margin-bottom: 4px; }
