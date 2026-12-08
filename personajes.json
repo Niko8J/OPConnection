@@ -41,15 +41,25 @@
         {"val": "Personajes con cicatrices", "dif": "dificil"},
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
         {"val": "Personajes a los que Moriah robó su sombra", "dif": "dificil"},
-        {"val": "Personajes que han llevado el sombrero de paja", "dif": "dificil"}
+        {"val": "Personajes que han llevado el sombrero de paja", "dif": "dificil"},
+        {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"}
       ],
       "Peleas": [
         {"val": "Participantes del Coliseo Corrida", "dif": "dificil"}
       ],
       "Color": [
         {"val": "Personajes con afro", "dif": "media"},
-        {"val": "Personajes con pelo moreno", "dif": "media"}
+        {"val": "Personajes con pelo moreno", "dif": "media"},
+        {"val": "Personajes con pelo blanco", "dif": "media"},
+        {"val": "Personajes con piel azul", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Banda: Trabajadores del Baratie": "imagenes/LuffyBaratie.webp",
+      "Color: Personajes con piel azul": "imagenes/LuffyPielAzul.webp",
+      "Color: Personajes con afro": "imagenes/LuffyAfro.webp",
+      "Peleas: Participantes del Coliseo Corrida": {"img": "imagenes/LuffyColiseo.webp", "name": "Lucy (Luffy)"},
+      "Color: Personajes con pelo blanco": {"img": "imagenes/GearFive.webp", "name": "Luffy Gear Five"}
     }
   },
   {
@@ -114,6 +124,9 @@
       "Color": [
         {"val": "Personajes con pelo rojo", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Marcas: Personajes que han llevado el sombrero de paja": "imagenes/NamiSombrero.webp"
     }
   },
   {
@@ -142,11 +155,16 @@
       "Marcas": [
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
         {"val": "Personajes con gafas", "dif": "dificil"},
-        {"val": "Personajes que han llevado el sombrero de paja", "dif": "dificil"}
+        {"val": "Personajes que han llevado el sombrero de paja", "dif": "dificil"},
+        {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"}
       ],
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Marcas: Personajes que han llevado el sombrero de paja": "imagenes/UsoppSombrero.webp",
+      "Marcas: Personajes que han usado máscara o antifaz": {"img": "imagenes/Sogeking.webp", "name": "Sogeking"}
     }
   },
   {
@@ -224,6 +242,9 @@
       "Color": [
         {"val": "Personajes con pelo castaño", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Banda: Piratas de Foxy": "imagenes/ChopperFoxy.webp"
     }
   },
   {
@@ -264,6 +285,13 @@
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Marcas: Personajes que han llevado el sombrero de paja": "imagenes/RobinSombrero.webp",
+      "Banda: Agentes de Baroque Works": {"img": "imagenes/MissAllSunday.webp", "name": "Miss All Sunday"},
+      "Marcas: Personajes con más de dos brazos": "imagenes/RobinBrazos.webp",
+      "Marcas: Personajes con alas": "imagenes/RobinAlasCuernos.webp",
+      "Marcas: Personajes con cuernos": "imagenes/RobinAlasCuernos.webp"
     }
   },
   {
@@ -406,6 +434,9 @@
       "Color": [
         {"val": "Personajes con pelo azul", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Banda: Agentes de Baroque Works": {"img": "imagenes/MissWednesday.webp", "name": "Miss Wednesday"}
     }
   },
   {
@@ -577,6 +608,9 @@
       "Color": [
         {"val": "Personajes con pelo azul", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Cárcel: Presos de Impel Down": "imagenes/BuggyImpel.webp"
     }
   },
   {
@@ -617,6 +651,9 @@
       "Color": [
         {"val": "Personajes con pelo rojo", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Marcas: Personajes que han llevado el sombrero de paja": "imagenes/ShanksSombrero.webp"
     }
   },
   {
@@ -796,6 +833,9 @@
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Cárcel: Presos de Impel Down": "imagenes/CrocodileImpel.webp"
     }
   },
   {
@@ -826,6 +866,9 @@
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Cárcel: Presos de Impel Down": "imagenes/GaldinoImpel.webp"
     }
   },
   {
@@ -1228,7 +1271,8 @@
       "Marcas": [
         {"val": "Personajes con cicatrices", "dif": "dificil"},
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
-        {"val": "Personajes con gafas", "dif": "dificil"}
+        {"val": "Personajes con gafas", "dif": "dificil"},
+        {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"}
       ],
       "Peleas": [
         {"val": "Participantes del Coliseo Corrida", "dif": "dificil"}
@@ -1236,6 +1280,9 @@
       "Color": [
         {"val": "Personajes con pelo rubio", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Peleas: Participantes del Coliseo Corrida": {"img": "imagenes/SaboColiseo.webp", "name": "Lucy (Sabo)"}
     }
   },
   {
@@ -1810,6 +1857,9 @@
       "Color": [
         {"val": "Personajes con pelo rubio", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Cárcel: Presos de Impel Down": "imagenes/DoflamingoImpel.webp"
     }
   },
   {
@@ -2314,11 +2364,15 @@
         {"val": "Usuarios de rokushiki", "dif": "dificil"}
       ],
       "Marcas": [
-        {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"}
+        {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"},
+        {"val": "Personajes con alas", "dif": "dificil"}
       ],
       "Color": [
         {"val": "Personajes con pelo rubio", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Marcas: Personajes con alas": "imagenes/StussyAlas.webp"
     }
   },
   {
@@ -2841,6 +2895,9 @@
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Marcas: Personajes que han llevado el sombrero de paja": "imagenes/RogerSombrero.webp"
     }
   },
   {
@@ -3021,6 +3078,9 @@
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Cárcel: Presos de Impel Down": "imagenes/BenthamImpel.webp"
     }
   },
   {
@@ -3405,6 +3465,9 @@
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Marcas: Personajes con cuernos": "imagenes/DaltonCuernos.webp"
     }
   },
   {
@@ -4716,7 +4779,7 @@
         {"val": "Familia Riku", "dif": "media"}
       ],
       "Marcas": [
-        {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"}
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
       ],
       "Peleas": [
         {"val": "Participantes del Coliseo Corrida", "dif": "dificil"}
@@ -4724,6 +4787,9 @@
       "Color": [
         {"val": "Personajes con pelo rosa", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Peleas: Participantes del Coliseo Corrida": "imagenes/RebeccaColiseo.webp"
     }
   },
   {
@@ -6287,7 +6353,8 @@
         {"val": "Origen: Grand Line", "dif": "dificil"}
       ],
       "Marcas": [
-        {"val": "Personajes con tatuajes", "dif": "dificil"}
+        {"val": "Personajes con tatuajes", "dif": "dificil"},
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
       ],
       "Fruta": [
         {"val": "Fruta del diablo: Paramecia", "dif": "dificil"}
@@ -6299,6 +6366,9 @@
         {"val": "Personajes con afro", "dif": "media"},
         {"val": "Personajes con pelo morado", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Afiliacion: Okamas": "imagenes/IvankovOkama.webp"
     }
   },
   {
@@ -7214,7 +7284,16 @@
       ],
       "Color": [
         {"val": "Personajes con pelo morado", "dif": "media"}
+      ],
+      "Marcas": [
+        {"val": "Personajes con cicatrices", "dif": "dificil"}
       ]
+    },
+    "imgAlt": {
+      "Banda: Piratas de Thriller Bark": "imagenes/CapitanJohnAlt.webp",
+      "Marcas: Personajes con cicatrices": "imagenes/CapitanJohnAlt.webp",
+      "Marcas: Personajes con más de dos brazos": "imagenes/CapitanJohnAlt.webp",
+      "Raza: Zombies": "imagenes/CapitanJohnAlt.webp"
     }
   },
   {
@@ -7285,8 +7364,16 @@
       ],
       "Marcas": [
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
-        {"val": "Personajes con gafas", "dif": "dificil"}
+        {"val": "Personajes con gafas", "dif": "dificil"},
+        {"val": "Personajes con más de dos brazos", "dif": "media"},
+        {"val": "Personajes con cicatrices", "dif": "dificil"}
       ]
+    },
+    "imgAlt": {
+      "Banda: Piratas de Thriller Bark": "imagenes/GillBastarAlt.webp",
+      "Marcas: Personajes con cicatrices": "imagenes/GillBastarAlt.webp",
+      "Marcas: Personajes con más de dos brazos": "imagenes/GillBastarAlt.webp",
+      "Raza: Zombies": "imagenes/GillBastarAlt.webp"
     }
   },
   {
@@ -7343,7 +7430,16 @@
       ],
       "Color": [
         {"val": "Personajes con pelo rojo", "dif": "media"}
+      ],
+      "Marcas": [
+        {"val": "Personajes con cicatrices", "dif": "dificil"}
       ]
+    },
+    "imgAlt": {
+      "Banda: Piratas de Thriller Bark": "imagenes/GanzuiAlt.webp",
+      "Marcas: Personajes con cicatrices": "imagenes/GanzuiAlt.webp",
+      "Marcas: Personajes con más de dos brazos": "imagenes/GanzuiAlt.webp",
+      "Raza: Zombies": "imagenes/GanzuiAlt.webp"
     }
   },
   {
@@ -9052,6 +9148,9 @@
         {"val": "Personajes con pelo blanco", "dif": "media"},
         {"val": "Personajes con pelo rojo", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Afiliacion: Okamas": "imagenes/InazumaOkama.webp"
     }
   },
   {
@@ -9692,6 +9791,9 @@
       "Color": [
         {"val": "Personajes con pelo morado", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Marcas: Personajes que han llevado el sombrero de paja": "imagenes/TamaSombrero.webp"
     }
   },
   {
@@ -11730,6 +11832,9 @@
       "Color": [
         {"val": "Personajes con pelo castaño", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Marcas: Personajes que han llevado el sombrero de paja": "imagenes/SweetPeaSombrero.webp"
     }
   },
   {
@@ -11925,8 +12030,12 @@
         {"val": "Menores de edad", "dif": "media"}
       ],
       "Color": [
+        {"val": "Personajes con pelo blanco", "dif": "media"},
         {"val": "Personajes con pelo rubio", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Color: Personajes con pelo blanco": "imagenes/CarrotBlanco.webp"
     }
   },
   {
@@ -11990,6 +12099,9 @@
       "Marcas": [
         {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"}
       ]
+    },
+    "imgAlt": {
+      "Peleas: Participantes del Coliseo Corrida": "imagenes/RikuColiseo.webp"
     }
   },
   {
@@ -12155,6 +12267,9 @@
       "Color": [
         {"val": "Personajes con pelo verde", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Marcas: Personajes que han usado máscara o antifaz": "imagenes/HiyoriMascara.webp"
     }
   },
   {
@@ -13329,8 +13444,16 @@
         {"val": "Origen: Wano", "dif": "facil"}
       ],
       "Color": [
-        {"val": "Personajes con pelo blanco", "dif": "media"}
+        {"val": "Personajes con pelo blanco", "dif": "media"},
+        {"val": "Personajes con pelo moreno", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Banda: Piratas de Thriller Bark": "imagenes/RyumaZombie.webp",
+      "Marcas: Personajes con cicatrices": "imagenes/RyumaZombie.webp",
+      "Raza: Zombies": "imagenes/RyumaZombie.webp",
+      "Peleas: Peleas de Zoro": "imagenes/RyumaZombie.webp",
+      "Color: Personajes con pelo blanco": "imagenes/RyumaZombie.webp"
     }
   },
   {

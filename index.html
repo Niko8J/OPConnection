@@ -1987,6 +1987,50 @@
       .sort((a, b) => a.name.localeCompare(b.name, 'es', { sensitivity: 'base', ignorePunctuation: true }));
   }
 
+  // Opciones del selector de foto de perfil: los personajes disponibles (ver arriba) y, justo
+  // detrás de cada uno, sus fotos alternativas ("imgAlt" en el JSON) que el jugador ya haya
+  // desbloqueado al resolver la categoría correspondiente (guardadas en "unlockedAltAvatars",
+  // una lista de rutas de foto). Se comprueba contra el JSON, así que si se quita una foto
+  // alternativa de allí, deja de ofrecerse. Cada opción es { img, name }.
+  function getAvailableAvatarOptions(profile) {
+    const unlocked = new Set((profile && profile.unlockedAltAvatars) || []);
+    const options = [];
+    getAvailableAvatarCharacters(profile && profile.viewedCharacters).forEach(char => {
+      options.push({ img: char.img, name: char.name, search: char.name });
+      if (!char.imgAlt) return;
+      const seen = new Set([char.img]);
+      Object.values(char.imgAlt).forEach(alt => {
+        const def = (typeof alt === "string") ? { img: alt } : alt;
+        if (!def || !def.img || seen.has(def.img) || !unlocked.has(def.img)) return;
+        seen.add(def.img);
+        options.push({ img: def.img, name: def.name || char.name, search: (def.name || char.name) + " " + char.name });
+      });
+    });
+    return options;
+  }
+
+  // Al resolver una categoría, desbloquea como foto de perfil las fotos alternativas de sus
+  // personajes (solo cuentas con sesión, igual que "Personajes vistos").
+  async function recordAltAvatarsUnlocked(catData) {
+    if (!currentUser || !catData) return;
+    const imgs = [];
+    catData.items.forEach(item => {
+      const alt = getSolvedAlt(item, catData.name);
+      if (alt.img && alt.img !== item.img) imgs.push(alt.img);
+    });
+    const known = new Set((currentUserProfile && currentUserProfile.unlockedAltAvatars) || []);
+    const fresh = [...new Set(imgs)].filter(i => !known.has(i));
+    if (fresh.length === 0) return;
+    try {
+      await db.collection("users").doc(currentUser.uid).set(
+        { unlockedAltAvatars: firebase.firestore.FieldValue.arrayUnion(...fresh) }, { merge: true });
+      currentUserProfile = currentUserProfile || {};
+      currentUserProfile.unlockedAltAvatars = [...known, ...fresh];
+    } catch (e) {
+      console.error("No se pudieron guardar las fotos alternativas desbloqueadas:", e);
+    }
+  }
+
   // Difuminado de un selector de avatares (Registrarse o Editar perfil), arriba y/o abajo
   // según haga falta cada uno por separado: el de abajo avisa de que hay más fotos si se hace
   // scroll hacia abajo, el de arriba de que hay más si se sube (una vez ya se ha bajado algo).
@@ -2617,7 +2661,7 @@
     if (!picker) return;
     const normalizedQuery = normalizeSearchText(query.trim());
     picker.querySelectorAll(".avatar-option").forEach(img => {
-      const matches = !normalizedQuery || normalizeSearchText(img.alt).includes(normalizedQuery);
+      const matches = !normalizedQuery || normalizeSearchText(img.dataset.search || img.alt).includes(normalizedQuery);
       img.style.display = matches ? "" : "none";
     });
     // El separador de "exclusivos / resto" no es un resultado en sí: lo escondemos mientras se
@@ -2640,14 +2684,14 @@
     // construye en el paso 2 (ver showAvatarStep), con la cuenta YA creada y el traslado de
     // personajes vistos como invitado ya terminado — así que, si venías de jugar algo hoy como
     // invitado, puede haber más opciones disponibles que solo esos 10.
-    const viewedCharacterIds = currentUserProfile && currentUserProfile.viewedCharacters;
-    const sortedChars = getAvailableAvatarCharacters(viewedCharacterIds);
+    const sortedChars = getAvailableAvatarOptions(currentUserProfile);
 
     sortedChars.forEach(char => {
       const img = document.createElement("img");
       img.src = char.img;
       img.alt = char.name;
       img.title = char.name;
+      img.dataset.search = char.search || char.name; // el nombre de la foto alternativa Y el del personaje
       img.className = "avatar-option";
       img.onerror = function () { this.src = "https://dummyimage.com/100x100/334155/ffffff.png&text=?"; };
       img.onclick = () => {
@@ -4946,13 +4990,14 @@
 
     // Solo los personajes que ya has visto en algún panel (más los 10 de mínimo garantizado,
     // ver STARTER_AVATAR_CHARACTER_IDS), no toda la base de datos entera.
-    const sortedChars = getAvailableAvatarCharacters(currentUserProfile && currentUserProfile.viewedCharacters);
+    const sortedChars = getAvailableAvatarOptions(currentUserProfile);
 
     sortedChars.forEach(char => {
       const img = document.createElement("img");
       img.src = char.img;
       img.alt = char.name;
       img.title = char.name;
+      img.dataset.search = char.search || char.name; // el nombre de la foto alternativa Y el del personaje
       img.className = "avatar-option" + (char.img === editSelectedAvatarImg ? " selected" : "");
       img.onerror = function () { this.src = "https://dummyimage.com/100x100/334155/ffffff.png&text=?"; };
       img.onclick = () => {
@@ -7878,6 +7923,23 @@
     }, { passive: true });
   }
 
+  // Foto alternativa de un personaje según el grupo en el que se ha resuelto. Si el personaje
+  // tiene "imgAlt" en el JSON (un objeto { "Familia: Valor": "ruta.webp" }, con la clave igual
+  // que el nombre del grupo, p. ej. "Marcas: Personajes con cicatrices"), se usa esa foto solo
+  // al mostrarlo ya resuelto (tablero y modal de resultados); las cartas sin resolver usan
+  // siempre "img". Se busca en "database" por id por si el objeto viene de una partida guardada
+  // antes de que existiera "imgAlt".
+  function getSolvedAlt(item, groupName) {
+    const full = (item && item.imgAlt) ? item : database.find(c => c.id === (item && item.id));
+    let alt = full && full.imgAlt && full.imgAlt[groupName];
+    // "alt" puede ser solo la ruta de la foto, o { img, name } si además cambia el nombre.
+    if (typeof alt === "string") alt = { img: alt };
+    return {
+      img: (alt && alt.img) || item.img,
+      name: (alt && alt.name) || item.name
+    };
+  }
+
   function buildSolvedCategoryEl(catData) {
     const el = document.createElement("div");
     el.className = "solved-category";
@@ -7889,15 +7951,16 @@
       const wrap = document.createElement("div");
       wrap.className = "solved-img-wrap";
 
+      const alt = getSolvedAlt(item, catData.name);
       const img = document.createElement("img");
-      img.src = item.img;
-      img.title = item.name;
+      img.src = alt.img;
+      img.title = alt.name;
       img.draggable = false;
       img.oncontextmenu = () => false; // mismo refuerzo que en las cartas sin resolver
       img.className = "solved-img";
       setupImageRetry(img, "https://dummyimage.com/100x100/334155/ffffff.png&text=?");
       wrap.appendChild(img);
-      attachLongPressName(wrap, item.name, null); // sin toque rápido: la foto no es clicable
+      attachLongPressName(wrap, alt.name, null); // sin toque rápido: la foto no es clicable
       imgsWrap.appendChild(wrap);
     });
 
@@ -8057,6 +8120,7 @@
       const catData = currentCategories.find(c => c.name === selectedCategory);
       solvedOrder.push(selectedCategory);
       if (catData) appendSolvedBlock(catData);
+      recordAltAvatarsUnlocked(catData); // desbloquea sus fotos alternativas como avatar
 
       cards = cards.filter((_, i) => !selectedCards.includes(i));
       selectedCards = [];
@@ -8416,15 +8480,16 @@
       cat.items.forEach(item => {
         const wrap = document.createElement("div");
         wrap.className = "solution-img-wrap";
+        const alt = getSolvedAlt(item, cat.name);
         const img = document.createElement("img");
-        img.src = item.img;
-        img.title = item.name;
+        img.src = alt.img;
+        img.title = alt.name;
         img.className = "solution-img";
         img.draggable = false;
         img.oncontextmenu = () => false;
         setupImageRetry(img, "https://dummyimage.com/100x100/334155/ffffff.png&text=?");
         wrap.appendChild(img);
-        attachLongPressName(wrap, item.name, null);
+        attachLongPressName(wrap, alt.name, null);
         itemsEl.appendChild(wrap);
       });
 
