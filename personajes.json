@@ -7,7 +7,7 @@
       "Banda": [
         {"val": "Banda: Sombrero de Paja", "dif": "facil"},
         {"val": "Banda: Sombrero de Paja", "dif": "media"},
-        {"val": "Trabajadores del Baratie", "dif": "dificil"}
+        {"val": "Trabajadores del Baratie", "dif": "media"}
       ],
       "Titulo": [
         {"val": "Yonko", "dif": "facil"},
@@ -112,7 +112,7 @@
         {"val": "Personajes que han llevado el sombrero de paja", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Pelirrojos", "dif": "media"}
+        {"val": "Personajes pelirrojos", "dif": "media"}
       ]
     }
   },
@@ -159,7 +159,7 @@
         {"val": "Banda: Sombrero de Paja", "dif": "media"},
         {"val": "Germa 66", "dif": "facil"},
         {"val": "Trabajadores del Baratie", "dif": "facil"},
-        {"val": "Trabajadores del Baratie", "dif": "dificil"}
+        {"val": "Trabajadores del Baratie", "dif": "media"}
       ],
       "Origen": [
         {"val": "Origen: North Blue", "dif": "dificil"}
@@ -184,7 +184,7 @@
         {"val": "Personajes que fuman", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Rubios", "dif": "media"}
+        {"val": "Personajes rubios", "dif": "media"}
       ]
     }
   },
@@ -608,7 +608,7 @@
         {"val": "Personajes que han llevado el sombrero de paja", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Pelirrojos", "dif": "media"}
+        {"val": "Personajes pelirrojos", "dif": "media"}
       ]
     }
   },
@@ -634,7 +634,7 @@
         {"val": "Padres de los Sombrero de Paja", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Rubios", "dif": "media"}
+        {"val": "Personajes rubios", "dif": "media"}
       ]
     }
   },
@@ -931,7 +931,7 @@
         {"val": "Personajes con gafas", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Pelirrojos", "dif": "media"}
+        {"val": "Personajes pelirrojos", "dif": "media"}
       ]
     }
   },
@@ -1035,7 +1035,7 @@
         {"val": "Consumidores de una fruta del diablo artificial", "dif": "media"}
       ],
       "Pelo": [
-        {"val": "Rubios", "dif": "media"}
+        {"val": "Personajes rubios", "dif": "media"}
       ]
     }
   },
@@ -1199,7 +1199,7 @@
         {"val": "Participantes del Coliseo Corrida", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Rubios", "dif": "media"}
+        {"val": "Personajes rubios", "dif": "media"}
       ]
     }
   },
@@ -1236,7 +1236,7 @@
         {"val": "Comandantes de Barbablanca", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Rubios", "dif": "media"}
+        {"val": "Personajes rubios", "dif": "media"}
       ]
     }
   },
@@ -1649,7 +1649,6 @@
         {"val": "Emperatrices de Amazon Lilly", "dif": "media"}
       ],
       "Origen": [
-        {"val": "Origen: Calm Belt", "dif": "dificil"}
       ],
       "Haki": [
         {"val": "Usuarios de haki del conquistador", "dif": "dificil"},
@@ -1742,7 +1741,7 @@
         {"val": "Miembros del Inframundo", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Rubios", "dif": "media"}
+        {"val": "Personajes rubios", "dif": "media"}
       ]
     }
   },
@@ -1899,7 +1898,7 @@
         {"val": "Peleas de Zoro", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Rubios", "dif": "media"}
+        {"val": "Personajes rubios", "dif": "media"}
       ]
     }
   },
@@ -2735,7 +2734,7 @@
         {"val": "Recompensa: entre 100M y 499M", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Rubios", "dif": "media"}
+        {"val": "Personajes rubios", "dif": "media"}
       ]
     }
   },
@@ -2964,7 +2963,7 @@
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Pelirrojos", "dif": "media"}
+        {"val": "Personajes pelirrojos", "dif": "media"}
       ]
     }
   },
@@ -4558,7 +4557,7 @@
         {"val": "Participantes del Coliseo Corrida", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Rubios", "dif": "media"}
+        {"val": "Personajes rubios", "dif": "media"}
       ]
     }
   },
@@ -5023,9 +5022,6 @@
       ],
       "Marcas": [
         {"val": "Personajes que fuman", "dif": "dificil"}
-      ],
-      "Pelo": [
-        {"val": "Personajes con el pelo moreno", "dif": "media"}
       ]
     }
   },
@@ -5141,7 +5137,7 @@
         {"val": "Recompensa: menos de 100M", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Pelirrojos", "dif": "media"}
+        {"val": "Personajes pelirrojos", "dif": "media"}
       ]
     }
   },
@@ -5368,7 +5364,7 @@
         {"val": "Personajes que viajaron con los Sombrero de Paja", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Rubios", "dif": "media"}
+        {"val": "Personajes rubios", "dif": "media"}
       ]
     }
   },
@@ -5623,7 +5619,7 @@
         {"val": "Peleas de Luffy", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Rubios", "dif": "media"}
+        {"val": "Personajes rubios", "dif": "media"}
       ]
     }
   },
@@ -5690,7 +5686,6 @@
         {"val": "Piratas Kuja", "dif": "facil"}
       ],
       "Origen": [
-        {"val": "Origen: Calm Belt", "dif": "dificil"}
       ],
       "Haki": [
         {"val": "Usuarios de haki de armadura", "dif": "dificil"},
@@ -5911,7 +5906,7 @@
         {"val": "Personajes con gafas", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Rubios", "dif": "media"}
+        {"val": "Personajes rubios", "dif": "media"}
       ]
     }
   },
@@ -5972,7 +5967,6 @@
         {"val": "Piratas Kuja", "dif": "facil"}
       ],
       "Origen": [
-        {"val": "Origen: Calm Belt", "dif": "dificil"}
       ],
       "Haki": [
         {"val": "Usuarios de haki de armadura", "dif": "dificil"}
@@ -7681,7 +7675,6 @@
         {"val": "Piratas Kuja", "dif": "facil"}
       ],
       "Origen": [
-        {"val": "Origen: Calm Belt", "dif": "dificil"}
       ],
       "Fruta": [
         {"val": "Fruta del diablo: Zoan", "dif": "dificil"}
@@ -7700,7 +7693,6 @@
         {"val": "Piratas Kuja", "dif": "facil"}
       ],
       "Origen": [
-        {"val": "Origen: Calm Belt", "dif": "dificil"}
       ],
       "Fruta": [
         {"val": "Fruta del diablo: Zoan", "dif": "dificil"}
@@ -8900,7 +8892,7 @@
         {"val": "Personajes que viajaron con los Sombrero de Paja", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Pelirrojos", "dif": "media"}
+        {"val": "Personajes pelirrojos", "dif": "media"}
       ]
     }
   },
@@ -9042,7 +9034,7 @@
         {"val": "Origen: West Blue", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Pelirrojos", "dif": "media"}
+        {"val": "Personajes pelirrojos", "dif": "media"}
       ]
     }
   },
@@ -9182,7 +9174,7 @@
         {"val": "Personajes que fuman", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Rubios", "dif": "media"}
+        {"val": "Personajes rubios", "dif": "media"}
       ]
     }
   },
@@ -9338,7 +9330,6 @@
         {"val": "Piratas Kuja", "dif": "facil"}
       ],
       "Origen": [
-        {"val": "Origen: Calm Belt", "dif": "dificil"}
       ],
       "Titulo": [
         {"val": "Emperatrices de Amazon Lilly", "dif": "media"}
@@ -10644,7 +10635,6 @@
         {"val": "Piratas Kuja", "dif": "facil"}
       ],
       "Origen": [
-        {"val": "Origen: Calm Belt", "dif": "dificil"}
       ],
       "Haki": [
         {"val": "Usuarios de haki de armadura", "dif": "dificil"}
@@ -10666,7 +10656,6 @@
         {"val": "Piratas Kuja", "dif": "facil"}
       ],
       "Origen": [
-        {"val": "Origen: Calm Belt", "dif": "dificil"}
       ],
       "Haki": [
         {"val": "Usuarios de haki de armadura", "dif": "dificil"}
@@ -10688,7 +10677,6 @@
         {"val": "Piratas Kuja", "dif": "facil"}
       ],
       "Origen": [
-        {"val": "Origen: Calm Belt", "dif": "dificil"}
       ],
       "Haki": [
         {"val": "Usuarios de haki de armadura", "dif": "dificil"}
@@ -10707,7 +10695,6 @@
         {"val": "Piratas Kuja", "dif": "facil"}
       ],
       "Origen": [
-        {"val": "Origen: Calm Belt", "dif": "dificil"}
       ],
       "Haki": [
         {"val": "Usuarios de haki de armadura", "dif": "dificil"}
@@ -10726,7 +10713,6 @@
         {"val": "Piratas Kuja", "dif": "facil"}
       ],
       "Origen": [
-        {"val": "Origen: Calm Belt", "dif": "dificil"}
       ],
       "Haki": [
         {"val": "Usuarios de haki de armadura", "dif": "dificil"}
@@ -10748,7 +10734,6 @@
         {"val": "Piratas Kuja", "dif": "facil"}
       ],
       "Origen": [
-        {"val": "Origen: Calm Belt", "dif": "dificil"}
       ],
       "Raza": [
         {"val": "Animales", "dif": "media"}
@@ -10867,7 +10852,7 @@
         {"val": "Personajes fallecidos", "dif": "media"}
       ],
       "Pelo": [
-        {"val": "Pelirrojos", "dif": "media"}
+        {"val": "Personajes pelirrojos", "dif": "media"}
       ]
     }
   },
@@ -11531,7 +11516,7 @@
         {"val": "Participantes del Coliseo Corrida", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Rubios", "dif": "media"}
+        {"val": "Personajes rubios", "dif": "media"}
       ]
     }
   },
@@ -13094,7 +13079,7 @@
         {"val": "Personajes que fuman", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Pelirrojos", "dif": "media"}
+        {"val": "Personajes pelirrojos", "dif": "media"}
       ]
     }
   },
@@ -13206,7 +13191,7 @@
     "tags": {
       "Banda": [
         {"val": "Trabajadores del Baratie", "dif": "facil"},
-        {"val": "Trabajadores del Baratie", "dif": "dificil"}
+        {"val": "Trabajadores del Baratie", "dif": "media"}
       ],
       "Especialidad": [
         {"val": "Cocineros", "dif": "dificil"},
@@ -13216,7 +13201,7 @@
         {"val": "Origen: East Blue", "dif": "dificil"}
       ],
       "Pelo": [
-        {"val": "Rubios", "dif": "media"}
+        {"val": "Personajes rubios", "dif": "media"}
       ]
     }
   },
@@ -13227,7 +13212,7 @@
     "tags": {
       "Banda": [
         {"val": "Trabajadores del Baratie", "dif": "facil"},
-        {"val": "Trabajadores del Baratie", "dif": "dificil"}
+        {"val": "Trabajadores del Baratie", "dif": "media"}
       ],
       "Especialidad": [
         {"val": "Cocineros", "dif": "dificil"}
@@ -13244,7 +13229,7 @@
     "tags": {
       "Banda": [
         {"val": "Trabajadores del Baratie", "dif": "facil"},
-        {"val": "Trabajadores del Baratie", "dif": "dificil"}
+        {"val": "Trabajadores del Baratie", "dif": "media"}
       ],
       "Especialidad": [
         {"val": "Cocineros", "dif": "dificil"}
