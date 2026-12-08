@@ -3588,7 +3588,7 @@
       // la insignia (96px), unos dispositivos caben una palabra más por línea que otros —
       // así, algunos logros quedaban en 2 líneas y otros en 3. Con el salto forzado, siempre
       // son exactamente estas 3 líneas, en cualquier pantalla.
-      nameLines: days === 1 ? ["Gana tu", "primer", "panel en", label] : [`${days} días`, "seguidos", "ganando"],
+      nameLines: days === 1 ? ["Gana tu", "primer panel", `en ${label}`] : [`${days} días`, "seguidos", "ganando"],
       description: days === 1
         ? `Supera el reto diario de ${label} una vez`
         : `Supera el reto diario de ${label} ${days} días seguidos (perder un día rompe la racha)`,
@@ -4889,6 +4889,11 @@
       const isUnlocked = a => (profile.claimedAchievements || []).includes(a.id) || a.check(profile);
       let best = list[0];
       list.forEach(a => { if (isUnlocked(a)) best = a; });
+      // Solo aquí (perfil de otro) y solo en Supernova: el nombre es más largo y en 4 columnas
+      // estrechas salía en 5 líneas; con "panel en" junto queda en 4.
+      if (best.nameLines && best.nameLines[2] === "en Supernova") {
+        best = { ...best, nameLines: ["Gana tu", "primer", "panel en", "Supernova"] };
+      }
       return buildAchievementBadgeHtml(best, profile);
     }).join("");
   }
