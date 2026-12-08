@@ -8318,7 +8318,7 @@
       titleEl.innerText = "🏴‍☠️ ¡DERROTADO!";
       titleEl.style.color = "#ef4444";
       const textEl = document.getElementById("modal-text");
-      textEl.innerText = `Has agotado tus vidas tras resolver ${infiniteSolvedCount} panel(es) en modo Infinito. Solución de este panel:`;
+      textEl.innerText = `Has agotado tus vidas tras resolver ${infiniteSolvedCount} ${infiniteSolvedCount === 1 ? "panel" : "paneles"} en modo Infinito. Solución de este panel:`;
       const actionBtn = document.getElementById("modal-action-btn");
       actionBtn.innerText = "Entendido";
       actionBtn.onclick = closeModal;

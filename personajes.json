@@ -375,11 +375,11 @@
     "tags": {
       "Banda": [
         {"val": "Banda: Sombrero de Paja", "dif": "media"},
-        {"val": "Agentes de Baroque Works", "dif": "media"},
-        {"val": "Reino de Alabasta", "dif": "facil"}
+        {"val": "Agentes de Baroque Works", "dif": "media"}
       ],
       "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"}
+        {"val": "Origen: Grand Line", "dif": "dificil"},
+        {"val": "Origen: Reino de Alabasta", "dif": "facil"}
       ],
       "Especialidad": [
         {"val": "Princesas", "dif": "media"}
@@ -406,12 +406,12 @@
       "Banda": [
         {"val": "Banda: Sombrero de Paja", "dif": "media"},
         {"val": "Agentes de Baroque Works", "dif": "media"},
-        {"val": "Reino de Alabasta", "dif": "facil"},
         {"val": "Escuadrón de Súper Patos", "dif": "facil"},
         {"val": "Escuadrón de Súper Patos", "dif": "media"}
       ],
       "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"}
+        {"val": "Origen: Grand Line", "dif": "dificil"},
+        {"val": "Origen: Reino de Alabasta", "dif": "facil"}
       ],
       "Raza": [
         {"val": "Animales", "dif": "media"}
@@ -431,11 +431,9 @@
     "name": "Pell",
     "img": "imagenes/Pell.webp",
     "tags": {
-      "Banda": [
-        {"val": "Reino de Alabasta", "dif": "facil"}
-      ],
       "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"}
+        {"val": "Origen: Grand Line", "dif": "dificil"},
+        {"val": "Origen: Reino de Alabasta", "dif": "facil"}
       ],
       "Fruta": [
         {"val": "Fruta del diablo: Zoan", "dif": "dificil"}
@@ -453,11 +451,9 @@
     "name": "Chaka",
     "img": "imagenes/Chaka.webp",
     "tags": {
-      "Banda": [
-        {"val": "Reino de Alabasta", "dif": "facil"}
-      ],
       "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"}
+        {"val": "Origen: Grand Line", "dif": "dificil"},
+        {"val": "Origen: Reino de Alabasta", "dif": "facil"}
       ],
       "Fruta": [
         {"val": "Fruta del diablo: Zoan", "dif": "dificil"}
@@ -472,11 +468,9 @@
     "name": "Nefertari D. Cobra",
     "img": "imagenes/Cobra.webp",
     "tags": {
-      "Banda": [
-        {"val": "Reino de Alabasta", "dif": "facil"}
-      ],
       "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"}
+        {"val": "Origen: Grand Line", "dif": "dificil"},
+        {"val": "Origen: Reino de Alabasta", "dif": "facil"}
       ],
       "Estado": [
         {"val": "Personajes fallecidos", "dif": "media"}
@@ -3048,11 +3042,11 @@
     "img": "imagenes/Igaram.webp",
     "tags": {
       "Banda": [
-        {"val": "Agentes de Baroque Works", "dif": "media"},
-        {"val": "Reino de Alabasta", "dif": "facil"}
+        {"val": "Agentes de Baroque Works", "dif": "media"}
       ],
       "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"}
+        {"val": "Origen: Grand Line", "dif": "dificil"},
+        {"val": "Origen: Reino de Alabasta", "dif": "facil"}
       ],
       "Especialidad": [
         {"val": "Músicos", "dif": "dificil"}
@@ -3559,11 +3553,11 @@
     "img": "imagenes/Orochi.webp",
     "tags": {
       "Banda": [
-        {"val": "Origen: Wano", "dif": "facil"},
         {"val": "Familia Kurozumi", "dif": "dificil"}
       ],
       "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"}
+        {"val": "Origen: Grand Line", "dif": "dificil"},
+        {"val": "Origen: Wano", "dif": "facil"}
       ],
       "Fruta": [
         {"val": "Fruta del diablo: Zoan mitológica", "dif": "dificil"}
@@ -3581,11 +3575,9 @@
     "name": "Onimaru",
     "img": "imagenes/Onimaru.webp",
     "tags": {
-      "Banda": [
-        {"val": "Origen: Wano", "dif": "facil"}
-      ],
       "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"}
+        {"val": "Origen: Grand Line", "dif": "dificil"},
+        {"val": "Origen: Wano", "dif": "facil"}
       ],
       "Fruta": [
         {"val": "Fruta del diablo: Zoan mitológica", "dif": "dificil"}
@@ -3711,11 +3703,9 @@
     "name": "Koza",
     "img": "imagenes/Koza.webp",
     "tags": {
-      "Banda": [
-        {"val": "Reino de Alabasta", "dif": "facil"}
-      ],
       "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"}
+        {"val": "Origen: Grand Line", "dif": "dificil"},
+        {"val": "Origen: Reino de Alabasta", "dif": "facil"}
       ],
       "Especialidad": [
         {"val": "Espadachines", "dif": "dificil"}
@@ -3727,11 +3717,9 @@
     "name": "Toto",
     "img": "imagenes/Toto.webp",
     "tags": {
-      "Banda": [
-        {"val": "Reino de Alabasta", "dif": "facil"}
-      ],
       "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"}
+        {"val": "Origen: Grand Line", "dif": "dificil"},
+        {"val": "Origen: Reino de Alabasta", "dif": "facil"}
       ]
     }
   },
@@ -3741,11 +3729,11 @@
     "img": "imagenes/Matsuge.webp",
     "tags": {
       "Banda": [
-        {"val": "Reino de Alabasta", "dif": "facil"},
         {"val": "Escuadrón de Súper Patos", "dif": "media"}
       ],
       "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"}
+        {"val": "Origen: Grand Line", "dif": "dificil"},
+        {"val": "Origen: Reino de Alabasta", "dif": "facil"}
       ],
       "Raza": [
         {"val": "Animales", "dif": "media"}
@@ -3757,11 +3745,9 @@
     "name": "Hasami",
     "img": "imagenes/Hasami.webp",
     "tags": {
-      "Banda": [
-        {"val": "Reino de Alabasta", "dif": "facil"}
-      ],
       "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"}
+        {"val": "Origen: Grand Line", "dif": "dificil"},
+        {"val": "Origen: Reino de Alabasta", "dif": "facil"}
       ],
       "Raza": [
         {"val": "Animales", "dif": "media"}
@@ -3773,11 +3759,9 @@
     "name": "Kung-Fu Dugong",
     "img": "imagenes/Dugong.webp",
     "tags": {
-      "Banda": [
-        {"val": "Reino de Alabasta", "dif": "facil"}
-      ],
       "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"}
+        {"val": "Origen: Grand Line", "dif": "dificil"},
+        {"val": "Origen: Reino de Alabasta", "dif": "facil"}
       ],
       "Raza": [
         {"val": "Animales", "dif": "media"}
@@ -4204,14 +4188,14 @@
     "name": "Bunbuku",
     "img": "imagenes/Bunbuku.webp",
     "tags": {
-      "Banda": [
-        {"val": "Origen: Wano", "dif": "facil"}
-      ],
       "Fruta": [
         {"val": "Fruta del diablo: Zoan", "dif": "dificil"}
       ],
       "Raza": [
         {"val": "Objetos que han consumido una fruta", "dif": "media"}
+      ],
+      "Origen": [
+        {"val": "Origen: Wano", "dif": "facil"}
       ]
     }
   },
@@ -5147,11 +5131,11 @@
     "img": "imagenes/Izou.webp",
     "tags": {
       "Banda": [
-        {"val": "Origen: Wano", "dif": "facil"},
         {"val": "Piratas de Barbablanca", "dif": "media"}
       ],
       "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"}
+        {"val": "Origen: Grand Line", "dif": "dificil"},
+        {"val": "Origen: Wano", "dif": "facil"}
       ],
       "Haki": [
         {"val": "Usuarios de haki de armadura", "dif": "dificil"},
@@ -6542,11 +6526,9 @@
     "name": "Nefertari D. Lili",
     "img": "imagenes/Lili.webp",
     "tags": {
-      "Banda": [
-        {"val": "Reino de Alabasta", "dif": "facil"}
-      ],
       "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"}
+        {"val": "Origen: Grand Line", "dif": "dificil"},
+        {"val": "Origen: Reino de Alabasta", "dif": "facil"}
       ],
       "Estado": [
         {"val": "Personajes fallecidos", "dif": "media"}
@@ -8267,14 +8249,12 @@
     "name": "Toko",
     "img": "imagenes/Toko.webp",
     "tags": {
-      "Banda": [
-        {"val": "Origen: Wano", "dif": "facil"}
-      ],
       "Fruta": [
         {"val": "Fruta del diablo: SMILE defectuosa", "dif": "facil"}
       ],
       "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"}
+        {"val": "Origen: Grand Line", "dif": "dificil"},
+        {"val": "Origen: Wano", "dif": "facil"}
       ],
       "SMILE": [
         {"val": "Consumidores de una fruta del diablo artificial", "dif": "media"}
@@ -8289,9 +8269,6 @@
     "name": "Shimotsuki Yasuie",
     "img": "imagenes/YasuieShimotsuki.webp",
     "tags": {
-      "Banda": [
-        {"val": "Origen: Wano", "dif": "facil"}
-      ],
       "Fruta": [
         {"val": "Fruta del diablo: SMILE defectuosa", "dif": "facil"}
       ],
@@ -8299,7 +8276,8 @@
         {"val": "Personajes fallecidos", "dif": "media"}
       ],
       "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"}
+        {"val": "Origen: Grand Line", "dif": "dificil"},
+        {"val": "Origen: Wano", "dif": "facil"}
       ],
       "SMILE": [
         {"val": "Consumidores de una fruta del diablo artificial", "dif": "media"}
@@ -8772,7 +8750,6 @@
     "img": "imagenes/Momonosuke.webp",
     "tags": {
       "Banda": [
-        {"val": "Origen: Wano", "dif": "facil"},
         {"val": "Familia Kozuki", "dif": "media"}
       ],
       "Luffy": [
@@ -8786,7 +8763,8 @@
         {"val": "Samurais", "dif": "dificil"}
       ],
       "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"}
+        {"val": "Origen: Grand Line", "dif": "dificil"},
+        {"val": "Origen: Wano", "dif": "facil"}
       ],
       "SMILE": [
         {"val": "Consumidores de una fruta del diablo artificial", "dif": "media"}
@@ -8805,7 +8783,6 @@
     "img": "imagenes/Tama.webp",
     "tags": {
       "Banda": [
-        {"val": "Origen: Wano", "dif": "facil"},
         {"val": "Familia Kurozumi", "dif": "dificil"}
       ],
       "Luffy": [
@@ -8815,7 +8792,8 @@
         {"val": "Fruta del diablo: Paramecia", "dif": "dificil"}
       ],
       "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"}
+        {"val": "Origen: Grand Line", "dif": "dificil"},
+        {"val": "Origen: Wano", "dif": "facil"}
       ],
       "Edad": [
         {"val": "Menores de edad", "dif": "media"}
@@ -8833,14 +8811,12 @@
     "name": "Raizo",
     "img": "imagenes/Raizo.webp",
     "tags": {
-      "Banda": [
-        {"val": "Origen: Wano", "dif": "facil"}
-      ],
       "Titulo": [
         {"val": "Vainas Rojas", "dif": "facil"}
       ],
       "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"}
+        {"val": "Origen: Grand Line", "dif": "dificil"},
+        {"val": "Origen: Wano", "dif": "facil"}
       ],
       "Haki": [
         {"val": "Usuarios de haki de armadura", "dif": "dificil"},
@@ -8866,14 +8842,14 @@
     "img": "imagenes/Kanjuro.webp",
     "tags": {
       "Banda": [
-        {"val": "Origen: Wano", "dif": "facil"},
         {"val": "Familia Kurozumi", "dif": "dificil"}
       ],
       "Titulo": [
         {"val": "Vainas Rojas", "dif": "facil"}
       ],
       "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"}
+        {"val": "Origen: Grand Line", "dif": "dificil"},
+        {"val": "Origen: Wano", "dif": "facil"}
       ],
       "Haki": [
         {"val": "Usuarios de haki de armadura", "dif": "dificil"},
@@ -8901,14 +8877,12 @@
     "name": "Kikunojo (Kiku)",
     "img": "imagenes/Kiku.webp",
     "tags": {
-      "Banda": [
-        {"val": "Origen: Wano", "dif": "facil"}
-      ],
       "Titulo": [
         {"val": "Vainas Rojas", "dif": "facil"}
       ],
       "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"}
+        {"val": "Origen: Grand Line", "dif": "dificil"},
+        {"val": "Origen: Wano", "dif": "facil"}
       ],
       "Haki": [
         {"val": "Usuarios de haki de armadura", "dif": "dificil"},
@@ -8929,14 +8903,12 @@
     "name": "Denjiro",
     "img": "imagenes/Denjiro.webp",
     "tags": {
-      "Banda": [
-        {"val": "Origen: Wano", "dif": "facil"}
-      ],
       "Titulo": [
         {"val": "Vainas Rojas", "dif": "facil"}
       ],
       "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"}
+        {"val": "Origen: Grand Line", "dif": "dificil"},
+        {"val": "Origen: Wano", "dif": "facil"}
       ],
       "Haki": [
         {"val": "Usuarios de haki de armadura", "dif": "dificil"},
@@ -8960,14 +8932,12 @@
     "name": "Ashura Doji",
     "img": "imagenes/AshuraDoji.webp",
     "tags": {
-      "Banda": [
-        {"val": "Origen: Wano", "dif": "facil"}
-      ],
       "Titulo": [
         {"val": "Vainas Rojas", "dif": "facil"}
       ],
       "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"}
+        {"val": "Origen: Grand Line", "dif": "dificil"},
+        {"val": "Origen: Wano", "dif": "facil"}
       ],
       "Haki": [
         {"val": "Usuarios de haki de armadura", "dif": "dificil"},
@@ -8990,14 +8960,12 @@
     "name": "Kawamatsu",
     "img": "imagenes/Kawamatsu.webp",
     "tags": {
-      "Banda": [
-        {"val": "Origen: Wano", "dif": "facil"}
-      ],
       "Titulo": [
         {"val": "Vainas Rojas", "dif": "facil"}
       ],
       "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"}
+        {"val": "Origen: Grand Line", "dif": "dificil"},
+        {"val": "Origen: Wano", "dif": "facil"}
       ],
       "Haki": [
         {"val": "Usuarios de haki de armadura", "dif": "dificil"},
@@ -9251,13 +9219,13 @@
     "img": "imagenes/Oden.webp",
     "tags": {
       "Banda": [
-        {"val": "Origen: Wano", "dif": "facil"},
         {"val": "Piratas de Roger", "dif": "media"},
         {"val": "Piratas de Barbablanca", "dif": "media"},
         {"val": "Familia Kozuki", "dif": "media"}
       ],
       "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"}
+        {"val": "Origen: Grand Line", "dif": "dificil"},
+        {"val": "Origen: Wano", "dif": "facil"}
       ],
       "Haki": [
         {"val": "Usuarios de haki de armadura", "dif": "dificil"},
@@ -9307,11 +9275,9 @@
     "name": "Shinobu",
     "img": "imagenes/Shinobu.webp",
     "tags": {
-      "Banda": [
-        {"val": "Origen: Wano", "dif": "facil"}
-      ],
       "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"}
+        {"val": "Origen: Grand Line", "dif": "dificil"},
+        {"val": "Origen: Wano", "dif": "facil"}
       ],
       "Fruta": [
         {"val": "Fruta del diablo: Paramecia", "dif": "dificil"}
@@ -11012,11 +10978,13 @@
       "Banda": [
         {"val": "Piratas de Roger", "dif": "media"},
         {"val": "Piratas de Barbablanca", "dif": "media"},
-        {"val": "Familia Kozuki", "dif": "media"},
-        {"val": "Origen: Wano", "dif": "facil"}
+        {"val": "Familia Kozuki", "dif": "media"}
       ],
       "Estado": [
         {"val": "Personajes fallecidos", "dif": "media"}
+      ],
+      "Origen": [
+        {"val": "Origen: Wano", "dif": "facil"}
       ]
     }
   },
@@ -11026,14 +10994,14 @@
     "img": "imagenes/Hiyori.webp",
     "tags": {
       "Banda": [
-        {"val": "Familia Kozuki", "dif": "media"},
-        {"val": "Origen: Wano", "dif": "facil"}
+        {"val": "Familia Kozuki", "dif": "media"}
       ],
       "Marcas": [
         {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"}
       ],
       "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"}
+        {"val": "Origen: Grand Line", "dif": "dificil"},
+        {"val": "Origen: Wano", "dif": "facil"}
       ]
     }
   },
@@ -11043,11 +11011,11 @@
     "img": "imagenes/Sukiyaki.webp",
     "tags": {
       "Banda": [
-        {"val": "Familia Kozuki", "dif": "media"},
-        {"val": "Origen: Wano", "dif": "facil"}
+        {"val": "Familia Kozuki", "dif": "media"}
       ],
       "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"}
+        {"val": "Origen: Grand Line", "dif": "dificil"},
+        {"val": "Origen: Wano", "dif": "facil"}
       ],
       "Especialidad": [
         {"val": "Samurais", "dif": "dificil"}
@@ -11154,11 +11122,9 @@
     "name": "Nefertari Titi",
     "img": "imagenes/NefertariTiti.webp",
     "tags": {
-      "Banda": [
-        {"val": "Reino de Alabasta", "dif": "facil"}
-      ],
       "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"}
+        {"val": "Origen: Grand Line", "dif": "dificil"},
+        {"val": "Origen: Reino de Alabasta", "dif": "facil"}
       ],
       "Titulo": [
         {"val": "Monarcas", "dif": "dificil"}
@@ -12032,8 +11998,7 @@
     "tags": {
       "Banda": [
         {"val": "Piratas de Thriller Bark", "dif": "facil"},
-        {"val": "Piratas de Thriller Bark", "dif": "dificil"},
-        {"val": "Origen: Wano", "dif": "facil"}
+        {"val": "Piratas de Thriller Bark", "dif": "dificil"}
       ],
       "Marcas": [
         {"val": "Personajes con cicatrices", "dif": "dificil"}
@@ -12047,6 +12012,9 @@
       ],
       "Peleas": [
         {"val": "Peleas de Zoro", "dif": "dificil"}
+      ],
+      "Origen": [
+        {"val": "Origen: Wano", "dif": "facil"}
       ]
     }
   },
@@ -12518,11 +12486,9 @@
     "name": "Hyogoro",
     "img": "imagenes/Hyogoro.webp",
     "tags": {
-      "Banda": [
-        {"val": "Origen: Wano", "dif": "facil"}
-      ],
       "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"}
+        {"val": "Origen: Grand Line", "dif": "dificil"},
+        {"val": "Origen: Wano", "dif": "facil"}
       ],
       "Haki": [
         {"val": "Usuarios de haki de armadura", "dif": "dificil"},
@@ -13695,11 +13661,11 @@
     "name": "Komachiyo",
     "img": "imagenes/Komachiyo.webp",
     "tags": {
-      "Banda": [
-        {"val": "Origen: Wano", "dif": "facil"}
-      ],
       "Raza": [
         {"val": "Animales", "dif": "media"}
+      ],
+      "Origen": [
+        {"val": "Origen: Wano", "dif": "facil"}
       ]
     }
   },
@@ -13708,11 +13674,9 @@
     "name": "Otsuru",
     "img": "imagenes/Otsuru.webp",
     "tags": {
-      "Banda": [
-        {"val": "Origen: Wano", "dif": "facil"}
-      ],
       "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"}
+        {"val": "Origen: Grand Line", "dif": "dificil"},
+        {"val": "Origen: Wano", "dif": "facil"}
       ]
     }
   },
@@ -13758,8 +13722,7 @@
     "img": "imagenes/JigokuBenten.webp",
     "tags": {
       "Banda": [
-        {"val": "Piratas Bestia", "dif": "media"},
-        {"val": "Origen: Wano", "dif": "facil"}
+        {"val": "Piratas Bestia", "dif": "media"}
       ],
       "Afiliacion": [
         {"val": "Espías de Orochi", "dif": "dificil"}
@@ -13769,7 +13732,8 @@
         {"val": "Ninjas", "dif": "dificil"}
       ],
       "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"}
+        {"val": "Origen: Grand Line", "dif": "dificil"},
+        {"val": "Origen: Wano", "dif": "facil"}
       ]
     }
   },
@@ -13779,14 +13743,14 @@
     "img": "imagenes/Chome.webp",
     "tags": {
       "Banda": [
-        {"val": "Piratas Bestia", "dif": "media"},
-        {"val": "Origen: Wano", "dif": "facil"}
+        {"val": "Piratas Bestia", "dif": "media"}
       ],
       "Afiliacion": [
         {"val": "Espías de Orochi", "dif": "dificil"}
       ],
       "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"}
+        {"val": "Origen: Grand Line", "dif": "dificil"},
+        {"val": "Origen: Wano", "dif": "facil"}
       ],
       "Especialidad": [
         {"val": "Ninjas", "dif": "dificil"}
@@ -13799,14 +13763,14 @@
     "img": "imagenes/Yazaemon.webp",
     "tags": {
       "Banda": [
-        {"val": "Piratas Bestia", "dif": "media"},
-        {"val": "Origen: Wano", "dif": "facil"}
+        {"val": "Piratas Bestia", "dif": "media"}
       ],
       "Afiliacion": [
         {"val": "Espías de Orochi", "dif": "dificil"}
       ],
       "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"}
+        {"val": "Origen: Grand Line", "dif": "dificil"},
+        {"val": "Origen: Wano", "dif": "facil"}
       ],
       "Especialidad": [
         {"val": "Ninjas", "dif": "dificil"}
@@ -13819,8 +13783,7 @@
     "img": "imagenes/Fukurokuju.webp",
     "tags": {
       "Banda": [
-        {"val": "Piratas Bestia", "dif": "media"},
-        {"val": "Origen: Wano", "dif": "facil"}
+        {"val": "Piratas Bestia", "dif": "media"}
       ],
       "Afiliacion": [
         {"val": "Espías de Orochi", "dif": "dificil"}
@@ -13829,7 +13792,8 @@
         {"val": "Personajes con gafas", "dif": "dificil"}
       ],
       "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"}
+        {"val": "Origen: Grand Line", "dif": "dificil"},
+        {"val": "Origen: Wano", "dif": "facil"}
       ],
       "Especialidad": [
         {"val": "Ninjas", "dif": "dificil"}
@@ -14576,12 +14540,12 @@
     "img": "imagenes/Cowboy.webp",
     "tags": {
       "Banda": [
-        {"val": "Reino de Alabasta", "dif": "facil"},
         {"val": "Escuadrón de Súper Patos", "dif": "facil"},
         {"val": "Escuadrón de Súper Patos", "dif": "media"}
       ],
       "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"}
+        {"val": "Origen: Grand Line", "dif": "dificil"},
+        {"val": "Origen: Reino de Alabasta", "dif": "facil"}
       ],
       "Raza": [
         {"val": "Animales", "dif": "media"}
@@ -14599,12 +14563,12 @@
     "img": "imagenes/IvanX.webp",
     "tags": {
       "Banda": [
-        {"val": "Reino de Alabasta", "dif": "facil"},
         {"val": "Escuadrón de Súper Patos", "dif": "facil"},
         {"val": "Escuadrón de Súper Patos", "dif": "media"}
       ],
       "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"}
+        {"val": "Origen: Grand Line", "dif": "dificil"},
+        {"val": "Origen: Reino de Alabasta", "dif": "facil"}
       ],
       "Raza": [
         {"val": "Animales", "dif": "media"}
@@ -14622,12 +14586,12 @@
     "img": "imagenes/Kentauros.webp",
     "tags": {
       "Banda": [
-        {"val": "Reino de Alabasta", "dif": "facil"},
         {"val": "Escuadrón de Súper Patos", "dif": "facil"},
         {"val": "Escuadrón de Súper Patos", "dif": "media"}
       ],
       "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"}
+        {"val": "Origen: Grand Line", "dif": "dificil"},
+        {"val": "Origen: Reino de Alabasta", "dif": "facil"}
       ],
       "Raza": [
         {"val": "Animales", "dif": "media"}
@@ -14645,12 +14609,12 @@
     "img": "imagenes/Stomp.webp",
     "tags": {
       "Banda": [
-        {"val": "Reino de Alabasta", "dif": "facil"},
         {"val": "Escuadrón de Súper Patos", "dif": "facil"},
         {"val": "Escuadrón de Súper Patos", "dif": "media"}
       ],
       "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"}
+        {"val": "Origen: Grand Line", "dif": "dificil"},
+        {"val": "Origen: Reino de Alabasta", "dif": "facil"}
       ],
       "Raza": [
         {"val": "Animales", "dif": "media"}
@@ -14667,12 +14631,12 @@
     "img": "imagenes/BourbonJr.webp",
     "tags": {
       "Banda": [
-        {"val": "Reino de Alabasta", "dif": "facil"},
         {"val": "Escuadrón de Súper Patos", "dif": "facil"},
         {"val": "Escuadrón de Súper Patos", "dif": "media"}
       ],
       "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"}
+        {"val": "Origen: Grand Line", "dif": "dificil"},
+        {"val": "Origen: Reino de Alabasta", "dif": "facil"}
       ],
       "Raza": [
         {"val": "Animales", "dif": "media"}
@@ -14690,12 +14654,12 @@
     "img": "imagenes/Hikoichi.webp",
     "tags": {
       "Banda": [
-        {"val": "Reino de Alabasta", "dif": "facil"},
         {"val": "Escuadrón de Súper Patos", "dif": "facil"},
         {"val": "Escuadrón de Súper Patos", "dif": "media"}
       ],
       "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"}
+        {"val": "Origen: Grand Line", "dif": "dificil"},
+        {"val": "Origen: Reino de Alabasta", "dif": "facil"}
       ],
       "Raza": [
         {"val": "Animales", "dif": "media"}
@@ -14729,11 +14693,11 @@
     "img": "imagenes/Higurashi.webp",
     "tags": {
       "Banda": [
-        {"val": "Origen: Wano", "dif": "facil"},
         {"val": "Familia Kurozumi", "dif": "dificil"}
       ],
       "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"}
+        {"val": "Origen: Grand Line", "dif": "dificil"},
+        {"val": "Origen: Wano", "dif": "facil"}
       ],
       "Fruta": [
         {"val": "Fruta del diablo: Paramecia", "dif": "dificil"}
@@ -14746,11 +14710,11 @@
     "img": "imagenes/Semimaru.webp",
     "tags": {
       "Banda": [
-        {"val": "Origen: Wano", "dif": "facil"},
         {"val": "Familia Kurozumi", "dif": "dificil"}
       ],
       "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"}
+        {"val": "Origen: Grand Line", "dif": "dificil"},
+        {"val": "Origen: Wano", "dif": "facil"}
       ],
       "Fruta": [
         {"val": "Fruta del diablo: Paramecia", "dif": "dificil"}
