@@ -578,9 +578,12 @@
       color: #94a3b8; font-size: 0.8rem; text-align: right; margin: 0 0 8px; cursor: pointer;
       text-decoration: underline;
     }
+    /* Flex (no grid) para que la última fila, si queda incompleta, salga centrada y no pegada
+       a la izquierda. */
     .shop-frames-grid {
-      display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 14px;
+      display: flex; flex-wrap: wrap; justify-content: center; gap: 14px;
     }
+    .shop-frames-grid > .shop-item { width: 120px; box-sizing: border-box; }
     .shop-item {
       display: flex; flex-direction: column; align-items: center; gap: 8px;
       background: #0f172a; border: 2px solid #334155; border-radius: 10px; padding: 12px 8px;
@@ -624,6 +627,11 @@
       max-width: 460px; margin: 0 auto;
     }
     .achievements-compact .achievement-badge { width: 100%; max-width: 104px; }
+    /* Ordenador: la columna "Especiales" va sola en su fila, así que se centra (mismo ancho
+       que una de las 5 columnas) en vez de quedarse pegada a la izquierda. */
+    @media (min-width: 1100px) {
+      .achievement-column-pandaman { grid-column: 1 / -1; justify-self: center; width: calc((100% - 32px) / 5); }
+    }
     .achievement-column { display: flex; flex-direction: column; align-items: center; min-width: 0; }
     .achievement-column-header {
       font-weight: bold; color: #f8fafc; font-size: 0.95rem; text-align: center;
@@ -716,7 +724,20 @@
     .achievement-badge.unlocked.tier-marcos { border-color: #2dd4bf; }
     .achievement-badge.unlocked.tier-titulos { border-color: #a3e635; }
     .achievement-badge.unlocked.tier-pandaman { border-color: #e2e8f0; }
-    .shop-item-unavailable-btn { opacity: 0.6; cursor: pointer; font-size: 0.72rem; padding-left: 8px; padding-right: 8px; white-space: nowrap; }
+    /* Más específico que ".shop-item .action-btn" (que fija 84px de ancho): si no, "No disponible"
+       se quedaba apretado en 84px. Aquí el botón crece lo que necesite el texto. */
+    .shop-item .action-btn.shop-item-unavailable-btn { opacity: 0.6; cursor: pointer; font-size: 0.74rem; width: auto; min-width: 84px; padding: 6px 14px; }
+    /* Avatares exclusivos agrupados por personaje, en desplegables */
+    .shop-avatar-group { margin-bottom: 10px; border: 1px solid #334155; border-radius: 10px; background: rgba(15, 23, 42, 0.5); }
+    .shop-avatar-group > summary {
+      cursor: pointer; padding: 12px 14px; font-weight: bold; color: #f8fafc; list-style: none;
+      display: flex; justify-content: space-between; align-items: center;
+    }
+    .shop-avatar-group > summary::-webkit-details-marker { display: none; }
+    .shop-avatar-group > summary::after { content: "▾"; color: #94a3b8; margin-left: 10px; transition: transform 0.2s; }
+    .shop-avatar-group[open] > summary::after { transform: rotate(180deg); }
+    .shop-avatar-group-count { margin-left: auto; font-size: 0.8rem; font-weight: normal; color: #94a3b8; }
+    .shop-avatar-group .shop-frames-grid { padding: 0 12px 12px; }
     .shop-hint-bubble {
       position: fixed; z-index: 10000; max-width: 220px; padding: 8px 12px; border-radius: 10px;
       background: #0f172a; color: #f8fafc; border: 1px solid #facc15; font-size: 0.82rem; text-align: center;
@@ -779,6 +800,9 @@
     .achievement-badge.tier-pandaman .achievement-progress { display: none; }
     /* Perfil de otro usuario: sin las Berries de cada logro. */
     .achievements-compact .achievement-coins { display: none; }
+    /* Perfil de otro: solo emoji y nombre, sin barra, y todas las insignias con la misma altura. */
+    .achievements-compact .achievement-progress { display: none; }
+    .achievements-compact .achievement-badge { height: 124px; justify-content: flex-start; box-sizing: border-box; }
 
     .auth-benefits { margin: 0 0 12px; padding: 8px 10px; background: rgba(245, 158, 11, 0.1); border: 1px solid rgba(245, 158, 11, 0.4); border-radius: 8px; text-align: left; font-size: 0.82rem; }
     .auth-benefits-title { font-weight: 700; color: #f59e0b; margin-bottom: 4px; }
@@ -3754,7 +3778,7 @@
   // más abajo en este mismo archivo, así que en el momento en que se construye este array
   // todavía no existiría — usarlo aquí habría roto el script entero. Si añades avatares
   // nuevos a la Tienda, actualiza este número a mano.
-  const AVATARS_OWNED_TOTAL = 42;
+  const AVATARS_OWNED_TOTAL = 45;
   const AVATARS_OWNED_MILESTONES = [1, 5, 10, 15, 20, 25, 30, AVATARS_OWNED_TOTAL];
   // Escala de recompensa PROPIA (no la genérica ACHIEVEMENT_COIN_REWARDS): calculada para que
   // cada escalón devuelva ~25% de lo que cuesta ESE TRAMO en concreto (la diferencia de precio
@@ -4164,6 +4188,10 @@
     { id: "sanji_sky_walk", name: "Sanji Sky Walk", price: 650, img: "imagenes/exclusivas/Sanji4.webp" },
     { id: "sanji_vinsmoke", name: "Sanji Vinsmoke", price: 550, img: "imagenes/exclusivas/Sanji5.webp" },
     { id: "sanji_pierna_negra", name: "Sanji Pierna Negra", price: 450, img: "imagenes/exclusivas/Sanji6.webp" },
+    // Chopper (3)
+    { id: "chopper_monster_point", name: "Chopper Monster Point", price: 800, img: "imagenes/exclusivas/Chopper1.webp" },
+    { id: "chopper_kung_fu_point", name: "Chopper Kung Fu Point", price: 650, img: "imagenes/exclusivas/Chopper2.webp" },
+    { id: "chopper_medico", name: "Chopper Médico", price: 450, img: "imagenes/exclusivas/Chopper3.webp" },
     // Robin (6)
     { id: "quiero_vivir", name: "Robin: ¡Quiero vivir!", price: 800, img: "imagenes/exclusivas/Robin1.webp" },
     { id: "robin_gigantesco_fleur", name: "Robin Cien Fleur", price: 1400, img: "imagenes/exclusivas/Robin2.webp" },
@@ -4446,10 +4474,40 @@
       </div>`;
   }
 
+  // Los avatares se agrupan por personaje (el nombre del archivo: Luffy1.webp -> "Luffy") y cada
+  // grupo es un desplegable. Se recuerda cuáles están abiertos para que, al comprar o equipar
+  // (que repinta la Tienda), no se cierren solos.
+  const shopOpenAvatarGroups = new Set();
+  function renderShopAvatarGroups(profile) {
+    const groups = [];
+    SHOP_AVATARS.forEach(a => {
+      const m = a.img.match(/\/([A-Za-z]+)\d+\.webp$/);
+      const name = m ? m[1] : "Otros";
+      let g = groups.find(x => x.name === name);
+      if (!g) { g = { name, items: [] }; groups.push(g); }
+      g.items.push(a);
+    });
+    const owned = profile.ownedAvatars || [];
+    document.getElementById("shop-avatars-list").className = "";
+    document.getElementById("shop-avatars-list").innerHTML = groups.map(g => {
+      const have = g.items.filter(a => owned.includes(a.id)).length;
+      return `
+        <details class="shop-avatar-group" data-group="${escapeHtml(g.name)}" ${shopOpenAvatarGroups.has(g.name) ? "open" : ""}>
+          <summary>${escapeHtml(g.name)} <span class="shop-avatar-group-count">${have}/${g.items.length}</span></summary>
+          <div class="shop-frames-grid">${g.items.map(a => buildShopAvatarItemHtml(a, profile)).join("")}</div>
+        </details>`;
+    }).join("");
+    document.querySelectorAll("#shop-avatars-list details").forEach(d => {
+      d.addEventListener("toggle", () => {
+        if (d.open) shopOpenAvatarGroups.add(d.dataset.group); else shopOpenAvatarGroups.delete(d.dataset.group);
+      });
+    });
+  }
+
   function renderShopContent() {
     const profile = currentUserProfile || {};
     document.getElementById("shop-berries-balance-count").innerText = profile.berries || 0;
-    document.getElementById("shop-avatars-list").innerHTML = SHOP_AVATARS.map(a => buildShopAvatarItemHtml(a, profile)).join("");
+    renderShopAvatarGroups(profile);
     document.getElementById("shop-frames-list").innerHTML = SHOP_FRAMES.map(f => buildShopFrameItemHtml(f, profile)).join("");
     document.getElementById("shop-titles-list").innerHTML = SHOP_TITLES.map(t => buildShopTitleItemHtml(t, profile)).join("");
     // visibility, no display: así el hueco del enlace se reserva siempre, y el resto del
@@ -4874,7 +4932,7 @@
         ? `<span class="achievement-column-label achievement-column-label-desktop">${escapeHtml(col.label)}</span><span class="achievement-column-label achievement-column-label-mobile">${escapeHtml(col.mobileLabel)}</span>`
         : `<span class="achievement-column-label">${escapeHtml(col.label)}</span>`;
       return `
-        <div class="achievement-column">
+        <div class="achievement-column achievement-column-${col.tier}">
           <div class="achievement-column-header"><span class="achievement-column-icon">${icon}</span>${labelHtml}</div>
           <div class="achievement-column-badges">${badgesHtml}</div>
         </div>`;
