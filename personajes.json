@@ -17102,5 +17102,16 @@
         {"val": "Personajes con pelo blanco", "dif": "media"}
       ]
     }
+  },
+  {
+    "id": "pandaman",
+    "name": "Pandaman",
+    "img": "imagenes/Pandaman.webp",
+    "especial": true,
+    "tags": {
+      "Recompensa": [
+        {"val": "Recompensa: tres mil millones o más", "dif": "dificil"}
+      ]
+    }
   }
 ]

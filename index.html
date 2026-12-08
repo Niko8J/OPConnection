@@ -618,6 +618,12 @@
       display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; align-items: stretch;
       max-width: 100%;
     }
+    /* Perfil de otro jugador: lista de 12 logros en filas de 4, sin columnas ni cabeceras. */
+    .achievements-columns.achievements-compact {
+      grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; justify-items: center;
+      max-width: 460px; margin: 0 auto;
+    }
+    .achievements-compact .achievement-badge { width: 100%; max-width: 104px; }
     .achievement-column { display: flex; flex-direction: column; align-items: center; min-width: 0; }
     .achievement-column-header {
       font-weight: bold; color: #f8fafc; font-size: 0.95rem; text-align: center;
@@ -670,6 +676,7 @@
        columna, filas con wrap), que ya funciona bien en pantallas más estrechas. */
     @media (max-width: 1099px) {
       .achievements-columns { grid-template-columns: 1fr; gap: 0; }
+      .achievements-columns.achievements-compact { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
       .achievement-column-badges { flex-direction: row; flex-wrap: wrap; justify-content: center; }
       /* En una sola columna (móvil), la línea ya no separa el nombre de sus propias insignias
          (no hace falta, van juntos) — separa un grupo de dificultad del siguiente, así que se
@@ -708,6 +715,13 @@
     .achievement-badge.unlocked.tier-avatares { border-color: #f472b6; }
     .achievement-badge.unlocked.tier-marcos { border-color: #2dd4bf; }
     .achievement-badge.unlocked.tier-titulos { border-color: #a3e635; }
+    .achievement-badge.unlocked.tier-pandaman { border-color: #e2e8f0; }
+    .shop-item-unavailable-btn { opacity: 0.6; cursor: pointer; }
+    .shop-hint-bubble {
+      position: fixed; z-index: 10000; max-width: 220px; padding: 8px 12px; border-radius: 10px;
+      background: #0f172a; color: #f8fafc; border: 1px solid #facc15; font-size: 0.82rem; text-align: center;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.5); pointer-events: none;
+    }
     .achievement-icon { font-size: 2rem; line-height: 1; }
     /* Aviso de "Próximamente" (logros de Ranking desactivados, ver RANKING_ACHIEVEMENTS_ENABLED):
        la insignia real (con su nombre/barra/Berries de verdad) se queda tal cual por debajo —
@@ -1013,6 +1027,42 @@
       .card:hover { border-color: #f59e0b; }
     }
     .card.selected { border-color: #f59e0b; box-shadow: 0 0 10px #f59e0b; transform: scale(0.96); }
+    /* Carta especial (Pandaman): al aparecer lanza un destello dorado y un brillo que cruza la
+       carta una vez; después se queda con un borde dorado y un resplandor suave que "respira".
+       Solo se aplica si la carta NO está seleccionada (la selección naranja sigue mandando). */
+    .card.card-especial { position: relative; }
+    .card.card-especial::after {
+      content: ""; position: absolute; inset: -20% -60%;
+      background: linear-gradient(115deg, transparent 38%, rgba(255,255,255,0.0) 42%, rgba(255,246,196,0.95) 50%, rgba(255,255,255,0.0) 58%, transparent 62%);
+      transform: translateX(-120%); pointer-events: none;
+      animation: especial-barrido 1.4s ease-out 0.35s 1 forwards, especial-barrido-suave 5s ease-in-out 3.2s infinite;
+    }
+    .card.card-especial:not(.selected) {
+      border-color: #facc15;
+      animation: especial-entrada 1.6s cubic-bezier(.2,.8,.2,1) 1, especial-respira 2.8s ease-in-out 1.6s infinite;
+    }
+    @keyframes especial-entrada {
+      0%   { transform: scale(0.6); opacity: 0; box-shadow: 0 0 0 0 rgba(250,204,21,0); }
+      35%  { transform: scale(1.18); opacity: 1; box-shadow: 0 0 28px 10px rgba(250,204,21,0.95), 0 0 60px 22px rgba(250,204,21,0.45); }
+      70%  { transform: scale(0.97); box-shadow: 0 0 18px 6px rgba(250,204,21,0.7); }
+      100% { transform: scale(1); box-shadow: 0 0 10px 3px rgba(250,204,21,0.55); }
+    }
+    @keyframes especial-respira {
+      0%, 100% { box-shadow: 0 0 8px 2px rgba(250,204,21,0.45); }
+      50%      { box-shadow: 0 0 16px 5px rgba(250,204,21,0.8); }
+    }
+    @keyframes especial-barrido {
+      0%   { transform: translateX(-120%); }
+      100% { transform: translateX(120%); }
+    }
+    @keyframes especial-barrido-suave {
+      0%, 70% { transform: translateX(-120%); }
+      100%    { transform: translateX(120%); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .card.card-especial::after { animation: none; display: none; }
+      .card.card-especial:not(.selected) { animation: none; box-shadow: 0 0 10px 3px rgba(250,204,21,0.55); }
+    }
 
     .controls {
       display: flex;
@@ -1980,10 +2030,12 @@
   // "Editar perfil".
   const DEFAULT_AVATAR_IMG = "imagenes/Luffy.webp";
 
-  function getAvailableAvatarCharacters(viewedCharacterIds) {
+  function getAvailableAvatarCharacters(viewedCharacterIds, pandamanFound) {
     const allowedIds = new Set([...STARTER_AVATAR_CHARACTER_IDS, ...(viewedCharacterIds || [])]);
     return database
-      .filter(char => allowedIds.has(char.id))
+      // Los personajes "especiales" (Pandaman) solo se ofrecen como avatar cuando el jugador
+      // los ha conseguido de verdad (superando el panel en el que salieron), no con solo verlos.
+      .filter(char => allowedIds.has(char.id) && (!char.especial || pandamanFound))
       .sort((a, b) => a.name.localeCompare(b.name, 'es', { sensitivity: 'base', ignorePunctuation: true }));
   }
 
@@ -1995,7 +2047,7 @@
   function getAvailableAvatarOptions(profile) {
     const unlocked = new Set((profile && profile.unlockedAltAvatars) || []);
     const options = [];
-    getAvailableAvatarCharacters(profile && profile.viewedCharacters).forEach(char => {
+    getAvailableAvatarCharacters(profile && profile.viewedCharacters, !!(profile && profile.pandamanFound)).forEach(char => {
       options.push({ img: char.img, name: char.name, search: char.name });
       if (!char.imgAlt) return;
       const seen = new Set([char.img]);
@@ -3476,7 +3528,7 @@
   // columna puede haber varios logros (p. ej. 3/7/30 días seguidos), todos con el mismo icono.
   const ACHIEVEMENT_TIER_ICONS = {
     novato: "🥉", supernova: "🥈", yonko: "🥇", infinito: "💎", ranking: "🏆",
-    compartidas: "📤", personajes: "👁️", categorias: "🗂️", avatares: "👤", marcos: "🖼️", titulos: "🏷️"
+    compartidas: "📤", personajes: "👁️", categorias: "🗂️", avatares: "👤", marcos: "🖼️", titulos: "🏷️", pandaman: "🐼"
   };
 
   // Berries que da cada logro según su POSICIÓN dentro de su columna (1º = el más fácil, 8º =
@@ -3753,7 +3805,9 @@
     }));
   }
 
-  const TITLES_OWNED_TOTAL = 15;
+  // 16 = los 15 que se compran + "Amigo de Pandaman" (que se consigue encontrando a Pandaman).
+  // Si añades títulos a la Tienda, actualiza este número a mano.
+  const TITLES_OWNED_TOTAL = 16;
   const TITLES_OWNED_MILESTONES = [1, 5, 10, TITLES_OWNED_TOTAL];
   // Mismo criterio que AVATARS_OWNED_REWARDS (~25% del coste de cada tramo, sin solaparse).
   const TITLES_OWNED_REWARDS = [50, 300, 1000, 2500];
@@ -3763,16 +3817,31 @@
       id: `titulos_${n}`,
       tier: "titulos",
       coins: TITLES_OWNED_REWARDS[index],
-      name: n === 1 ? "Compra tu primer título" : n >= TITLES_OWNED_TOTAL ? "Compra todos los títulos" : `Compra ${n} títulos distintos`,
-      nameLines: n === 1 ? ["Compra tu", "primer", "título"] : n >= TITLES_OWNED_TOTAL ? ["Compra", "todos los", "títulos"] : [`Compra ${n}`, "títulos", "distintos"],
+      name: n === 1 ? "Consigue tu primer título" : n >= TITLES_OWNED_TOTAL ? "Consigue todos los títulos" : `Consigue ${n} títulos distintos`,
+      nameLines: n === 1 ? ["Consigue tu", "primer", "título"] : n >= TITLES_OWNED_TOTAL ? ["Consigue", "todos los", "títulos"] : [`Consigue ${n}`, "títulos", "distintos"],
       description: n === 1
-        ? "Compra tu primer título para el perfil"
+        ? "Consigue tu primer título para el perfil"
         : n >= TITLES_OWNED_TOTAL
-          ? `Compra los ${TITLES_OWNED_TOTAL} títulos de la Tienda`
-          : `Compra ${n} títulos distintos de la Tienda`,
+          ? `Consigue los ${TITLES_OWNED_TOTAL} títulos de la Tienda`
+          : `Consigue ${n} títulos distintos de la Tienda`,
       check: profile => (profile.ownedTitles || []).length >= n,
       progress: profile => ({ current: (profile.ownedTitles || []).length, target: n })
     }));
+  }
+
+  // Logro secreto: se consigue superando un panel de Infinito en el que ha aparecido Pandaman
+  // (ver recordPandamanFound). Las 1000 Berries salen de aquí, no de encontrarlo en sí.
+  function buildPandamanAchievements() {
+    return [{
+      id: "encuentra_pandaman",
+      tier: "pandaman",
+      coins: 1000,
+      name: "Encuentra a Pandaman",
+      nameLines: ["Encuentra a", "Pandaman"],
+      description: "Supera un panel de Infinito en el que haya aparecido Pandaman",
+      check: profile => !!profile.pandamanFound,
+      progress: profile => ({ current: profile.pandamanFound ? 1 : 0, target: 1 })
+    }];
   }
 
   const ACHIEVEMENTS = [
@@ -3787,7 +3856,8 @@
     ...buildCategoriesViewedAchievements(),
     ...buildAvatarsOwnedAchievements(),
     ...buildFramesOwnedAchievements(),
-    ...buildTitlesOwnedAchievements()
+    ...buildTitlesOwnedAchievements(),
+    ...buildPandamanAchievements()
   ];
 
   // ---------- Sistema de monedas (Berries) ----------
@@ -3801,6 +3871,20 @@
   // Usamos una transacción de Firestore (lee el estado actual justo antes de escribir) para
   // que, aunque esta función se llame varias veces seguidas desde sitios distintos casi a la
   // vez, nunca se pueda pagar el mismo logro dos veces.
+  // Los logros conseguidos se copian también al perfil PÚBLICO, para que quien mire tu perfil vea
+  // los que dependen de lo que posees (avatares, marcos, títulos) y de Pandaman, datos que solo
+  // están en tu perfil privado. Solo se escribe cuando cambia la cantidad, no en cada comprobación.
+  let publishedClaimedCount = -1;
+  async function publishClaimedAchievements(list) {
+    if (!currentUser || !Array.isArray(list) || list.length === 0 || list.length === publishedClaimedCount) return;
+    try {
+      await db.collection("publicProfiles").doc(currentUser.uid).set({ claimedAchievements: list }, { merge: true });
+      publishedClaimedCount = list.length;
+    } catch (e) {
+      console.error("No se pudieron publicar los logros conseguidos:", e);
+    }
+  }
+
   async function checkAndAwardAchievementCoins() {
     if (!currentUser) return null;
 
@@ -3842,6 +3926,7 @@
         currentUserProfile.claimedAchievements = result.claimedAchievements;
         updateAuthUI(); // refresca la cifra de Berries del menú al momento
       }
+      publishClaimedAchievements(result ? result.claimedAchievements : (currentUserProfile && currentUserProfile.claimedAchievements));
       return result;
     } catch (e) {
       console.error("No se pudo comprobar/pagar Berries por logros nuevos:", e);
@@ -4115,7 +4200,9 @@
     { id: "maestro_haki", name: "Maestro del Haki", price: 1650 },
     { id: "yonko", name: "Yonko", price: 2000 },
     { id: "gran_flota_sombrero_paja", name: "Gran Flota de Sombrero de Paja", price: 2450 },
-    { id: "rey_piratas", name: "Rey de los Piratas", price: 3000 }
+    { id: "rey_piratas", name: "Rey de los Piratas", price: 3000 },
+    // No se compra: se consigue superando un panel de Infinito en el que aparezca Pandaman.
+    { id: "amigo_pandaman", name: "Amigo de Pandaman", price: 0, unavailable: true }
   ];
 
   // Devuelve la lista de artículos y los nombres de campo (Firestore) que le corresponden a
@@ -4193,6 +4280,7 @@
     const { list, ownedField } = getShopCategoryInfo(category);
     const item = list.find(i => i.id === itemId);
     if (!item) return { error: "no_existe" };
+    if (item.unavailable) return { error: "no_disponible" };
 
     try {
       const docRef = db.collection("users").doc(currentUser.uid);
@@ -4310,6 +4398,8 @@
       actionHtml = `<button class="action-btn shop-item-equipped-btn" disabled>Equipado</button>`;
     } else if (owned) {
       actionHtml = `<button class="action-btn" onclick="handleEquipClick('titles', '${title.id}')">Equipar</button>`;
+    } else if (title.unavailable) {
+      actionHtml = `<button class="action-btn shop-item-unavailable-btn" onclick="showShopUnavailableHint(this, 'Encuentra a Pandaman para conseguirlo')">No disponible</button>`;
     } else {
       const canAfford = (profile.berries || 0) >= title.price;
       actionHtml = `
@@ -4363,6 +4453,30 @@
     document.getElementById("shop-frames-unequip").style.visibility = profile.equippedFrameId ? "visible" : "hidden";
     document.getElementById("shop-titles-unequip").style.visibility = profile.equippedTitleId ? "visible" : "hidden";
     document.getElementById("shop-error").innerText = "";
+  }
+
+  // Burbuja pequeña junto a un botón "No disponible" de la Tienda, que explica cómo conseguir
+  // el artículo. Se cierra sola a los pocos segundos o al tocar en cualquier otro sitio.
+  let shopHintTimer = null;
+  function showShopUnavailableHint(btn, text) {
+    const old = document.getElementById("shop-hint-bubble");
+    if (old) old.remove();
+    clearTimeout(shopHintTimer);
+    const bubble = document.createElement("div");
+    bubble.id = "shop-hint-bubble";
+    bubble.className = "shop-hint-bubble";
+    bubble.textContent = text;
+    document.body.appendChild(bubble);
+    const r = btn.getBoundingClientRect();
+    const bw = bubble.offsetWidth;
+    let left = r.left + r.width / 2 - bw / 2;
+    left = Math.max(8, Math.min(left, window.innerWidth - bw - 8));
+    bubble.style.left = left + "px";
+    bubble.style.top = Math.max(8, r.top - bubble.offsetHeight - 10) + "px";
+    const close = () => { bubble.remove(); document.removeEventListener("click", onDoc, true); };
+    const onDoc = ev => { if (ev.target !== btn) close(); };
+    setTimeout(() => document.addEventListener("click", onDoc, true), 0);
+    shopHintTimer = setTimeout(close, 3200);
   }
 
   async function handlePurchaseClick(category, itemId) {
@@ -4426,7 +4540,8 @@
     { tier: "personajes", label: "Personajes" },
     { tier: "categorias", label: "Categorías" },
     { tier: "avatares", label: "Avatares exclusivos" },
-    { subColumns: [{ tier: "marcos", label: "Marcos" }, { tier: "titulos", label: "Títulos" }], label: "Marcos y Títulos" }
+    { subColumns: [{ tier: "marcos", label: "Marcos" }, { tier: "titulos", label: "Títulos" }], label: "Marcos y Títulos" },
+    { tier: "pandaman", label: "Especiales" }
     // Ranking: oculto a propósito mientras RANKING_ACHIEVEMENTS_ENABLED sea false (muy pocos
     // jugadores compitiendo entre sí todavía) — los logros en sí siguen definidos tal cual en
     // ACHIEVEMENTS (buildRankingPositionAchievements), solo no se muestran como columna. Con 10
@@ -4697,7 +4812,24 @@
     };
   }
 
-  function buildAchievementsHtml(profile) {
+  // Vista del perfil de OTRO jugador: sin cabeceras de categoría, una sola lista con el logro más
+  // alto conseguido de cada categoría (12: las 11 de siempre, con Marcos y Títulos por separado,
+  // más el de Pandaman), en filas de 4. Si en una categoría no ha conseguido ninguno, se muestra
+  // el primero (en gris) para no dejar huecos.
+  function buildCompactAchievementsHtml(profile) {
+    const tiers = ACHIEVEMENT_COLUMNS.flatMap(col => col.subColumns ? col.subColumns.map(s => s.tier) : [col.tier]);
+    return tiers.map(tier => {
+      const list = ACHIEVEMENTS.filter(a => a.tier === tier);
+      if (list.length === 0) return "";
+      const isUnlocked = a => (profile.claimedAchievements || []).includes(a.id) || a.check(profile);
+      let best = list[0];
+      list.forEach(a => { if (isUnlocked(a)) best = a; });
+      return buildAchievementBadgeHtml(best, profile);
+    }).join("");
+  }
+
+  function buildAchievementsHtml(profile, compact) {
+    if (compact) return buildCompactAchievementsHtml(profile);
     return ACHIEVEMENT_COLUMNS.map(col => {
       if (col.subColumns) {
         // Caso especial: dos progresiones separadas dentro de la MISMA columna (para no pasar
@@ -4857,7 +4989,9 @@
       const profileStats = buildProfileStatsHtml(profile);
       document.getElementById("profile-stats-content").innerHTML = profileStats.html;
       animateProfileStatsBar(profileStats.totalWins, profileStats.totalLosses);
-      document.getElementById("profile-modal-achievements").innerHTML = buildAchievementsHtml(profile);
+      const achievementsEl = document.getElementById("profile-modal-achievements");
+      achievementsEl.classList.toggle("achievements-compact", !isOwnProfile);
+      achievementsEl.innerHTML = buildAchievementsHtml(profile, !isOwnProfile);
       document.getElementById("profile-modal-edit-btn").style.display = isOwnProfile ? "inline-block" : "none";
       document.getElementById("profile-tab-shop-btn").style.display = isOwnProfile ? "inline-block" : "none";
 
@@ -6359,6 +6493,13 @@
   // Elige los 4 personajes de un grupo, forzando que se incluya un miembro "no evidente"
   // cuando el grupo lo requiere y el panel es difícil o Infinito.
   function pickCharsForGroup(groupName, exclusiveChars, difficulty, isInfinite) {
+    // Pandaman: solo en Infinito y solo en su grupo, con su probabilidad. Entra como uno de los
+    // 4 elegidos (junto a 3 del grupo, ya comprobados como sin solapes con las otras categorías).
+    // OJO: PANDAMAN_* están declaradas más abajo; esto solo se ejecuta cuando ya existen.
+    if (isInfinite && groupName === PANDAMAN_GROUP && Math.random() < PANDAMAN_CHANCE) {
+      const pandaman = database.find(c => c.id === PANDAMAN_ID);
+      if (pandaman) return shuffle([pandaman, ...shuffle(exclusiveChars).slice(0, 3)]);
+    }
     const mustIncludeIds = (difficulty === "dificil" || difficulty === "media" || isInfinite)
       ? HARD_MODE_MUST_INCLUDE_ONE_OF[groupName]
       : null;
@@ -6397,6 +6538,9 @@
     let tagGroups = {};
 
     database.forEach(char => {
+      // Los personajes "especiales" (Pandaman) no entran nunca en el sorteo normal: solo los
+      // añade a mano generateNewBoard con su probabilidad propia (ver maybeInjectPandaman).
+      if (char.especial) return;
       if (char.tags) {
         Object.entries(char.tags).forEach(([key, tagData]) => {
           const entries = parseTagEntries(tagData);
@@ -6535,6 +6679,49 @@
 
     if (!selectedGroups) return { error: "sin-solucion" };
     return { groups: selectedGroups };
+  }
+
+  // ---------- Pandaman (personaje especial, solo en Infinito) ----------
+  //
+  // Cuando en un panel de Infinito sale la categoría de recompensa de tres mil millones o más,
+  // hay una probabilidad baja de que Pandaman sea uno de los 4 personajes que se eligen para
+  // ella (se genera directamente así, no se sustituye a nadie después: ver pickCharsForGroup).
+  // Si el jugador supera ese panel, consigue el título "Amigo de Pandaman", su avatar y el logro
+  // "Encuentra a Pandaman" (que es quien da las Berries). Pandaman está en el JSON con
+  // "especial": true, para que cuente como personaje, pero el sorteo normal lo ignora (ver
+  // buildBoardGroups).
+  const PANDAMAN_ID = "pandaman";
+  const PANDAMAN_GROUP = "Recompensa: Recompensa: tres mil millones o más";
+  const PANDAMAN_CHANCE = 0.10; // 1 de cada 10 veces que sale ese grupo en Infinito
+  const PANDAMAN_TITLE_ID = "amigo_pandaman";
+
+  function panelHasPandaman() {
+    return currentCategories.some(cat => cat.items.some(item => item.id === PANDAMAN_ID));
+  }
+
+  // Al superar un panel de Infinito con Pandaman: marca que lo has encontrado, te da el título
+  // y comprueba los logros (el de "Encuentra a Pandaman" paga sus Berries por el sistema normal).
+  async function recordPandamanFound() {
+    if (!currentUser) return;
+    const alreadyFound = !!(currentUserProfile && currentUserProfile.pandamanFound);
+    try {
+      await Promise.all([
+        db.collection("users").doc(currentUser.uid).set({
+          pandamanFound: true,
+          ownedTitles: firebase.firestore.FieldValue.arrayUnion(PANDAMAN_TITLE_ID)
+        }, { merge: true }),
+        db.collection("publicProfiles").doc(currentUser.uid).set({ pandamanFound: true }, { merge: true })
+      ]);
+      currentUserProfile = currentUserProfile || {};
+      currentUserProfile.pandamanFound = true;
+      const owned = new Set(currentUserProfile.ownedTitles || []);
+      owned.add(PANDAMAN_TITLE_ID);
+      currentUserProfile.ownedTitles = [...owned];
+      if (!alreadyFound) showToast("🐼 ¡Has encontrado a Pandaman! Título «Amigo de Pandaman» desbloqueado", "toast-achievement", 4200);
+      checkAndAwardAchievementCoinsWithToast();
+    } catch (e) {
+      console.error("No se pudo guardar el hallazgo de Pandaman:", e);
+    }
   }
 
   function generateNewBoard() {
@@ -6822,7 +7009,7 @@
     cards = [];
     currentCategories.forEach(cat => {
       if (solvedNames.has(cat.name)) return; // ya está como bloque resuelto, no como carta suelta
-      cat.items.forEach(item => cards.push({ name: item.name, img: item.img, category: cat.name }));
+      cat.items.forEach(item => cards.push({ id: item.id, name: item.name, img: item.img, category: cat.name }));
     });
     cards = shuffle(cards);
 
@@ -7624,7 +7811,7 @@
     cards = [];
     currentCategories.forEach(cat => {
       if (solvedNames.has(cat.name)) return; // ya está como bloque resuelto, no como carta suelta
-      cat.items.forEach(item => cards.push({ name: item.name, img: item.img, category: cat.name }));
+      cat.items.forEach(item => cards.push({ id: item.id, name: item.name, img: item.img, category: cat.name }));
     });
 
     // Usamos el orden EXACTO en que quedaron las tarjetas sin resolver al terminar la partida
@@ -7764,7 +7951,7 @@
 
     currentCategories.forEach(cat => {
       cat.items.forEach(item => {
-        cards.push({ name: item.name, img: item.img, category: cat.name });
+        cards.push({ id: item.id, name: item.name, img: item.img, category: cat.name });
       });
     });
 
@@ -8004,7 +8191,7 @@
 
     cards.forEach((card, index) => {
       const cardEl = document.createElement("div");
-      cardEl.className = `card ${selectedCards.includes(index) ? 'selected' : ''}`;
+      cardEl.className = `card ${selectedCards.includes(index) ? 'selected' : ''}${card.id === PANDAMAN_ID ? ' card-especial' : ''}`;
       cardEl.dataset.index = index;
       
       const imgEl = document.createElement("img");
@@ -8170,6 +8357,7 @@
     saveInfiniteState();
     updateBestStreakIfNeeded();
     awardPanelCoins(INFINITE_PANEL_COINS);
+    if (panelHasPandaman()) recordPandamanFound();
     incrementUserTotalResult("infinito", true); // cada panel de Infinito cuenta por separado, no solo al final de la racha
 
     disableGameControls();
