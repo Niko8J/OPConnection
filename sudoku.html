@@ -796,7 +796,9 @@
           const nuevos = [];
           SUD_STREAK_MILESTONES.forEach((n, i) => {
             const id = `racha_sudoku_${n}`;
-            if (newBest >= n && !claimed.has(id)) {
+            // Solo se cobra UN logro por victoria (las reglas de Firestore no admiten más en una
+            // misma escritura); si quedara alguno más pendiente, la web principal lo cobra después.
+            if (nuevos.length === 0 && newBest >= n && !claimed.has(id)) {
               claimed.add(id);
               coinsLogros += SUD_ACHIEVEMENT_COIN_REWARDS[i];
               nuevos.push(n === 1 ? "Gana tu primer sudoku" : `Racha de ${n} sudokus`);
