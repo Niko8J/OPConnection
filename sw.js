@@ -1,7 +1,7 @@
 // Service worker de OPConnection: SOLO guarda en el dispositivo las fotos de /imagenes/.
 // El resto (index.html, JSON, Firebase...) no se toca, así que las actualizaciones del juego
 // siguen llegando igual que siempre.
-const CACHE = "opconnection-imagenes-v1";
+const CACHE = "opconnection-imagenes-v2";
 const MAX_ENTRADAS = 3000; // por encima del total de fotos del juego: solo es un tope de seguridad
 
 self.addEventListener("install", () => self.skipWaiting());
