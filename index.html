@@ -347,6 +347,10 @@
     .modal-content.friends-modal-content { height: min(600px, var(--modal-max-h)); }
     .ranking-subtitle { color: #94a3b8; font-size: 0.85rem; margin-bottom: 10px; text-align: center; }
     .ranking-list { max-height: var(--ranking-list-max-h); overflow-y: auto; }
+    /* Con sesión iniciada (pestañas Global/Amigos) el Ranking mantiene siempre la misma altura, la
+       más alta posible, para que no "baile" al cambiar de pestaña aunque quede hueco debajo. */
+    .ranking-fixed .ranking-list { height: var(--ranking-list-max-h); }
+    .ranking-fixed .ranking-subtitle { min-height: 2.6em; }
     .ranking-row { display: flex; align-items: center; gap: 14px; padding: 12px 6px; border-bottom: 1px solid #1e293b; cursor: pointer; border-radius: 8px; }
 
     /* Modal del calendario de paneles pasados. Más estrecho que el resto (es una rejilla de 7
@@ -516,7 +520,7 @@
       display: block; padding: 3px 14px; border-radius: 11.5px; background: rgba(15, 23, 42, 0.9);
       font-size: 0.85rem; font-style: italic;
     }
-    .profile-modal-actions { display: flex; gap: 10px; justify-content: center; align-items: center; flex-wrap: nowrap; margin-bottom: 14px; min-height: 40px; }
+    .profile-modal-actions { display: flex; gap: 10px; justify-content: center; align-items: center; flex-wrap: nowrap; margin-bottom: 14px; min-height: 36px; }
     .profile-blocked-note { color: #94a3b8; font-size: 0.9rem; font-weight: bold; }
     /* Los botones de acción del perfil van siempre en una sola línea: con tamaño normal, y solo en
        pantallas muy estrechas se ajustan un poco para que quepan. */
@@ -5765,6 +5769,7 @@
   function updateRankingTabsUI() {
     const tabs = document.getElementById("ranking-tabs");
     tabs.style.display = currentUser ? "flex" : "none";
+    document.querySelector("#ranking-modal .modal-content").classList.toggle("ranking-fixed", !!currentUser);
     document.getElementById("ranking-tab-global-btn").classList.toggle("active", rankingTab === "global");
     document.getElementById("ranking-tab-friends-btn").classList.toggle("active", rankingTab === "friends");
     document.getElementById("ranking-subtitle").textContent = rankingTab === "friends"
