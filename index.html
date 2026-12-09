@@ -135,6 +135,11 @@
     }
     .fr-sec-toggle .fr-count { background: #334155; color: #f8fafc; border-radius: 10px; padding: 1px 8px; }
     .fr-sec-toggle .fr-count.has { background: #a855f7; }
+    .fr-tabs { display: flex; gap: 8px; margin: 2px 0 8px; }
+    .fr-tab { flex: 1; display: flex; align-items: center; justify-content: center; gap: 6px; padding: 9px 6px; background: #1e293b; border: 2px solid #334155; border-radius: 10px; color: #94a3b8; font-size: 0.9rem; font-weight: bold; cursor: pointer; font-family: inherit; }
+    .fr-tab.on { color: #f8fafc; border-color: #f59e0b; }
+    .fr-tab .fr-count { background: #334155; color: #f8fafc; border-radius: 10px; padding: 0 8px; font-size: 0.8rem; }
+    .fr-tab .fr-count.has { background: #a855f7; }
     .fr-sec-title { font-size: 0.8rem; font-weight: bold; color: #94a3b8; text-transform: uppercase; margin: 14px 0 6px; }
     .fr-box { background: #1e293b; border: 2px solid #334155; border-radius: 10px; padding: 2px 10px; }
     .fr-box.pending { border-color: #a855f7; }
@@ -337,6 +342,9 @@
        también puede llegar a tocar el límite estándar (85vh) y dejar poco hueco alrededor en
        móvil para pulsar fuera y cerrarlo. */
     .modal-content.ranking-modal-content { max-width: 560px; text-align: left; }
+    /* Altura fija (la de la vista más alta, con tope por pantalla) para que el panel de Amigos no
+       "baile" al plegar secciones o buscar; si hay más contenido, se hace scroll dentro. */
+    .modal-content.friends-modal-content { height: min(600px, var(--modal-max-h)); }
     .ranking-subtitle { color: #94a3b8; font-size: 0.85rem; margin-bottom: 10px; text-align: center; }
     .ranking-list { max-height: var(--ranking-list-max-h); overflow-y: auto; }
     .ranking-row { display: flex; align-items: center; gap: 14px; padding: 12px 6px; border-bottom: 1px solid #1e293b; cursor: pointer; border-radius: 8px; }
@@ -1844,12 +1852,12 @@
 </div>
 
 <div id="friends-modal" class="modal-overlay" onclick="closeFriendsModalOnOverlay(event)">
-  <div class="modal-content ranking-modal-content">
+  <div class="modal-content ranking-modal-content friends-modal-content">
     <button class="close-btn" onclick="closeFriendsModal()">&times;</button>
     <div class="modal-scroll-area">
       <h2 style="text-align: center; margin-bottom: 6px;">👥 Amigos</h2>
-      <div id="friends-requests"></div>
       <input id="friends-search-input" class="auth-input" type="text" maxlength="30" autocomplete="off" placeholder="Buscar amigos o jugadores..." oninput="onFriendsSearchInput()">
+      <div id="friends-requests"></div>
       <div id="friends-results"></div>
     </div>
   </div>
@@ -5227,7 +5235,6 @@
   // IMPORTANTE — esto necesita reglas nuevas en Firestore (aparte de este archivo): una colección
   // "friendships" y una subcolección "users/{userId}/blocked". Están en el archivo de reglas
   // completas que acompaña a esta versión.
-  const FRIENDS_REQUESTS_OPEN_KEY = "opconnection-friends-requests-open";
   let friendships = [];          // [{ id, other, requester, status }] de la cuenta actual
   let friendsUnsub = null;       // para dejar de escuchar al cerrar sesión
   let friendsListenerUid = null;
@@ -5329,7 +5336,7 @@
         <img class="fr-av" style="${getFrameInlineStyle(data.equippedFrameId)}" src="${escapeHtml(avatarSrc)}" alt="" onerror="this.src='https://dummyimage.com/100x100/334155/ffffff.png&text=?'">
         <div class="fr-info">
           <div class="fr-name">${escapeHtml(data.username || "Jugador")}</div>
-          <div class="fr-sub">${subHtml || friendLine(data)}</div>
+          <div class="fr-sub">${subHtml ? subHtml.charAt(0).toUpperCase() + subHtml.slice(1) : friendLine(data)}</div>
         </div>
         <div class="fr-actions" onclick="event.stopPropagation()">${actionsHtml}</div>
       </div>`;
@@ -5343,27 +5350,41 @@
     return `<button class="fr-btn add" onclick="sendFriendRequest('${uid}')">➕ Añadir</button>`;
   }
 
-  function isFriendsRequestsOpen() {
-    try { return localStorage.getItem(FRIENDS_REQUESTS_OPEN_KEY) !== "0"; } catch (e) { return true; }
+  // Secciones plegables del panel (se recuerda si estaban abiertas o cerradas).
+  const FRIENDS_REQUESTS_OPEN_KEY = "opconnection-friends-requests-open";
+  const FRIENDS_LIST_OPEN_KEY = "opconnection-friends-list-open";
+  function isFriendsSectionOpen(key) {
+    try { return localStorage.getItem(key) !== "0"; } catch (e) { return true; }
   }
-  function toggleFriendsRequests() {
-    try { localStorage.setItem(FRIENDS_REQUESTS_OPEN_KEY, isFriendsRequestsOpen() ? "0" : "1"); } catch (e) {}
+  function toggleFriendsSection(key) {
+    try { localStorage.setItem(key, isFriendsSectionOpen(key) ? "0" : "1"); } catch (e) {}
     renderFriendsRequests();
+    renderFriendsResults();
   }
+  let friendsReqTab = "in";
+  function setFriendsReqTab(t) { friendsReqTab = t; renderFriendsRequests(); }
+  function getSentRequestUids() { return friendships.filter(f => f.status === "pending" && f.requester === currentUser.uid).map(f => f.other); }
 
   function renderFriendsRequests() {
     const host = document.getElementById("friends-requests");
+    const q = (document.getElementById("friends-search-input").value || "").trim();
+    if (q) { host.innerHTML = ""; return; } // mientras se busca, solo resultados
     const incoming = getIncomingRequestUids();
-    const open = isFriendsRequestsOpen();
-    let html = `<div class="fr-sec-toggle" onclick="toggleFriendsRequests()"><span>${open ? "▾" : "▸"}</span>Solicitudes<span class="fr-count${incoming.length ? " has" : ""}">${incoming.length}</span></div>`;
+    const sent = getSentRequestUids();
+    const open = isFriendsSectionOpen(FRIENDS_REQUESTS_OPEN_KEY);
+    const nameOf = uid => ((friendProfilesCache[uid] && friendProfilesCache[uid].username) || "");
+    const byName = (a, b) => nameOf(a).toLowerCase().localeCompare(nameOf(b).toLowerCase());
+    const row = (uid, rel, sub) => friendRowHtml(uid, friendProfilesCache[uid] || { username: "Jugador" }, friendActionsHtml(uid, rel), sub);
+    let html = `<div class="fr-sec-toggle" onclick="toggleFriendsSection(FRIENDS_REQUESTS_OPEN_KEY)"><span>${open ? "▾" : "▸"}</span>Solicitudes<span class="fr-count${incoming.length ? " has" : ""}">${incoming.length}</span></div>`;
     if (open) {
-      if (incoming.length === 0) {
-        html += '<div class="fr-empty">No tienes solicitudes pendientes.</div>';
+      const tab = (id, label, n) => `<button class="fr-tab${friendsReqTab === id ? " on" : ""}" onclick="setFriendsReqTab('${id}')">${label}<span class="fr-count${id === "in" && n ? " has" : ""}">${n}</span></button>`;
+      html += `<div class="fr-tabs">${tab("in", "📨 Recibidas", incoming.length)}${tab("out", "📤 Enviadas", sent.length)}</div>`;
+      const list = friendsReqTab === "in" ? incoming : sent;
+      if (list.length === 0) {
+        html += `<div class="fr-empty">${friendsReqTab === "in" ? "No tienes solicitudes recibidas." : "No tienes solicitudes enviadas pendientes."}</div>`;
       } else {
-        html += '<div class="fr-box pending">' + incoming.map(uid => {
-          const data = friendProfilesCache[uid] || { username: "Jugador" };
-          return friendRowHtml(uid, data, friendActionsHtml(uid, "incoming"), "quiere ser tu amigo");
-        }).join("") + "</div>";
+        html += `<div class="fr-box${friendsReqTab === "in" ? " pending" : ""}">` + [...list].sort(byName).map(uid =>
+          friendsReqTab === "in" ? row(uid, "incoming", "quiere ser tu amigo") : row(uid, "sent", "pendiente de respuesta")).join("") + "</div>";
       }
     }
     host.innerHTML = html;
@@ -5379,8 +5400,11 @@
     let html = "";
 
     if (!q) {
-      html += `<div class="fr-sec-title">Tus amigos (${friendUids.length})</div>`;
-      if (friendUids.length === 0) {
+      const listOpen = isFriendsSectionOpen(FRIENDS_LIST_OPEN_KEY);
+      html += `<div class="fr-sec-toggle" style="margin-top: 12px;" onclick="toggleFriendsSection(FRIENDS_LIST_OPEN_KEY)"><span>${listOpen ? "▾" : "▸"}</span>Tus amigos<span class="fr-count">${friendUids.length}</span></div>`;
+      if (!listOpen) {
+        // plegado: no se muestra la lista
+      } else if (friendUids.length === 0) {
         html += '<div class="fr-empty">Todavía no tienes amigos. Busca a un jugador por su nombre para añadirlo.</div>';
       } else {
         html += '<div class="fr-box">' + [...friendUids].sort(byName).map(uid =>
@@ -5427,6 +5451,7 @@
     clearTimeout(friendsSearchTimer);
     const q = (document.getElementById("friends-search-input").value || "").trim();
     friendsSearchToken++;
+    renderFriendsRequests();
     if (q.length < 2) {
       friendsSearchResults = [];
       friendsSearchLoading = false;
@@ -5493,6 +5518,7 @@
     friendsSearchResults = [];
     friendsSearchLoading = false;
     friendsSearchToken++;
+    friendsReqTab = "in";
     document.getElementById("friends-modal").style.display = "flex";
     renderFriendsRequests();
     renderFriendsResults();
