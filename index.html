@@ -2474,12 +2474,18 @@
     if (infiniteSolvedCount <= currentBest) return;
 
     try {
-      const achievedAt = firebase.firestore.FieldValue.serverTimestamp();
-      await Promise.all([
-        db.collection("users").doc(currentUser.uid).set({ bestStreak: infiniteSolvedCount, bestStreakAt: achievedAt }, { merge: true }),
-        db.collection("publicProfiles").doc(currentUser.uid).set({ bestStreak: infiniteSolvedCount, bestStreakAt: achievedAt }, { merge: true })
-      ]);
-      currentUserProfile = { ...(currentUserProfile || {}), bestStreak: infiniteSolvedCount };
+      // Las reglas de Firestore solo dejan subir la mejor racha de 1 en 1 por escritura (así no se
+      // puede falsificar desde la consola). Lo normal es que aquí falte justo 1; si faltan más
+      // (p. ej. una racha de invitado que se adopta al iniciar sesión) se sube escalón a escalón.
+      const target = infiniteSolvedCount;
+      for (let v = currentBest + 1; v <= target; v++) {
+        const achievedAt = firebase.firestore.FieldValue.serverTimestamp();
+        await Promise.all([
+          db.collection("users").doc(currentUser.uid).set({ bestStreak: v, bestStreakAt: achievedAt }, { merge: true }),
+          db.collection("publicProfiles").doc(currentUser.uid).set({ bestStreak: v, bestStreakAt: achievedAt }, { merge: true })
+        ]);
+        currentUserProfile = { ...(currentUserProfile || {}), bestStreak: v };
+      }
       updateAuthUI();
 
       // Superar una racha personal es el ÚNICO momento en que tu posición en el Ranking puede
@@ -4084,7 +4090,22 @@
     }
   }
 
+  // Los logros se cobran de UNO en UNO (aunque se hayan ganado varios a la vez): así las reglas de
+  // Firestore pueden limitar cada escritura al premio del logro más caro, y nadie puede subirse
+  // Berries de golpe desde la consola. Se repite hasta que no quede ninguno por cobrar.
   async function checkAndAwardAchievementCoins() {
+    let total = null;
+    for (let i = 0; i < 150; i++) {
+      const r = await claimNextAchievementCoins();
+      if (!r) break;
+      total = total
+        ? { ...r, coinsEarned: total.coinsEarned + r.coinsEarned, newlyUnlocked: [...total.newlyUnlocked, ...r.newlyUnlocked] }
+        : r;
+    }
+    return total;
+  }
+
+  async function claimNextAchievementCoins() {
     if (!currentUser) return null;
 
     try {
@@ -4105,7 +4126,7 @@
           !claimed.has(a.id) &&
           (a.tier !== "ranking" || RANKING_ACHIEVEMENTS_ENABLED) &&
           a.check(mergedProfile)
-        );
+        ).slice(0, 1); // solo el siguiente: se cobran de uno en uno
         if (newlyUnlocked.length === 0) return null;
 
         const coinsEarned = newlyUnlocked.reduce((sum, a) => sum + (a.coins || 0), 0);
