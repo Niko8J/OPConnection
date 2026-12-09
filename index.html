@@ -2996,7 +2996,7 @@
         // nombre de usuario si la cuenta nunca llega a verificarse — aquí nunca hará falta,
         // pero se guarda igual por si el día de mañana se necesita para cualquier otra cosa.
         await db.collection("publicProfiles").doc(pendingGoogleUser.uid).set({
-          username, avatar: DEFAULT_AVATAR_IMG, bestStreak: 0,
+          username, usernameLower: username.toLowerCase(), avatar: DEFAULT_AVATAR_IMG, bestStreak: 0,
           emailVerified: true, createdAt: firebase.firestore.FieldValue.serverTimestamp()
         });
         currentUserProfile = profile;
@@ -3068,7 +3068,7 @@
       // siempre (ver isUsernameTaken) — se actualiza a true en cuanto Firebase confirme que sí
       // verificó el correo (ver el propio onAuthStateChanged, más abajo en el archivo).
       await db.collection("publicProfiles").doc(cred.user.uid).set({
-        username, avatar: DEFAULT_AVATAR_IMG, bestStreak: 0,
+        username, usernameLower: username.toLowerCase(), avatar: DEFAULT_AVATAR_IMG, bestStreak: 0,
         emailVerified: false, createdAt: firebase.firestore.FieldValue.serverTimestamp()
       });
       currentUserProfile = { username, avatar: DEFAULT_AVATAR_IMG, email };
@@ -5442,10 +5442,17 @@
   // Búsqueda por prefijo del nombre en los perfiles públicos. Firestore distingue mayúsculas, así
   // que se prueban tres variantes de lo escrito (tal cual, Con inicial mayúscula y en minúsculas).
   async function runFriendsSearch(q, token) {
-    const variants = [...new Set([q, q.charAt(0).toUpperCase() + q.slice(1), q.toLowerCase()])];
+    // Búsqueda sin distinguir mayúsculas: se busca por "usernameLower" (se rellena cuando cada
+    // jugador inicia sesión). Para los perfiles que aún no lo tengan se mantienen las variantes
+    // clásicas por "username" como apoyo.
+    const lower = q.toLowerCase();
+    const variants = [...new Set([q, q.charAt(0).toUpperCase() + q.slice(1), lower])];
     try {
-      const snaps = await Promise.all(variants.map(v =>
-        db.collection("publicProfiles").where("username", ">=", v).where("username", "<=", v + "").limit(10).get()));
+      const snaps = await Promise.all([
+        db.collection("publicProfiles").where("usernameLower", ">=", lower).where("usernameLower", "<=", lower + "").limit(10).get(),
+        ...variants.map(v =>
+          db.collection("publicProfiles").where("username", ">=", v).where("username", "<=", v + "").limit(10).get())
+      ]);
       if (token !== friendsSearchToken) return; // ya se escribió otra cosa
       const merged = new Map();
       snaps.forEach(snap => snap.docs.forEach(d => {
@@ -5874,7 +5881,7 @@
 
     try {
       await db.collection("users").doc(currentUser.uid).set({ username, avatar: editSelectedAvatarImg }, { merge: true });
-      await db.collection("publicProfiles").doc(currentUser.uid).set({ username, avatar: editSelectedAvatarImg }, { merge: true });
+      await db.collection("publicProfiles").doc(currentUser.uid).set({ username, usernameLower: username.toLowerCase(), avatar: editSelectedAvatarImg }, { merge: true });
       currentUserProfile = { ...(currentUserProfile || {}), username, avatar: editSelectedAvatarImg };
       updateAuthUI();
 
@@ -6170,6 +6177,7 @@
         // aunque tardara unos días en volver a entrar.
         db.collection("publicProfiles").doc(user.uid).set({
           username: currentUserProfile.username,
+          usernameLower: (currentUserProfile.username || "").toLowerCase(), // para buscar sin distinguir mayúsculas
           avatar: currentUserProfile.avatar,
           bestStreak: currentUserProfile.bestStreak || 0,
           emailVerified: user.emailVerified
