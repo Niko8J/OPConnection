@@ -17282,6 +17282,84 @@
     }
   },
   {
+    "id": "porchemy",
+    "name": "Porchemy",
+    "img": "imagenes/Porchemy.webp",
+    "tags": {
+      "Origen": [
+        {"val": "Origen: East Blue", "dif": "dificil"},
+        {"val": "Origen: Reino de Goa", "dif": "media"}
+      ],
+      "Estado": [
+        {"val": "Personajes fallecidos", "dif": "media"}
+      ],
+      "Recompensa": [
+        {"val": "Recompensa: menos de 100M", "dif": "dificil"}
+      ],
+      "Color": [
+        {"val": "Personajes con pelo morado", "dif": "media"}
+      ]
+    }
+  },
+  {
+    "id": "bluejam",
+    "name": "Bluejam",
+    "img": "imagenes/Bluejam.webp",
+    "tags": {
+      "Origen": [
+        {"val": "Origen: East Blue", "dif": "dificil"},
+        {"val": "Origen: Reino de Goa", "dif": "media"}
+      ],
+      "Especialidad": [
+        {"val": "Capitanes pirata", "dif": "dificil"}
+      ],
+      "Recompensa": [
+        {"val": "Recompensa: menos de 100M", "dif": "dificil"}
+      ],
+      "Color": [
+        {"val": "Personajes con pelo moreno", "dif": "media"}
+      ]
+    }
+  },
+  {
+    "id": "humandril",
+    "name": "Humandril",
+    "img": "imagenes/Humandril.webp",
+    "tags": {
+      "Origen": [
+        {"val": "Origen: Grand Line", "dif": "dificil"}
+      ],
+      "Raza": [
+        {"val": "Animales", "dif": "facil"}
+      ],
+      "Especialidad": [
+        {"val": "Espadachines", "dif": "dificil"}
+      ],
+      "Marcas": [
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+      ],
+      "Color": [
+        {"val": "Personajes con pelo moreno", "dif": "media"}
+      ]
+    }
+  },
+  {
+    "id": "masukeredomo",
+    "name": "Pájaro Masukeredomo Goayu",
+    "img": "imagenes/Masukeredomo.webp",
+    "tags": {
+      "Origen": [
+        {"val": "Origen: South Blue", "dif": "dificil"}
+      ],
+      "Raza": [
+        {"val": "Animales", "dif": "facil"}
+      ],
+      "Marcas": [
+        {"val": "Personajes con alas", "dif": "dificil"}
+      ]
+    }
+  },
+  {
     "id": "pandaman",
     "name": "Pandaman",
     "img": "imagenes/Pandaman.webp",
