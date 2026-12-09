@@ -117,6 +117,48 @@
        siguen funcionando. */
     html, body, button { touch-action: manipulation; }
 
+    /* ---------- Amigos ---------- */
+    .friends-dot {
+      min-width: 20px; height: 20px; padding: 0 5px; border-radius: 10px; box-sizing: border-box;
+      background: #ef4444; color: #fff; font-size: 0.72rem; font-weight: bold; line-height: 1;
+      display: inline-flex; align-items: center; justify-content: center; border: 2px solid #0f172a;
+    }
+    /* Sobre la foto de cuenta: arriba a la derecha, simétrica al aviso ⚠️ de verificar (abajo a la
+       derecha) para que queden alineados en la misma vertical. */
+    .friends-dot-avatar { position: absolute; top: -5px; right: -5px; z-index: 21; }
+    @media (hover: hover) and (pointer: fine) { .friends-dot-avatar { top: -2px; right: -2px; } }
+    .friends-dot-btn { position: absolute; top: -8px; right: -8px; }
+    .friends-dot-menu { margin-left: 8px; vertical-align: middle; }
+    .fr-sec-toggle {
+      display: flex; align-items: center; gap: 8px; cursor: pointer; user-select: none;
+      font-size: 0.8rem; font-weight: bold; color: #94a3b8; text-transform: uppercase; margin: 6px 0 6px;
+    }
+    .fr-sec-toggle .fr-count { background: #334155; color: #f8fafc; border-radius: 10px; padding: 1px 8px; }
+    .fr-sec-toggle .fr-count.has { background: #a855f7; }
+    .fr-sec-title { font-size: 0.8rem; font-weight: bold; color: #94a3b8; text-transform: uppercase; margin: 14px 0 6px; }
+    .fr-box { background: #1e293b; border: 2px solid #334155; border-radius: 10px; padding: 2px 10px; }
+    .fr-box.pending { border-color: #a855f7; }
+    .fr-row { display: flex; align-items: center; gap: 12px; padding: 9px 0; border-bottom: 1px solid #0f172a; cursor: pointer; }
+    .fr-row:last-child { border-bottom: none; }
+    .fr-av { width: 54px; height: 54px; border-radius: 50%; object-fit: cover; object-position: top center; border: 2px solid #334155; flex-shrink: 0; }
+    .fr-info { flex: 1; min-width: 0; }
+    .fr-name { font-weight: bold; font-size: 1rem; color: #f8fafc; word-break: break-word; }
+    .fr-sub { color: #94a3b8; font-size: 0.76rem; }
+    .fr-actions { display: flex; gap: 6px; flex-shrink: 0; }
+    .fr-btn { border: none; border-radius: 16px; padding: 7px 12px; font-weight: bold; font-size: 0.78rem; cursor: pointer; color: #f8fafc; background: #334155; }
+    .fr-btn.ok { background: #22c55e; color: #0f172a; }
+    .fr-btn.add { background: #f59e0b; color: #0f172a; }
+    .fr-empty { color: #94a3b8; text-align: center; font-size: 0.85rem; padding: 12px 0; }
+    #friends-search-input { margin-top: 12px; }
+    .compare-head { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; text-align: center; margin: 10px 0; }
+    .compare-head img { width: 84px; height: 84px; border-radius: 50%; object-fit: cover; object-position: top center; border: 3px solid #f59e0b; }
+    .compare-head .them img { border-color: #a855f7; }
+    .compare-head-name { font-weight: bold; margin-top: 4px; word-break: break-word; }
+    .compare-row { display: grid; grid-template-columns: 1fr 1.4fr 1fr; align-items: center; text-align: center; padding: 9px 0; border-bottom: 1px solid #1e293b; }
+    .compare-val { font-weight: bold; font-size: 1.05rem; color: #f8fafc; }
+    .compare-val.win { color: #facc15; }
+    .compare-label { font-size: 0.68rem; color: #94a3b8; text-transform: uppercase; }
+
     /* ---------- Avisos flotantes (monedas ganadas, logros conseguidos) ---------- */
     .toast-container {
       position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%);
@@ -1548,6 +1590,7 @@
       </svg>
       <img id="auth-icon-avatar" class="auth-icon-avatar" src="" alt="Tu avatar">
     </button>
+    <span id="friends-dot-avatar" class="friends-dot friends-dot-avatar" style="display: none;"></span>
     <span id="email-verify-badge" class="email-verify-badge" title="Debes verificar tu cuenta"
           style="display: none;" onclick="event.stopPropagation(); showVerifyWarningBubble(this);">⚠️</span>
     <div id="signup-bubble" class="signup-bubble" role="button" onclick="openSignupFromBubble(event)">
@@ -1572,7 +1615,7 @@
         </div>
         <button class="auth-dropdown-item" onclick="openRankingModal()">🏆 Ranking</button>
         <div class="auth-dropdown-separator"></div>
-        <button class="auth-dropdown-item" onclick="openProfileModal()">👤 Perfil</button>
+        <button class="auth-dropdown-item" onclick="openProfileModal()">👤 Perfil<span id="friends-dot-menu" class="friends-dot friends-dot-menu" style="display: none;"></span></button>
         <button class="auth-dropdown-item" onclick="doLogout()">Cerrar sesión</button>
       </div>
 
@@ -1790,9 +1833,32 @@
     <button class="close-btn" onclick="closeRankingModal()">&times;</button>
     <div class="modal-scroll-area">
       <h2>🏆 Ranking</h2>
-      <p class="ranking-subtitle">Mejor racha de paneles resueltos en modo Infinito</p>
+      <div id="ranking-tabs" class="profile-tabs" style="display: none; margin: 6px 0 10px;">
+        <button id="ranking-tab-global-btn" class="profile-tab-btn active" onclick="switchRankingTab('global')">🌍 Global</button>
+        <button id="ranking-tab-friends-btn" class="profile-tab-btn" onclick="switchRankingTab('friends')">👥 Amigos</button>
+      </div>
+      <p id="ranking-subtitle" class="ranking-subtitle">Mejor racha de paneles resueltos en modo Infinito</p>
       <div id="ranking-list" class="ranking-list"></div>
     </div>
+  </div>
+</div>
+
+<div id="friends-modal" class="modal-overlay" onclick="closeFriendsModalOnOverlay(event)">
+  <div class="modal-content ranking-modal-content">
+    <button class="close-btn" onclick="closeFriendsModal()">&times;</button>
+    <div class="modal-scroll-area">
+      <h2 style="text-align: center; margin-bottom: 6px;">👥 Amigos</h2>
+      <div id="friends-requests"></div>
+      <input id="friends-search-input" class="auth-input" type="text" maxlength="30" autocomplete="off" placeholder="Buscar amigos o jugadores..." oninput="onFriendsSearchInput()">
+      <div id="friends-results"></div>
+    </div>
+  </div>
+</div>
+
+<div id="compare-modal" class="modal-overlay" onclick="closeCompareModalOnOverlay(event)">
+  <div class="modal-content ranking-modal-content">
+    <button class="close-btn" onclick="closeCompareModal()">&times;</button>
+    <div class="modal-scroll-area" id="compare-body"></div>
   </div>
 </div>
 
@@ -1876,6 +1942,8 @@
         </div>
         <div class="profile-modal-actions">
           <button id="profile-modal-edit-btn" class="action-btn" onclick="openProfileEditFromProfile()" style="display: none;">✏️ Editar perfil</button>
+          <button id="profile-modal-friends-btn" class="action-btn" onclick="openFriendsModal()" style="display: none; position: relative;">👥 Amigos<span id="friends-dot-profile" class="friends-dot friends-dot-btn" style="display: none;"></span></button>
+          <span id="profile-modal-friend-actions" style="display: contents;"></span>
         </div>
         <div class="profile-section-divider"></div>
         <div class="profile-tabs">
@@ -1966,6 +2034,7 @@
         <p><strong>👤 Cuenta:</strong> puedes jugar como invitado, pero si te registras (es gratis) guardas tu racha y tu progreso en cualquier dispositivo, puedes jugar paneles de días anteriores y pasas a formar parte del <strong>Ranking</strong>.</p>
         <p><strong>🏆 Logros:</strong> en tu perfil hay una sección con logros por racha en cada dificultad diaria, en Infinito y por posición en el <strong>Ranking</strong>. Se desbloquean solos a medida que juegas y te recompensan con Berries la primera vez que lo consigues.</p>
         <p><strong><img src="berries.webp" alt="Berries" class="howto-berries-icon" onerror="this.style.display='none'"> Berries:</strong> es la moneda del juego. Ganas unos pocos por cada panel que superes (en las distintas dificultades y en el modo Infinito), y bastantes más al conseguir un logro. Puedes gastarlos en la <strong>Tienda</strong> (dentro de tu perfil) en avatares exclusivos, marcos brillantes para tu foto y títulos.</p>
+        <p><strong>👥 Amigos:</strong> si tienes cuenta, puedes añadir a otros jugadores como amigos desde tu perfil. Podrás ver sus logros, compararte con ellos y competir en un Ranking solo de amigos. Si no quieres que alguien te envíe solicitudes, puedes bloquearlo.</p>
         <p><strong>🐼 Pandaman:</strong> un personaje secreto que, si tienes cuenta, puede aparecer en el modo Infinito. Si das con él y superas el panel, te llevas un título, un logro y Berries extra.</p>
         <p>¿Todavía tienes dudas? Échale un vistazo también a las <button type="button" class="inline-link" onclick="closeHowToModal(); openFaqModal();">Preguntas frecuentes</button>.</p>
       </div>
@@ -3048,6 +3117,8 @@
 
   async function openRankingModal() {
     document.getElementById("auth-dropdown").style.display = "none";
+    rankingTab = "global";
+    updateRankingTabsUI();
     const list = document.getElementById("ranking-list");
     const modal = document.getElementById("ranking-modal");
 
@@ -5047,6 +5118,7 @@
     const bodyEl = document.getElementById("profile-modal-body");
 
     const isOwnProfile = !uid || (currentUser && uid === currentUser.uid);
+    profileModalUid = isOwnProfile ? null : uid;
 
     // Cargamos todo ANTES de mostrar el modal (en vez de abrirlo con un "Cargando..." y
     // rellenarlo después), para que en el caso normal (carga rápida) aparezca ya con el
@@ -5060,7 +5132,7 @@
       errorEl.style.display = "none";
       bodyEl.style.display = "none";
       loadingEl.style.display = "block";
-      closeRankingModal(); // si se abrió desde una fila del Ranking, justo aquí y no antes: que no
+      closeFriendsModal(); closeCompareModal(); closeRankingModal(); // si se abrió desde una fila del Ranking, justo aquí y no antes: que no
                             // quede un hueco sin ningún modal visible mientras carga
       modal.style.display = "flex";
     }, LOADING_DELAY_MS);
@@ -5112,13 +5184,15 @@
       achievementsEl.classList.toggle("achievements-compact", !isOwnProfile);
       achievementsEl.innerHTML = buildAchievementsHtml(profile, !isOwnProfile);
       document.getElementById("profile-modal-edit-btn").style.display = isOwnProfile ? "inline-block" : "none";
+      document.getElementById("profile-modal-friends-btn").style.display = isOwnProfile ? "inline-block" : "none";
+      renderProfileFriendActions();
       document.getElementById("profile-tab-shop-btn").style.display = isOwnProfile ? "inline-block" : "none";
 
       clearTimeout(loadingTimer);
       loadingEl.style.display = "none";
       errorEl.style.display = "none";
       bodyEl.style.display = "block";
-      closeRankingModal(); // si se abrió desde una fila del Ranking, justo aquí y no antes: que no
+      closeFriendsModal(); closeCompareModal(); closeRankingModal(); // si se abrió desde una fila del Ranking, justo aquí y no antes: que no
                             // quede un hueco sin ningún modal visible mientras carga
       modal.style.display = "flex";
     } catch (e) {
@@ -5129,11 +5203,515 @@
       bodyEl.style.display = "none";
       errorEl.style.display = "block";
       errorEl.innerText = "No se pudo cargar este perfil. Inténtalo más tarde.";
-      closeRankingModal(); // si se abrió desde una fila del Ranking, justo aquí y no antes: que no
+      closeFriendsModal(); closeCompareModal(); closeRankingModal(); // si se abrió desde una fila del Ranking, justo aquí y no antes: que no
                             // quede un hueco sin ningún modal visible mientras carga
       modal.style.display = "flex";
       console.error("Error cargando el perfil:", e);
     }
+  }
+
+  // ---------- Amigos ----------
+  //
+  // Una amistad es UN documento en la colección "friendships", con id "uidA_uidB" (los dos uid
+  // ordenados alfabéticamente, así nunca hay dos documentos para la misma pareja) y los campos
+  // { members: [uidA, uidB], requester, status: "pending" | "accepted", createdAt }.
+  //   - Enviar solicitud: crea el documento con status "pending".
+  //   - Aceptar (solo el que la recibe): pasa status a "accepted".
+  //   - Rechazar, cancelar o quitar amigo: borra el documento.
+  // Los amigos solo ven lo mismo que cualquiera ya ve en tu perfil público.
+  //
+  // Bloqueos: documentos "users/{tuUid}/blocked/{uidBloqueado}" (privados, solo tú los lees y
+  // escribes). Al bloquear a alguien se borra la amistad o solicitud que hubiera, y las reglas
+  // impiden que esa persona vuelva a crear una solicitud hacia ti.
+  //
+  // IMPORTANTE — esto necesita reglas nuevas en Firestore (aparte de este archivo): una colección
+  // "friendships" y una subcolección "users/{userId}/blocked". Están en el archivo de reglas
+  // completas que acompaña a esta versión.
+  const FRIENDS_REQUESTS_OPEN_KEY = "opconnection-friends-requests-open";
+  let friendships = [];          // [{ id, other, requester, status }] de la cuenta actual
+  let friendsUnsub = null;       // para dejar de escuchar al cerrar sesión
+  let friendsListenerUid = null;
+  const friendProfilesCache = {}; // uid -> datos del perfil público
+  let friendsSearchToken = 0;
+  let friendsSearchTimer = null;
+  let friendsSearchResults = []; // [{ uid, data }] de la búsqueda remota
+  let friendsSearchLoading = false;
+  let profileModalUid = null;    // uid del perfil AJENO que está abierto (null si es el propio)
+  let blockedUids = new Set();   // usuarios que has bloqueado
+  let blockedUnsub = null;
+  let friendsBlockedOpen = false;
+
+  function friendshipId(a, b) { return [a, b].sort().join("_"); }
+
+  function getFriendRelation(uid) {
+    if (blockedUids.has(uid)) return "blocked";
+    const f = friendships.find(x => x.other === uid);
+    if (!f) return "none";
+    if (f.status === "accepted") return "friend";
+    return f.requester === uid ? "incoming" : "sent";
+  }
+  function getAcceptedFriendUids() { return friendships.filter(f => f.status === "accepted").map(f => f.other); }
+  function getIncomingRequestUids() { return friendships.filter(f => f.status === "pending" && f.requester === f.other && !blockedUids.has(f.other)).map(f => f.other); }
+
+  function startFriendsListener() {
+    if (!currentUser) return;
+    if (friendsUnsub && friendsListenerUid === currentUser.uid) return;
+    stopFriendsListener();
+    friendsListenerUid = currentUser.uid;
+    const me = currentUser.uid;
+    try {
+      friendsUnsub = db.collection("friendships").where("members", "array-contains", me).onSnapshot(snap => {
+        friendships = snap.docs.map(d => {
+          const x = d.data();
+          return { id: d.id, other: (x.members || []).find(m => m !== me), requester: x.requester, status: x.status };
+        }).filter(f => f.other);
+        updateFriendsBadges();
+        if (document.getElementById("friends-modal").style.display === "flex") refreshFriendsModal();
+        if (profileModalUid && document.getElementById("profile-modal").style.display === "flex") renderProfileFriendActions();
+        if (document.getElementById("ranking-modal").style.display === "flex" && rankingTab === "friends") showFriendsRanking();
+      }, err => console.error("No se pudo escuchar la lista de amigos:", err));
+      blockedUnsub = db.collection("users").doc(me).collection("blocked").onSnapshot(snap => {
+        blockedUids = new Set(snap.docs.map(d => d.id));
+        if (document.getElementById("friends-modal").style.display === "flex") refreshFriendsModal();
+        if (profileModalUid && document.getElementById("profile-modal").style.display === "flex") renderProfileFriendActions();
+      }, err => console.error("No se pudo escuchar la lista de bloqueados:", err));
+    } catch (e) {
+      console.error("No se pudo iniciar la lista de amigos:", e);
+    }
+  }
+
+  function stopFriendsListener() {
+    if (friendsUnsub) { try { friendsUnsub(); } catch (e) {} }
+    friendsUnsub = null;
+    if (blockedUnsub) { try { blockedUnsub(); } catch (e) {} }
+    blockedUnsub = null;
+    blockedUids = new Set();
+    friendsListenerUid = null;
+    friendships = [];
+    updateFriendsBadges();
+  }
+
+  // Burbuja roja con el número de solicitudes recibidas: sobre la foto de cuenta (menú cerrado),
+  // junto a "Perfil" en el menú y sobre el botón "Amigos" del perfil.
+  function updateFriendsBadges() {
+    const n = getIncomingRequestUids().length;
+    ["friends-dot-avatar", "friends-dot-menu", "friends-dot-profile"].forEach(id => {
+      const el = document.getElementById(id);
+      if (!el) return;
+      el.textContent = n;
+      el.style.display = n > 0 ? "inline-flex" : "none";
+    });
+  }
+
+  async function loadFriendProfiles(uids) {
+    await Promise.all(uids.map(async uid => {
+      try {
+        const snap = await db.collection("publicProfiles").doc(uid).get();
+        if (snap.exists) friendProfilesCache[uid] = snap.data();
+      } catch (e) {
+        console.error("No se pudo cargar el perfil de un amigo:", e);
+      }
+    }));
+  }
+  function friendsNeededUids() {
+    return [...new Set([...friendships.map(f => f.other), ...blockedUids])];
+  }
+
+  function friendLine(data) {
+    const logros = (data.claimedAchievements || []).length;
+    return `♾️ ${data.bestStreak || 0} · 🏆 ${logros} logros`;
+  }
+
+  function friendRowHtml(uid, data, actionsHtml, subHtml) {
+    const avatarSrc = data.avatar || "https://dummyimage.com/100x100/334155/ffffff.png&text=?";
+    return `
+      <div class="fr-row" onclick="openProfileModal('${uid}')">
+        <img class="fr-av" style="${getFrameInlineStyle(data.equippedFrameId)}" src="${escapeHtml(avatarSrc)}" alt="" onerror="this.src='https://dummyimage.com/100x100/334155/ffffff.png&text=?'">
+        <div class="fr-info">
+          <div class="fr-name">${escapeHtml(data.username || "Jugador")}</div>
+          <div class="fr-sub">${subHtml || friendLine(data)}</div>
+        </div>
+        <div class="fr-actions" onclick="event.stopPropagation()">${actionsHtml}</div>
+      </div>`;
+  }
+
+  function friendActionsHtml(uid, relation) {
+    if (relation === "friend") return `<button class="fr-btn" title="Comparar" onclick="openCompareModal('${uid}')">⚖️</button>`;
+    if (relation === "blocked") return `<button class="fr-btn" onclick="unblockUser('${uid}')">Desbloquear</button>`;
+    if (relation === "incoming") return `<button class="fr-btn ok" title="Aceptar" onclick="acceptFriendRequest('${uid}')">✔</button><button class="fr-btn" title="Rechazar" onclick="removeFriendship('${uid}')">✖</button><button class="fr-btn" title="Bloquear" onclick="blockUser('${uid}')">🚫</button>`;
+    if (relation === "sent") return `<button class="fr-btn" onclick="removeFriendship('${uid}')">⏳ Cancelar</button>`;
+    return `<button class="fr-btn add" onclick="sendFriendRequest('${uid}')">➕ Añadir</button>`;
+  }
+
+  function isFriendsRequestsOpen() {
+    try { return localStorage.getItem(FRIENDS_REQUESTS_OPEN_KEY) !== "0"; } catch (e) { return true; }
+  }
+  function toggleFriendsRequests() {
+    try { localStorage.setItem(FRIENDS_REQUESTS_OPEN_KEY, isFriendsRequestsOpen() ? "0" : "1"); } catch (e) {}
+    renderFriendsRequests();
+  }
+
+  function renderFriendsRequests() {
+    const host = document.getElementById("friends-requests");
+    const incoming = getIncomingRequestUids();
+    const open = isFriendsRequestsOpen();
+    let html = `<div class="fr-sec-toggle" onclick="toggleFriendsRequests()"><span>${open ? "▾" : "▸"}</span>Solicitudes<span class="fr-count${incoming.length ? " has" : ""}">${incoming.length}</span></div>`;
+    if (open) {
+      if (incoming.length === 0) {
+        html += '<div class="fr-empty">No tienes solicitudes pendientes.</div>';
+      } else {
+        html += '<div class="fr-box pending">' + incoming.map(uid => {
+          const data = friendProfilesCache[uid] || { username: "Jugador" };
+          return friendRowHtml(uid, data, friendActionsHtml(uid, "incoming"), "quiere ser tu amigo");
+        }).join("") + "</div>";
+      }
+    }
+    host.innerHTML = html;
+  }
+
+  function renderFriendsResults() {
+    const host = document.getElementById("friends-results");
+    const q = (document.getElementById("friends-search-input").value || "").trim();
+    const qLower = q.toLowerCase();
+    const friendUids = getAcceptedFriendUids();
+    const nameOf = uid => ((friendProfilesCache[uid] && friendProfilesCache[uid].username) || "");
+    const byName = (a, b) => nameOf(a).toLowerCase().localeCompare(nameOf(b).toLowerCase());
+    let html = "";
+
+    if (!q) {
+      html += `<div class="fr-sec-title">Tus amigos (${friendUids.length})</div>`;
+      if (friendUids.length === 0) {
+        html += '<div class="fr-empty">Todavía no tienes amigos. Busca a un jugador por su nombre para añadirlo.</div>';
+      } else {
+        html += '<div class="fr-box">' + [...friendUids].sort(byName).map(uid =>
+          friendRowHtml(uid, friendProfilesCache[uid] || { username: "Jugador" }, friendActionsHtml(uid, "friend"))).join("") + "</div>";
+      }
+      host.innerHTML = html + blockedSectionHtml();
+      return;
+    }
+
+    const matchingFriends = friendUids.filter(uid => nameOf(uid).toLowerCase().includes(qLower)).sort(byName);
+    if (matchingFriends.length) {
+      html += '<div class="fr-sec-title">Tus amigos</div><div class="fr-box">' +
+        matchingFriends.map(uid => friendRowHtml(uid, friendProfilesCache[uid], friendActionsHtml(uid, "friend"))).join("") + "</div>";
+    }
+
+    // Otros jugadores: resultado de la búsqueda remota (sin ti ni tus amigos) más las solicitudes
+    // (recibidas o enviadas) cuyo nombre coincide, aunque la búsqueda remota no las hubiera traído.
+    const others = new Map();
+    friendsSearchResults.forEach(r => { if (getFriendRelation(r.uid) !== "friend") others.set(r.uid, r.data); });
+    friendships.filter(f => f.status === "pending" && nameOf(f.other).toLowerCase().includes(qLower))
+      .forEach(f => { if (!others.has(f.other)) others.set(f.other, friendProfilesCache[f.other]); });
+    others.delete(currentUser && currentUser.uid);
+    const otherList = [...others.entries()].filter(([, d]) => d);
+
+    if (q.length < 2) {
+      if (!matchingFriends.length && !otherList.length) html += '<div class="fr-empty">Escribe al menos 2 letras.</div>';
+    } else if (friendsSearchLoading && !otherList.length) {
+      html += '<div class="fr-empty">Buscando...</div>';
+    }
+    if (otherList.length) {
+      html += '<div class="fr-sec-title">Otros jugadores</div><div class="fr-box">' + otherList.map(([uid, data]) => {
+        const rel = getFriendRelation(uid);
+        const sub = rel === "incoming" ? "te ha enviado una solicitud" : rel === "sent" ? "solicitud enviada" : rel === "blocked" ? "bloqueado" : null;
+        return friendRowHtml(uid, data, friendActionsHtml(uid, rel), sub);
+      }).join("") + "</div>";
+    }
+    if (q.length >= 2 && !friendsSearchLoading && !matchingFriends.length && !otherList.length) {
+      html += '<div class="fr-empty">Ningún jugador encontrado.</div>';
+    }
+    host.innerHTML = html + blockedSectionHtml();
+  }
+
+  function onFriendsSearchInput() {
+    clearTimeout(friendsSearchTimer);
+    const q = (document.getElementById("friends-search-input").value || "").trim();
+    friendsSearchToken++;
+    if (q.length < 2) {
+      friendsSearchResults = [];
+      friendsSearchLoading = false;
+      renderFriendsResults();
+      return;
+    }
+    friendsSearchLoading = true;
+    renderFriendsResults();
+    const token = friendsSearchToken;
+    friendsSearchTimer = setTimeout(() => runFriendsSearch(q, token), 350);
+  }
+
+  // Búsqueda por prefijo del nombre en los perfiles públicos. Firestore distingue mayúsculas, así
+  // que se prueban tres variantes de lo escrito (tal cual, Con inicial mayúscula y en minúsculas).
+  async function runFriendsSearch(q, token) {
+    const variants = [...new Set([q, q.charAt(0).toUpperCase() + q.slice(1), q.toLowerCase()])];
+    try {
+      const snaps = await Promise.all(variants.map(v =>
+        db.collection("publicProfiles").where("username", ">=", v).where("username", "<=", v + "").limit(10).get()));
+      if (token !== friendsSearchToken) return; // ya se escribió otra cosa
+      const merged = new Map();
+      snaps.forEach(snap => snap.docs.forEach(d => {
+        if (currentUser && d.id === currentUser.uid) return;
+        merged.set(d.id, d.data());
+      }));
+      friendsSearchResults = [...merged.entries()].slice(0, 15).map(([uid, data]) => {
+        friendProfilesCache[uid] = data;
+        return { uid, data };
+      });
+    } catch (e) {
+      console.error("No se pudo buscar jugadores:", e);
+      if (token !== friendsSearchToken) return;
+      friendsSearchResults = [];
+    }
+    friendsSearchLoading = false;
+    renderFriendsResults();
+  }
+
+  async function refreshFriendsModal() {
+    renderFriendsRequests();
+    renderFriendsResults();
+    const missing = friendsNeededUids().filter(uid => !friendProfilesCache[uid]);
+    if (missing.length) {
+      await loadFriendProfiles(missing);
+      if (document.getElementById("friends-modal").style.display === "flex") {
+        renderFriendsRequests();
+        renderFriendsResults();
+      }
+    }
+  }
+
+  async function openFriendsModal() {
+    if (!currentUser) return;
+    document.getElementById("auth-dropdown").style.display = "none";
+    closeProfileModal();
+    document.getElementById("friends-search-input").value = "";
+    friendsSearchResults = [];
+    friendsSearchLoading = false;
+    friendsSearchToken++;
+    document.getElementById("friends-modal").style.display = "flex";
+    renderFriendsRequests();
+    renderFriendsResults();
+    // Al abrir se refrescan los datos de amigos y solicitudes (racha, logros...) para que estén al día.
+    await loadFriendProfiles(friendsNeededUids());
+    if (document.getElementById("friends-modal").style.display === "flex") {
+      renderFriendsRequests();
+      renderFriendsResults();
+    }
+  }
+  function closeFriendsModal() { document.getElementById("friends-modal").style.display = "none"; }
+  function closeFriendsModalOnOverlay(event) { if (event.target.id === "friends-modal") closeFriendsModal(); }
+
+  function blockedSectionHtml() {
+    const list = [...blockedUids];
+    if (list.length === 0) return "";
+    let html = `<div class="fr-sec-toggle" style="margin-top: 16px;" onclick="toggleFriendsBlocked()"><span>${friendsBlockedOpen ? "▾" : "▸"}</span>🚫 Bloqueados<span class="fr-count">${list.length}</span></div>`;
+    if (friendsBlockedOpen) {
+      html += '<div class="fr-box">' + list.map(uid =>
+        friendRowHtml(uid, friendProfilesCache[uid] || { username: "Jugador" }, friendActionsHtml(uid, "blocked"), "bloqueado")).join("") + "</div>";
+    }
+    return html;
+  }
+  function toggleFriendsBlocked() { friendsBlockedOpen = !friendsBlockedOpen; renderFriendsResults(); }
+
+  // Bloquear: borra la amistad o solicitud que hubiera con esa persona y, por las reglas de
+  // Firestore, ya no puede volver a enviarte solicitudes. No se le avisa de nada.
+  async function blockUser(uid) {
+    if (!currentUser || uid === currentUser.uid) return;
+    const name = (friendProfilesCache[uid] && friendProfilesCache[uid].username) || "este jugador";
+    if (!confirm(`¿Bloquear a ${name}? Dejará de ser tu amigo y no podrá enviarte solicitudes.`)) return;
+    try {
+      await db.collection("users").doc(currentUser.uid).collection("blocked").doc(uid).set({
+        createdAt: firebase.firestore.FieldValue.serverTimestamp()
+      });
+      if (friendships.some(f => f.other === uid)) {
+        await db.collection("friendships").doc(friendshipId(currentUser.uid, uid)).delete();
+      }
+      showToast("🚫 Usuario bloqueado", undefined, 2200);
+    } catch (e) {
+      console.error("No se pudo bloquear al usuario:", e);
+      showToast("No se pudo bloquear al usuario", undefined, 2600);
+    }
+  }
+
+  async function unblockUser(uid) {
+    if (!currentUser) return;
+    try {
+      await db.collection("users").doc(currentUser.uid).collection("blocked").doc(uid).delete();
+      showToast("Usuario desbloqueado", undefined, 2200);
+    } catch (e) {
+      console.error("No se pudo desbloquear al usuario:", e);
+      showToast("No se pudo desbloquear al usuario", undefined, 2600);
+    }
+  }
+
+  async function sendFriendRequest(uid) {
+    if (!currentUser || uid === currentUser.uid) return;
+    if (blockedUids.has(uid)) return;
+    // Si esa persona ya te había enviado una solicitud, lo natural es aceptarla.
+    if (getFriendRelation(uid) === "incoming") return acceptFriendRequest(uid);
+    if (getFriendRelation(uid) !== "none") return;
+    try {
+      await db.collection("friendships").doc(friendshipId(currentUser.uid, uid)).set({
+        members: [currentUser.uid, uid].sort(),
+        requester: currentUser.uid,
+        status: "pending",
+        createdAt: firebase.firestore.FieldValue.serverTimestamp()
+      });
+      showToast("📨 Solicitud enviada", undefined, 2200);
+    } catch (e) {
+      console.error("No se pudo enviar la solicitud:", e);
+      showToast("No se pudo enviar la solicitud", undefined, 2600);
+    }
+  }
+
+  async function acceptFriendRequest(uid) {
+    if (!currentUser) return;
+    try {
+      await db.collection("friendships").doc(friendshipId(currentUser.uid, uid)).update({ status: "accepted" });
+      showToast("🤝 ¡Ya sois amigos!", undefined, 2200);
+    } catch (e) {
+      console.error("No se pudo aceptar la solicitud:", e);
+      showToast("No se pudo aceptar la solicitud", undefined, 2600);
+    }
+  }
+
+  // Rechazar una solicitud recibida, cancelar una enviada o quitar a un amigo: en los tres casos
+  // se borra el documento.
+  async function removeFriendship(uid) {
+    if (!currentUser) return;
+    if (getFriendRelation(uid) === "friend") {
+      const name = (friendProfilesCache[uid] && friendProfilesCache[uid].username) || "este jugador";
+      if (!confirm(`¿Quitar a ${name} de tus amigos?`)) return;
+    }
+    try {
+      await db.collection("friendships").doc(friendshipId(currentUser.uid, uid)).delete();
+    } catch (e) {
+      console.error("No se pudo actualizar la amistad:", e);
+      showToast("No se pudo completar la acción", undefined, 2600);
+    }
+  }
+
+  // Botones del perfil de OTRO jugador según la relación que tengas con él.
+  function renderProfileFriendActions() {
+    const host = document.getElementById("profile-modal-friend-actions");
+    const uid = profileModalUid;
+    if (!uid || !currentUser) { host.innerHTML = ""; return; }
+    const rel = getFriendRelation(uid);
+    const bg = "background: #334155;";
+    const blockBtn = `<button class="action-btn" style="${bg}" onclick="blockUser('${uid}')">🚫 Bloquear</button>`;
+    if (rel === "blocked") {
+      host.innerHTML = `<button class="action-btn" style="${bg}" onclick="unblockUser('${uid}')">Desbloquear</button>`;
+    } else if (rel === "friend") {
+      host.innerHTML = `<button class="action-btn" onclick="openCompareModal('${uid}')">⚖️ Comparar</button><button class="action-btn" style="${bg}" onclick="removeFriendship('${uid}')">Quitar amigo</button>${blockBtn}`;
+    } else if (rel === "incoming") {
+      host.innerHTML = `<button class="action-btn submit" onclick="acceptFriendRequest('${uid}')">✔ Aceptar solicitud</button><button class="action-btn" style="${bg}" onclick="removeFriendship('${uid}')">✖ Rechazar</button>${blockBtn}`;
+    } else if (rel === "sent") {
+      host.innerHTML = `<button class="action-btn" style="${bg}" onclick="removeFriendship('${uid}')">⏳ Cancelar solicitud</button>${blockBtn}`;
+    } else {
+      host.innerHTML = `<button class="action-btn submit" onclick="sendFriendRequest('${uid}')">➕ Añadir amigo</button>${blockBtn}`;
+    }
+  }
+
+  // ---------- Ranking de amigos ----------
+  let rankingTab = "global";
+  function updateRankingTabsUI() {
+    const tabs = document.getElementById("ranking-tabs");
+    tabs.style.display = currentUser ? "flex" : "none";
+    document.getElementById("ranking-tab-global-btn").classList.toggle("active", rankingTab === "global");
+    document.getElementById("ranking-tab-friends-btn").classList.toggle("active", rankingTab === "friends");
+    document.getElementById("ranking-subtitle").textContent = rankingTab === "friends"
+      ? "Mejor racha de paneles resueltos en Infinito, solo tus amigos y tú"
+      : "Mejor racha de paneles resueltos en modo Infinito";
+  }
+
+  function switchRankingTab(tab) {
+    if (tab === "friends") {
+      rankingTab = "friends";
+      updateRankingTabsUI();
+      showFriendsRanking();
+    } else if (rankingTab !== "global") {
+      openRankingModal(); // vuelve a cargar el Ranking global (y deja la pestaña en Global)
+    }
+  }
+
+  async function showFriendsRanking() {
+    const list = document.getElementById("ranking-list");
+    const friendUids = getAcceptedFriendUids();
+    if (friendUids.length === 0) {
+      list.innerHTML = '<div class="ranking-empty">Añade amigos para ver su ranking.</div>';
+      return;
+    }
+    await loadFriendProfiles(friendUids);
+    if (rankingTab !== "friends") return;
+    const rows = friendUids.filter(uid => friendProfilesCache[uid]).map(uid => ({ uid, data: friendProfilesCache[uid] }));
+    rows.push({ uid: currentUser.uid, data: {
+      username: currentUserProfile.username, avatar: currentUserProfile.avatar, bestStreak: currentUserProfile.bestStreak || 0,
+      bestStreakAt: currentUserProfile.bestStreakAt, equippedFrameId: currentUserProfile.equippedFrameId, equippedTitleId: currentUserProfile.equippedTitleId
+    } });
+    const at = d => (d.bestStreakAt && d.bestStreakAt.toMillis ? d.bestStreakAt.toMillis() : (d.bestStreakAt || 0));
+    rows.sort((a, b) => ((b.data.bestStreak || 0) - (a.data.bestStreak || 0)) || (at(a.data) - at(b.data)));
+    const medals = ["🥇", "🥈", "🥉"];
+    const posClasses = ["gold", "silver", "bronze"];
+    list.innerHTML = rows.map((r, i) => buildRankingRowHtml(i + 1, r.data, medals, posClasses, r.uid === currentUser.uid, r.uid)).join("");
+  }
+
+  // ---------- Comparar con un amigo ----------
+  function closeCompareModal() { document.getElementById("compare-modal").style.display = "none"; }
+  function closeCompareModalOnOverlay(event) { if (event.target.id === "compare-modal") closeCompareModal(); }
+
+  function getCompareValues(profile) {
+    const ms = profile.modeStats || {};
+    const w = k => (ms[k] && ms[k].wins) || 0;
+    return {
+      infinito: profile.bestStreak || 0,
+      facil: w("facil"), media: w("media"), dificil: w("dificil"), infinitoWins: w("infinito"),
+      logros: (profile.claimedAchievements || []).length,
+      personajes: getViewedCharactersCount(profile),
+      categorias: getViewedCategoriesCount(profile),
+      pandaman: profile.pandamanSeen || 0
+    };
+  }
+
+  async function openCompareModal(uid) {
+    if (!currentUser || !currentUserProfile) return;
+    closeProfileModal();
+    closeFriendsModal();
+    await loadFriendProfiles([uid]);
+    const them = friendProfilesCache[uid];
+    if (!them) { showToast("No se pudo cargar a este jugador", undefined, 2600); return; }
+    const me = currentUserProfile;
+    const a = getCompareValues(me), b = getCompareValues(them);
+    const rows = [
+      ["♾️ Mejor racha Infinito", "infinito"], ["✔️ Victorias Novato", "facil"], ["✔️ Victorias Supernova", "media"],
+      ["✔️ Victorias Yonko", "dificil"], ["✔️ Victorias Infinito", "infinitoWins"],
+      ["🏆 Logros", "logros", `/${ACHIEVEMENTS.length}`], ["👁️ Personajes vistos", "personajes", `/${database.length}`],
+      ["🗂️ Categorías vistas", "categorias", `/${getTotalCategoryValues()}`], ["🐼 Pandaman visto", "pandaman"]
+    ];
+    const rowHtml = ([label, key, suffix]) => {
+      const x = a[key], y = b[key], s = suffix || "";
+      return `<div class="compare-row">
+        <div class="compare-val${x > y ? " win" : ""}">${x}${s}${x > y ? " 👑" : ""}</div>
+        <div class="compare-label">${label}</div>
+        <div class="compare-val${y > x ? " win" : ""}">${y}${s}${y > x ? " 👑" : ""}</div></div>`;
+    };
+    const avatarOf = p => escapeHtml(p.avatar || "https://dummyimage.com/100x100/334155/ffffff.png&text=?");
+    document.getElementById("compare-body").innerHTML = `
+      <h2 style="text-align: center; margin-bottom: 8px;">⚖️ Comparar</h2>
+      <div class="compare-head">
+        <div><img style="${getFrameInlineStyle(me.equippedFrameId)}" src="${avatarOf(me)}" alt=""><div class="compare-head-name">${escapeHtml(me.username || "Tú")}</div></div>
+        <div style="font-size: 1.6rem;">⚔️</div>
+        <div class="them"><img style="${getFrameInlineStyle(them.equippedFrameId)}" src="${avatarOf(them)}" alt=""><div class="compare-head-name">${escapeHtml(them.username || "Jugador")}</div></div>
+      </div>
+      ${rows.map(rowHtml).join("")}
+      <div style="display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin-top: 16px;">
+        <button class="action-btn" onclick="openFriendAchievements('${uid}')">🏆 Ver sus logros</button>
+        <button class="action-btn" style="background: #334155;" onclick="closeCompareModal(); openProfileModal('${uid}')">Ver perfil</button>
+      </div>`;
+    document.getElementById("compare-modal").style.display = "flex";
+  }
+
+  async function openFriendAchievements(uid) {
+    closeCompareModal();
+    await openProfileModal(uid);
+    switchProfileTab("achievements");
   }
 
   function openProfileEditFromProfile() {
@@ -5610,6 +6188,7 @@
     }
 
     updateAuthUI();
+    if (user && currentUserProfile) startFriendsListener(); else stopFriendsListener();
 
     if (isFirstCall) {
       // Si esta confirmación de sesión llega DESPUÉS de que la carga inicial se rindiera (el
