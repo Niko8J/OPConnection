@@ -516,7 +516,8 @@
       display: block; padding: 3px 14px; border-radius: 11.5px; background: rgba(15, 23, 42, 0.9);
       font-size: 0.85rem; font-style: italic;
     }
-    .profile-modal-actions { display: flex; gap: 10px; justify-content: center; flex-wrap: nowrap; margin-bottom: 14px; }
+    .profile-modal-actions { display: flex; gap: 10px; justify-content: center; align-items: center; flex-wrap: nowrap; margin-bottom: 14px; min-height: 40px; }
+    .profile-blocked-note { color: #94a3b8; font-size: 0.9rem; font-weight: bold; }
     /* Los botones de acción del perfil van siempre en una sola línea: con tamaño normal, y solo en
        pantallas muy estrechas se ajustan un poco para que quepan. */
     .profile-modal-actions .action-btn { white-space: nowrap; flex: 0 1 auto; min-width: 0; }
@@ -524,7 +525,10 @@
     .profile-block-area { text-align: center; margin-top: 22px; }
     .profile-block-btn { background: none; border: 2px solid #475569; color: #fca5a5; border-radius: 20px; padding: 8px 18px; font-size: 0.9rem; font-weight: bold; cursor: pointer; font-family: inherit; }
     .profile-section-divider { height: 1px; background: #334155; margin-bottom: 16px; }
-    .profile-tabs { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-bottom: 16px; }
+    .profile-tabs { display: flex; flex-wrap: nowrap; gap: 8px; justify-content: center; margin-bottom: 16px; }
+    .profile-tabs .profile-tab-btn { white-space: nowrap; min-width: 0; }
+    @media (max-width: 420px) { .profile-tabs { gap: 6px; } .profile-tabs .profile-tab-btn { padding: 8px 11px; font-size: 0.95rem; } }
+    @media (max-width: 340px) { .profile-tabs { gap: 4px; } .profile-tabs .profile-tab-btn { padding: 7px 8px; font-size: 0.85rem; } }
     .profile-tab-btn {
       padding: 8px 14px; border-radius: 20px; border: 2px solid #334155; background: #1e293b;
       color: #94a3b8; font-weight: bold; font-size: 1.05rem; cursor: pointer; transition: all 0.15s ease;
@@ -914,7 +918,7 @@
     .show-email-row { display: flex; align-items: flex-start; gap: 10px; text-align: left; color: #cbd5e1; font-size: 0.9rem; margin: 8px 0; cursor: pointer; }
     .show-email-row input { margin-top: 3px; width: 18px; height: 18px; flex-shrink: 0; accent-color: #f59e0b; }
     .show-email-note { color: #94a3b8; font-size: 0.8rem; text-align: left; margin: 0 0 8px; }
-    .profile-modal-contact { text-align: center; margin: 4px 0 10px; font-size: 0.9rem; color: #cbd5e1; word-break: break-all; }
+    .profile-modal-contact { text-align: center; margin: 4px 0 10px; min-height: 1.4em; font-size: 0.9rem; color: #cbd5e1; word-break: break-all; }
     .profile-modal-contact a { color: #fbbf24; }
     .edit-msg-slot { min-height: 1.4em; margin-bottom: 8px; }
     .edit-msg-slot .auth-error, .edit-msg-slot .auth-success { margin-bottom: 0; min-height: 0; }
@@ -5703,7 +5707,8 @@
       el.innerHTML = `✉️ <a href="mailto:${escapeHtml(email)}">${escapeHtml(email)}</a>`;
       el.style.display = "block";
     } else {
-      el.style.display = "none";
+      el.innerHTML = "";
+      el.style.display = "block"; // sigue ocupando su línea, vacía
     }
   }
 
@@ -5712,12 +5717,30 @@
     const uid = profileModalUid;
     const contactEl = document.getElementById("profile-modal-contact");
     const blockAreaEl = document.getElementById("profile-modal-block-area");
+    if (!uid && currentUser && contactEl) {
+      // Tu propio perfil: se ve tu correo si has activado la casilla, para que sepas qué ven tus amigos.
+      if (currentUserProfile && currentUserProfile.showEmail && currentUser.email) {
+        contactEl.innerHTML = `✉️ ${escapeHtml(currentUser.email)}<br><span style="color:#94a3b8;font-size:0.8rem;">${currentUser.emailVerified ? "Visible para tus amigos" : "Se mostrará a tus amigos cuando confirmes tu correo"}</span>`;
+        contactEl.style.display = "block";
+      } else {
+        contactEl.style.display = "none";
+      }
+      host.innerHTML = "";
+      if (blockAreaEl) blockAreaEl.style.display = "none";
+      return;
+    }
     if (!uid || !currentUser) { host.innerHTML = ""; if (contactEl) contactEl.style.display = "none"; if (blockAreaEl) blockAreaEl.style.display = "none"; return; }
     const rel = getFriendRelation(uid);
-    if (rel === "friend") loadFriendContact(uid); else if (contactEl) contactEl.style.display = "none";
+    if (rel === "friend") {
+      // Se reserva la línea del correo (aunque quede vacía) para que no empuje el perfil al cargar.
+      if (contactEl && !(uid in contactEmailCache)) { contactEl.innerHTML = ""; contactEl.style.display = "block"; }
+      loadFriendContact(uid);
+    } else if (contactEl) contactEl.style.display = "none";
     const bg = "background: #334155;";
     if (rel === "blocked") {
-      host.innerHTML = "";
+      // El hueco de los botones se mantiene (con un aviso) para que, al desbloquear, el resto
+      // del perfil no se desplace hacia abajo cuando vuelven a aparecer.
+      host.innerHTML = '<span class="profile-blocked-note">🚫 Jugador bloqueado</span>';
     } else if (rel === "friend") {
       host.innerHTML = `<button class="action-btn" onclick="openCompareModal('${uid}')">⚖️ Comparar</button><button class="action-btn" style="${bg}" onclick="removeFriendship('${uid}')">Eliminar amigo</button>`;
     } else if (rel === "incoming") {
