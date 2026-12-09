@@ -516,7 +516,9 @@
       display: block; padding: 3px 14px; border-radius: 11.5px; background: rgba(15, 23, 42, 0.9);
       font-size: 0.85rem; font-style: italic;
     }
-    .profile-modal-actions { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-bottom: 14px; }
+    .profile-modal-actions { display: flex; gap: 6px; justify-content: center; flex-wrap: nowrap; margin-bottom: 14px; }
+    /* Los botones de acción del perfil (Comparar, Eliminar amigo, Bloquear...) van siempre en una sola línea. */
+    .profile-modal-actions .action-btn { white-space: nowrap; padding: 9px 10px; font-size: 0.85rem; flex: 0 1 auto; min-width: 0; }
     .profile-section-divider { height: 1px; background: #334155; margin-bottom: 16px; }
     .profile-tabs { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-bottom: 16px; }
     .profile-tab-btn {
@@ -905,6 +907,11 @@
     .auth-success { color: #22c55e; font-size: 0.85rem; margin-bottom: 8px; }
     .auth-avatar-label { margin: 6px 0; color: #94a3b8; font-size: 0.9rem; }
 
+    .show-email-row { display: flex; align-items: flex-start; gap: 10px; text-align: left; color: #cbd5e1; font-size: 0.9rem; margin: 8px 0; cursor: pointer; }
+    .show-email-row input { margin-top: 3px; width: 18px; height: 18px; flex-shrink: 0; accent-color: #f59e0b; }
+    .show-email-note { color: #94a3b8; font-size: 0.8rem; text-align: left; margin: 0 0 8px; }
+    .profile-modal-contact { text-align: center; margin: 4px 0 10px; font-size: 0.9rem; color: #cbd5e1; word-break: break-all; }
+    .profile-modal-contact a { color: #fbbf24; }
     .auth-divider { display: flex; align-items: center; gap: 10px; margin: 12px 0; color: #64748b; font-size: 0.85rem; }
     .auth-divider::before, .auth-divider::after { content: ""; flex: 1; height: 1px; background: #334155; }
     .auth-google-btn {
@@ -1793,6 +1800,7 @@
 
           <div id="auth-register-extra" style="display:none;">
             <input type="password" id="auth-password-confirm" class="auth-input" placeholder="Confirma tu contraseña" autocomplete="new-password">
+            <label class="show-email-row"><input type="checkbox" id="auth-show-email"><span>Mostrar correo a tus amigos en el perfil público</span></label>
           </div>
         </div>
 
@@ -1919,6 +1927,10 @@
         <button class="action-btn" onclick="submitPasswordChange()">Cambiar contraseña</button>
       </div>
 
+      <div class="auth-divider"><span>Privacidad</span></div>
+      <label class="show-email-row"><input type="checkbox" id="edit-show-email" onchange="setShowEmail(this.checked)"><span>Mostrar correo a tus amigos en el perfil público</span></label>
+      <p id="edit-show-email-note" class="show-email-note" style="display: none;">Tu correo aún no está confirmado: se mostrará a tus amigos en cuanto lo confirmes.</p>
+
       <p id="edit-google-note" class="auth-avatar-label" style="display: none;">
         Iniciaste sesión con Google, así que tu contraseña se gestiona desde tu cuenta de Google, no desde aquí.
       </p>
@@ -1953,6 +1965,7 @@
           <button id="profile-modal-friends-btn" class="action-btn" onclick="openFriendsModal()" style="display: none; position: relative;">👥 Amigos<span id="friends-dot-profile" class="friends-dot friends-dot-btn" style="display: none;"></span></button>
           <span id="profile-modal-friend-actions" style="display: contents;"></span>
         </div>
+        <div id="profile-modal-contact" class="profile-modal-contact" style="display: none;"></div>
         <div class="profile-section-divider"></div>
         <div class="profile-tabs">
           <button id="profile-tab-stats-btn" class="profile-tab-btn active" onclick="switchProfileTab('stats')">Estadísticas</button>
@@ -3070,7 +3083,8 @@
       const cred = await auth.createUserWithEmailAndPassword(email, password);
       // Avatar por defecto de partida (ver DEFAULT_AVATAR_IMG) — elegir uno de verdad es el
       // paso 2 (ver showAvatarStep), opcional, justo después de esto.
-      await db.collection("users").doc(cred.user.uid).set({ username, avatar: DEFAULT_AVATAR_IMG, email });
+      const showEmail = !!(document.getElementById("auth-show-email") && document.getElementById("auth-show-email").checked);
+      await db.collection("users").doc(cred.user.uid).set({ username, avatar: DEFAULT_AVATAR_IMG, email, showEmail });
       // emailVerified y createdAt: para saber, si alguien escribió mal su correo y nunca llega
       // a confirmarlo, cuándo liberar su nombre de usuario para que no quede bloqueado para
       // siempre (ver isUsernameTaken) — se actualiza a true en cuanto Firebase confirme que sí
@@ -3079,7 +3093,7 @@
         username, usernameLower: username.toLowerCase(), avatar: DEFAULT_AVATAR_IMG, bestStreak: 0,
         emailVerified: false, createdAt: firebase.firestore.FieldValue.serverTimestamp()
       });
-      currentUserProfile = { username, avatar: DEFAULT_AVATAR_IMG, email };
+      currentUserProfile = { username, avatar: DEFAULT_AVATAR_IMG, email, showEmail };
       // Aparte, sin bloquear el registro si esto en concreto fallara (p. ej. por un aviso de
       // "demasiadas peticiones" de Firebase): es una comprobación blanda, no obligatoria para
       // poder jugar — si el correo estuviera mal escrito, este enlace nunca llegaría, y el
@@ -5127,6 +5141,8 @@
 
     const isOwnProfile = !uid || (currentUser && uid === currentUser.uid);
     profileModalUid = isOwnProfile ? null : uid;
+    contactEmailCache = {};
+    { const c = document.getElementById("profile-modal-contact"); if (c) c.style.display = "none"; }
 
     // Cargamos todo ANTES de mostrar el modal (en vez de abrirlo con un "Cargando..." y
     // rellenarlo después), para que en el caso normal (carga rápida) aparezca ya con el
@@ -5534,11 +5550,12 @@
 
   function blockedSectionHtml() {
     const list = [...blockedUids];
-    if (list.length === 0) return "";
     let html = `<div class="fr-sec-toggle" style="margin-top: 16px;" onclick="toggleFriendsBlocked()"><span>${friendsBlockedOpen ? "▾" : "▸"}</span>🚫 Bloqueados<span class="fr-count">${list.length}</span></div>`;
     if (friendsBlockedOpen) {
-      html += '<div class="fr-box">' + list.map(uid =>
-        friendRowHtml(uid, friendProfilesCache[uid] || { username: "Jugador" }, friendActionsHtml(uid, "blocked"), "bloqueado")).join("") + "</div>";
+      html += list.length === 0
+        ? '<div class="fr-empty">No has bloqueado a nadie.</div>'
+        : '<div class="fr-box">' + list.map(uid =>
+            friendRowHtml(uid, friendProfilesCache[uid] || { username: "Jugador" }, friendActionsHtml(uid, "blocked"), "bloqueado")).join("") + "</div>";
     }
     return html;
   }
@@ -5623,21 +5640,75 @@
   }
 
   // Botones del perfil de OTRO jugador según la relación que tengas con él.
+  // Correo visible para amigos: si lo activas, se copia tu correo (solo si está confirmado) a
+  // "contactEmails/{tuUid}", que las reglas dejan leer únicamente a ti y a tus amigos aceptados.
+  // Desactivar la casilla borra ese documento. La preferencia vive en tu perfil privado (users).
+  async function syncContactEmail() {
+    if (!currentUser || !currentUserProfile) return;
+    try {
+      const ref = db.collection("contactEmails").doc(currentUser.uid);
+      if (currentUserProfile.showEmail && currentUser.emailVerified && currentUser.email) {
+        await ref.set({ email: currentUser.email });
+      } else if (!currentUserProfile.showEmail) {
+        await ref.delete();
+      }
+    } catch (e) {
+      console.error("No se pudo actualizar el correo visible para amigos:", e);
+    }
+  }
+
+  async function setShowEmail(value) {
+    if (!currentUser || !currentUserProfile) return;
+    const note = document.getElementById("edit-show-email-note");
+    try {
+      await db.collection("users").doc(currentUser.uid).set({ showEmail: !!value }, { merge: true });
+      currentUserProfile = { ...currentUserProfile, showEmail: !!value };
+      if (note) note.style.display = (value && !currentUser.emailVerified) ? "block" : "none";
+      await syncContactEmail();
+    } catch (e) {
+      console.error("No se pudo guardar la preferencia del correo:", e);
+      const box = document.getElementById("edit-show-email");
+      if (box) box.checked = !value;
+    }
+  }
+
+  let contactEmailCache = {};
+  async function loadFriendContact(uid) {
+    const el = document.getElementById("profile-modal-contact");
+    if (!el) return;
+    if (!(uid in contactEmailCache)) {
+      try {
+        const snap = await db.collection("contactEmails").doc(uid).get();
+        contactEmailCache[uid] = snap.exists ? (snap.data().email || null) : null;
+      } catch (e) { contactEmailCache[uid] = null; }
+    }
+    if (profileModalUid !== uid || getFriendRelation(uid) !== "friend") return;
+    const email = contactEmailCache[uid];
+    if (email) {
+      el.innerHTML = `✉️ <a href="mailto:${escapeHtml(email)}">${escapeHtml(email)}</a>`;
+      el.style.display = "block";
+    } else {
+      el.style.display = "none";
+    }
+  }
+
   function renderProfileFriendActions() {
     const host = document.getElementById("profile-modal-friend-actions");
     const uid = profileModalUid;
-    if (!uid || !currentUser) { host.innerHTML = ""; return; }
+    const contactEl = document.getElementById("profile-modal-contact");
+    if (!uid || !currentUser) { host.innerHTML = ""; if (contactEl) contactEl.style.display = "none"; return; }
     const rel = getFriendRelation(uid);
+    if (rel === "friend") loadFriendContact(uid); else if (contactEl) contactEl.style.display = "none";
     const bg = "background: #334155;";
     const blockBtn = `<button class="action-btn" style="${bg}" onclick="blockUser('${uid}')">🚫 Bloquear</button>`;
     if (rel === "blocked") {
       host.innerHTML = `<button class="action-btn" style="${bg}" onclick="unblockUser('${uid}')">Desbloquear</button>`;
     } else if (rel === "friend") {
-      host.innerHTML = `<button class="action-btn" onclick="openCompareModal('${uid}')">⚖️ Comparar</button><button class="action-btn" style="${bg}" onclick="removeFriendship('${uid}')">Quitar amigo</button>${blockBtn}`;
+      host.innerHTML = `<button class="action-btn" onclick="openCompareModal('${uid}')">⚖️ Comparar</button><button class="action-btn" style="${bg}" onclick="removeFriendship('${uid}')">Eliminar amigo</button>${blockBtn}`;
     } else if (rel === "incoming") {
-      host.innerHTML = `<button class="action-btn submit" onclick="acceptFriendRequest('${uid}')">✔ Aceptar solicitud</button><button class="action-btn" style="${bg}" onclick="removeFriendship('${uid}')">✖ Rechazar</button>${blockBtn}`;
+      host.innerHTML = `<button class="action-btn submit" onclick="acceptFriendRequest('${uid}')">✔ Aceptar</button><button class="action-btn" style="${bg}" onclick="removeFriendship('${uid}')">✖ Rechazar</button>${blockBtn}`;
     } else if (rel === "sent") {
-      host.innerHTML = `<button class="action-btn" style="${bg}" onclick="removeFriendship('${uid}')">⏳ Cancelar solicitud</button>${blockBtn}`;
+      host.innerHTML = `<button class="action-btn" style="${bg}" onclick="removeFriendship('${uid}')">⏳ Cancelar</button>${blockBtn}`;
     } else {
       host.innerHTML = `<button class="action-btn submit" onclick="sendFriendRequest('${uid}')">➕ Añadir amigo</button>${blockBtn}`;
     }
@@ -5775,6 +5846,9 @@
     document.getElementById("edit-current-password").value = "";
     document.getElementById("edit-new-password").value = "";
     document.getElementById("edit-new-password-confirm").value = "";
+
+    document.getElementById("edit-show-email").checked = !!(currentUserProfile && currentUserProfile.showEmail);
+    document.getElementById("edit-show-email-note").style.display = (currentUserProfile && currentUserProfile.showEmail && !currentUser.emailVerified) ? "block" : "none";
 
     document.getElementById("edit-profile-modal").style.display = "flex";
     // Se calcula en el siguiente frame, no antes: hasta que el modal no está realmente visible
@@ -6222,7 +6296,7 @@
     }
 
     updateAuthUI();
-    if (user && currentUserProfile) startFriendsListener(); else stopFriendsListener();
+    if (user && currentUserProfile) { startFriendsListener(); syncContactEmail(); } else stopFriendsListener();
 
     if (isFirstCall) {
       // Si esta confirmación de sesión llega DESPUÉS de que la carga inicial se rindiera (el
