@@ -72,7 +72,8 @@
         {"val": "Banda: Sombrero de Paja", "dif": "media"}
       ],
       "Titulo": [
-        {"val": "Supernovas", "dif": "media"}
+        {"val": "Supernovas", "dif": "media"},
+        {"val": "Cazarrecompensas", "dif": "media"}
       ],
       "Origen": [
         {"val": "Origen: East Blue", "dif": "facil"}
@@ -95,6 +96,9 @@
       "Color": [
         {"val": "Personajes con pelo verde", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Titulo: Cazarrecompensas": "imagenes/ZoroCazarrecompensas.webp"
     }
   },
   {
@@ -325,7 +329,14 @@
       ],
       "Color": [
         {"val": "Personajes con pelo azul", "dif": "media"}
+      ],
+      "Titulo": [
+        {"val": "Cazarrecompensas", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Banda: Franky Family": "imagenes/FrankyFamily.webp",
+      "Titulo: Cazarrecompensas": "imagenes/FrankyFamily.webp"
     }
   },
   {
@@ -361,6 +372,9 @@
         {"val": "Personajes con afro", "dif": "media"},
         {"val": "Personajes con pelo moreno", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Banda: Piratas Rumbar": "imagenes/BrookRumbar.webp"
     }
   },
   {
@@ -404,6 +418,9 @@
         {"val": "Personajes con pelo moreno", "dif": "media"},
         {"val": "Personajes con piel azul", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Banda: Piratas del Sol": "imagenes/JinbeSol.webp"
     }
   },
   {
@@ -610,7 +627,8 @@
       ]
     },
     "imgAlt": {
-      "Cárcel: Presos de Impel Down": "imagenes/BuggyImpel.webp"
+      "Cárcel: Presos de Impel Down": "imagenes/BuggyImpel.webp",
+      "Banda: Piratas de Roger": "imagenes/BuggyRoger.webp"
     }
   },
   {
@@ -653,7 +671,8 @@
       ]
     },
     "imgAlt": {
-      "Marcas: Personajes que han llevado el sombrero de paja": "imagenes/ShanksSombrero.webp"
+      "Marcas: Personajes que han llevado el sombrero de paja": "imagenes/ShanksSombrero.webp",
+      "Banda: Piratas de Roger": "imagenes/ShanksRoger.webp"
     }
   },
   {
@@ -904,6 +923,9 @@
       ],
       "Color": [
         {"val": "Personajes con pelo blanco", "dif": "media"}
+      ],
+      "Titulo": [
+        {"val": "Cazarrecompensas", "dif": "media"}
       ]
     }
   },
@@ -1329,6 +1351,7 @@
     "tags": {
       "Banda": [
         {"val": "CP0", "dif": "facil"},
+        {"val": "CP9", "dif": "facil"},
         {"val": "Galley-La Company", "dif": "media"}
       ],
       "Afiliacion": [
@@ -1365,6 +1388,10 @@
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Banda: Galley-La Company": "imagenes/LucciGalleyLa.webp",
+      "Banda: CP9": "imagenes/LucciCP9.webp"
     }
   },
   {
@@ -1952,6 +1979,9 @@
       "Color": [
         {"val": "Personajes con pelo blanco", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Banda: Piratas de Roger": "imagenes/RayleighRoger.webp"
     }
   },
   {
@@ -2028,6 +2058,10 @@
       "Color": [
         {"val": "Personajes con pelo rubio", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Banda: Galley-La Company": "imagenes/KakuGalleyLa.webp",
+      "Banda: CP9": "imagenes/KakuCP9.webp"
     }
   },
   {
@@ -2061,6 +2095,9 @@
       "Marcas": [
         {"val": "Personajes con gafas", "dif": "dificil"}
       ]
+    },
+    "imgAlt": {
+      "Banda: CP9": "imagenes/JabraCP9.webp"
     }
   },
   {
@@ -2182,6 +2219,10 @@
       "Color": [
         {"val": "Personajes con pelo rubio", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Banda: Galley-La Company": "imagenes/KalifaGalleyLa.webp",
+      "Banda: CP9": "imagenes/KalifaCP9.webp"
     }
   },
   {
@@ -3258,6 +3299,9 @@
       ],
       "Color": [
         {"val": "Personajes con pelo rosa", "dif": "media"}
+      ],
+      "Titulo": [
+        {"val": "Cazarrecompensas", "dif": "media"}
       ]
     }
   },
@@ -7635,6 +7679,9 @@
       ],
       "Peleas": [
         {"val": "Participantes del Coliseo Corrida", "dif": "dificil"}
+      ],
+      "Titulo": [
+        {"val": "Cazarrecompensas", "dif": "media"}
       ]
     }
   },
@@ -7657,6 +7704,9 @@
       ],
       "Peleas": [
         {"val": "Participantes del Coliseo Corrida", "dif": "dificil"}
+      ],
+      "Titulo": [
+        {"val": "Cazarrecompensas", "dif": "media"}
       ]
     }
   },
@@ -9523,6 +9573,9 @@
       ],
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
+      ],
+      "Titulo": [
+        {"val": "Cazarrecompensas", "dif": "media"}
       ]
     }
   },
@@ -9540,6 +9593,9 @@
       "Marcas": [
         {"val": "Personajes con gafas", "dif": "dificil"},
         {"val": "Personajes con tatuajes", "dif": "dificil"}
+      ],
+      "Titulo": [
+        {"val": "Cazarrecompensas", "dif": "media"}
       ]
     }
   },
@@ -9556,6 +9612,9 @@
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
+      ],
+      "Titulo": [
+        {"val": "Cazarrecompensas", "dif": "media"}
       ]
     }
   },
@@ -9572,6 +9631,9 @@
       ],
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
+      ],
+      "Titulo": [
+        {"val": "Cazarrecompensas", "dif": "media"}
       ]
     }
   },
@@ -9591,6 +9653,9 @@
       ],
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
+      ],
+      "Titulo": [
+        {"val": "Cazarrecompensas", "dif": "media"}
       ]
     }
   },
@@ -9613,6 +9678,9 @@
       ],
       "Color": [
         {"val": "Personajes con piel amarilla", "dif": "media"}
+      ],
+      "Titulo": [
+        {"val": "Cazarrecompensas", "dif": "media"}
       ]
     }
   },
@@ -9635,6 +9703,9 @@
       ],
       "Color": [
         {"val": "Personajes con piel rosa", "dif": "media"}
+      ],
+      "Titulo": [
+        {"val": "Cazarrecompensas", "dif": "media"}
       ]
     }
   },
@@ -10254,6 +10325,9 @@
       "Color": [
         {"val": "Personajes con piel azul", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Banda: Piratas Rumbar": "imagenes/LaboonRumbar.webp"
     }
   },
   {
@@ -13773,6 +13847,9 @@
       ],
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
+      ],
+      "Titulo": [
+        {"val": "Cazarrecompensas", "dif": "media"}
       ]
     }
   },
@@ -13789,6 +13866,9 @@
       ],
       "Viaje": [
         {"val": "Personajes que viajaron con los Sombrero de Paja", "dif": "dificil"}
+      ],
+      "Titulo": [
+        {"val": "Cazarrecompensas", "dif": "media"}
       ]
     }
   },
@@ -14465,6 +14545,9 @@
       "Color": [
         {"val": "Personajes con pelo rubio", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Banda: Marines": "imagenes/JangoMarine.webp"
     }
   },
   {
@@ -15216,6 +15299,9 @@
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Banda: Marines": "imagenes/SentomaruMarine.webp"
     }
   },
   {
@@ -15948,6 +16034,9 @@
       ],
       "Marcas": [
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+      ],
+      "Titulo": [
+        {"val": "Cazarrecompensas", "dif": "media"}
       ]
     }
   },
@@ -17120,6 +17209,56 @@
       ],
       "Color": [
         {"val": "Personajes con pelo blanco", "dif": "media"}
+      ]
+    }
+  },
+  {
+    "id": "ottoland",
+    "name": "Ottoland",
+    "img": "imagenes/Ottoland.webp",
+    "tags": {
+      "Banda": [
+        {"val": "Franky Family", "dif": "facil"}
+      ],
+      "Marcas": [
+        {"val": "Personajes con gafas", "dif": "dificil"},
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+      ],
+      "Titulo": [
+        {"val": "Cazarrecompensas", "dif": "media"}
+      ]
+    }
+  },
+  {
+    "id": "dago",
+    "name": "Dago",
+    "img": "imagenes/Dago.webp",
+    "tags": {
+      "Banda": [
+        {"val": "Franky Family", "dif": "facil"}
+      ],
+      "Marcas": [
+        {"val": "Personajes con gafas", "dif": "dificil"}
+      ],
+      "Titulo": [
+        {"val": "Cazarrecompensas", "dif": "media"}
+      ]
+    }
+  },
+  {
+    "id": "footblanco",
+    "name": "Footblanco",
+    "img": "imagenes/Footblanco.webp",
+    "tags": {
+      "Banda": [
+        {"val": "Franky Family", "dif": "facil"}
+      ],
+      "Marcas": [
+        {"val": "Personajes con gafas", "dif": "dificil"},
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+      ],
+      "Titulo": [
+        {"val": "Cazarrecompensas", "dif": "media"}
       ]
     }
   },
