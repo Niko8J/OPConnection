@@ -17270,8 +17270,15 @@
         {"val": "Animales", "dif": "facil"}
       ],
       "Marcas": [
-        {"val": "Personajes con alas", "dif": "dificil"}
+        {"val": "Personajes con alas", "dif": "dificil"},
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
+        {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"}
       ]
+    },
+    "imgAlt": {
+      "Banda: CP0": "imagenes/HattoriAlt.webp",
+      "Marcas: Personajes que han usado máscara o antifaz": "imagenes/HattoriAlt.webp",
+      "Marcas: Personajes que han llevado sombrero, gorro, corona...": "imagenes/HattoriAlt.webp"
     }
   },
   {
