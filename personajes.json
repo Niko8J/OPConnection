@@ -215,7 +215,7 @@
         {"val": "Banda: Sombrero de Paja", "dif": "facil"},
         {"val": "Banda: Sombrero de Paja", "dif": "media"},
         {"val": "Reino de Sakura", "dif": "facil"},
-        {"val": "Piratas de Foxy", "dif": "dificil"}
+        {"val": "Piratas de Foxy", "dif": "media"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -3495,7 +3495,7 @@
         {"val": "Peleas de Luffy", "dif": "dificil"}
       ],
       "Color": [
-        {"val": "Personajes con pelo azul", "dif": "media"}
+        {"val": "Personajes con pelo morado", "dif": "media"}
       ],
       "Marcas": [
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
@@ -4323,7 +4323,8 @@
     "img": "imagenes/Moriah.webp",
     "tags": {
       "Banda": [
-        {"val": "Piratas de Thriller Bark", "dif": "facil"}
+        {"val": "Piratas de Thriller Bark", "dif": "facil"},
+        {"val": "Piratas de Thriller Bark", "dif": "media"}
       ],
       "Titulo": [
         {"val": "Shichibukais", "dif": "facil"},
@@ -6697,7 +6698,8 @@
     "img": "imagenes/Perona.webp",
     "tags": {
       "Banda": [
-        {"val": "Piratas de Thriller Bark", "dif": "facil"}
+        {"val": "Piratas de Thriller Bark", "dif": "facil"},
+        {"val": "Piratas de Thriller Bark", "dif": "media"}
       ],
       "Origen": [
         {"val": "Origen: West Blue", "dif": "dificil"}
@@ -7268,7 +7270,7 @@
     "tags": {
       "Banda": [
         {"val": "Piratas de Rocks", "dif": "media"},
-        {"val": "Piratas de Thriller Bark", "dif": "dificil"}
+        {"val": "Piratas de Thriller Bark", "dif": "media"}
       ],
       "Especialidad": [
         {"val": "Capitanes pirata", "dif": "dificil"}
@@ -7345,7 +7347,7 @@
     "tags": {
       "Banda": [
         {"val": "Piratas de Rocks", "dif": "media"},
-        {"val": "Piratas de Thriller Bark", "dif": "dificil"}
+        {"val": "Piratas de Thriller Bark", "dif": "media"}
       ],
       "Especialidad": [
         {"val": "Tiradores", "dif": "dificil"}
@@ -7417,7 +7419,7 @@
     "tags": {
       "Banda": [
         {"val": "Piratas de Rocks", "dif": "media"},
-        {"val": "Piratas de Thriller Bark", "dif": "dificil"}
+        {"val": "Piratas de Thriller Bark", "dif": "media"}
       ],
       "Estado": [
         {"val": "Personajes fallecidos", "dif": "media"}
@@ -8617,7 +8619,7 @@
     "tags": {
       "Banda": [
         {"val": "Piratas de Thriller Bark", "dif": "facil"},
-        {"val": "Piratas de Thriller Bark", "dif": "dificil"}
+        {"val": "Piratas de Thriller Bark", "dif": "media"}
       ],
       "Fruta": [
         {"val": "Fruta del diablo: Paramecia", "dif": "dificil"}
@@ -8646,7 +8648,8 @@
     "img": "imagenes/Hogback.webp",
     "tags": {
       "Banda": [
-        {"val": "Piratas de Thriller Bark", "dif": "facil"}
+        {"val": "Piratas de Thriller Bark", "dif": "facil"},
+        {"val": "Piratas de Thriller Bark", "dif": "media"}
       ],
       "Especialidad": [
         {"val": "Médicos", "dif": "dificil"}
@@ -9647,7 +9650,7 @@
     "tags": {
       "Banda": [
         {"val": "Piratas de Thriller Bark", "dif": "facil"},
-        {"val": "Piratas de Thriller Bark", "dif": "dificil"}
+        {"val": "Piratas de Thriller Bark", "dif": "media"}
       ],
       "Luffy": [
         {"val": "Personajes a los que Luffy ha invitado a unirse a su banda", "dif": "dificil"}
@@ -9668,7 +9671,7 @@
     "tags": {
       "Banda": [
         {"val": "Piratas de Thriller Bark", "dif": "facil"},
-        {"val": "Piratas de Thriller Bark", "dif": "dificil"}
+        {"val": "Piratas de Thriller Bark", "dif": "media"}
       ],
       "Luffy": [
         {"val": "Personajes a los que Luffy ha invitado a unirse a su banda", "dif": "dificil"}
@@ -13358,7 +13361,7 @@
     "tags": {
       "Banda": [
         {"val": "Piratas de Thriller Bark", "dif": "facil"},
-        {"val": "Piratas de Thriller Bark", "dif": "dificil"}
+        {"val": "Piratas de Thriller Bark", "dif": "media"}
       ],
       "Marcas": [
         {"val": "Personajes con cicatrices", "dif": "dificil"}
@@ -13376,7 +13379,7 @@
     "tags": {
       "Banda": [
         {"val": "Piratas de Thriller Bark", "dif": "facil"},
-        {"val": "Piratas de Thriller Bark", "dif": "dificil"}
+        {"val": "Piratas de Thriller Bark", "dif": "media"}
       ],
       "Marcas": [
         {"val": "Personajes con cicatrices", "dif": "dificil"}
@@ -13397,7 +13400,7 @@
     "tags": {
       "Banda": [
         {"val": "Piratas de Thriller Bark", "dif": "facil"},
-        {"val": "Piratas de Thriller Bark", "dif": "dificil"}
+        {"val": "Piratas de Thriller Bark", "dif": "media"}
       ],
       "Marcas": [
         {"val": "Personajes con cicatrices", "dif": "dificil"},
@@ -13425,7 +13428,7 @@
     "tags": {
       "Banda": [
         {"val": "Piratas de Thriller Bark", "dif": "facil"},
-        {"val": "Piratas de Thriller Bark", "dif": "dificil"}
+        {"val": "Piratas de Thriller Bark", "dif": "media"}
       ],
       "Marcas": [
         {"val": "Personajes con cicatrices", "dif": "dificil"}
@@ -13463,7 +13466,7 @@
     "tags": {
       "Banda": [
         {"val": "Piratas de Thriller Bark", "dif": "facil"},
-        {"val": "Piratas de Thriller Bark", "dif": "dificil"}
+        {"val": "Piratas de Thriller Bark", "dif": "media"}
       ],
       "Marcas": [
         {"val": "Personajes con cicatrices", "dif": "dificil"}
@@ -13484,7 +13487,7 @@
     "tags": {
       "Banda": [
         {"val": "Piratas de Thriller Bark", "dif": "facil"},
-        {"val": "Piratas de Thriller Bark", "dif": "dificil"}
+        {"val": "Piratas de Thriller Bark", "dif": "media"}
       ],
       "Marcas": [
         {"val": "Personajes con cicatrices", "dif": "dificil"}
@@ -13505,7 +13508,7 @@
     "tags": {
       "Banda": [
         {"val": "Piratas de Thriller Bark", "dif": "facil"},
-        {"val": "Piratas de Thriller Bark", "dif": "dificil"}
+        {"val": "Piratas de Thriller Bark", "dif": "media"}
       ],
       "Marcas": [
         {"val": "Personajes con cicatrices", "dif": "dificil"}
@@ -13529,7 +13532,7 @@
     "tags": {
       "Banda": [
         {"val": "Piratas de Thriller Bark", "dif": "facil"},
-        {"val": "Piratas de Thriller Bark", "dif": "dificil"}
+        {"val": "Piratas de Thriller Bark", "dif": "media"}
       ],
       "Marcas": [
         {"val": "Personajes con cicatrices", "dif": "dificil"},
@@ -13548,7 +13551,7 @@
     "tags": {
       "Banda": [
         {"val": "Piratas de Thriller Bark", "dif": "facil"},
-        {"val": "Piratas de Thriller Bark", "dif": "dificil"}
+        {"val": "Piratas de Thriller Bark", "dif": "media"}
       ],
       "Marcas": [
         {"val": "Personajes con cicatrices", "dif": "dificil"}
@@ -14320,6 +14323,7 @@
     "img": "imagenes/Foxy.webp",
     "tags": {
       "Banda": [
+        {"val": "Piratas de Foxy", "dif": "facil"},
         {"val": "Piratas de Foxy", "dif": "media"}
       ],
       "Fruta": [
@@ -14454,8 +14458,8 @@
     "img": "imagenes/Itomimizu.webp",
     "tags": {
       "Banda": [
-        {"val": "Piratas de Foxy", "dif": "media"},
-        {"val": "Piratas de Foxy", "dif": "dificil"}
+        {"val": "Piratas de Foxy", "dif": "facil"},
+        {"val": "Piratas de Foxy", "dif": "media"}
       ],
       "Marcas": [
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
@@ -14468,8 +14472,8 @@
     "img": "imagenes/Chuchun.webp",
     "tags": {
       "Banda": [
-        {"val": "Piratas de Foxy", "dif": "media"},
-        {"val": "Piratas de Foxy", "dif": "dificil"}
+        {"val": "Piratas de Foxy", "dif": "facil"},
+        {"val": "Piratas de Foxy", "dif": "media"}
       ],
       "Raza": [
         {"val": "Animales", "dif": "media"}
@@ -14485,8 +14489,8 @@
     "img": "imagenes/Capote.webp",
     "tags": {
       "Banda": [
-        {"val": "Piratas de Foxy", "dif": "media"},
-        {"val": "Piratas de Foxy", "dif": "dificil"}
+        {"val": "Piratas de Foxy", "dif": "facil"},
+        {"val": "Piratas de Foxy", "dif": "media"}
       ],
       "Raza": [
         {"val": "Gyojins", "dif": "media"}
@@ -14507,8 +14511,8 @@
     "img": "imagenes/Monda.webp",
     "tags": {
       "Banda": [
-        {"val": "Piratas de Foxy", "dif": "media"},
-        {"val": "Piratas de Foxy", "dif": "dificil"}
+        {"val": "Piratas de Foxy", "dif": "facil"},
+        {"val": "Piratas de Foxy", "dif": "media"}
       ],
       "Raza": [
         {"val": "Animales", "dif": "media"}
@@ -14524,8 +14528,8 @@
     "img": "imagenes/Pickles.webp",
     "tags": {
       "Banda": [
-        {"val": "Piratas de Foxy", "dif": "media"},
-        {"val": "Piratas de Foxy", "dif": "dificil"}
+        {"val": "Piratas de Foxy", "dif": "facil"},
+        {"val": "Piratas de Foxy", "dif": "media"}
       ],
       "Marcas": [
         {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"},
@@ -14539,8 +14543,8 @@
     "img": "imagenes/BigPan.webp",
     "tags": {
       "Banda": [
-        {"val": "Piratas de Foxy", "dif": "media"},
-        {"val": "Piratas de Foxy", "dif": "dificil"}
+        {"val": "Piratas de Foxy", "dif": "facil"},
+        {"val": "Piratas de Foxy", "dif": "media"}
       ],
       "Raza": [
         {"val": "Gyojins", "dif": "media"},
@@ -14561,8 +14565,8 @@
     "img": "imagenes/Porche.webp",
     "tags": {
       "Banda": [
-        {"val": "Piratas de Foxy", "dif": "media"},
-        {"val": "Piratas de Foxy", "dif": "dificil"}
+        {"val": "Piratas de Foxy", "dif": "facil"},
+        {"val": "Piratas de Foxy", "dif": "media"}
       ],
       "Marcas": [
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
@@ -14579,8 +14583,8 @@
     "img": "imagenes/Hamburg.webp",
     "tags": {
       "Banda": [
-        {"val": "Piratas de Foxy", "dif": "media"},
-        {"val": "Piratas de Foxy", "dif": "dificil"}
+        {"val": "Piratas de Foxy", "dif": "facil"},
+        {"val": "Piratas de Foxy", "dif": "media"}
       ],
       "Marcas": [
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
@@ -16309,7 +16313,8 @@
         {"val": "Zombies", "dif": "dificil"}
       ],
       "Banda": [
-        {"val": "Piratas de Thriller Bark", "dif": "dificil"}
+        {"val": "Piratas de Thriller Bark", "dif": "facil"},
+        {"val": "Piratas de Thriller Bark", "dif": "media"}
       ],
       "Marcas": [
         {"val": "Personajes con cicatrices", "dif": "dificil"}
