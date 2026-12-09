@@ -912,6 +912,9 @@
     .show-email-note { color: #94a3b8; font-size: 0.8rem; text-align: left; margin: 0 0 8px; }
     .profile-modal-contact { text-align: center; margin: 4px 0 10px; font-size: 0.9rem; color: #cbd5e1; word-break: break-all; }
     .profile-modal-contact a { color: #fbbf24; }
+    .edit-msg-slot { min-height: 1.4em; margin-bottom: 8px; }
+    .edit-msg-slot .auth-error, .edit-msg-slot .auth-success { margin-bottom: 0; min-height: 0; }
+    .edit-profile-modal-content .modal-scroll-area { scrollbar-gutter: stable; }
     .auth-divider { display: flex; align-items: center; gap: 10px; margin: 12px 0; color: #64748b; font-size: 0.85rem; }
     .auth-divider::before, .auth-divider::after { content: ""; flex: 1; height: 1px; background: #334155; }
     .auth-google-btn {
@@ -1907,8 +1910,12 @@
     <div class="modal-scroll-area">
       <h2>✏️ Editar perfil</h2>
 
-      <div id="edit-profile-error" class="auth-error"></div>
-      <div id="edit-profile-success" class="auth-success" style="display: none;"></div>
+      <!-- Hueco fijo para el mensaje de error/éxito: así, al guardar, aparece el texto sin empujar
+           el resto del contenido ni hacer salir la barra de scroll. -->
+      <div class="edit-msg-slot">
+        <div id="edit-profile-error" class="auth-error"></div>
+        <div id="edit-profile-success" class="auth-success" style="display: none;"></div>
+      </div>
 
 
       <input type="text" id="edit-username" class="auth-input" placeholder="Nombre de usuario">
