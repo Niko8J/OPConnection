@@ -1966,6 +1966,7 @@
         <p><strong>👤 Cuenta:</strong> puedes jugar como invitado, pero si te registras (es gratis) guardas tu racha y tu progreso en cualquier dispositivo, puedes jugar paneles de días anteriores y pasas a formar parte del <strong>Ranking</strong>.</p>
         <p><strong>🏆 Logros:</strong> en tu perfil hay una sección con logros por racha en cada dificultad diaria, en Infinito y por posición en el <strong>Ranking</strong>. Se desbloquean solos a medida que juegas y te recompensan con Berries la primera vez que lo consigues.</p>
         <p><strong><img src="berries.webp" alt="Berries" class="howto-berries-icon" onerror="this.style.display='none'"> Berries:</strong> es la moneda del juego. Ganas unos pocos por cada panel que superes (en las distintas dificultades y en el modo Infinito), y bastantes más al conseguir un logro. Puedes gastarlos en la <strong>Tienda</strong> (dentro de tu perfil) en avatares exclusivos, marcos brillantes para tu foto y títulos.</p>
+        <p><strong>🐼 Pandaman:</strong> un personaje secreto que, si tienes cuenta, puede aparecer en el modo Infinito. Si das con él y superas el panel, te llevas un título, un logro y Berries extra.</p>
         <p>¿Todavía tienes dudas? Échale un vistazo también a las <button type="button" class="inline-link" onclick="closeHowToModal(); openFaqModal();">Preguntas frecuentes</button>.</p>
       </div>
     </div>
@@ -4899,11 +4900,10 @@
     const viewedCount = getViewedCharactersCount(profile);
     const viewedCategoriesCount = getViewedCategoriesCount(profile);
 
-    const viewedStats = [
-      { name: "Personajes vistos", icon: "👁️", value: `${viewedCount}/${database.length}` },
-      { name: "Categorías vistas", icon: "🗂️", value: `${viewedCategoriesCount}/${getTotalCategoryValues()}` }
-    ];
     const collectibles = [
+      { name: "Personajes vistos", icon: "👁️", value: `${viewedCount}/${database.length}` },
+      { name: "Categorías vistas", icon: "🗂️", value: `${viewedCategoriesCount}/${getTotalCategoryValues()}` },
+      { name: "Pandaman visto", icon: "🐼", value: `${profile.pandamanSeen || 0}` },
       { name: "Avatares exclusivos", icon: "👤", value: `${(profile.ownedAvatars || []).length}/${SHOP_AVATARS.length}` },
       { name: "Marcos", icon: "🖼️", value: `${(profile.ownedFrames || []).length}/${SHOP_FRAMES.length}` },
       { name: "Títulos", icon: "🏷️", value: `${(profile.ownedTitles || []).length}/${SHOP_TITLES.length}` },
@@ -4917,16 +4917,7 @@
         <div class="profile-collectible-icon">${c.img ? `<img src="${c.img}" class="profile-collectible-icon-img" onerror="this.style.display='none'">` : c.icon}</div>
         <div class="profile-collectible-value">${c.value}</div>
       </div>`;
-    const wideStatCardHtml = c => `
-      <div class="profile-stat-card profile-stat-card-wide">
-        <div class="profile-stat-card-name">${escapeHtml(c.name)}</div>
-        <div class="profile-stat-card-wide-value">
-          <span class="profile-collectible-icon">${c.icon}</span>
-          <span class="profile-collectible-value">${c.value}</span>
-        </div>
-      </div>`;
     const collectiblesHtml = `
-      ${viewedStats.map(wideStatCardHtml).join("")}
       <div class="profile-collectibles-grid">${collectibles.map(statCardHtml).join("")}</div>`;
 
     return {
@@ -6857,6 +6848,23 @@
     }
   }
 
+  // Cuenta cada vez que a un usuario registrado le SALE Pandaman en un panel (lo vea o no lo
+  // resuelva). Se guarda también en el perfil público para que se vea en su perfil.
+  async function recordPandamanSeen() {
+    if (!currentUser) return;
+    try {
+      const payload = { pandamanSeen: firebase.firestore.FieldValue.increment(1) };
+      await Promise.all([
+        db.collection("users").doc(currentUser.uid).set(payload, { merge: true }),
+        db.collection("publicProfiles").doc(currentUser.uid).set(payload, { merge: true })
+      ]);
+      currentUserProfile = currentUserProfile || {};
+      currentUserProfile.pandamanSeen = (currentUserProfile.pandamanSeen || 0) + 1;
+    } catch (e) {
+      console.error("No se pudo contar la aparición de Pandaman:", e);
+    }
+  }
+
   function generateNewBoard() {
     if (database.length === 0) return;
 
@@ -6875,8 +6883,10 @@
     if (result.error) return;
 
     currentCategories = result.groups;
+    pandamanBoardNuevo = currentCategories;
     registerCategoryUsage(result.groups.map(g => g.name));
     recordPanelSeen(currentCategories);
+    if (panelHasPandaman()) recordPandamanSeen();
     initGame();
   }
 
@@ -8318,6 +8328,7 @@
     });
   }
 
+  let pandamanBoardNuevo = null;      // panel (currentCategories) recién GENERADO: solo ese hace la entrada
   let pandamanIntroFor = null;        // panel (currentCategories) cuya entrada de Pandaman ya se preparó
   let pandamanIntroPendiente = false; // true hasta que se pinta la carta boca abajo por primera vez
   function renderGrid() {
@@ -8328,9 +8339,10 @@
     cards.forEach((card, index) => {
       const cardEl = document.createElement("div");
       const esPandaman = card.id === PANDAMAN_ID;
-      // La entrada de Pandaman (boca abajo y volteo) solo se hace la primera vez que se pinta este
-      // panel; si se vuelve a pintar (al resolver otra categoría), ya sale boca arriba.
-      if (esPandaman && pandamanIntroFor !== currentCategories) { pandamanIntroFor = currentCategories; pandamanIntroPendiente = true; }
+      // La entrada de Pandaman (boca abajo y volteo) solo se hace la primera vez que se pinta un
+      // panel recién generado; si se vuelve a pintar (al resolver otra categoría) o se restaura
+      // un panel guardado (al recargar la página), ya sale boca arriba.
+      if (esPandaman && pandamanBoardNuevo === currentCategories && pandamanIntroFor !== currentCategories) { pandamanIntroFor = currentCategories; pandamanIntroPendiente = true; }
       const introPandaman = esPandaman && pandamanIntroPendiente;
       cardEl.className = `card ${selectedCards.includes(index) ? 'selected' : ''}${esPandaman ? ' card-pandaman' : ''}${esPandaman && !introPandaman ? ' volteada card-especial card-especial-quieta' : ''}${introPandaman ? ' boca-abajo' : ''}`;
       cardEl.dataset.index = index;
