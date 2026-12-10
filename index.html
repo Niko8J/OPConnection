@@ -7349,9 +7349,9 @@
     // De los 6 personajes a los que Moriah robó la sombra, 5 son Sombrero de Paja (Luffy,
     // Zoro, Sanji, Robin, Brook), así que la gente los conecta a la primera con "Piratas de
     // Sombrero de Paja" en cuanto ve varios juntos, sin fijarse en el atributo real. Forzamos
-    // que Charlotte Lola (la única no tripulante) esté siempre presente, para que el panel
-    // obligue a pensar en la sombra y no en la banda.
-    "Marcas: Personajes a los que Moriah robó su sombra": ["lola"],
+    // que Charlotte Lola (la única no tripulante) o los Hermanos Risky (zombis de Thriller Bark)
+    // estén siempre presentes, para que el panel obligue a pensar en la sombra y no en la banda.
+    "Marcas: Personajes a los que Moriah robó su sombra": ["lola", "risky"],
     // Luffy trabajó una temporada en el Baratie pagando su deuda con Zeff (antes de reclutar
     // a Sanji), pero es un dato poco conocido: su etiqueta solo existe en dificultad "media"
     // (Supernova), no en "facil" (los otros 4 miembros sí están en ambas). Forzamos que
@@ -8489,6 +8489,50 @@
   // Días más cercanos en los que además se evitan las categorías PARECIDAS (no solo las mismas).
   const SIMILAR_CHECK_DAYS = 4;
 
+  // Categorías "hermanas" que no deben salir el mismo día (en ninguna dificultad) ni con pocos
+  // días de separación (en ninguna dificultad): si una sale cerca de una fecha, las demás de su
+  // lista se evitan. (Mismo valor en scripts/generate-daily-panels.mjs.)
+  const LINKED_GROUPS = [
+  ["Banda: Piratas de Thriller Bark", "Raza: Zombies"],
+  ["Raza: Gigantes artificiales", "Raza: Gigantes ancestrales", "Titulo: Numbers de los Piratas Bestia"],
+  ["Raza: Lunarian", "Raza: Clones", "Titulo: Seraphim"],
+  ["Banda: Piratas de Big Mom", "Banda: Familia Charlotte"],
+  ["Fruta: Fruta del diablo: Zoan prehistórica", "Titulo: Tobiroppos de los Piratas Bestia"],
+  ["Titulo: Yonko", "Recompensa: Recompensa: tres mil millones o más"],
+  ["Banda: Piratas de Barbablanca", "Afiliacion: Comandantes de Barbablanca"],
+  ["Especialidad: Ninjas", "Afiliacion: Espías de Orochi"],
+  ["Banda: Banda: Cross Guild", "Banda: Piratas de Buggy"]
+];
+  const LINKED_GAP_DAYS = 4;
+
+  function shiftDailyKey(dateKey, delta) {
+    const [y, m, d] = dateKey.split("-").map(Number);
+    const dt = new Date(Date.UTC(y, m - 1, d));
+    dt.setUTCDate(dt.getUTCDate() + delta);
+    return dt.toISOString().slice(0, 10);
+  }
+
+  // Nombres de categorías "hermanas" a evitar para este panel: mira hoy (otras dificultades) y los
+  // días cercanos, antes y después, en todas las dificultades.
+  async function fetchLinkedExcludedNames(difficulty, dateKey) {
+    const nearby = new Set();
+    const reads = [];
+    for (let off = -LINKED_GAP_DAYS; off <= LINKED_GAP_DAYS; off++) {
+      for (const other of DAILY_DIFFICULTIES) {
+        if (off === 0 && other === difficulty) continue;
+        reads.push(db.collection("dailyPuzzles").doc(`${shiftDailyKey(dateKey, off)}_${other}`).get()
+          .then(snap => { if (snap.exists) (snap.data().groups || []).forEach(g => nearby.add(g.name)); })
+          .catch(() => { /* sin ese dato, no se evita nada de ese día */ }));
+      }
+    }
+    await Promise.all(reads);
+    const linked = new Set();
+    LINKED_GROUPS.forEach(set => set.forEach(used => {
+      if (nearby.has(used)) set.forEach(n => { if (n !== used) linked.add(n); });
+    }));
+    return linked;
+  }
+
   async function fetchRecentDailyUsage(difficulty, dateKey, daysBack) {
     const excludedGroupNames = new Set();
     const nearNames = new Set();
@@ -8581,10 +8625,12 @@
     // dificultad, para evitar repetir categorías/personajes si se puede — sin garantías: si dos
     // dificultades se generan casi a la vez, ninguna verá todavía a la otra, y en ese caso
     // concreto sí podría repetirse algo, sin más.
-    const [{ excludedGroupNames: siblingGroupNames, excludedCharIds }, recentUsage] = await Promise.all([
+    const [{ excludedGroupNames: siblingGroupNames0, excludedCharIds }, recentUsage, linkedNames] = await Promise.all([
       fetchSiblingDailyUsage(difficulty, dateKey),
-      fetchRecentDailyUsage(difficulty, dateKey, RECENT_DAYS_TO_AVOID[difficulty] || 4)
+      fetchRecentDailyUsage(difficulty, dateKey, RECENT_DAYS_TO_AVOID[difficulty] || 4),
+      fetchLinkedExcludedNames(difficulty, dateKey)
     ]);
+    const siblingGroupNames = new Set([...siblingGroupNames0, ...linkedNames]);
     const excludedGroupNames = new Set([...siblingGroupNames, ...recentUsage.names]);
     const similarNames = recentUsage.nearNames;
 
@@ -8601,7 +8647,7 @@
       for (const [names, chars, similar] of [
         [excludedGroupNames, excludedCharIds, similarNames],
         [siblingGroupNames, excludedCharIds, new Set()],
-        [new Set(), excludedCharIds, new Set()],
+        [new Set(linkedNames), excludedCharIds, new Set()],
         [new Set(), new Set(), new Set()]
       ]) {
         result = buildBoardGroups(difficulty, false, shuffle, names, chars, similar);

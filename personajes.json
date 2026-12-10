@@ -336,7 +336,8 @@
     },
     "imgAlt": {
       "Banda: Franky Family": "imagenes/FrankyFamily.webp",
-      "Titulo: Cazarrecompensas": "imagenes/FrankyFamily.webp"
+      "Titulo: Cazarrecompensas": "imagenes/FrankyFamily.webp",
+      "Banda: Tom's Workers": "imagenes/FrankyTom.webp"
     }
   },
   {
@@ -4759,6 +4760,9 @@
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Cárcel: Presos de Impel Down": "imagenes/AceImpel.webp"
     }
   },
   {
@@ -9086,6 +9090,9 @@
       "Color": [
         {"val": "Personajes con pelo azul", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Banda: Tom's Workers": "imagenes/IceburgTom.webp"
     }
   },
   {
@@ -17357,6 +17364,46 @@
       ],
       "Marcas": [
         {"val": "Personajes con alas", "dif": "dificil"}
+      ]
+    }
+  },
+  {
+    "id": "risky",
+    "name": "Hermanos Risky",
+    "img": "imagenes/HermanosRisky.webp",
+    "tags": {
+      "Marcas": [
+        {"val": "Personajes a los que Moriah robó su sombra", "dif": "dificil"}
+      ]
+    }
+  },
+  {
+    "id": "risky_zombie",
+    "name": "Hermanos Risky (zombis)",
+    "img": "imagenes/HermanosRiskyZombie.webp",
+    "tags": {
+      "Banda": [
+        {"val": "Piratas de Thriller Bark", "dif": "facil"},
+        {"val": "Piratas de Thriller Bark", "dif": "media"}
+      ],
+      "Raza": [
+        {"val": "Zombies", "dif": "facil"},
+        {"val": "Zombies", "dif": "dificil"}
+      ]
+    }
+  },
+  {
+    "id": "piel_de_oso",
+    "name": "Piel de Oso",
+    "img": "imagenes/PielDeOso.webp",
+    "tags": {
+      "Banda": [
+        {"val": "Piratas de Thriller Bark", "dif": "facil"},
+        {"val": "Piratas de Thriller Bark", "dif": "media"}
+      ],
+      "Raza": [
+        {"val": "Zombies", "dif": "facil"},
+        {"val": "Zombies", "dif": "dificil"}
       ]
     }
   },
