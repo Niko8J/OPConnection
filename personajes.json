@@ -10375,7 +10375,8 @@
       ],
       "Marcas": [
         {"val": "Personajes con tatuajes", "dif": "dificil"},
-        {"val": "Personajes con cuernos", "dif": "dificil"}
+        {"val": "Personajes con cuernos", "dif": "dificil"},
+        {"val": "Personajes con alas", "dif": "dificil"}
       ],
       "Despertar": [
         {"val": "Fruta despertada", "dif": "dificil"}
