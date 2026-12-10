@@ -23,7 +23,27 @@ import { fileURLToPath } from "node:url";
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 export const DAILY_DIFFICULTIES = ["facil", "media", "dificil"];
 const DAYS_AHEAD = 2;       // además de hoy: mañana y pasado mañana
-const RECENT_DAYS = 4;      // cuántos días atrás se evita repetir categoría (igual que la web)
+// Cuántos días atrás se evita repetir categoría, según cuántas categorías tiene cada dificultad
+// (cada día gasta 4): con pocas (Novato, ~44) una ventana grande las agotaría; con muchas (Yonko,
+// ~86) se puede mirar bastante más atrás. Igual que RECENT_DAYS_TO_AVOID en index.html.
+const RECENT_DAYS_BY_DIFFICULTY = { facil: 6, media: 8, dificil: 14 };
+// Días más cercanos en los que además se evitan categorías PARECIDAS (igual que SIMILAR_CHECK_DAYS en index.html).
+const SIMILAR_CHECK_DAYS = 4;
+// Categorías "hermanas" que no deben salir el mismo día (en ninguna dificultad) ni con pocos días de
+// separación (en ninguna dificultad): si una sale cerca de una fecha, las demás de su lista se evitan.
+// Igual que LINKED_GROUPS y LINKED_GAP_DAYS en index.html.
+const LINKED_GROUPS = [
+  ["Banda: Piratas de Thriller Bark", "Raza: Zombies"],
+  ["Raza: Gigantes artificiales", "Raza: Gigantes ancestrales", "Titulo: Numbers de los Piratas Bestia"],
+  ["Raza: Lunarian", "Raza: Clones", "Titulo: Seraphim"],
+  ["Banda: Piratas de Big Mom", "Banda: Familia Charlotte"],
+  ["Fruta: Fruta del diablo: Zoan prehistórica", "Titulo: Tobiroppos de los Piratas Bestia"],
+  ["Titulo: Yonko", "Recompensa: Recompensa: tres mil millones o más"],
+  ["Banda: Piratas de Barbablanca", "Afiliacion: Comandantes de Barbablanca"],
+  ["Especialidad: Ninjas", "Afiliacion: Espías de Orochi"],
+  ["Banda: Banda: Cross Guild", "Banda: Piratas de Buggy"]
+];
+const LINKED_GAP_DAYS = 4;
 
 // ---------- Sacar de index.html las funciones de generación ----------
 
@@ -56,7 +76,13 @@ export function loadGenerator(indexHtml, database) {
     [/^  function serializeBoardGroups\(/, "serializeBoardGroups"]
   ].map(([re, label]) => extractBlock(lines, re, label));
 
-  const sandbox = { Math, console, database };
+  // pickCharsForGroup (index.html) mira la sesión del jugador y las constantes de Pandaman, que aquí
+  // no existen: se declaran vacías (sin sesión, Pandaman nunca sale; además solo es para Infinito).
+  const sandbox = {
+    Math, console, database,
+    currentUser: null, currentUserProfile: null,
+    PANDAMAN_CHANCE: 0, PANDAMAN_GROUP: "", PANDAMAN_ID: ""
+  };
   vm.createContext(sandbox);
   vm.runInContext(blocks.join("\n\n"), sandbox, { filename: "index.html (funciones extraídas)" });
   return vm.runInContext("({ buildBoardGroups, serializeBoardGroups, shuffle, parseTagEntries })", sandbox);
@@ -152,26 +178,47 @@ export async function generateDay({ gen, database, store, dateKey, today, log = 
     }
     // Categorías de los últimos días de ESTA dificultad, de más reciente a más antiguo
     const recentByDay = [];
-    for (let i = 1; i <= RECENT_DAYS; i++) {
+    const recentWindow = RECENT_DAYS_BY_DIFFICULTY[difficulty] || 4;
+    for (let i = 1; i <= recentWindow; i++) {
       const groups = await store.get(addDays(dateKey, -i), difficulty);
       recentByDay.push(new Set((groups || []).map(g => g.name)));
     }
     const recentNames = n => new Set(recentByDay.slice(0, n).flatMap(s => [...s]));
     const union = (...sets) => new Set(sets.flatMap(s => [...s]));
 
+    // Categorías "hermanas" (p. ej. Thriller Bark y Zombies): si alguna salió hoy en otra dificultad,
+    // o en los días cercanos (antes o después, si ya existen) en cualquier dificultad, se evitan las otras.
+    const nearby = new Set();
+    for (let off = -LINKED_GAP_DAYS; off <= LINKED_GAP_DAYS; off++) {
+      for (const other of DAILY_DIFFICULTIES) {
+        if (off === 0) { (groupsOf[other] || []).forEach(g => nearby.add(g.name)); continue; }
+        const gs = await store.get(addDays(dateKey, off), other);
+        (gs || []).forEach(g => nearby.add(g.name));
+      }
+    }
+    const linkedNames = new Set();
+    for (const set of LINKED_GROUPS) {
+      for (const used of set) {
+        if (nearby.has(used)) set.forEach(n => { if (n !== used) linkedNames.add(n); });
+      }
+    }
+
     // De más a menos exigente: se relaja primero lo de los días anteriores, y solo si aun así
     // no hay forma, lo demás. (Antes, la web tiraba todas las condiciones a la vez.)
     const tiers = [
-      { label: "completo", names: union(siblingNames, recentNames(4)), chars: siblingChars },
-      { label: "sin repetir solo los 2 últimos días", names: union(siblingNames, recentNames(2)), chars: siblingChars },
-      { label: "sin mirar días anteriores", names: siblingNames, chars: siblingChars },
-      { label: "solo personajes distintos", names: new Set(), chars: siblingChars },
-      { label: "sin restricciones", names: new Set(), chars: new Set() }
+      // "similar": además de esos nombres, se evitan las categorías PARECIDAS a las de los últimos
+      // días (ver similarExcludedNames en buildBoardGroups de index.html).
+      { label: "completo", names: union(siblingNames, linkedNames, recentNames(recentWindow)), chars: siblingChars, similar: recentNames(SIMILAR_CHECK_DAYS) },
+      { label: "sin repetir solo los 4 últimos días", names: union(siblingNames, linkedNames, recentNames(4)), chars: siblingChars, similar: recentNames(4) },
+      { label: "sin repetir solo los 2 últimos días", names: union(siblingNames, linkedNames, recentNames(2)), chars: siblingChars, similar: recentNames(2) },
+      { label: "sin mirar días anteriores", names: union(siblingNames, linkedNames), chars: siblingChars, similar: new Set() },
+      { label: "solo personajes distintos", names: new Set(linkedNames), chars: siblingChars, similar: new Set() },
+      { label: "sin restricciones", names: new Set(), chars: new Set(), similar: new Set() }
     ];
 
     let result = null, used = null;
     for (const tier of tiers) {
-      const r = gen.buildBoardGroups(difficulty, false, gen.shuffle, tier.names, tier.chars);
+      const r = gen.buildBoardGroups(difficulty, false, gen.shuffle, tier.names, tier.chars, tier.similar);
       if (!r.error && r.groups) { result = r; used = tier.label; break; }
     }
     if (!result) throw new Error(`No se pudo generar ningún panel para ${dateKey} ${difficulty}`);
