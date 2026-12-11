@@ -209,7 +209,13 @@
       ],
       "Color": [
         {"val": "Personajes con pelo rubio", "dif": "media"}
+      ],
+      "Afiliacion": [
+        {"val": "Okamas", "dif": "facil"}
       ]
+    },
+    "imgAlt": {
+      "Afiliacion: Okamas": "imagenes/SanjiOkama.webp"
     }
   },
   {
@@ -291,6 +297,9 @@
       ],
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
+      ],
+      "Afiliacion": [
+        {"val": "Antiguos esclavos", "dif": "media"}
       ]
     },
     "imgAlt": {
@@ -510,6 +519,9 @@
       "Color": [
         {"val": "Personajes con pelo castaño", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Marcas: Personajes con alas": "imagenes/PellAlas.webp"
     }
   },
   {
@@ -1130,6 +1142,9 @@
       "Color": [
         {"val": "Personajes con pelo rubio", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "SMILE: Consumidores de una fruta del diablo artificial": "imagenes/KillerSmile.webp"
     }
   },
   {
@@ -1411,7 +1426,8 @@
         {"val": "Ejército Revolucionario", "dif": "facil"}
       ],
       "Afiliacion": [
-        {"val": "Gobierno Mundial", "dif": "dificil"}
+        {"val": "Gobierno Mundial", "dif": "dificil"},
+        {"val": "Antiguos esclavos", "dif": "media"}
       ],
       "Titulo": [
         {"val": "Shichibukais", "dif": "facil"},
@@ -1442,6 +1458,9 @@
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Afiliacion: Antiguos esclavos": "imagenes/KumaEsclavo.webp"
     }
   },
   {
@@ -1537,9 +1556,6 @@
       "Banda": [
         {"val": "Piratas Bestia", "dif": "media"},
         {"val": "Miembros de MADS", "dif": "dificil"}
-      ],
-      "Afiliacion": [
-        {"val": "Okamas", "dif": "facil"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -1826,7 +1842,13 @@
       ],
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
+      ],
+      "Afiliacion": [
+        {"val": "Antiguos esclavos", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Afiliacion: Antiguos esclavos": "imagenes/HancockEsclava.webp"
     }
   },
   {
@@ -1853,6 +1875,9 @@
         {"val": "Personajes con pelo blanco", "dif": "media"},
         {"val": "Personajes con pelo azul", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Marcas: Personajes que han usado máscara o antifaz": "imagenes/YamatoMascara.webp"
     }
   },
   {
@@ -1998,6 +2023,9 @@
       ],
       "Color": [
         {"val": "Personajes con pelo blanco", "dif": "media"}
+      ],
+      "Afiliacion": [
+        {"val": "Antiguos esclavos", "dif": "media"}
       ]
     },
     "imgAlt": {
@@ -3603,6 +3631,9 @@
         {"val": "Personajes con pelo moreno", "dif": "media"},
         {"val": "Personajes con piel azul", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Banda: Piratas del Sol": "imagenes/ArlongSol.webp"
     }
   },
   {
@@ -3634,6 +3665,9 @@
       "Marcas": [
         {"val": "Personajes con tatuajes", "dif": "dificil"}
       ]
+    },
+    "imgAlt": {
+      "Banda: Piratas del Sol": "imagenes/KuroobiSol.webp"
     }
   },
   {
@@ -3668,6 +3702,9 @@
       "Marcas": [
         {"val": "Personajes con tatuajes", "dif": "dificil"}
       ]
+    },
+    "imgAlt": {
+      "Banda: Piratas del Sol": "imagenes/ChewSol.webp"
     }
   },
   {
@@ -4741,7 +4778,8 @@
         {"val": "Hermanos y hermanas de los Sombrero de Paja", "dif": "dificil"}
       ],
       "Banda": [
-        {"val": "Piratas de Barbablanca", "dif": "media"}
+        {"val": "Piratas de Barbablanca", "dif": "media"},
+        {"val": "Piratas Spade", "dif": "media"}
       ],
       "Origen": [
         {"val": "Origen: South Blue", "dif": "dificil"}
@@ -4781,7 +4819,8 @@
       ]
     },
     "imgAlt": {
-      "Cárcel: Presos de Impel Down": "imagenes/AceImpel.webp"
+      "Cárcel: Presos de Impel Down": "imagenes/AceImpel.webp",
+      "Banda: Piratas Spade": "imagenes/AcePiratasSpade.webp"
     }
   },
   {
@@ -5509,6 +5548,9 @@
       ],
       "Color": [
         {"val": "Personajes con pelo azul", "dif": "media"}
+      ],
+      "Afiliacion": [
+        {"val": "Antiguos esclavos", "dif": "media"}
       ]
     }
   },
@@ -5921,6 +5963,9 @@
       ],
       "Color": [
         {"val": "Personajes con pelo verde", "dif": "media"}
+      ],
+      "Afiliacion": [
+        {"val": "Antiguos esclavos", "dif": "media"}
       ]
     }
   },
@@ -6209,6 +6254,9 @@
       "Color": [
         {"val": "Personajes con pelo rubio", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Marcas: Personajes que han usado máscara o antifaz": "imagenes/DuvalMascara.webp"
     }
   },
   {
@@ -6431,7 +6479,8 @@
         {"val": "Ejército Revolucionario", "dif": "facil"}
       ],
       "Afiliacion": [
-        {"val": "Okamas", "dif": "facil"}
+        {"val": "Okamas", "dif": "facil"},
+        {"val": "Antiguos esclavos", "dif": "media"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -6452,7 +6501,8 @@
       ]
     },
     "imgAlt": {
-      "Afiliacion: Okamas": "imagenes/IvankovOkama.webp"
+      "Afiliacion: Okamas": "imagenes/IvankovOkama.webp",
+      "Afiliacion: Antiguos esclavos": "imagenes/IvankovEsclavo.webp"
     }
   },
   {
@@ -6558,6 +6608,9 @@
       ],
       "Color": [
         {"val": "Personajes con pelo rubio", "dif": "media"}
+      ],
+      "Afiliacion": [
+        {"val": "Antiguos esclavos", "dif": "media"}
       ]
     }
   },
@@ -8085,6 +8138,9 @@
       "Color": [
         {"val": "Personajes con afro", "dif": "media"},
         {"val": "Personajes con pelo castaño", "dif": "media"}
+      ],
+      "Afiliacion": [
+        {"val": "Antiguos esclavos", "dif": "media"}
       ]
     }
   },
@@ -8587,6 +8643,9 @@
       ],
       "Color": [
         {"val": "Personajes con pelo verde", "dif": "media"}
+      ],
+      "Afiliacion": [
+        {"val": "Antiguos esclavos", "dif": "media"}
       ]
     }
   },
@@ -8608,6 +8667,9 @@
       ],
       "Color": [
         {"val": "Personajes con pelo rojo", "dif": "media"}
+      ],
+      "Afiliacion": [
+        {"val": "Antiguos esclavos", "dif": "media"}
       ]
     }
   },
@@ -9085,12 +9147,16 @@
       ],
       "Marcas": [
         {"val": "Personajes con gafas", "dif": "dificil"},
-        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
+        {"val": "Personajes con alas", "dif": "dificil"}
       ],
       "Afiliacion": [
         {"val": "Brókers del Inframundo", "dif": "dificil"},
         {"val": "Miembros del Inframundo", "dif": "dificil"}
       ]
+    },
+    "imgAlt": {
+      "Marcas: Personajes con alas": "imagenes/TamagoAlas.webp"
     }
   },
   {
@@ -9426,6 +9492,9 @@
       ],
       "Marcas": [
         {"val": "Personajes con tatuajes", "dif": "dificil"}
+      ],
+      "Afiliacion": [
+        {"val": "Antiguos esclavos", "dif": "media"}
       ]
     }
   },
@@ -10145,7 +10214,8 @@
       "Marcas": [
         {"val": "Personajes con gafas", "dif": "dificil"},
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
-        {"val": "Personajes con tatuajes", "dif": "dificil"}
+        {"val": "Personajes con tatuajes", "dif": "dificil"},
+        {"val": "Personajes con alas", "dif": "dificil"}
       ],
       "Color": [
         {"val": "Personajes con pelo azul", "dif": "media"}
@@ -11615,7 +11685,13 @@
       ],
       "Marcas": [
         {"val": "Personajes con gafas", "dif": "dificil"}
+      ],
+      "Afiliacion": [
+        {"val": "Antiguos esclavos", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Afiliacion: Antiguos esclavos": "imagenes/GinnyEsclava.webp"
     }
   },
   {
@@ -11902,6 +11978,9 @@
       ],
       "Raza": [
         {"val": "Animales", "dif": "facil"}
+      ],
+      "Afiliacion": [
+        {"val": "Antiguos esclavos", "dif": "media"}
       ]
     }
   },
@@ -12314,6 +12393,9 @@
       ],
       "Marcas": [
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+      ],
+      "Afiliacion": [
+        {"val": "Antiguos esclavos", "dif": "media"}
       ]
     }
   },
@@ -12924,6 +13006,9 @@
       ],
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
+      ],
+      "Afiliacion": [
+        {"val": "Antiguos esclavos", "dif": "media"}
       ]
     }
   },
@@ -13369,6 +13454,9 @@
       "Color": [
         {"val": "Personajes con pelo castaño", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Especialidad: Cocineros": "imagenes/PuddingCocinera.webp"
     }
   },
   {
@@ -17619,6 +17707,437 @@
       ],
       "Color": [
         {"val": "Personajes con pelo blanco", "dif": "media"}
+      ]
+    }
+  },
+  {
+    "id": "nezumi",
+    "name": "Nezumi",
+    "img": "imagenes/Nezumi.webp",
+    "tags": {
+      "Banda": [
+        {"val": "Marines", "dif": "facil"}
+      ],
+      "Marcas": [
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+      ]
+    }
+  },
+  {
+    "id": "masira",
+    "name": "Masira",
+    "img": "imagenes/Masira.webp",
+    "tags": {
+      "Origen": [
+        {"val": "Origen: North Blue", "dif": "dificil"}
+      ],
+      "Marcas": [
+        {"val": "Personajes con gafas", "dif": "dificil"}
+      ],
+      "Color": [
+        {"val": "Personajes con pelo castaño", "dif": "media"}
+      ]
+    }
+  },
+  {
+    "id": "shoujou",
+    "name": "Shoujou",
+    "img": "imagenes/Shoujou.webp",
+    "tags": {
+      "Origen": [
+        {"val": "Origen: North Blue", "dif": "dificil"}
+      ],
+      "Marcas": [
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+      ],
+      "Color": [
+        {"val": "Personajes con pelo verde", "dif": "media"}
+      ]
+    }
+  },
+  {
+    "id": "montblanc_cricket",
+    "name": "Montblanc Cricket",
+    "img": "imagenes/MontblancCricket.webp",
+    "tags": {
+      "Origen": [
+        {"val": "Origen: North Blue", "dif": "dificil"}
+      ],
+      "Marcas": [
+        {"val": "Personajes con tatuajes", "dif": "dificil"},
+        {"val": "Personajes que fuman", "dif": "dificil"}
+      ]
+    }
+  },
+  {
+    "id": "sarquiss",
+    "name": "Sarquiss",
+    "img": "imagenes/Sarquiss.webp",
+    "tags": {
+      "Origen": [
+        {"val": "Origen: North Blue", "dif": "dificil"}
+      ],
+      "Recompensa": [
+        {"val": "Recompensa: menos de 100M", "dif": "dificil"}
+      ],
+      "Marcas": [
+        {"val": "Personajes con gafas", "dif": "dificil"}
+      ],
+      "Color": [
+        {"val": "Personajes con pelo azul", "dif": "media"}
+      ]
+    }
+  },
+  {
+    "id": "tibany",
+    "name": "Tibany",
+    "img": "imagenes/Tibany.webp",
+    "tags": {
+      "Afiliacion": [
+        {"val": "Okamas", "dif": "facil"}
+      ],
+      "Origen": [
+        {"val": "Origen: Grand Line", "dif": "dificil"}
+      ],
+      "Color": [
+        {"val": "Personajes con pelo rubio", "dif": "media"}
+      ]
+    }
+  },
+  {
+    "id": "caroline",
+    "name": "Caroline",
+    "img": "imagenes/Caroline.webp",
+    "tags": {
+      "Afiliacion": [
+        {"val": "Okamas", "dif": "facil"}
+      ],
+      "Origen": [
+        {"val": "Origen: Grand Line", "dif": "dificil"}
+      ],
+      "Marcas": [
+        {"val": "Personajes con gafas", "dif": "dificil"}
+      ],
+      "Color": [
+        {"val": "Personajes con pelo rojo", "dif": "media"}
+      ]
+    }
+  },
+  {
+    "id": "soldado_divino",
+    "name": "Soldado divino",
+    "img": "imagenes/SoldadoDivino.webp",
+    "tags": {
+      "Banda": [
+        {"val": "Ejército de Enel", "dif": "facil"}
+      ],
+      "Origen": [
+        {"val": "Origen: Islas del Cielo", "dif": "facil"}
+      ],
+      "Marcas": [
+        {"val": "Personajes con cuernos", "dif": "dificil"},
+        {"val": "Personajes con alas", "dif": "dificil"}
+      ]
+    }
+  },
+  {
+    "id": "hiking_bear",
+    "name": "Hiking Bear",
+    "img": "imagenes/HikingBear.webp",
+    "tags": {
+      "Banda": [
+        {"val": "Reino de Sakura", "dif": "facil"}
+      ],
+      "Origen": [
+        {"val": "Origen: Grand Line", "dif": "dificil"}
+      ],
+      "Raza": [
+        {"val": "Animales", "dif": "facil"}
+      ],
+      "Color": [
+        {"val": "Personajes con pelo blanco", "dif": "media"}
+      ]
+    }
+  },
+  {
+    "id": "unidad_vigilancia_ley",
+    "name": "Unidad de Vigilancia de la Ley",
+    "img": "imagenes/UnidadVigilanciaLey.webp",
+    "tags": {
+      "Afiliacion": [
+        {"val": "Gobierno Mundial", "dif": "dificil"}
+      ],
+      "Marcas": [
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+      ],
+      "Color": [
+        {"val": "Personajes con pelo moreno", "dif": "media"}
+      ]
+    }
+  },
+  {
+    "id": "baskerville",
+    "name": "Baskerville",
+    "img": "imagenes/Baskerville.webp",
+    "tags": {
+      "Afiliacion": [
+        {"val": "Gobierno Mundial", "dif": "dificil"}
+      ],
+      "Especialidad": [
+        {"val": "Espadachines", "dif": "dificil"}
+      ],
+      "Marcas": [
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+      ]
+    }
+  },
+  {
+    "id": "jurado_culpable",
+    "name": "Jurado Culpable",
+    "img": "imagenes/JuradoCulpable.webp",
+    "tags": {
+      "Afiliacion": [
+        {"val": "Gobierno Mundial", "dif": "dificil"}
+      ],
+      "Marcas": [
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+      ]
+    }
+  },
+  {
+    "id": "jerry",
+    "name": "Jerry",
+    "img": "imagenes/Jerry.webp",
+    "tags": {
+      "Afiliacion": [
+        {"val": "Gobierno Mundial", "dif": "dificil"}
+      ],
+      "Marcas": [
+        {"val": "Personajes con gafas", "dif": "dificil"}
+      ],
+      "Color": [
+        {"val": "Personajes con pelo rubio", "dif": "media"}
+      ]
+    }
+  },
+  {
+    "id": "dogra",
+    "name": "Dogra",
+    "img": "imagenes/Dogra.webp",
+    "tags": {
+      "Origen": [
+        {"val": "Origen: East Blue", "dif": "dificil"},
+        {"val": "Origen: Reino de Goa", "dif": "media"}
+      ],
+      "Especialidad": [
+        {"val": "Espadachines", "dif": "dificil"}
+      ],
+      "Marcas": [
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+      ]
+    }
+  },
+  {
+    "id": "pez_luchador",
+    "name": "Pez Luchador",
+    "img": "imagenes/PezLuchador.webp",
+    "tags": {
+      "Raza": [
+        {"val": "Animales", "dif": "facil"}
+      ],
+      "Marcas": [
+        {"val": "Personajes con cuernos", "dif": "dificil"}
+      ]
+    }
+  },
+  {
+    "id": "poire",
+    "name": "Charlotte Poire",
+    "img": "imagenes/CharlottePoire.webp",
+    "tags": {
+      "Banda": [
+        {"val": "Familia Charlotte", "dif": "media"},
+        {"val": "Piratas de Big Mom", "dif": "media"}
+      ],
+      "Color": [
+        {"val": "Personajes con pelo rosa", "dif": "media"}
+      ],
+      "Marcas": [
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+      ]
+    }
+  },
+  {
+    "id": "sunbell",
+    "name": "Sunbell",
+    "img": "imagenes/Sunbell.webp",
+    "tags": {
+      "Banda": [
+        {"val": "Piratas de Roger", "dif": "media"}
+      ],
+      "Raza": [
+        {"val": "Gyojins", "dif": "media"}
+      ],
+      "Color": [
+        {"val": "Personajes con piel azul", "dif": "media"},
+        {"val": "Personajes con pelo verde", "dif": "media"}
+      ]
+    }
+  },
+  {
+    "id": "seagull_guns_nozdon",
+    "name": "Seagull Guns Nozdon",
+    "img": "imagenes/SeagullGunsNozdon.webp",
+    "tags": {
+      "Banda": [
+        {"val": "Piratas de Roger", "dif": "media"}
+      ],
+      "Color": [
+        {"val": "Personajes con pelo rubio", "dif": "media"}
+      ]
+    }
+  },
+  {
+    "id": "moda",
+    "name": "Moda",
+    "img": "imagenes/Moda.webp",
+    "tags": {
+      "Banda": [
+        {"val": "Ejército Revolucionario", "dif": "facil"}
+      ],
+      "Origen": [
+        {"val": "Origen: Grand Line", "dif": "dificil"}
+      ],
+      "Color": [
+        {"val": "Personajes con pelo rubio", "dif": "media"}
+      ]
+    }
+  },
+  {
+    "id": "uzuki_tempura",
+    "name": "Uzuki Tempura",
+    "img": "imagenes/UzukiTempura.webp",
+    "tags": {
+      "Origen": [
+        {"val": "Origen: Grand Line", "dif": "dificil"},
+        {"val": "Origen: Wano", "dif": "facil"}
+      ],
+      "Especialidad": [
+        {"val": "Espadachines", "dif": "dificil"},
+        {"val": "Samurais", "dif": "dificil"}
+      ],
+      "Estado": [
+        {"val": "Personajes fallecidos", "dif": "media"}
+      ],
+      "Color": [
+        {"val": "Personajes con pelo moreno", "dif": "media"}
+      ]
+    }
+  },
+  {
+    "id": "gerotini",
+    "name": "Gerotini",
+    "img": "imagenes/Gerotini.webp",
+    "tags": {
+      "Banda": [
+        {"val": "Piratas del Pelirrojo", "dif": "media"}
+      ],
+      "Especialidad": [
+        {"val": "Capitanes pirata", "dif": "dificil"}
+      ],
+      "Marcas": [
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+      ],
+      "Color": [
+        {"val": "Personajes con pelo rubio", "dif": "media"}
+      ]
+    }
+  },
+  {
+    "id": "leonero",
+    "name": "Leonero",
+    "img": "imagenes/Leonero.webp",
+    "tags": {
+      "Banda": [
+        {"val": "Piratas de Barbablanca", "dif": "media"},
+        {"val": "Piratas Spade", "dif": "media"}
+      ],
+      "Marcas": [
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
+        {"val": "Personajes con gafas", "dif": "dificil"}
+      ]
+    }
+  },
+  {
+    "id": "ganryu",
+    "name": "Ganryu",
+    "img": "imagenes/Ganryu.webp",
+    "tags": {
+      "Banda": [
+        {"val": "Piratas de Barbablanca", "dif": "media"},
+        {"val": "Piratas Spade", "dif": "media"}
+      ],
+      "Raza": [
+        {"val": "Tribu de brazos largos", "dif": "media"}
+      ],
+      "Especialidad": [
+        {"val": "Espadachines", "dif": "dificil"}
+      ],
+      "Color": [
+        {"val": "Personajes con pelo azul", "dif": "media"}
+      ]
+    }
+  },
+  {
+    "id": "skull",
+    "name": "Skull",
+    "img": "imagenes/Skull.webp",
+    "tags": {
+      "Banda": [
+        {"val": "Piratas de Barbablanca", "dif": "media"},
+        {"val": "Piratas Spade", "dif": "media"}
+      ],
+      "Color": [
+        {"val": "Personajes con pelo azul", "dif": "media"}
+      ],
+      "Marcas": [
+        {"val": "Personajes con tatuajes", "dif": "dificil"},
+        {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"}
+      ]
+    }
+  },
+  {
+    "id": "mihar",
+    "name": "Mihar",
+    "img": "imagenes/Mihar.webp",
+    "tags": {
+      "Banda": [
+        {"val": "Piratas de Barbablanca", "dif": "media"},
+        {"val": "Piratas Spade", "dif": "media"}
+      ],
+      "Marcas": [
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
+        {"val": "Personajes con gafas", "dif": "dificil"}
+      ],
+      "Especialidad": [
+        {"val": "Tiradores", "dif": "dificil"}
+      ]
+    }
+  },
+  {
+    "id": "masked_deuce",
+    "name": "Masked Deuce",
+    "img": "imagenes/MaskedDeuce.webp",
+    "tags": {
+      "Banda": [
+        {"val": "Piratas de Barbablanca", "dif": "media"},
+        {"val": "Piratas Spade", "dif": "media"}
+      ],
+      "Marcas": [
+        {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"}
+      ],
+      "Color": [
+        {"val": "Personajes con pelo azul", "dif": "media"}
       ]
     }
   },
