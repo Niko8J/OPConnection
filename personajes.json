@@ -132,7 +132,8 @@
       ]
     },
     "imgAlt": {
-      "Marcas: Personajes que han llevado el sombrero de paja": "imagenes/NamiSombrero.webp"
+      "Marcas: Personajes que han llevado el sombrero de paja": "imagenes/NamiSombrero.webp",
+      "Marcas: Personajes modificados por Law": "imagenes/NamiLaw.webp"
     }
   },
   {
@@ -216,7 +217,9 @@
       ]
     },
     "imgAlt": {
-      "Afiliacion: Okamas": "imagenes/SanjiOkama.webp"
+      "Afiliacion: Okamas": "imagenes/SanjiOkama.webp",
+      "Banda: Germa 66": "imagenes/SanjiGerma66.webp",
+      "Marcas: Personajes que han usado máscara o antifaz": "imagenes/SanjiGerma66.webp"
     }
   },
   {
@@ -1189,6 +1192,9 @@
       "Color": [
         {"val": "Personajes con pelo blanco", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Marcas: Personajes modificados por Law": "imagenes/SmokerLaw.webp"
     }
   },
   {
@@ -1226,6 +1232,9 @@
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Marcas: Personajes modificados por Law": "imagenes/TashigiLaw.webp"
     }
   },
   {
@@ -6735,7 +6744,8 @@
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
       ],
       "Raza": [
-        {"val": "Minks", "dif": "media"}
+        {"val": "Minks", "dif": "media"},
+        {"val": "Cyborgs", "dif": "media"}
       ],
       "Marcas": [
         {"val": "Personajes con tatuajes", "dif": "dificil"},
@@ -12502,9 +12512,15 @@
       "Especialidad": [
         {"val": "Samurais", "dif": "dificil"}
       ],
+      "Marcas": [
+        {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"}
+      ],
       "Color": [
         {"val": "Personajes con pelo blanco", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Marcas: Personajes que han usado máscara o antifaz": "imagenes/SukiyakiMascara.webp"
     }
   },
   {
@@ -17658,6 +17674,9 @@
       ],
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
+      ],
+      "Raza": [
+        {"val": "Cyborgs", "dif": "media"}
       ]
     }
   },
@@ -17674,6 +17693,9 @@
       ],
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
+      ],
+      "Raza": [
+        {"val": "Cyborgs", "dif": "media"}
       ]
     }
   },
@@ -17688,9 +17710,6 @@
       ],
       "Raza": [
         {"val": "Animales", "dif": "facil"}
-      ],
-      "Color": [
-        {"val": "Personajes con piel morada", "dif": "media"}
       ]
     }
   },
@@ -18163,7 +18182,11 @@
         {"val": "Barcos", "dif": "facil"}
       ],
       "Inventos": [
-        {"val": "Inventos de Franky", "dif": "media"}
+        {"val": "Inventos de Franky", "dif": "media"},
+        {"val": "Partes del Soldier Dock System", "dif": "facil"}
+      ],
+      "Viaje": [
+        {"val": "Barcos en los que viajaron los Sombrero de Paja", "dif": "dificil"}
       ]
     }
   },
@@ -18179,7 +18202,11 @@
         {"val": "Personajes con cuernos", "dif": "dificil"}
       ],
       "Inventos": [
-        {"val": "Inventos de Franky", "dif": "media"}
+        {"val": "Inventos de Franky", "dif": "media"},
+        {"val": "Partes del Soldier Dock System", "dif": "facil"}
+      ],
+      "Viaje": [
+        {"val": "Barcos en los que viajaron los Sombrero de Paja", "dif": "dificil"}
       ]
     }
   },
@@ -18192,7 +18219,11 @@
         {"val": "Barcos", "dif": "facil"}
       ],
       "Inventos": [
-        {"val": "Inventos de Franky", "dif": "media"}
+        {"val": "Inventos de Franky", "dif": "media"},
+        {"val": "Partes del Soldier Dock System", "dif": "facil"}
+      ],
+      "Viaje": [
+        {"val": "Barcos en los que viajaron los Sombrero de Paja", "dif": "dificil"}
       ]
     }
   },
@@ -18202,7 +18233,8 @@
     "img": "imagenes/KurosaiFRU4.webp",
     "tags": {
       "Inventos": [
-        {"val": "Inventos de Franky", "dif": "media"}
+        {"val": "Inventos de Franky", "dif": "media"},
+        {"val": "Partes del Soldier Dock System", "dif": "facil"}
       ]
     }
   },
@@ -18212,7 +18244,8 @@
     "img": "imagenes/BrachioTankV.webp",
     "tags": {
       "Inventos": [
-        {"val": "Inventos de Franky", "dif": "media"}
+        {"val": "Inventos de Franky", "dif": "media"},
+        {"val": "Partes del Soldier Dock System", "dif": "facil"}
       ]
     }
   },
@@ -18232,7 +18265,107 @@
     "img": "imagenes/FrankyShogun.webp",
     "tags": {
       "Inventos": [
-        {"val": "Inventos de Franky", "dif": "media"}
+        {"val": "Inventos de Franky", "dif": "media"},
+        {"val": "Partes del Soldier Dock System", "dif": "facil"}
+      ]
+    }
+  },
+  {
+    "id": "vitan",
+    "name": "Vitan",
+    "img": "imagenes/Vitan.webp",
+    "tags": {
+      "Banda": [
+        {"val": "Piratas de Barbablanca", "dif": "media"}
+      ],
+      "Raza": [
+        {"val": "Cyborgs", "dif": "media"}
+      ],
+      "Marcas": [
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+      ]
+    }
+  },
+  {
+    "id": "zeus",
+    "name": "Zeus",
+    "img": "imagenes/Zeus.webp",
+    "tags": {
+      "Banda": [
+        {"val": "Piratas de Big Mom", "dif": "media"},
+        {"val": "Piratas de Rocks", "dif": "media"}
+      ],
+      "Marcas": [
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+      ],
+      "Viaje": [
+        {"val": "Personajes que viajaron con los Sombrero de Paja", "dif": "dificil"}
+      ]
+    }
+  },
+  {
+    "id": "taroimo",
+    "name": "Taroimo",
+    "img": "imagenes/Taroimo.webp",
+    "tags": {
+      "Raza": [
+        {"val": "Animales", "dif": "facil"},
+        {"val": "Cyborgs", "dif": "media"}
+      ],
+      "Color": [
+        {"val": "Personajes con pelo castaño", "dif": "media"}
+      ]
+    }
+  },
+  {
+    "id": "mecha_shark",
+    "name": "Mecha-Shark",
+    "img": "imagenes/MechaShark.webp",
+    "tags": {
+      "Raza": [
+        {"val": "Cyborgs", "dif": "media"}
+      ],
+      "Inventos": [
+        {"val": "Inventos de Vegapunk", "dif": "dificil"}
+      ]
+    }
+  },
+  {
+    "id": "karasumaru",
+    "name": "Karasumaru",
+    "img": "imagenes/Karasumaru.webp",
+    "tags": {
+      "Raza": [
+        {"val": "Barcos", "dif": "facil"}
+      ],
+      "Viaje": [
+        {"val": "Barcos en los que viajaron los Sombrero de Paja", "dif": "dificil"}
+      ]
+    }
+  },
+  {
+    "id": "taru_tiger",
+    "name": "Taru Tiger",
+    "img": "imagenes/TaruTiger.webp",
+    "tags": {
+      "Raza": [
+        {"val": "Barcos", "dif": "facil"}
+      ],
+      "Viaje": [
+        {"val": "Barcos en los que viajaron los Sombrero de Paja", "dif": "dificil"}
+      ]
+    }
+  },
+  {
+    "id": "shimashima_shopping",
+    "name": "Shimashima Shopping",
+    "img": "imagenes/ShimashimaShopping.webp",
+    "tags": {
+      "Raza": [
+        {"val": "Barcos", "dif": "facil"}
+      ],
+      "Viaje": [
+        {"val": "Barcos en los que viajaron los Sombrero de Paja", "dif": "dificil"}
       ]
     }
   },
