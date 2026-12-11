@@ -59,7 +59,8 @@
       "Color: Personajes con piel azul": "imagenes/LuffyPielAzul.webp",
       "Color: Personajes con afro": "imagenes/LuffyAfro.webp",
       "Peleas: Participantes del Coliseo Corrida": {"img": "imagenes/LuffyColiseo.webp", "name": "Lucy (Luffy)"},
-      "Color: Personajes con pelo blanco": {"img": "imagenes/GearFive.webp", "name": "Luffy Gear Five"}
+      "Color: Personajes con pelo blanco": {"img": "imagenes/GearFive.webp", "name": "Luffy Gear Five"},
+      "Origen: Reino de Goa": "imagenes/LuffyGoa.webp"
     }
   },
   {
@@ -1327,7 +1328,8 @@
       ]
     },
     "imgAlt": {
-      "Peleas: Participantes del Coliseo Corrida": {"img": "imagenes/SaboColiseo.webp", "name": "Lucy (Sabo)"}
+      "Peleas: Participantes del Coliseo Corrida": {"img": "imagenes/SaboColiseo.webp", "name": "Lucy (Sabo)"},
+      "Origen: Reino de Goa": "imagenes/SaboGoa.webp"
     }
   },
   {
@@ -18063,8 +18065,7 @@
         {"val": "Piratas Spade", "dif": "media"}
       ],
       "Marcas": [
-        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
-        {"val": "Personajes con gafas", "dif": "dificil"}
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
       ]
     }
   },
