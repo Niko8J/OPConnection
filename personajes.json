@@ -2013,6 +2013,10 @@
         {"val": "Personajes con pelo moreno", "dif": "media"},
         {"val": "Personajes con afro", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Titulo: Almirantes": "imagenes/KuzanMarina.webp",
+      "Banda: Marines": "imagenes/KuzanMarina.webp"
     }
   },
   {
