@@ -18185,8 +18185,10 @@
       "Raza": [
         {"val": "Barcos", "dif": "facil"}
       ],
+      "Origen": [
+        {"val": "Origen: Islas del Cielo", "dif": "facil"}
+      ],
       "Inventos": [
-        {"val": "Inventos de Franky", "dif": "media"},
         {"val": "Partes del Soldier Dock System", "dif": "facil"}
       ],
       "Viaje": [
