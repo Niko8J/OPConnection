@@ -8105,6 +8105,9 @@
       "Marcas": [
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
       ]
+    },
+    "imgAlt": {
+      "Sugar: Personajes que fueron convertidos en juguetes por Sugar": "imagenes/FlapperJuguete.webp"
     }
   },
   {
