@@ -7370,7 +7370,19 @@
     // también en "facil"). Forzamos que aparezca siempre que salga este grupo en media o
     // Infinito, para que ese detalle curioso (un camello colándose entre puros patos) se vea
     // de verdad y no dependa de la suerte del sorteo entre los 7 candidatos.
-    "Banda: Escuadrón de Súper Patos": ["matsuge"]
+    "Banda: Escuadrón de Súper Patos": ["matsuge"],
+    // Los miembros más conocidos de estas tres bandas (los "básicos") tienen la etiqueta en
+    // "facil" Y en "media"; el resto de miembros solo en "media". Así en Novato salen solo los
+    // básicos, y en Supernova el grupo mezcla básicos y no básicos: forzamos que siempre
+    // aparezca al menos uno de los no básicos, para que el panel no se resuelva solo con los
+    // más famosos. Solo aplica en media, dificil e Infinito (en facil el grupo son solo los básicos).
+    "Banda: Piratas de Barbablanca": ["barbanegra", "inuarashi", "nekomamushi", "whitey_bay", "oden", "toki", "oars_jr", "tatch", "blamenco", "rakuyo", "namur", "curiel", "kingdew", "haruta", "speed_jiru", "blenheim", "fossa", "atmos", "decalvan", "doma", "squard", "mcguy", "leonero", "ganryu", "skull", "mihar", "masked_deuce", "vitan", "banshee"],
+    "Banda: Piratas de Roger": ["douglas_bullet", "inuarashi", "nekomamushi", "oden", "toki", "donquino", "sunbell", "seagull_guns_nozdon"],
+    "Banda: Piratas del Pelirrojo": ["limejuice", "bonk_punch", "monster", "building_snake", "hongo", "gab", "rockstar", "uta", "gerotini"],
+    // Cocineros: en facil salen solo los 6 básicos (Sanji, Zeff, Patty, Carne, Wanze, Streusen), que
+    // en media se mezclan con el resto; forzamos que en media/dificil/Infinito siempre salga
+    // al menos uno de los otros 4 (mismo patrón que las bandas de Barbablanca, Roger y Pelirrojo).
+    "Especialidad: Cocineros": ["goldberg", "lucky_roux", "chiffon", "pudding", "tatch", "miss_valentine", "terracota"]
   };
 
   // Elige los 4 personajes de un grupo, forzando que se incluya un miembro "no evidente"

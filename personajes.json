@@ -194,7 +194,8 @@
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
       ],
       "Especialidad": [
-        {"val": "Cocineros", "dif": "dificil"},
+        {"val": "Cocineros", "dif": "facil"},
+        {"val": "Cocineros", "dif": "media"},
         {"val": "Príncipes", "dif": "media"}
       ],
       "Habilidades": [
@@ -3358,6 +3359,9 @@
       ],
       "Color": [
         {"val": "Personajes con pelo rubio", "dif": "media"}
+      ],
+      "Especialidad": [
+        {"val": "Cocineros", "dif": "media"}
       ]
     }
   },
@@ -4862,7 +4866,7 @@
         {"val": "Origen: Grand Line", "dif": "dificil"}
       ],
       "Raza": [
-        {"val": "Gyojins", "dif": "facil"}
+        {"val": "Sirenas y sirenos", "dif": "facil"}
       ],
       "Especialidad": [
         {"val": "Princesas", "dif": "media"}
@@ -4960,7 +4964,7 @@
     "img": "imagenes/Fukaboshi.webp",
     "tags": {
       "Raza": [
-        {"val": "Gyojins", "dif": "facil"}
+        {"val": "Sirenas y sirenos", "dif": "facil"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -4982,7 +4986,7 @@
     "img": "imagenes/Ryuboshi.webp",
     "tags": {
       "Raza": [
-        {"val": "Gyojins", "dif": "facil"}
+        {"val": "Sirenas y sirenos", "dif": "facil"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -5001,7 +5005,7 @@
     "img": "imagenes/Mamboshi.webp",
     "tags": {
       "Raza": [
-        {"val": "Gyojins", "dif": "facil"}
+        {"val": "Sirenas y sirenos", "dif": "facil"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -5542,7 +5546,7 @@
         {"val": "Gigantes", "dif": "media"}
       ],
       "Especialidad": [
-        {"val": "Cocineros", "dif": "dificil"}
+        {"val": "Cocineros", "dif": "media"}
       ],
       "Marcas": [
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
@@ -5619,7 +5623,7 @@
         {"val": "Origen: South Blue", "dif": "dificil"}
       ],
       "Especialidad": [
-        {"val": "Cocineros", "dif": "dificil"}
+        {"val": "Cocineros", "dif": "media"}
       ],
       "Haki": [
         {"val": "Usuarios de haki de armadura", "dif": "dificil"},
@@ -5989,7 +5993,7 @@
         {"val": "Origen: Grand Line", "dif": "dificil"}
       ],
       "Raza": [
-        {"val": "Gyojins", "dif": "facil"}
+        {"val": "Sirenas y sirenos", "dif": "facil"}
       ],
       "Viaje": [
         {"val": "Personajes que viajaron con los Sombrero de Paja", "dif": "dificil"}
@@ -7499,7 +7503,8 @@
         {"val": "Piratas de Big Mom", "dif": "media"}
       ],
       "Especialidad": [
-        {"val": "Cocineros", "dif": "dificil"}
+        {"val": "Cocineros", "dif": "facil"},
+        {"val": "Cocineros", "dif": "media"}
       ],
       "Fruta": [
         {"val": "Fruta del diablo: Paramecia", "dif": "dificil"}
@@ -8485,7 +8490,7 @@
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
       ],
       "Raza": [
-        {"val": "Shandians", "dif": "media"}
+        {"val": "Shandians", "dif": "facil"}
       ],
       "Color": [
         {"val": "Personajes con pelo blanco", "dif": "media"}
@@ -8510,7 +8515,7 @@
         {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"}
       ],
       "Raza": [
-        {"val": "Shandians", "dif": "media"}
+        {"val": "Shandians", "dif": "facil"}
       ],
       "Color": [
         {"val": "Personajes con pelo castaño", "dif": "media"}
@@ -8532,7 +8537,7 @@
         {"val": "Tiradores", "dif": "dificil"}
       ],
       "Raza": [
-        {"val": "Shandians", "dif": "media"}
+        {"val": "Shandians", "dif": "facil"}
       ],
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
@@ -8558,7 +8563,7 @@
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
       ],
       "Raza": [
-        {"val": "Shandians", "dif": "media"}
+        {"val": "Shandians", "dif": "facil"}
       ],
       "Color": [
         {"val": "Personajes con pelo castaño", "dif": "media"}
@@ -8578,7 +8583,7 @@
         {"val": "Personajes con alas", "dif": "dificil"}
       ],
       "Raza": [
-        {"val": "Shandians", "dif": "media"}
+        {"val": "Shandians", "dif": "facil"}
       ],
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
@@ -8601,7 +8606,7 @@
         {"val": "Tiradores", "dif": "dificil"}
       ],
       "Raza": [
-        {"val": "Shandians", "dif": "media"}
+        {"val": "Shandians", "dif": "facil"}
       ]
     }
   },
@@ -8621,7 +8626,7 @@
         {"val": "Tiradores", "dif": "dificil"}
       ],
       "Raza": [
-        {"val": "Shandians", "dif": "media"}
+        {"val": "Shandians", "dif": "facil"}
       ]
     }
   },
@@ -9015,7 +9020,7 @@
         {"val": "Familia Charlotte", "dif": "facil"}
       ],
       "Especialidad": [
-        {"val": "Cocineros", "dif": "dificil"}
+        {"val": "Cocineros", "dif": "media"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -9260,7 +9265,7 @@
     "img": "imagenes/Kokoro.webp",
     "tags": {
       "Raza": [
-        {"val": "Gyojins", "dif": "facil"}
+        {"val": "Sirenas y sirenos", "dif": "facil"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -9584,7 +9589,7 @@
         {"val": "Nuevos Piratas Gyojin", "dif": "media"}
       ],
       "Raza": [
-        {"val": "Gyojins", "dif": "facil"}
+        {"val": "Sirenas y sirenos", "dif": "facil"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -9951,7 +9956,7 @@
     "img": "imagenes/Momonosuke.webp",
     "tags": {
       "Banda": [
-        {"val": "Familia Kozuki", "dif": "media"}
+        {"val": "Familia Kozuki", "dif": "facil"}
       ],
       "Luffy": [
         {"val": "Personajes a los que Luffy ha invitado a unirse a su banda", "dif": "dificil"}
@@ -10473,7 +10478,7 @@
       "Banda": [
         {"val": "Piratas de Roger", "dif": "media"},
         {"val": "Piratas de Barbablanca", "dif": "media"},
-        {"val": "Familia Kozuki", "dif": "media"}
+        {"val": "Familia Kozuki", "dif": "facil"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"},
@@ -12479,7 +12484,7 @@
       "Banda": [
         {"val": "Piratas de Roger", "dif": "media"},
         {"val": "Piratas de Barbablanca", "dif": "media"},
-        {"val": "Familia Kozuki", "dif": "media"}
+        {"val": "Familia Kozuki", "dif": "facil"}
       ],
       "Estado": [
         {"val": "Personajes fallecidos", "dif": "media"}
@@ -12498,7 +12503,7 @@
     "img": "imagenes/Hiyori.webp",
     "tags": {
       "Banda": [
-        {"val": "Familia Kozuki", "dif": "media"}
+        {"val": "Familia Kozuki", "dif": "facil"}
       ],
       "Marcas": [
         {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"}
@@ -12521,7 +12526,7 @@
     "img": "imagenes/Sukiyaki.webp",
     "tags": {
       "Banda": [
-        {"val": "Familia Kozuki", "dif": "media"}
+        {"val": "Familia Kozuki", "dif": "facil"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"},
@@ -12600,7 +12605,7 @@
     "img": "imagenes/Otohime.webp",
     "tags": {
       "Raza": [
-        {"val": "Gyojins", "dif": "facil"}
+        {"val": "Sirenas y sirenos", "dif": "facil"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -12628,7 +12633,7 @@
     "img": "imagenes/Neptune.webp",
     "tags": {
       "Raza": [
-        {"val": "Gyojins", "dif": "facil"}
+        {"val": "Sirenas y sirenos", "dif": "facil"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -12852,7 +12857,7 @@
         {"val": "Piratas del Sol", "dif": "media"}
       ],
       "Raza": [
-        {"val": "Gyojins", "dif": "facil"}
+        {"val": "Sirenas y sirenos", "dif": "facil"}
       ],
       "Color": [
         {"val": "Personajes con pelo rubio", "dif": "media"}
@@ -13038,7 +13043,7 @@
     "img": "imagenes/Aladine.webp",
     "tags": {
       "Raza": [
-        {"val": "Gyojins", "dif": "facil"}
+        {"val": "Sirenas y sirenos", "dif": "facil"}
       ],
       "Especialidad": [
         {"val": "Médicos", "dif": "dificil"}
@@ -13495,7 +13500,7 @@
         {"val": "Fruta del diablo: Paramecia", "dif": "dificil"}
       ],
       "Especialidad": [
-        {"val": "Cocineros", "dif": "dificil"}
+        {"val": "Cocineros", "dif": "media"}
       ],
       "Haki": [
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
@@ -14943,7 +14948,8 @@
         {"val": "Origen: West Blue", "dif": "dificil"}
       ],
       "Especialidad": [
-        {"val": "Cocineros", "dif": "dificil"}
+        {"val": "Cocineros", "dif": "facil"},
+        {"val": "Cocineros", "dif": "media"}
       ],
       "Habilidades": [
         {"val": "Usuarios de rokushiki", "dif": "dificil"}
@@ -15036,7 +15042,8 @@
         {"val": "Trabajadores del Baratie", "dif": "media"}
       ],
       "Especialidad": [
-        {"val": "Cocineros", "dif": "dificil"},
+        {"val": "Cocineros", "dif": "facil"},
+        {"val": "Cocineros", "dif": "media"},
         {"val": "Capitanes pirata", "dif": "dificil"}
       ],
       "Origen": [
@@ -15060,7 +15067,8 @@
         {"val": "Trabajadores del Baratie", "dif": "media"}
       ],
       "Especialidad": [
-        {"val": "Cocineros", "dif": "dificil"}
+        {"val": "Cocineros", "dif": "facil"},
+        {"val": "Cocineros", "dif": "media"}
       ],
       "Origen": [
         {"val": "Origen: East Blue", "dif": "dificil"}
@@ -15077,7 +15085,8 @@
         {"val": "Trabajadores del Baratie", "dif": "media"}
       ],
       "Especialidad": [
-        {"val": "Cocineros", "dif": "dificil"}
+        {"val": "Cocineros", "dif": "facil"},
+        {"val": "Cocineros", "dif": "media"}
       ],
       "Origen": [
         {"val": "Origen: East Blue", "dif": "dificil"}
@@ -15871,7 +15880,11 @@
         {"val": "Comandantes de Barbablanca", "dif": "dificil"}
       ],
       "Color": [
-        {"val": "Personajes con pelo rojo", "dif": "media"}
+        {"val": "Personajes con pelo castaño", "dif": "media"}
+      ],
+      "Especialidad": [
+        {"val": "Cocineros", "dif": "media"},
+        {"val": "Espadachines", "dif": "dificil"}
       ]
     }
   },
@@ -16443,7 +16456,7 @@
     "img": "imagenes/Shyarly.webp",
     "tags": {
       "Raza": [
-        {"val": "Gyojins", "dif": "facil"}
+        {"val": "Sirenas y sirenos", "dif": "facil"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -18388,6 +18401,84 @@
       ],
       "Viaje": [
         {"val": "Barcos en los que viajaron los Sombrero de Paja", "dif": "media"}
+      ]
+    }
+  },
+  {
+    "id": "banshee",
+    "name": "Banshee",
+    "img": "imagenes/Banshee.webp",
+    "tags": {
+      "Raza": [
+        {"val": "Sirenas y sirenos", "dif": "facil"}
+      ],
+      "Banda": [
+        {"val": "Piratas Spade", "dif": "media"},
+        {"val": "Piratas de Barbablanca", "dif": "media"}
+      ],
+      "Color": [
+        {"val": "Personajes con pelo rojo", "dif": "media"}
+      ]
+    }
+  },
+  {
+    "id": "rika",
+    "name": "Rika",
+    "img": "imagenes/Rika.webp",
+    "tags": {
+      "Banda": [
+        {"val": "Marines", "dif": "facil"}
+      ],
+      "Edad": [
+        {"val": "Menores de edad", "dif": "media"}
+      ],
+      "Color": [
+        {"val": "Personajes con pelo castaño", "dif": "media"}
+      ]
+    }
+  },
+  {
+    "id": "terracota",
+    "name": "Terracota",
+    "img": "imagenes/Terracota.webp",
+    "tags": {
+      "Origen": [
+        {"val": "Origen: Reino de Alabasta", "dif": "facil"}
+      ],
+      "Color": [
+        {"val": "Personajes con pelo rubio", "dif": "media"}
+      ],
+      "Especialidad": [
+        {"val": "Cocineros", "dif": "media"}
+      ]
+    }
+  },
+  {
+    "id": "chimney",
+    "name": "Chimney",
+    "img": "imagenes/Chimney.webp",
+    "tags": {
+      "Origen": [
+        {"val": "Origen: Grand Line", "dif": "dificil"}
+      ],
+      "Edad": [
+        {"val": "Menores de edad", "dif": "media"}
+      ],
+      "Color": [
+        {"val": "Personajes con pelo verde", "dif": "media"}
+      ]
+    }
+  },
+  {
+    "id": "gonbe",
+    "name": "Gonbe",
+    "img": "imagenes/Gonbe.webp",
+    "tags": {
+      "Raza": [
+        {"val": "Animales", "dif": "facil"}
+      ],
+      "Color": [
+        {"val": "Personajes con pelo azul", "dif": "media"}
       ]
     }
   },
