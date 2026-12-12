@@ -11,7 +11,7 @@
       ],
       "Titulo": [
         {"val": "Yonko", "dif": "facil"},
-        {"val": "Supernovas", "dif": "media"}
+        {"val": "Supernovas", "dif": "facil"}
       ],
       "Origen": [
         {"val": "Origen: East Blue", "dif": "facil"},
@@ -73,7 +73,7 @@
         {"val": "Banda: Sombrero de Paja", "dif": "media"}
       ],
       "Titulo": [
-        {"val": "Supernovas", "dif": "media"},
+        {"val": "Supernovas", "dif": "facil"},
         {"val": "Cazarrecompensas", "dif": "media"}
       ],
       "Origen": [
@@ -423,7 +423,7 @@
         {"val": "Timoneles", "dif": "dificil"}
       ],
       "Raza": [
-        {"val": "Gyojins", "dif": "media"}
+        {"val": "Gyojins", "dif": "facil"}
       ],
       "Recompensa": [
         {"val": "Recompensa: entre mil millones y menos de tres mil millones", "dif": "dificil"}
@@ -620,6 +620,7 @@
     "tags": {
       "Banda": [
         {"val": "Banda: Cross Guild", "dif": "facil"},
+        {"val": "Piratas de Roger", "dif": "facil"},
         {"val": "Piratas de Roger", "dif": "media"},
         {"val": "Piratas de Buggy", "dif": "facil"}
       ],
@@ -664,7 +665,9 @@
     "img": "imagenes/Shanks.webp",
     "tags": {
       "Banda": [
+        {"val": "Piratas del Pelirrojo", "dif": "facil"},
         {"val": "Piratas del Pelirrojo", "dif": "media"},
+        {"val": "Piratas de Roger", "dif": "facil"},
         {"val": "Piratas de Roger", "dif": "media"}
       ],
       "Titulo": [
@@ -708,6 +711,7 @@
     "img": "imagenes/Yasopp.webp",
     "tags": {
       "Banda": [
+        {"val": "Piratas del Pelirrojo", "dif": "facil"},
         {"val": "Piratas del Pelirrojo", "dif": "media"}
       ],
       "Origen": [
@@ -968,7 +972,7 @@
       "Titulo": [
         {"val": "Shichibukais", "dif": "facil"},
         {"val": "Shichibukais", "dif": "dificil"},
-        {"val": "Supernovas", "dif": "media"}
+        {"val": "Supernovas", "dif": "facil"}
       ],
       "Origen": [
         {"val": "Origen: North Blue", "dif": "dificil"}
@@ -1016,7 +1020,7 @@
         {"val": "Piratas de Kid", "dif": "facil"}
       ],
       "Titulo": [
-        {"val": "Supernovas", "dif": "media"}
+        {"val": "Supernovas", "dif": "facil"}
       ],
       "Origen": [
         {"val": "Origen: South Blue", "dif": "dificil"}
@@ -1053,7 +1057,7 @@
     "img": "imagenes/Bonney.webp",
     "tags": {
       "Titulo": [
-        {"val": "Supernovas", "dif": "media"}
+        {"val": "Supernovas", "dif": "facil"}
       ],
       "Origen": [
         {"val": "Origen: Red Line", "dif": "dificil"}
@@ -1094,7 +1098,7 @@
         {"val": "Piratas de Big Mom", "dif": "media"}
       ],
       "Titulo": [
-        {"val": "Supernovas", "dif": "media"}
+        {"val": "Supernovas", "dif": "facil"}
       ],
       "Origen": [
         {"val": "Origen: West Blue", "dif": "dificil"}
@@ -1128,7 +1132,7 @@
         {"val": "Piratas de Kid", "dif": "facil"}
       ],
       "Titulo": [
-        {"val": "Supernovas", "dif": "media"}
+        {"val": "Supernovas", "dif": "facil"}
       ],
       "Origen": [
         {"val": "Origen: South Blue", "dif": "dificil"}
@@ -1353,6 +1357,7 @@
     "img": "imagenes/Marco.webp",
     "tags": {
       "Banda": [
+        {"val": "Piratas de Barbablanca", "dif": "facil"},
         {"val": "Piratas de Barbablanca", "dif": "media"}
       ],
       "Origen": [
@@ -1392,7 +1397,7 @@
       "Banda": [
         {"val": "CP0", "dif": "facil"},
         {"val": "CP9", "dif": "facil"},
-        {"val": "Galley-La Company", "dif": "media"}
+        {"val": "Galley-La Company", "dif": "facil"}
       ],
       "Afiliacion": [
         {"val": "Gobierno Mundial", "dif": "dificil"},
@@ -2025,6 +2030,7 @@
     "img": "imagenes/Rayleigh.webp",
     "tags": {
       "Banda": [
+        {"val": "Piratas de Roger", "dif": "facil"},
         {"val": "Piratas de Roger", "dif": "media"}
       ],
       "Origen": [
@@ -2092,7 +2098,7 @@
       "Banda": [
         {"val": "CP0", "dif": "facil"},
         {"val": "CP9", "dif": "facil"},
-        {"val": "Galley-La Company", "dif": "media"}
+        {"val": "Galley-La Company", "dif": "facil"}
       ],
       "Afiliacion": [
         {"val": "Gobierno Mundial", "dif": "dificil"}
@@ -2263,7 +2269,7 @@
       "Banda": [
         {"val": "CP0", "dif": "facil"},
         {"val": "CP9", "dif": "facil"},
-        {"val": "Galley-La Company", "dif": "media"}
+        {"val": "Galley-La Company", "dif": "facil"}
       ],
       "Afiliacion": [
         {"val": "Gobierno Mundial", "dif": "dificil"}
@@ -2975,6 +2981,7 @@
     "img": "imagenes/Roger.webp",
     "tags": {
       "Banda": [
+        {"val": "Piratas de Roger", "dif": "facil"},
         {"val": "Piratas de Roger", "dif": "media"}
       ],
       "Origen": [
@@ -3019,7 +3026,7 @@
         {"val": "Piratas Bestia", "dif": "media"}
       ],
       "Titulo": [
-        {"val": "Supernovas", "dif": "media"},
+        {"val": "Supernovas", "dif": "facil"},
         {"val": "Shinuchis de los Piratas Bestia", "dif": "dificil"}
       ],
       "Origen": [
@@ -3053,7 +3060,7 @@
         {"val": "Piratas Bestia", "dif": "media"}
       ],
       "Titulo": [
-        {"val": "Supernovas", "dif": "media"},
+        {"val": "Supernovas", "dif": "facil"},
         {"val": "Tobiroppos de los Piratas Bestia", "dif": "media"}
       ],
       "Origen": [
@@ -3092,7 +3099,7 @@
         {"val": "Piratas Bestia", "dif": "media"}
       ],
       "Titulo": [
-        {"val": "Supernovas", "dif": "media"}
+        {"val": "Supernovas", "dif": "facil"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -3128,7 +3135,7 @@
     "img": "imagenes/Urouge.webp",
     "tags": {
       "Titulo": [
-        {"val": "Supernovas", "dif": "media"}
+        {"val": "Supernovas", "dif": "facil"}
       ],
       "Origen": [
         {"val": "Origen: Islas del Cielo", "dif": "facil"}
@@ -3633,7 +3640,7 @@
         {"val": "Capitanes pirata", "dif": "dificil"}
       ],
       "Raza": [
-        {"val": "Gyojins", "dif": "media"}
+        {"val": "Gyojins", "dif": "facil"}
       ],
       "Recompensa": [
         {"val": "Recompensa: menos de 100M", "dif": "dificil"}
@@ -3671,7 +3678,7 @@
         {"val": "Origen: Grand Line", "dif": "dificil"}
       ],
       "Raza": [
-        {"val": "Gyojins", "dif": "media"}
+        {"val": "Gyojins", "dif": "facil"}
       ],
       "Recompensa": [
         {"val": "Recompensa: menos de 100M", "dif": "dificil"}
@@ -3705,7 +3712,7 @@
         {"val": "Origen: Grand Line", "dif": "dificil"}
       ],
       "Raza": [
-        {"val": "Gyojins", "dif": "media"}
+        {"val": "Gyojins", "dif": "facil"}
       ],
       "Recompensa": [
         {"val": "Recompensa: menos de 100M", "dif": "dificil"}
@@ -3765,7 +3772,7 @@
         {"val": "Espadachines", "dif": "dificil"}
       ],
       "Raza": [
-        {"val": "Gyojins", "dif": "media"}
+        {"val": "Gyojins", "dif": "facil"}
       ],
       "Recompensa": [
         {"val": "Recompensa: menos de 100M", "dif": "dificil"}
@@ -3805,7 +3812,7 @@
         {"val": "Fruta del diablo: Zoan prehistórica", "dif": "dificil"}
       ],
       "Raza": [
-        {"val": "Gyojins", "dif": "media"}
+        {"val": "Gyojins", "dif": "facil"}
       ],
       "Recompensa": [
         {"val": "Recompensa: entre mil millones y menos de tres mil millones", "dif": "dificil"}
@@ -4754,6 +4761,7 @@
     "img": "imagenes/Barbablanca.webp",
     "tags": {
       "Banda": [
+        {"val": "Piratas de Barbablanca", "dif": "facil"},
         {"val": "Piratas de Barbablanca", "dif": "media"},
         {"val": "Piratas de Rocks", "dif": "media"}
       ],
@@ -4799,6 +4807,7 @@
         {"val": "Hermanos y hermanas de los Sombrero de Paja", "dif": "dificil"}
       ],
       "Banda": [
+        {"val": "Piratas de Barbablanca", "dif": "facil"},
         {"val": "Piratas de Barbablanca", "dif": "media"},
         {"val": "Piratas Spade", "dif": "media"}
       ],
@@ -4853,7 +4862,7 @@
         {"val": "Origen: Grand Line", "dif": "dificil"}
       ],
       "Raza": [
-        {"val": "Gyojins", "dif": "media"}
+        {"val": "Gyojins", "dif": "facil"}
       ],
       "Especialidad": [
         {"val": "Princesas", "dif": "media"}
@@ -4951,7 +4960,7 @@
     "img": "imagenes/Fukaboshi.webp",
     "tags": {
       "Raza": [
-        {"val": "Gyojins", "dif": "media"}
+        {"val": "Gyojins", "dif": "facil"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -4973,7 +4982,7 @@
     "img": "imagenes/Ryuboshi.webp",
     "tags": {
       "Raza": [
-        {"val": "Gyojins", "dif": "media"}
+        {"val": "Gyojins", "dif": "facil"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -4992,7 +5001,7 @@
     "img": "imagenes/Mamboshi.webp",
     "tags": {
       "Raza": [
-        {"val": "Gyojins", "dif": "media"}
+        {"val": "Gyojins", "dif": "facil"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -5581,6 +5590,7 @@
     "img": "imagenes/BennBeckman.webp",
     "tags": {
       "Banda": [
+        {"val": "Piratas del Pelirrojo", "dif": "facil"},
         {"val": "Piratas del Pelirrojo", "dif": "media"}
       ],
       "Origen": [
@@ -5602,6 +5612,7 @@
     "img": "imagenes/LuckyRoux.webp",
     "tags": {
       "Banda": [
+        {"val": "Piratas del Pelirrojo", "dif": "facil"},
         {"val": "Piratas del Pelirrojo", "dif": "media"}
       ],
       "Origen": [
@@ -5741,6 +5752,7 @@
     "img": "imagenes/Izou.webp",
     "tags": {
       "Banda": [
+        {"val": "Piratas de Barbablanca", "dif": "facil"},
         {"val": "Piratas de Barbablanca", "dif": "media"}
       ],
       "Origen": [
@@ -5863,7 +5875,7 @@
         {"val": "Navegantes", "dif": "dificil"}
       ],
       "Raza": [
-        {"val": "Minks", "dif": "media"}
+        {"val": "Minks", "dif": "facil"}
       ],
       "Recompensa": [
         {"val": "Recompensa: menos de 100M", "dif": "dificil"}
@@ -5977,7 +5989,7 @@
         {"val": "Origen: Grand Line", "dif": "dificil"}
       ],
       "Raza": [
-        {"val": "Gyojins", "dif": "media"}
+        {"val": "Gyojins", "dif": "facil"}
       ],
       "Viaje": [
         {"val": "Personajes que viajaron con los Sombrero de Paja", "dif": "dificil"}
@@ -6441,7 +6453,7 @@
         {"val": "Capitanes pirata", "dif": "dificil"}
       ],
       "Raza": [
-        {"val": "Gyojins", "dif": "media"}
+        {"val": "Gyojins", "dif": "facil"}
       ],
       "Peleas": [
         {"val": "Peleas de Luffy", "dif": "dificil"}
@@ -6479,7 +6491,7 @@
         {"val": "Samurais", "dif": "dificil"}
       ],
       "Raza": [
-        {"val": "Minks", "dif": "media"}
+        {"val": "Minks", "dif": "facil"}
       ],
       "Marcas": [
         {"val": "Personajes con tatuajes", "dif": "dificil"},
@@ -6554,6 +6566,7 @@
     "img": "imagenes/Jozu.webp",
     "tags": {
       "Banda": [
+        {"val": "Piratas de Barbablanca", "dif": "facil"},
         {"val": "Piratas de Barbablanca", "dif": "media"}
       ],
       "Origen": [
@@ -6748,7 +6761,7 @@
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
       ],
       "Raza": [
-        {"val": "Minks", "dif": "media"},
+        {"val": "Minks", "dif": "facil"},
         {"val": "Cyborgs", "dif": "media"}
       ],
       "Marcas": [
@@ -6834,7 +6847,7 @@
         {"val": "Fruta del diablo: Zoan", "dif": "dificil"}
       ],
       "Raza": [
-        {"val": "Minks", "dif": "media"}
+        {"val": "Minks", "dif": "facil"}
       ],
       "Recompensa": [
         {"val": "Recompensa: entre 100M y 499M", "dif": "dificil"}
@@ -7041,7 +7054,7 @@
         {"val": "Espadachines", "dif": "dificil"}
       ],
       "Raza": [
-        {"val": "Minks", "dif": "media"}
+        {"val": "Minks", "dif": "facil"}
       ],
       "Marcas": [
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
@@ -7169,7 +7182,7 @@
         {"val": "Capitanes pirata", "dif": "dificil"}
       ],
       "Raza": [
-        {"val": "Gyojins", "dif": "media"}
+        {"val": "Gyojins", "dif": "facil"}
       ],
       "Marcas": [
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
@@ -7191,7 +7204,7 @@
         {"val": "Origen: Grand Line", "dif": "dificil"}
       ],
       "Raza": [
-        {"val": "Gyojins", "dif": "media"}
+        {"val": "Gyojins", "dif": "facil"}
       ],
       "Peleas": [
         {"val": "Peleas de Sanji", "dif": "dificil"}
@@ -7210,7 +7223,7 @@
         {"val": "Origen: Grand Line", "dif": "dificil"}
       ],
       "Raza": [
-        {"val": "Minks", "dif": "media"}
+        {"val": "Minks", "dif": "facil"}
       ],
       "Marcas": [
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
@@ -7638,7 +7651,7 @@
         {"val": "Piratas de Rocks", "dif": "media"}
       ],
       "Raza": [
-        {"val": "Gyojins", "dif": "media"}
+        {"val": "Gyojins", "dif": "facil"}
       ],
       "Color": [
         {"val": "Personajes con pelo rubio", "dif": "media"}
@@ -8853,7 +8866,7 @@
         {"val": "Nuevos Piratas Gyojin", "dif": "media"}
       ],
       "Raza": [
-        {"val": "Gyojins", "dif": "media"}
+        {"val": "Gyojins", "dif": "facil"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -8876,7 +8889,7 @@
         {"val": "Nuevos Piratas Gyojin", "dif": "media"}
       ],
       "Raza": [
-        {"val": "Gyojins", "dif": "media"}
+        {"val": "Gyojins", "dif": "facil"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -8895,7 +8908,7 @@
         {"val": "Nuevos Piratas Gyojin", "dif": "media"}
       ],
       "Raza": [
-        {"val": "Gyojins", "dif": "media"}
+        {"val": "Gyojins", "dif": "facil"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -9196,7 +9209,7 @@
         {"val": "Origen: Grand Line", "dif": "dificil"}
       ],
       "Banda": [
-        {"val": "Galley-La Company", "dif": "media"},
+        {"val": "Galley-La Company", "dif": "facil"},
         {"val": "Tom's Workers", "dif": "media"}
       ],
       "Luffy": [
@@ -9222,7 +9235,7 @@
         {"val": "Personajes fallecidos", "dif": "media"}
       ],
       "Raza": [
-        {"val": "Gyojins", "dif": "media"}
+        {"val": "Gyojins", "dif": "facil"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -9247,7 +9260,7 @@
     "img": "imagenes/Kokoro.webp",
     "tags": {
       "Raza": [
-        {"val": "Gyojins", "dif": "media"}
+        {"val": "Gyojins", "dif": "facil"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -9548,7 +9561,7 @@
         {"val": "Nuevos Piratas Gyojin", "dif": "media"}
       ],
       "Raza": [
-        {"val": "Gyojins", "dif": "media"}
+        {"val": "Gyojins", "dif": "facil"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -9571,7 +9584,7 @@
         {"val": "Nuevos Piratas Gyojin", "dif": "media"}
       ],
       "Raza": [
-        {"val": "Gyojins", "dif": "media"}
+        {"val": "Gyojins", "dif": "facil"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -9596,7 +9609,7 @@
         {"val": "Nuevos Piratas Gyojin", "dif": "media"}
       ],
       "Raza": [
-        {"val": "Gyojins", "dif": "media"}
+        {"val": "Gyojins", "dif": "facil"}
       ],
       "Especialidad": [
         {"val": "Tiradores", "dif": "dificil"}
@@ -9622,7 +9635,7 @@
     "img": "imagenes/Paulie.webp",
     "tags": {
       "Banda": [
-        {"val": "Galley-La Company", "dif": "media"}
+        {"val": "Galley-La Company", "dif": "facil"}
       ],
       "Especialidad": [
         {"val": "Carpinteros", "dif": "dificil"}
@@ -9645,7 +9658,7 @@
     "img": "imagenes/Tilestone.webp",
     "tags": {
       "Banda": [
-        {"val": "Galley-La Company", "dif": "media"}
+        {"val": "Galley-La Company", "dif": "facil"}
       ],
       "Especialidad": [
         {"val": "Carpinteros", "dif": "dificil"}
@@ -9664,7 +9677,7 @@
     "img": "imagenes/PeepleyLulu.webp",
     "tags": {
       "Banda": [
-        {"val": "Galley-La Company", "dif": "media"}
+        {"val": "Galley-La Company", "dif": "facil"}
       ],
       "Especialidad": [
         {"val": "Carpinteros", "dif": "dificil"},
@@ -9911,6 +9924,7 @@
     "img": "imagenes/Crocus.webp",
     "tags": {
       "Banda": [
+        {"val": "Piratas de Roger", "dif": "facil"},
         {"val": "Piratas de Roger", "dif": "media"}
       ],
       "Luffy": [
@@ -10177,7 +10191,7 @@
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
       ],
       "Raza": [
-        {"val": "Gyojins", "dif": "media"}
+        {"val": "Gyojins", "dif": "facil"}
       ],
       "Marcas": [
         {"val": "Personajes con tatuajes", "dif": "dificil"},
@@ -11674,7 +11688,7 @@
         {"val": "Ejército Revolucionario", "dif": "facil"}
       ],
       "Raza": [
-        {"val": "Minks", "dif": "media"}
+        {"val": "Minks", "dif": "facil"}
       ],
       "Recompensa": [
         {"val": "Recompensa: entre 100M y 499M", "dif": "dificil"}
@@ -11728,7 +11742,7 @@
         {"val": "Ejército Revolucionario", "dif": "facil"}
       ],
       "Raza": [
-        {"val": "Gyojins", "dif": "media"}
+        {"val": "Gyojins", "dif": "facil"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -12213,7 +12227,7 @@
     "img": "imagenes/Pedro.webp",
     "tags": {
       "Raza": [
-        {"val": "Minks", "dif": "media"}
+        {"val": "Minks", "dif": "facil"}
       ],
       "Recompensa": [
         {"val": "Recompensa: entre 100M y 499M", "dif": "dificil"}
@@ -12241,7 +12255,7 @@
     "img": "imagenes/Carrot.webp",
     "tags": {
       "Raza": [
-        {"val": "Minks", "dif": "media"}
+        {"val": "Minks", "dif": "facil"}
       ],
       "Titulo": [
         {"val": "Monarcas", "dif": "dificil"}
@@ -12397,7 +12411,7 @@
     "img": "imagenes/FisherTiger.webp",
     "tags": {
       "Raza": [
-        {"val": "Gyojins", "dif": "media"}
+        {"val": "Gyojins", "dif": "facil"}
       ],
       "Banda": [
         {"val": "Piratas del Sol", "dif": "media"}
@@ -12586,7 +12600,7 @@
     "img": "imagenes/Otohime.webp",
     "tags": {
       "Raza": [
-        {"val": "Gyojins", "dif": "media"}
+        {"val": "Gyojins", "dif": "facil"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -12614,7 +12628,7 @@
     "img": "imagenes/Neptune.webp",
     "tags": {
       "Raza": [
-        {"val": "Gyojins", "dif": "media"}
+        {"val": "Gyojins", "dif": "facil"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -12838,7 +12852,7 @@
         {"val": "Piratas del Sol", "dif": "media"}
       ],
       "Raza": [
-        {"val": "Gyojins", "dif": "media"}
+        {"val": "Gyojins", "dif": "facil"}
       ],
       "Color": [
         {"val": "Personajes con pelo rubio", "dif": "media"}
@@ -13024,7 +13038,7 @@
     "img": "imagenes/Aladine.webp",
     "tags": {
       "Raza": [
-        {"val": "Gyojins", "dif": "media"}
+        {"val": "Gyojins", "dif": "facil"}
       ],
       "Especialidad": [
         {"val": "Médicos", "dif": "dificil"}
@@ -13162,6 +13176,7 @@
     "img": "imagenes/Vista.webp",
     "tags": {
       "Banda": [
+        {"val": "Piratas de Barbablanca", "dif": "facil"},
         {"val": "Piratas de Barbablanca", "dif": "media"}
       ],
       "Origen": [
@@ -13508,7 +13523,7 @@
         {"val": "Origen: North Blue", "dif": "dificil"}
       ],
       "Raza": [
-        {"val": "Gyojins", "dif": "media"}
+        {"val": "Gyojins", "dif": "facil"}
       ],
       "Marcas": [
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
@@ -14759,7 +14774,7 @@
         {"val": "Piratas de Foxy", "dif": "media"}
       ],
       "Raza": [
-        {"val": "Gyojins", "dif": "media"}
+        {"val": "Gyojins", "dif": "facil"}
       ],
       "Marcas": [
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
@@ -14813,7 +14828,7 @@
         {"val": "Piratas de Foxy", "dif": "media"}
       ],
       "Raza": [
-        {"val": "Gyojins", "dif": "media"},
+        {"val": "Gyojins", "dif": "facil"},
         {"val": "Gigantes", "dif": "media"}
       ],
       "Marcas": [
@@ -14950,7 +14965,7 @@
     "img": "imagenes/Miyagi.webp",
     "tags": {
       "Raza": [
-        {"val": "Minks", "dif": "media"}
+        {"val": "Minks", "dif": "facil"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -14973,7 +14988,7 @@
     "img": "imagenes/Tristan.webp",
     "tags": {
       "Raza": [
-        {"val": "Minks", "dif": "media"}
+        {"val": "Minks", "dif": "facil"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -15774,7 +15789,7 @@
     "img": "imagenes/Macro.webp",
     "tags": {
       "Raza": [
-        {"val": "Gyojins", "dif": "media"}
+        {"val": "Gyojins", "dif": "facil"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -15800,7 +15815,7 @@
     "img": "imagenes/Gyaro.webp",
     "tags": {
       "Raza": [
-        {"val": "Gyojins", "dif": "media"}
+        {"val": "Gyojins", "dif": "facil"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -15825,7 +15840,7 @@
     "img": "imagenes/Tansui.webp",
     "tags": {
       "Raza": [
-        {"val": "Gyojins", "dif": "media"}
+        {"val": "Gyojins", "dif": "facil"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -15916,7 +15931,7 @@
         {"val": "Origen: Grand Line", "dif": "dificil"}
       ],
       "Raza": [
-        {"val": "Gyojins", "dif": "media"}
+        {"val": "Gyojins", "dif": "facil"}
       ],
       "Marcas": [
         {"val": "Personajes con tatuajes", "dif": "dificil"}
@@ -16428,7 +16443,7 @@
     "img": "imagenes/Shyarly.webp",
     "tags": {
       "Raza": [
-        {"val": "Gyojins", "dif": "media"}
+        {"val": "Gyojins", "dif": "facil"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -16623,6 +16638,7 @@
         {"val": "Navegantes", "dif": "dificil"}
       ],
       "Banda": [
+        {"val": "Piratas de Roger", "dif": "facil"},
         {"val": "Piratas de Roger", "dif": "media"}
       ],
       "Haki": [
@@ -17444,7 +17460,7 @@
       "Banda": [
         {"val": "CP0", "dif": "facil"},
         {"val": "CP9", "dif": "facil"},
-        {"val": "Galley-La Company", "dif": "media"}
+        {"val": "Galley-La Company", "dif": "facil"}
       ],
       "Raza": [
         {"val": "Animales", "dif": "facil"}
@@ -18013,7 +18029,7 @@
         {"val": "Piratas de Roger", "dif": "media"}
       ],
       "Raza": [
-        {"val": "Gyojins", "dif": "media"}
+        {"val": "Gyojins", "dif": "facil"}
       ],
       "Color": [
         {"val": "Personajes con piel azul", "dif": "media"},
