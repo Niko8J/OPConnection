@@ -7,7 +7,8 @@
       "Banda": [
         {"val": "Banda: Sombrero de Paja", "dif": "facil"},
         {"val": "Banda: Sombrero de Paja", "dif": "media"},
-        {"val": "Trabajadores del Baratie", "dif": "media"}
+        {"val": "Trabajadores del Baratie", "dif": "media"},
+        {"val": "Familia Dadan", "dif": "facil"}
       ],
       "Titulo": [
         {"val": "Yonko", "dif": "facil"},
@@ -60,7 +61,8 @@
       "Color: Personajes con afro": "imagenes/LuffyAfro.webp",
       "Peleas: Participantes del Coliseo Corrida": {"img": "imagenes/LuffyColiseo.webp", "name": "Lucy (Luffy)"},
       "Color: Personajes con pelo blanco": {"img": "imagenes/GearFive.webp", "name": "Luffy Gear Five"},
-      "Origen: Reino de Goa": "imagenes/LuffyGoa.webp"
+      "Origen: Reino de Goa": "imagenes/LuffyGoa.webp",
+      "Banda: Familia Dadan": "imagenes/LuffyGoa.webp"
     }
   },
   {
@@ -96,6 +98,10 @@
       ],
       "Color": [
         {"val": "Personajes con pelo verde", "dif": "media"}
+      ],
+      "Espadas": [
+        {"val": "Poseedores de una espada O Wazamono", "dif": "dificil"},
+        {"val": "Poseedores de una espada Ryo Wazamono", "dif": "dificil"}
       ]
     },
     "imgAlt": {
@@ -452,7 +458,8 @@
     "tags": {
       "Banda": [
         {"val": "Banda: Sombrero de Paja", "dif": "media"},
-        {"val": "Agentes de Baroque Works", "dif": "media"}
+        {"val": "Agentes de Baroque Works", "dif": "media"},
+        {"val": "Familia Nefertari", "dif": "facil"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"},
@@ -569,6 +576,9 @@
       ],
       "Color": [
         {"val": "Personajes con pelo blanco", "dif": "media"}
+      ],
+      "Banda": [
+        {"val": "Familia Nefertari", "dif": "facil"}
       ]
     }
   },
@@ -838,6 +848,9 @@
       ],
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
+      ],
+      "Espadas": [
+        {"val": "Poseedores de una espada Saijo O Wazamono", "dif": "dificil"}
       ]
     }
   },
@@ -1236,6 +1249,9 @@
       ],
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
+      ],
+      "Espadas": [
+        {"val": "Poseedores de una espada Ryo Wazamono", "dif": "dificil"}
       ]
     },
     "imgAlt": {
@@ -1306,6 +1322,9 @@
       ],
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
+      ],
+      "Espadas": [
+        {"val": "Poseedores de una espada Saijo O Wazamono", "dif": "dificil"}
       ]
     }
   },
@@ -1318,7 +1337,8 @@
         {"val": "Hermanos y hermanas de los Sombrero de Paja", "dif": "dificil"}
       ],
       "Banda": [
-        {"val": "Ejército Revolucionario", "dif": "facil"}
+        {"val": "Ejército Revolucionario", "dif": "facil"},
+        {"val": "Familia Dadan", "dif": "facil"}
       ],
       "Origen": [
         {"val": "Origen: East Blue", "dif": "dificil"},
@@ -1349,7 +1369,8 @@
     },
     "imgAlt": {
       "Peleas: Participantes del Coliseo Corrida": {"img": "imagenes/SaboColiseo.webp", "name": "Lucy (Sabo)"},
-      "Origen: Reino de Goa": "imagenes/SaboGoa.webp"
+      "Origen: Reino de Goa": "imagenes/SaboGoa.webp",
+      "Banda: Familia Dadan": "imagenes/SaboGoa.webp"
     }
   },
   {
@@ -1828,6 +1849,9 @@
       ],
       "Color": [
         {"val": "Personajes con pelo rojo", "dif": "media"}
+      ],
+      "Titulo": [
+        {"val": "Comandantes dulces de Big Mom", "dif": "facil"}
       ]
     }
   },
@@ -2054,6 +2078,9 @@
       ],
       "Afiliacion": [
         {"val": "Antiguos esclavos", "dif": "media"}
+      ],
+      "Espadas": [
+        {"val": "Poseedores de una espada O Wazamono", "dif": "dificil"}
       ]
     },
     "imgAlt": {
@@ -3012,6 +3039,9 @@
       ],
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
+      ],
+      "Espadas": [
+        {"val": "Poseedores de una espada Saijo O Wazamono", "dif": "dificil"}
       ]
     },
     "imgAlt": {
@@ -4420,6 +4450,9 @@
       ],
       "Color": [
         {"val": "Personajes calvos", "dif": "media"}
+      ],
+      "Espadas": [
+        {"val": "Poseedores de una espada Saijo O Wazamono", "dif": "dificil"}
       ]
     }
   },
@@ -4799,6 +4832,9 @@
       ],
       "Color": [
         {"val": "Personajes con pelo blanco", "dif": "media"}
+      ],
+      "Espadas": [
+        {"val": "Poseedores de una espada Saijo O Wazamono", "dif": "dificil"}
       ]
     }
   },
@@ -4813,7 +4849,8 @@
       "Banda": [
         {"val": "Piratas de Barbablanca", "dif": "facil"},
         {"val": "Piratas de Barbablanca", "dif": "media"},
-        {"val": "Piratas Spade", "dif": "media"}
+        {"val": "Piratas Spade", "dif": "media"},
+        {"val": "Familia Dadan", "dif": "facil"}
       ],
       "Origen": [
         {"val": "Origen: South Blue", "dif": "dificil"}
@@ -4854,7 +4891,8 @@
     },
     "imgAlt": {
       "Cárcel: Presos de Impel Down": "imagenes/AceImpel.webp",
-      "Banda: Piratas Spade": "imagenes/AcePiratasSpade.webp"
+      "Banda: Piratas Spade": "imagenes/AcePiratasSpade.webp",
+      "Banda: Familia Dadan": "imagenes/AceDadan.webp"
     }
   },
   {
@@ -5052,6 +5090,9 @@
       ],
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
+      ],
+      "Titulo": [
+        {"val": "Capitanes de la Gran Flota de Sombrero de Paja", "dif": "facil"}
       ]
     }
   },
@@ -5089,6 +5130,9 @@
       ],
       "Color": [
         {"val": "Personajes con pelo rubio", "dif": "media"}
+      ],
+      "Titulo": [
+        {"val": "Capitanes de la Gran Flota de Sombrero de Paja", "dif": "facil"}
       ]
     }
   },
@@ -5121,6 +5165,9 @@
       ],
       "Color": [
         {"val": "Personajes con pelo verde", "dif": "media"}
+      ],
+      "Titulo": [
+        {"val": "Capitanes de la Gran Flota de Sombrero de Paja", "dif": "facil"}
       ]
     }
   },
@@ -5130,7 +5177,8 @@
     "img": "imagenes/Sai.webp",
     "tags": {
       "Banda": [
-        {"val": "Miembros de la Gran Flota de Sombrero de Paja", "dif": "media"}
+        {"val": "Miembros de la Gran Flota de Sombrero de Paja", "dif": "media"},
+        {"val": "Armada Happo", "dif": "media"}
       ],
       "Origen": [
         {"val": "Origen: West Blue", "dif": "dificil"}
@@ -5156,6 +5204,9 @@
       ],
       "Marcas": [
         {"val": "Personajes con tatuajes", "dif": "dificil"}
+      ],
+      "Titulo": [
+        {"val": "Capitanes de la Gran Flota de Sombrero de Paja", "dif": "facil"}
       ]
     }
   },
@@ -5165,7 +5216,8 @@
     "img": "imagenes/Ideo.webp",
     "tags": {
       "Banda": [
-        {"val": "Miembros de la Gran Flota de Sombrero de Paja", "dif": "media"}
+        {"val": "Miembros de la Gran Flota de Sombrero de Paja", "dif": "media"},
+        {"val": "Piratas de Ideo", "dif": "media"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -5184,6 +5236,9 @@
       ],
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
+      ],
+      "Titulo": [
+        {"val": "Capitanes de la Gran Flota de Sombrero de Paja", "dif": "facil"}
       ]
     }
   },
@@ -5210,6 +5265,9 @@
       ],
       "Color": [
         {"val": "Personajes con pelo rubio", "dif": "media"}
+      ],
+      "Titulo": [
+        {"val": "Capitanes de la Gran Flota de Sombrero de Paja", "dif": "facil"}
       ]
     }
   },
@@ -5241,6 +5299,9 @@
       ],
       "Color": [
         {"val": "Personajes con pelo rubio", "dif": "media"}
+      ],
+      "Titulo": [
+        {"val": "Capitanes de la Gran Flota de Sombrero de Paja", "dif": "facil"}
       ]
     }
   },
@@ -5251,7 +5312,8 @@
     "tags": {
       "Banda": [
         {"val": "Miembros de la Gran Flota de Sombrero de Paja", "dif": "media"},
-        {"val": "Donquixote Family", "dif": "facil"}
+        {"val": "Donquixote Family", "dif": "facil"},
+        {"val": "Armada Happo", "dif": "media"}
       ],
       "Origen": [
         {"val": "Origen: North Blue", "dif": "dificil"}
@@ -5276,7 +5338,8 @@
     "img": "imagenes/BlueGilly.webp",
     "tags": {
       "Banda": [
-        {"val": "Miembros de la Gran Flota de Sombrero de Paja", "dif": "media"}
+        {"val": "Miembros de la Gran Flota de Sombrero de Paja", "dif": "media"},
+        {"val": "Piratas de Ideo", "dif": "media"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -6517,7 +6580,8 @@
       ],
       "Afiliacion": [
         {"val": "Okamas", "dif": "facil"},
-        {"val": "Antiguos esclavos", "dif": "media"}
+        {"val": "Antiguos esclavos", "dif": "media"},
+        {"val": "Comandantes del Ejército Revolucionario", "dif": "facil"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -7381,6 +7445,9 @@
       ],
       "Marcas": [
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+      ],
+      "Banda": [
+        {"val": "Familia Nefertari", "dif": "facil"}
       ]
     }
   },
@@ -7436,6 +7503,9 @@
       ],
       "Color": [
         {"val": "Personajes con pelo rubio", "dif": "media"}
+      ],
+      "Espadas": [
+        {"val": "Poseedores de una espada Ryo Wazamono", "dif": "dificil"}
       ]
     }
   },
@@ -7735,7 +7805,8 @@
     "img": "imagenes/Boo.webp",
     "tags": {
       "Banda": [
-        {"val": "Miembros de la Gran Flota de Sombrero de Paja", "dif": "media"}
+        {"val": "Miembros de la Gran Flota de Sombrero de Paja", "dif": "media"},
+        {"val": "Armada Happo", "dif": "media"}
       ],
       "Haki": [
         {"val": "Usuarios de haki de armadura", "dif": "dificil"}
@@ -7760,7 +7831,8 @@
     "img": "imagenes/Chinjao.webp",
     "tags": {
       "Banda": [
-        {"val": "Miembros de la Gran Flota de Sombrero de Paja", "dif": "media"}
+        {"val": "Miembros de la Gran Flota de Sombrero de Paja", "dif": "media"},
+        {"val": "Armada Happo", "dif": "media"}
       ],
       "Origen": [
         {"val": "Origen: West Blue", "dif": "dificil"}
@@ -7790,7 +7862,8 @@
     "img": "imagenes/Abdullah.webp",
     "tags": {
       "Banda": [
-        {"val": "Miembros de la Gran Flota de Sombrero de Paja", "dif": "media"}
+        {"val": "Miembros de la Gran Flota de Sombrero de Paja", "dif": "media"},
+        {"val": "Piratas de Ideo", "dif": "media"}
       ],
       "Sugar": [
         {"val": "Personajes que fueron convertidos en juguetes por Sugar", "dif": "dificil"}
@@ -7812,7 +7885,8 @@
     "img": "imagenes/Jeet.webp",
     "tags": {
       "Banda": [
-        {"val": "Miembros de la Gran Flota de Sombrero de Paja", "dif": "media"}
+        {"val": "Miembros de la Gran Flota de Sombrero de Paja", "dif": "media"},
+        {"val": "Piratas de Ideo", "dif": "media"}
       ],
       "Especialidad": [
         {"val": "Espadachines", "dif": "dificil"}
@@ -7924,7 +7998,8 @@
     "img": "imagenes/Happosai.webp",
     "tags": {
       "Banda": [
-        {"val": "Miembros de la Gran Flota de Sombrero de Paja", "dif": "media"}
+        {"val": "Miembros de la Gran Flota de Sombrero de Paja", "dif": "media"},
+        {"val": "Armada Happo", "dif": "media"}
       ],
       "Raza": [
         {"val": "Barcos", "dif": "facil"}
@@ -9451,6 +9526,9 @@
       ],
       "Color": [
         {"val": "Personajes con pelo blanco", "dif": "media"}
+      ],
+      "Titulo": [
+        {"val": "Comandantes dulces de Big Mom", "dif": "facil"}
       ]
     }
   },
@@ -9983,6 +10061,9 @@
       ],
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
+      ],
+      "Espadas": [
+        {"val": "Poseedores de una espada O Wazamono", "dif": "dificil"}
       ]
     }
   },
@@ -10500,6 +10581,9 @@
       ],
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
+      ],
+      "Espadas": [
+        {"val": "Poseedores de una espada O Wazamono", "dif": "dificil"}
       ]
     }
   },
@@ -11624,6 +11708,9 @@
       ],
       "Color": [
         {"val": "Personajes con pelo morado", "dif": "media"}
+      ],
+      "Afiliacion": [
+        {"val": "Comandantes del Ejército Revolucionario", "dif": "facil"}
       ]
     }
   },
@@ -11649,6 +11736,9 @@
       ],
       "Color": [
         {"val": "Personajes calvos", "dif": "media"}
+      ],
+      "Afiliacion": [
+        {"val": "Comandantes del Ejército Revolucionario", "dif": "facil"}
       ]
     }
   },
@@ -11680,7 +11770,8 @@
         {"val": "Presos de Impel Down", "dif": "dificil"}
       ],
       "Afiliacion": [
-        {"val": "Okamas", "dif": "facil"}
+        {"val": "Okamas", "dif": "facil"},
+        {"val": "Comandantes del Ejército Revolucionario", "dif": "facil"}
       ]
     }
   },
@@ -11704,6 +11795,9 @@
       ],
       "Color": [
         {"val": "Personajes con pelo azul", "dif": "media"}
+      ],
+      "Afiliacion": [
+        {"val": "Comandantes del Ejército Revolucionario", "dif": "facil"}
       ]
     }
   },
@@ -11731,7 +11825,8 @@
         {"val": "Personajes con gafas", "dif": "dificil"}
       ],
       "Afiliacion": [
-        {"val": "Antiguos esclavos", "dif": "media"}
+        {"val": "Antiguos esclavos", "dif": "media"},
+        {"val": "Comandantes del Ejército Revolucionario", "dif": "facil"}
       ]
     },
     "imgAlt": {
@@ -12224,6 +12319,9 @@
       "Color": [
         {"val": "Personajes con pelo rosa", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Banda: Marines": "imagenes/BellMereMarina.webp"
     }
   },
   {
@@ -12514,6 +12612,9 @@
       ],
       "Color": [
         {"val": "Personajes con pelo verde", "dif": "media"}
+      ],
+      "Espadas": [
+        {"val": "Poseedores de una espada O Wazamono", "dif": "dificil"}
       ]
     },
     "imgAlt": {
@@ -12540,6 +12641,9 @@
       ],
       "Color": [
         {"val": "Personajes con pelo blanco", "dif": "media"}
+      ],
+      "Espadas": [
+        {"val": "Poseedores de una espada O Wazamono", "dif": "dificil"}
       ]
     },
     "imgAlt": {
@@ -12670,6 +12774,9 @@
       ],
       "Color": [
         {"val": "Personajes con pelo blanco", "dif": "media"}
+      ],
+      "Banda": [
+        {"val": "Familia Nefertari", "dif": "facil"}
       ]
     }
   },
@@ -12792,6 +12899,9 @@
       ],
       "Color": [
         {"val": "Personajes con pelo morado", "dif": "media"}
+      ],
+      "Titulo": [
+        {"val": "Comandantes dulces de Big Mom", "dif": "facil"}
       ]
     }
   },
@@ -12809,6 +12919,9 @@
       ],
       "Marcas": [
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+      ],
+      "Titulo": [
+        {"val": "Comandantes dulces de Big Mom", "dif": "facil"}
       ]
     }
   },
@@ -13708,6 +13821,9 @@
       "Color": [
         {"val": "Personajes con pelo blanco", "dif": "media"},
         {"val": "Personajes con pelo moreno", "dif": "media"}
+      ],
+      "Espadas": [
+        {"val": "Poseedores de una espada O Wazamono", "dif": "dificil"}
       ]
     },
     "imgAlt": {
@@ -14908,6 +15024,9 @@
       ],
       "Color": [
         {"val": "Personajes con pelo rojo", "dif": "media"}
+      ],
+      "Banda": [
+        {"val": "Familia Dadan", "dif": "facil"}
       ]
     }
   },
@@ -16288,6 +16407,9 @@
       ],
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
+      ],
+      "Espadas": [
+        {"val": "Poseedores de una espada O Wazamono", "dif": "dificil"}
       ]
     }
   },
@@ -16661,6 +16783,10 @@
       ],
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
+      ],
+      "Espadas": [
+        {"val": "Poseedores de una espada Saijo O Wazamono", "dif": "dificil"},
+        {"val": "Poseedores de una espada Ryo Wazamono", "dif": "dificil"}
       ]
     }
   },
@@ -17123,6 +17249,9 @@
       ],
       "Color": [
         {"val": "Personajes con pelo blanco", "dif": "media"}
+      ],
+      "Espadas": [
+        {"val": "Poseedores de una espada Ryo Wazamono", "dif": "dificil"}
       ]
     }
   },
@@ -18000,6 +18129,9 @@
       ],
       "Marcas": [
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+      ],
+      "Banda": [
+        {"val": "Familia Dadan", "dif": "facil"}
       ]
     }
   },
