@@ -7236,6 +7236,7 @@
     "Personajes que han llevado sombrero, gorro, corona...": "Personajes que han llevado sombrero",
     "Personajes que viajaron con los Sombrero de Paja": "Personajes que viajaron con los Mugiwara",
     "Barcos en los que viajaron los Sombrero de Paja": "Barcos de los Mugiwara",
+    "Capitanes de la Gran Flota de Sombrero de Paja": ["Capitanes de la Flota de Sombrero de Paja", "Capitanes de la Gran Flota Mugiwara"],
     "Poseedores de una espada Saijo O Wazamono": "Espada Saijo O Wazamono",
     "Poseedores de una espada O Wazamono": "Espada O Wazamono",
     "Poseedores de una espada Ryo Wazamono": "Espada Ryo Wazamono",
@@ -7249,8 +7250,10 @@
     const label = containerEl.querySelector(labelSelector || ".solved-label");
     if (!label) return;
     const fullText = label.dataset.fullText;
-    const shortText = SHORT_LABEL_OVERRIDES[fullText];
-    if (!shortText) return;
+    const override = SHORT_LABEL_OVERRIDES[fullText];
+    if (!override) return;
+    // Puede ser un texto o una lista de versiones cada vez más cortas (se prueban por orden).
+    const shortTexts = Array.isArray(override) ? override : [override];
 
     // Ojo: NO comparamos contra "label.clientWidth". La etiqueta usa "max-width: 100%"
     // dentro de un flex item que a su vez es una celda de un grid con ancho calculado
@@ -7268,7 +7271,8 @@
       - parseFloat(containerStyle.paddingLeft || 0)
       - parseFloat(containerStyle.paddingRight || 0);
 
-    if (label.scrollWidth > availableWidth) {
+    for (const shortText of shortTexts) {
+      if (label.scrollWidth <= availableWidth) break;
       label.innerText = shortText;
     }
   }
