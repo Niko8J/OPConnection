@@ -6480,8 +6480,14 @@
         {"val": "Emperatrices de Amazon Lilly", "dif": "media"}
       ],
       "Color": [
-        {"val": "Personajes con pelo blanco", "dif": "media"}
+        {"val": "Personajes con pelo blanco", "dif": "media"},
+        {"val": "Personajes con pelo rosa", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Banda: Piratas de Rocks": "imagenes/GloriosaJoven.webp",
+      "Titulo: Emperatrices de Amazon Lilly": "imagenes/GloriosaJoven.webp",
+      "Color: Personajes con pelo rosa": "imagenes/GloriosaJoven.webp"
     }
   },
   {
