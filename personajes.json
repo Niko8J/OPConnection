@@ -1504,7 +1504,8 @@
       ]
     },
     "imgAlt": {
-      "Afiliacion: Antiguos esclavos": "imagenes/KumaEsclavo.webp"
+      "Afiliacion: Antiguos esclavos": "imagenes/KumaEsclavo.webp",
+      "Banda: Ejército Revolucionario": "imagenes/KumaRevolucionario.webp"
     }
   },
   {
@@ -1550,6 +1551,9 @@
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Banda: Piratas de Rocks": "imagenes/KaidoRocks.webp"
     }
   },
   {
@@ -1812,6 +1816,9 @@
       "Color": [
         {"val": "Personajes con pelo rosa", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Banda: Piratas de Rocks": "imagenes/BigMomRocks.webp"
     }
   },
   {
@@ -3045,7 +3052,8 @@
       ]
     },
     "imgAlt": {
-      "Marcas: Personajes que han llevado el sombrero de paja": "imagenes/RogerSombrero.webp"
+      "Marcas: Personajes que han llevado el sombrero de paja": "imagenes/RogerSombrero.webp",
+      "Banda: Piratas de Roger": "imagenes/RogerRoger.webp"
     }
   },
   {
@@ -4836,6 +4844,9 @@
       "Espadas": [
         {"val": "Poseedores de una espada Saijo O Wazamono", "dif": "dificil"}
       ]
+    },
+    "imgAlt": {
+      "Banda: Piratas de Rocks": "imagenes/BarbablancaRocks.webp"
     }
   },
   {
@@ -6045,6 +6056,10 @@
       "Color": [
         {"val": "Personajes con pelo rubio", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Banda: Piratas de Rocks": "imagenes/StussyRocks.webp",
+      "Banda: Miembros de MADS": "imagenes/StussyRocks.webp"
     }
   },
   {
@@ -6603,7 +6618,8 @@
     },
     "imgAlt": {
       "Afiliacion: Okamas": "imagenes/IvankovOkama.webp",
-      "Afiliacion: Antiguos esclavos": "imagenes/IvankovEsclavo.webp"
+      "Afiliacion: Antiguos esclavos": "imagenes/IvankovEsclavo.webp",
+      "Banda: Ejército Revolucionario": "imagenes/IvankovRevolucionario.webp"
     }
   },
   {
@@ -7507,6 +7523,9 @@
       "Espadas": [
         {"val": "Poseedores de una espada Ryo Wazamono", "dif": "dificil"}
       ]
+    },
+    "imgAlt": {
+      "Banda: Piratas de Rocks": "imagenes/ShikiRocks.webp"
     }
   },
   {

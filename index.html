@@ -1074,6 +1074,21 @@
       display: block;
       -webkit-touch-callout: none; -webkit-user-select: none; user-select: none;
     }
+    /* Cambio de foto base -> alternativa al resolver una categoría: la foto alternativa va encima
+       y se descubre con una máscara que sigue a un resplandor dorado (el mismo de Pandaman).
+       --rev (0 a 1) lo mueve el JS; ambos usan el mismo ángulo y la misma posición del borde. */
+    .solved-img-wrap.wrap-reveal { overflow: hidden; border-radius: 6px; --rev: 0; --rev-e: -20%; }
+    .solved-img-wrap.wrap-reveal .solved-img-alt {
+      position: absolute; inset: 0;
+      -webkit-mask-image: linear-gradient(105deg, #000 calc(var(--rev-e) - 2%), transparent calc(var(--rev-e) + 2%));
+              mask-image: linear-gradient(105deg, #000 calc(var(--rev-e) - 2%), transparent calc(var(--rev-e) + 2%));
+    }
+    .solved-img-wrap.wrap-reveal .reveal-glow {
+      position: absolute; inset: 0; pointer-events: none; border-radius: 6px;
+      background: linear-gradient(105deg, transparent calc(var(--rev-e) - 16%), rgba(255,246,196,0.95) var(--rev-e), transparent calc(var(--rev-e) + 16%));
+    }
+    .solved-img-wrap.wrap-reveal.reveal-hecho .solved-img-alt { -webkit-mask-image: none; mask-image: none; }
+    .solved-img-wrap.wrap-reveal.reveal-hecho .reveal-glow { display: none; }
     /* Nombre del personaje, superpuesto al mantener pulsado en móvil (donde no existe ningún
        "pasar el ratón por encima" para leer el title). En ordenador no hace falta: el propio
        title del navegador ya lo muestra al pasar el cursor. */
@@ -9103,7 +9118,7 @@
     };
   }
 
-  function buildSolvedCategoryEl(catData) {
+  function buildSolvedCategoryEl(catData, animar) {
     const el = document.createElement("div");
     el.className = "solved-category";
     el.style.backgroundColor = catData.color;
@@ -9116,14 +9131,30 @@
       if (item.id === PANDAMAN_ID) wrap.classList.add("wrap-especial");
 
       const alt = getSolvedAlt(item, catData.name);
+      // Solo al resolver en directo (animar) y si hay foto alternativa distinta de la base: se
+      // pinta la base y la alternativa encima, y revelarFotosAlternativas() las cruza con el destello.
+      const conCambio = animar && alt.img !== item.img;
       const img = document.createElement("img");
-      img.src = alt.img;
+      img.src = conCambio ? item.img : alt.img;
       img.title = alt.name;
       img.draggable = false;
       img.oncontextmenu = () => false; // mismo refuerzo que en las cartas sin resolver
       img.className = "solved-img";
       setupImageRetry(img, "https://dummyimage.com/100x100/334155/ffffff.png&text=?");
       wrap.appendChild(img);
+      if (conCambio) {
+        wrap.classList.add("wrap-reveal");
+        const imgAlt = document.createElement("img");
+        imgAlt.src = alt.img;
+        imgAlt.draggable = false;
+        imgAlt.oncontextmenu = () => false;
+        imgAlt.className = "solved-img solved-img-alt";
+        setupImageRetry(imgAlt, "https://dummyimage.com/100x100/334155/ffffff.png&text=?");
+        const glow = document.createElement("div");
+        glow.className = "reveal-glow";
+        wrap.appendChild(imgAlt);
+        wrap.appendChild(glow);
+      }
       attachLongPressName(wrap, alt.name, null); // sin toque rápido: la foto no es clicable
       imgsWrap.appendChild(wrap);
     });
@@ -9141,9 +9172,29 @@
   // Añade UN bloque de categoría resuelta al final de las ya existentes, sin tocarlas
   // (evita que las categorías ya acertadas parpadeen al seleccionar tarjetas).
   function appendSolvedBlock(catData) {
-    const el = buildSolvedCategoryEl(catData);
+    const el = buildSolvedCategoryEl(catData, true);
     document.getElementById("grid").appendChild(el);
     fixSolvedLabelOverflow(el);
+    revelarFotosAlternativas(el);
+  }
+
+  // Anima el paso de la foto base a la alternativa: un resplandor cruza la foto de izquierda a
+  // derecha y, tras él, queda la alternativa. Sin animaciones (reduced motion) se muestra directa.
+  function revelarFotosAlternativas(el) {
+    const wraps = Array.from(el.querySelectorAll(".wrap-reveal"));
+    if (!wraps.length) return;
+    const fin = () => wraps.forEach(w => w.classList.add("reveal-hecho"));
+    if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) { fin(); return; }
+    const DURACION = 1300, RETRASO = 350;
+    let inicio = null;
+    const paso = t => {
+      if (inicio === null) inicio = t;
+      const x = Math.min(1, Math.max(0, (t - inicio) / DURACION));
+      const p = 1 - Math.pow(1 - x, 2); // arranca rápido y frena al final, como el barrido de Pandaman
+      wraps.forEach(w => w.style.setProperty("--rev-e", (p * 140 - 20) + "%"));
+      if (x < 1) requestAnimationFrame(paso); else fin();
+    };
+    setTimeout(() => requestAnimationFrame(paso), RETRASO);
   }
 
   // Reconstruye TODOS los bloques de categorías resueltas desde cero (solo se usa al
