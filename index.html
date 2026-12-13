@@ -551,6 +551,8 @@
        que no tenía ningún CSS definido, así que cada texto quedaba como un simple <span> en
        línea, sin repartirse. */
     .profile-stats-numbers-row { display: flex; justify-content: space-between; }
+    .profile-stats-heading { color: #f59e0b; font-size: 0.8rem; font-weight: bold; text-transform: uppercase; letter-spacing: 0.06em; text-align: left; margin: 16px 0 8px; padding-bottom: 3px; border-bottom: 1px solid #334155; }
+    #profile-stats-content > .profile-stats-heading:first-child { margin-top: 4px; }
     .profile-stats-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 10px; }
     .profile-stat-card { background: #1e293b; border: 2px solid #334155; border-radius: 10px; padding: 8px 10px; text-align: center; }
     .profile-stat-card-name { font-size: 0.75rem; font-weight: bold; color: #94a3b8; text-transform: uppercase; letter-spacing: 0.03em; margin-bottom: 10px; }
@@ -698,7 +700,8 @@
     /* Ordenador: la columna "Especiales" va sola en su fila, así que se centra (mismo ancho
        que una de las 5 columnas) en vez de quedarse pegada a la izquierda. */
     @media (min-width: 1100px) {
-      .achievement-column-pandaman { grid-column: 1 / -1; justify-self: center; width: calc((100% - 32px) / 5); }
+      .achievement-column-pandaman { grid-column: 1 / -1; justify-self: center; width: calc((100% - 32px) / 5 * 3); }
+      .achievement-column-pandaman .achievement-column-badges { flex-direction: row; flex-wrap: wrap; justify-content: center; }
     }
     .achievement-column { display: flex; flex-direction: column; align-items: center; min-width: 0; }
     .achievement-column-header {
@@ -833,6 +836,9 @@
        jugador sepa que existe y qué tiene que hacer para conseguirlo. */
     .achievement-badge.locked .achievement-icon { filter: grayscale(100%); opacity: 0.35; }
     .achievement-badge.locked .achievement-name { color: #64748b; }
+    .achievement-badge.tier-pandaman .achievement-name { height: 1.95rem; display: flex; align-items: center; justify-content: center; }
+    .achievement-name-small { font-size: 0.62rem !important; white-space: nowrap; }
+    .profile-stat-card-name-small { font-size: 0.62rem !important; }
     .achievement-name { font-size: 0.75rem; font-weight: bold; text-align: center; color: #f8fafc; word-break: break-word; }
     /* Barra de progreso: siempre presente (conseguido o no), muy fina para no agrandar la
        insignia. El color se atenúa en bloqueados, igual que el resto de la insignia. */
@@ -2248,6 +2254,7 @@
   // desbloqueado al resolver la categoría correspondiente (guardadas en "unlockedAltAvatars",
   // una lista de rutas de foto). Se comprueba contra el JSON, así que si se quita una foto
   // alternativa de allí, deja de ofrecerse. Cada opción es { img, name }.
+  const AVATARES_FUSION = [{ img: "imagenes/PirateDockingSixFallido.webp", name: "Big Emperor incompleto" }];
   function getAvailableAvatarOptions(profile) {
     const unlocked = new Set((profile && profile.unlockedAltAvatars) || []);
     const options = [];
@@ -2262,6 +2269,13 @@
         options.push({ img: def.img, name: def.name || char.name, search: (def.name || char.name) + " " + char.name });
       });
     });
+    // Fotos de fusiones que no son de un personaje (p. ej. "Big Emperor incompleto"): se ofrecen
+    // cuando el jugador las ha visto (se guardan en la misma lista de fotos desbloqueadas).
+    AVATARES_FUSION.forEach(a => {
+      if (!unlocked.has(a.img) || options.some(o => o.img === a.img)) return;
+      const k = options.findIndex(o => o.img === "imagenes/BigEmperor.webp");
+      options.splice(k >= 0 ? k + 1 : options.length, 0, { img: a.img, name: a.name, search: a.name + " Big Emperor" });
+    });
     return options;
   }
 
@@ -2274,6 +2288,8 @@
       const alt = getSolvedAlt(item, catData.name);
       if (alt.img && alt.img !== item.img) imgs.push(alt.img);
     });
+    const fu = hayFusion(catData.name, catData.items);
+    if (fu && AVATARES_FUSION.some(a => a.img === fu.img)) imgs.push(fu.img);
     const known = new Set((currentUserProfile && currentUserProfile.unlockedAltAvatars) || []);
     const fresh = [...new Set(imgs)].filter(i => !known.has(i));
     if (fresh.length === 0) return;
@@ -4054,6 +4070,37 @@
       description: "Supera un panel de Infinito en el que haya aparecido Pandaman",
       check: profile => !!profile.pandamanFound,
       progress: profile => ({ current: profile.pandamanFound ? 1 : 0, target: 1 })
+    }, {
+      id: "ve_pirate_docking_six",
+      tier: "pandaman",
+      icon: "🤖",
+      coins: 100,
+      name: "Ve el Pirate Docking Six",
+      nameLines: ["Ve el Pirate", "Docking 6"],
+      description: "Resuelve «Partes del Pirate Docking Six» sin que salga Robin y mira cómo se fusionan",
+      check: profile => (profile.dockingSeen || 0) >= 1,
+      progress: profile => ({ current: Math.min(1, profile.dockingSeen || 0), target: 1 })
+    }, {
+      id: "ve_pirate_docking_six_fallido",
+      tier: "pandaman",
+      icon: "🤖",
+      coins: 100,
+      name: "Ve el Pirate Docking Six fallido",
+      nameLines: ["Ve el Pirate", "Docking 6 fallido"],
+      smallName: true,
+      description: "Resuelve «Partes del Pirate Docking Six» con Robin y mira cómo se fusionan los demás",
+      check: profile => (profile.dockingFallidoSeen || 0) >= 1,
+      progress: profile => ({ current: Math.min(1, profile.dockingFallidoSeen || 0), target: 1 })
+    }, {
+      id: "ve_chessmarino",
+      tier: "pandaman",
+      icon: "🔨",
+      coins: 100,
+      name: "Ve a Chessmarino",
+      nameLines: ["Ve a", "Chessmarino"],
+      description: "Resuelve «Peleas de Chopper» con Chess y Kuromarimo y mira cómo se fusionan",
+      check: profile => (profile.chessmarinoSeen || 0) >= 1,
+      progress: profile => ({ current: Math.min(1, profile.chessmarinoSeen || 0), target: 1 })
     }];
   }
 
@@ -4863,7 +4910,7 @@
     // personaje/categoría o se añaden nuevos (subiendo el total de "ver todos"), la condición
     // actual puede dejar de cumplirse, pero quien ya lo consiguió lo conserva.
     const unlocked = (profile.claimedAchievements || []).includes(a.id) || a.check(profile);
-    const icon = ACHIEVEMENT_TIER_ICONS[a.tier] || "🏅"; // por si algún día se añade un logro sin nivel definido
+    const icon = a.icon || ACHIEVEMENT_TIER_ICONS[a.tier] || "🏅"; // por si algún día se añade un logro sin nivel definido
     const nameHtml = a.nameLines.map(escapeHtml).join("<br>");
     // Con muy pocos jugadores compitiendo entre sí, no tiene sentido enseñar todavía los logros
     // de Ranking (ver RANKING_ACHIEVEMENTS_ENABLED, más arriba) — sin tocar el logro en sí, que
@@ -4881,7 +4928,7 @@
     return `
       <div class="achievement-badge tier-${a.tier} ${unlocked ? 'unlocked' : 'locked'}${comingSoon ? ' achievement-coming-soon' : ''}" title="${comingSoon ? 'Próximamente' : `${escapeHtml(a.name)}: ${escapeHtml(a.description)}`}">
         <div class="achievement-icon">${icon}</div>
-        <div class="achievement-name">${nameHtml}</div>
+        <div class="achievement-name${a.smallName ? " achievement-name-small" : ""}">${nameHtml}</div>
         ${buildProgressBarHtml(a, profile, unlocked)}
         <div class="achievement-coins">
           +${a.coins || 0}
@@ -5053,6 +5100,8 @@
       { name: "Personajes vistos", icon: "👁️", value: `${viewedCount}/${database.length}` },
       { name: "Categorías vistas", icon: "🗂️", value: `${viewedCategoriesCount}/${getTotalCategoryValues()}` },
       { name: "Pandaman visto", icon: "🐼", value: `${profile.pandamanSeen || 0}` },
+      { name: "Pirate Docking 6 visto", smallName: true, icon: "🤖", value: `${profile.dockingSeen || 0}` },
+      { name: "Chessmarino visto", icon: "🔨", value: `${profile.chessmarinoSeen || 0}` },
       { name: "Avatares exclusivos", icon: "👤", value: `${(profile.ownedAvatars || []).length}/${SHOP_AVATARS.length}` },
       { name: "Marcos", icon: "🖼️", value: `${(profile.ownedFrames || []).length}/${SHOP_FRAMES.length}` },
       { name: "Títulos", icon: "🏷️", value: `${(profile.ownedTitles || []).length}/${SHOP_TITLES.length}` },
@@ -5062,15 +5111,20 @@
     ];
     const statCardHtml = c => `
       <div class="profile-stat-card">
-        <div class="profile-stat-card-name">${escapeHtml(c.name)}</div>
+        <div class="profile-stat-card-name${c.smallName ? " profile-stat-card-name-small" : ""}">${escapeHtml(c.name)}</div>
         <div class="profile-collectible-icon">${c.img ? `<img src="${c.img}" class="profile-collectible-icon-img" onerror="this.style.display='none'">` : c.icon}</div>
         <div class="profile-collectible-value">${c.value}</div>
       </div>`;
-    const collectiblesHtml = `
-      <div class="profile-collectibles-grid">${collectibles.map(statCardHtml).join("")}</div>`;
+    // Cuatro bloques con su pequeño encabezado: Paneles (total + las cuatro dificultades y el
+    // Sudoku), Personajes, Tienda y Perfil (3 tarjetas cada uno, en el orden de la lista de arriba).
+    const gridHtml = list => `<div class="profile-collectibles-grid">${list.map(statCardHtml).join("")}</div>`;
+    const sectionHtml = (title, inner) => `<div class="profile-stats-heading">${title}</div>${inner}`;
 
     return {
-      html: `${summaryHtml}<div class="profile-stats-grid">${cardsHtml}</div>${collectiblesHtml}`,
+      html: sectionHtml("Paneles", `${summaryHtml}<div class="profile-stats-grid">${cardsHtml}</div>`) +
+            sectionHtml("Personajes", gridHtml(collectibles.slice(0, 5))) +
+            sectionHtml("Tienda", gridHtml(collectibles.slice(5, 8))) +
+            sectionHtml("Perfil", gridHtml(collectibles.slice(8, 11))),
       totalWins, totalLosses
     };
   }
@@ -7255,6 +7309,8 @@
     "imagenes/Disco.webp": 45,
     "imagenes/Mawaritosuki.webp": 60,
     "imagenes/SHawk.webp": 40,
+    "imagenes/RobinPirateDocking.webp": 25,
+    "imagenes/PirateDockingSixFallido.webp": 65,
     "imagenes/Usoland.webp": 100,
     "imagenes/TaruTiger.webp": 85,
     "imagenes/Pleasures.webp": 70,
@@ -7740,6 +7796,24 @@
       currentUserProfile.pandamanSeen = (currentUserProfile.pandamanSeen || 0) + 1;
     } catch (e) {
       console.error("No se pudo contar la aparición de Pandaman:", e);
+    }
+  }
+
+  // Cuenta cada vez que a un usuario registrado se le fusiona algo al resolver una categoría
+  // (campo = "chessmarinoSeen", "dockingSeen" o "dockingFallidoSeen") y comprueba los logros.
+  async function recordFusionSeen(campo) {
+    if (!currentUser) return;
+    try {
+      const payload = { [campo]: firebase.firestore.FieldValue.increment(1) };
+      await Promise.all([
+        db.collection("users").doc(currentUser.uid).set(payload, { merge: true }),
+        db.collection("publicProfiles").doc(currentUser.uid).set(payload, { merge: true })
+      ]);
+      currentUserProfile = currentUserProfile || {};
+      currentUserProfile[campo] = (currentUserProfile[campo] || 0) + 1;
+      checkAndAwardAchievementCoinsWithToast();
+    } catch (e) {
+      console.error("No se pudo contar la fusión " + campo + ":", e);
     }
   }
 
@@ -9123,6 +9197,7 @@
 
     function showOverlay() {
       longPressTriggered = true;
+      if (!el.isConnected) return; // la foto ya no está en pantalla (p. ej. se ha fusionado): sin nombre
       const rect = el.getBoundingClientRect();
 
       overlay = document.createElement("div");
@@ -9202,11 +9277,20 @@
   // Si salen los dos en esa categoría, en el tablero se juntan (uno al lado del otro) y Wapol cruza
   // la categoría dando bocados: al pasar su boca por encima, las dos fotos pasan a ser una sola.
   // En el modal de resultados, y al restaurar una partida, sale ya fusionada (sin animación).
-  const FUSION_CAT = "Peleas: Peleas de Chopper";
-  const FUSION_IDS = ["chess", "kuromarimo"];
-  const FUSION_NOMBRE = "Chessmarino";
-  const FUSION_IMG_TABLERO = "imagenes/Chessmarino.webp";
-  const FUSION_IMG_MODAL = "imagenes/ChessmarinoZoom.webp";
+  // Cada fusión: categoría, personajes que se fusionan ("minimo" = cuántos tienen que haber salido),
+  // y la foto/nombre resultante (puede depender de quién más haya salido en la categoría).
+  const FUSIONES = [
+    { id: "chessmarino", cat: "Peleas: Peleas de Chopper", ids: ["chess", "kuromarimo"], minimo: 2, wapol: true,
+      resultado: () => ({ nombre: "Chessmarino", img: "imagenes/Chessmarino.webp" }),
+      // En el modal se usa la misma foto con zoom (recorte de 154x154 dentro del sprite de 254x234), sin otro archivo.
+      zoom: { w: 254, h: 234, x: 66, y: 38, lado: 154 } },
+    // Partes del Pirate Docking Six: se fusionan todos menos Robin. Si Robin sale, enseña su foto alternativa
+    // (imgAlt) y los demás se fusionan en la versión "fallida".
+    { id: "docking", cat: "Inventos: Partes del Pirate Docking Six", ids: ["franky", "chopper", "usopp", "sanji", "zoro"], minimo: 3, wapol: false, primero: "robin", // Robin siempre a la izquierda
+      resultado: items => items.some(i => i.id === "robin")
+        ? { nombre: "Big Emperor incompleto", img: "imagenes/PirateDockingSixFallido.webp" }
+        : { nombre: "Big Emperor", img: "imagenes/BigEmperor.webp" } }
+  ];
   const FUSION_TOTAL_MS = 1780; // igual que el volteo de fotos (350 de espera + 1100 + 3 x 110)
   // Sprites de Wapol: [archivo, ancho, alto, y de los pies]; se alinean por el borde izquierdo y los pies.
   const WAPOL_FRAMES = [
@@ -9215,27 +9299,40 @@
     ["imagenes/WapolBoca2.webp", 322, 213, 175]  // boca muy abierta
   ];
   const WAPOL_SECUENCIA = [0, 1, 2, 1];
-  function precargarWapol() { WAPOL_FRAMES.forEach(f => { const i = new Image(); i.src = f[0]; }); [FUSION_IMG_TABLERO, FUSION_IMG_MODAL].forEach(u => { const i = new Image(); i.src = u; }); }
+  function precargarWapol() {
+    WAPOL_FRAMES.forEach(f => { const i = new Image(); i.src = f[0]; });
+    FUSIONES.forEach(f => { const i = new Image(); i.src = f.resultado([]).img; });
+  }
   window.addEventListener("load", () => setTimeout(precargarWapol, 2500));
 
+  // Devuelve la fusión que corresponde a esta categoría ya resuelta (o null) con su foto y nombre.
   function hayFusion(nombreCat, items) {
-    return nombreCat === FUSION_CAT && FUSION_IDS.every(id => items.some(i => i.id === id));
+    const f = FUSIONES.find(x => x.cat === nombreCat);
+    if (!f || items.filter(i => f.ids.includes(i.id)).length < f.minimo) return null;
+    return { f, ...f.resultado(items) };
   }
-  // Pone a Chess y Kuromarimo contiguos (en el sitio del primero de los dos).
-  function ordenarParaFusion(items) {
-    const a = items.findIndex(i => i.id === FUSION_IDS[0]);
-    const b = items.findIndex(i => i.id === FUSION_IDS[1]);
-    const lista = items.slice();
-    const [mover] = lista.splice(Math.max(a, b), 1);
-    lista.splice(Math.min(a, b) + 1, 0, mover);
+  // Pone a los que se fusionan contiguos (en el sitio del primero de ellos).
+  function ordenarParaFusion(items, f, final) {
+    const miembros = items.filter(i => f.ids.includes(i.id));
+    const lista = items.filter(i => !f.ids.includes(i.id));
+    const pos = items.findIndex(i => f.ids.includes(i.id));
+    lista.splice(Math.min(pos, lista.length), 0, ...miembros);
+    if (final && f.primero) lista.sort((a, b) => (b.id === f.primero) - (a.id === f.primero)); // estable: solo sube a esa foto
     return lista;
   }
-  // Lista con los dos ya fusionados en un solo elemento (con la foto que se indique).
-  function itemsFusionados(items, img) {
-    const lista = ordenarParaFusion(items);
-    const i = lista.findIndex(it => it.id === FUSION_IDS[0] || it.id === FUSION_IDS[1]);
-    lista.splice(i, 2, { id: "fusion_" + FUSION_IDS.join("_"), name: FUSION_NOMBRE, img: img });
+  // Lista con los que se fusionan ya convertidos en un solo elemento.
+  function itemsFusionados(items, fu, zoom) {
+    const lista = ordenarParaFusion(items, fu.f, true);
+    const n = lista.filter(i => fu.f.ids.includes(i.id)).length;
+    const k = lista.findIndex(i => fu.f.ids.includes(i.id));
+    lista.splice(k, n, { id: "fusion_" + fu.f.id, name: fu.nombre, img: fu.img, zoomModal: !!(zoom && fu.f.zoom), zoom: fu.f.zoom });
     return lista;
+  }
+  // Deja las columnas justas (centradas) cuando la categoría tiene menos de 4 elementos tras fusionar.
+  function ajustarColumnasFusion(box) {
+    box.classList.add("fusionada");
+    box.style.gridTemplateColumns = "repeat(" + box.children.length + ", calc((100% - 18px) / 4))";
+    box.style.justifyContent = "center";
   }
   // Capa para los efectos: se queda dentro de la página (sin crear barra horizontal) y no bloquea toques.
   function crearCapaFx() {
@@ -9247,41 +9344,50 @@
     return capa;
   }
   // Cambia las dos fotos por la fusionada dentro de la categoría ya construida.
-  function fusionarEnCategoria(el, capa) {
+  function fusionarEnCategoria(el, capa, desdeX) {
     const box = el.querySelector(".solved-items-list");
-    const wA = box && box.querySelector('[data-fusion="a"]');
-    const wB = box && box.querySelector('[data-fusion="b"]');
-    if (!wA || !wB) return;
+    const miembros = box ? Array.from(box.querySelectorAll("[data-fusion]")) : [];
+    if (!miembros.length) return;
+    const nombreFusion = miembros[0].dataset.fusionNombre, imgFusion = miembros[0].dataset.fusionImg;
+    // Si justo se estaba mostrando el nombre de una de las fotos, desaparece al empezar la fusión.
+    const nombres = miembros.map(w => { const i = w.querySelector("img"); return i && i.title; });
+    document.querySelectorAll(".card-name-overlay").forEach(o => { if (nombres.includes(o.innerText)) o.remove(); });
     const antes = new Map(Array.from(box.children).map(e => [e, e.getBoundingClientRect()]));
     const wrap = document.createElement("div");
     wrap.className = "solved-img-wrap";
     const im = document.createElement("img");
-    im.src = FUSION_IMG_TABLERO;
-    im.title = FUSION_NOMBRE;
+    im.src = imgFusion;
+    im.title = nombreFusion;
     im.draggable = false;
     im.oncontextmenu = () => false;
     im.className = "solved-img";
-    aplicarEncuadre(im, FUSION_IMG_TABLERO);
+    aplicarEncuadre(im, imgFusion);
     setupImageRetry(im, "https://dummyimage.com/100x100/334155/ffffff.png&text=?");
     wrap.appendChild(im);
-    attachLongPressName(wrap, FUSION_NOMBRE, null);
-    const primero = (wA.compareDocumentPosition(wB) & Node.DOCUMENT_POSITION_FOLLOWING) ? wA : wB;
-    box.insertBefore(wrap, primero);
-    wA.remove(); wB.remove();
-    box.classList.add("fusionada");
+    attachLongPressName(wrap, nombreFusion, null);
+    box.insertBefore(wrap, miembros[0]);
+    miembros.forEach(w => w.remove());
+    // Si la fusión pide a alguien siempre a la izquierda (Robin), se pasa al principio.
+    const fu = FUSIONES.find(x => x.id === miembros[0].dataset.fusionId);
+    const primero = fu && fu.primero && Array.from(box.children).find(c => c._itemId === fu.primero);
+    if (primero) box.insertBefore(primero, box.firstChild);
+    ajustarColumnasFusion(box);
+    box.querySelectorAll("[data-viaja]").forEach(e => { e.style.transform = ""; delete e.dataset.viaja; }); // ya está en su sitio final
     if (!capa) return;
     // Las demás fotos se recolocan con suavidad y la fusionada aparece con un destello.
     Array.from(box.children).forEach(e => {
-      if (e === wrap || !antes.has(e)) return;
+      if (e === wrap || !antes.has(e) || e.classList.contains("wrap-flip")) return;
       const dx = antes.get(e).left - e.getBoundingClientRect().left;
       if (Math.abs(dx) > 1) e.animate([{ transform: "translateX(" + dx + "px)" }, { transform: "translateX(0)" }], { duration: 600, easing: "ease-in-out", fill: "both" });
     });
-    wrap.animate([
-      { transform: "scale(.3) rotate(-20deg)", opacity: 0 },
-      { transform: "scale(1.25) rotate(5deg)", opacity: 1, offset: 0.5 },
-      { transform: "scale(1) rotate(0)", opacity: 1 }], { duration: 600, easing: "cubic-bezier(.2,.8,.3,1)", fill: "both" });
     const r = wrap.getBoundingClientRect();
-    const lx = r.left + r.width / 2 + window.scrollX, ly = r.top + r.height / 2 + window.scrollY;
+    // Si viene de acercarse (desdeX), la fusionada nace en el punto de choque y aterriza en su sitio.
+    const ox = desdeX != null ? desdeX - (r.left + r.width / 2) : 0;
+    wrap.animate([
+      { transform: "translateX(" + ox + "px) scale(.3) rotate(-20deg)", opacity: 0 },
+      { transform: "translateX(" + ox + "px) scale(1.25) rotate(5deg)", opacity: 1, offset: 0.5 },
+      { transform: "translateX(0) scale(1) rotate(0)", opacity: 1 }], { duration: desdeX != null ? 800 : 600, easing: "cubic-bezier(.2,.8,.3,1)", fill: "both" });
+    const lx = (desdeX != null ? desdeX : r.left + r.width / 2) + window.scrollX, ly = r.top + r.height / 2 + window.scrollY;
     const fl = document.createElement("div");
     fl.style.cssText = "position:absolute;left:" + lx + "px;top:" + ly + "px;width:20px;height:20px;margin:-10px 0 0 -10px;border-radius:50%;background:radial-gradient(circle,#fff 0%,#fff7c2 45%,rgba(253,224,71,0) 72%);pointer-events:none";
     capa.appendChild(fl);
@@ -9293,18 +9399,86 @@
       capa.appendChild(sp);
       sp.animate([{ transform: "translate(0,0) scale(1)", opacity: 1 }, { transform: "translate(" + Math.cos(ang) * 38 + "px," + Math.sin(ang) * 30 + "px) scale(.2)", opacity: 0 }], { duration: 550, easing: "ease-out", fill: "forwards" });
     }
+    if (desdeX != null) {
+      // Aro que se expande desde el sitio final de la fusionada.
+      const rf = wrap.getBoundingClientRect(), ring = document.createElement("div");
+      ring.style.cssText = "position:absolute;left:" + (rf.left + window.scrollX) + "px;top:" + (rf.top + window.scrollY) + "px;width:" + rf.width + "px;height:" + rf.height + "px;border:3px solid #fde047;border-radius:10px;pointer-events:none";
+      capa.appendChild(ring);
+      ring.animate([{ transform: "scale(1)", opacity: 0.9 }, { transform: "scale(2.2)", opacity: 0 }], { duration: 800, delay: 450, easing: "ease-out", fill: "both" });
+    }
   }
   // Wapol cruza la categoría de izquierda a derecha dando bocados; al pasar por encima de las dos fotos
   // salen ya fusionadas. Dura lo mismo que el volteo de fotos y el modal espera a que termine.
+  // Calcula cuánto tiene que desplazarse cada foto que se voltea desde su sitio inicial hasta el que
+  // tendrá cuando la fusión recoloque la categoría (centrada y con Robin a la izquierda).
+  function calcularViajeFinal(el) {
+    const box = el.querySelector(".solved-items-list");
+    const marcada = box && box.querySelector("[data-fusion]");
+    if (!box || !marcada) return;
+    const f = FUSIONES.find(x => x.id === marcada.dataset.fusionId);
+    const ids = Array.from(box.children).map(c => c._itemId);
+    const sin = ordenarParaFusion(ids.map(id => ({ id })), f, true);
+    const finalIds = []; let metido = false;
+    sin.forEach(it => { if (f.ids.includes(it.id)) { if (!metido) { finalIds.push("fusion"); metido = true; } } else finalIds.push(it.id); });
+    const W = box.getBoundingClientRect().width, g = parseFloat(getComputedStyle(box).columnGap) || 6;
+    const cw = (W - 3 * g) / 4, inicio = (W - (finalIds.length * cw + (finalIds.length - 1) * g)) / 2;
+    Array.from(box.querySelectorAll(".wrap-flip")).forEach(w => {
+      const k = finalIds.indexOf(w._itemId);
+      if (k < 0) return;
+      w._dxFinal = (inicio + k * (cw + g)) - (w.getBoundingClientRect().left - box.getBoundingClientRect().left);
+    });
+  }
   function animarFusionWapol(el) {
+    const idFusion = el.querySelector("[data-fusion]").dataset.fusionId;
+    const conWapol = (FUSIONES.find(x => x.id === idFusion) || {}).wapol;
+    if (!conWapol) {
+      // Sin Wapol: las fotos brillan, se acercan al centro, chocan con un destello y sale la fusionada.
+      if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) { fusionarEnCategoria(el, null); return; }
+      flipTerminaEn = Math.max(flipTerminaEn, performance.now() + FUSION_TOTAL_MS + 700);
+      // Si en la misma categoría hay una foto que se voltea (Robin), la fusión espera a que termine
+      // ese volteo para no pisarlo; mientras, las fotos esperan juntas en el centro.
+      const conVolteo = !!el.querySelector(".wrap-flip");
+      if (conVolteo) calcularViajeFinal(el);
+      const ESPERA = conVolteo ? 1150 : 700;
+      if (conVolteo) flipTerminaEn = Math.max(flipTerminaEn, performance.now() + 350 + ESPERA + 800 + 600);
+      setTimeout(() => {
+        const box = el.isConnected && el.querySelector(".solved-items-list");
+        const ms = box ? Array.from(box.querySelectorAll("[data-fusion]")) : [];
+        if (ms.length < 2) { fusionarEnCategoria(el, null); return; }
+        const rs = ms.map(m => m.getBoundingClientRect());
+        const mx = rs.reduce((t, r) => t + r.left + r.width / 2, 0) / rs.length;   // punto de encuentro
+        const capa = crearCapaFx();
+        ms.forEach(m => {
+          m.style.position = "relative"; m.style.zIndex = 5;
+          const im = m.querySelector("img");
+          if (im) {
+            im.style.transition = "box-shadow .6s"; im.style.boxShadow = "0 0 14px 4px #fde047";
+          }
+        });
+        ms.forEach((m, k) => {
+          const dx = mx - (rs[k].left + rs[k].width / 2);
+          m.animate([
+            { transform: "translateX(0)" },
+            { transform: "translateX(" + dx * 0.35 + "px) scale(1.06)", offset: 0.5 },
+            { transform: "translateX(" + dx + "px) scale(1.12)" }
+          ], { duration: 700, easing: "cubic-bezier(.5,0,.9,.6)", fill: "forwards" });
+        });
+        setTimeout(() => {
+          if (!el.isConnected) return;
+          fusionarEnCategoria(el, capa, mx);
+          setTimeout(() => capa.remove(), 1500);
+        }, ESPERA);
+      }, 350);
+      return;
+    }
     if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) { fusionarEnCategoria(el, null); return; }
     flipTerminaEn = Math.max(flipTerminaEn, performance.now() + FUSION_TOTAL_MS + 700);
     const RETRASO = 350, CRUCE = FUSION_TOTAL_MS - RETRASO;
     setTimeout(() => {
       const box = el.isConnected && el.querySelector(".solved-items-list");
-      const wA = box && box.querySelector('[data-fusion="a"]');
-      const wB = box && box.querySelector('[data-fusion="b"]');
-      if (!wA || !wB) { fusionarEnCategoria(el, null); return; }
+      const ms = box ? Array.from(box.querySelectorAll("[data-fusion]")) : [];
+      if (ms.length < 2) { fusionarEnCategoria(el, null); return; }
+      const wA = ms[0], wB = ms[ms.length - 1];
       const sx = window.scrollX, sy = window.scrollY;
       const rcat = el.getBoundingClientRect(), rA = wA.getBoundingClientRect(), rB = wB.getBoundingClientRect();
       const S = (rcat.height - 8) / 169;                       // el cuerpo de Wapol ocupa el alto de la categoría
@@ -9344,13 +9518,16 @@
     imgsWrap.className = "solved-items-list";
     // Chess + Kuromarimo: en directo salen juntos (y Wapol los fusiona); si no es en directo, ya fusionados.
     const conFusion = hayFusion(catData.name, catData.items);
-    const itemsMostrar = !conFusion ? catData.items : (animar ? ordenarParaFusion(catData.items) : itemsFusionados(catData.items, FUSION_IMG_TABLERO));
-    if (conFusion && !animar) imgsWrap.classList.add("fusionada");
+    const itemsMostrar = !conFusion ? catData.items : (animar ? ordenarParaFusion(catData.items, conFusion.f, true) : itemsFusionados(catData.items, conFusion));
     itemsMostrar.forEach(item => {
       const wrap = document.createElement("div");
       wrap.className = "solved-img-wrap";
+      wrap._itemId = item.id;
       if (item.id === PANDAMAN_ID) wrap.classList.add("wrap-especial");
-      if (conFusion && animar && FUSION_IDS.includes(item.id)) wrap.dataset.fusion = item.id === FUSION_IDS[0] ? "a" : "b";
+      if (conFusion && animar && conFusion.f.ids.includes(item.id)) {
+        wrap.dataset.fusion = "1"; wrap.dataset.fusionId = conFusion.f.id;
+        wrap.dataset.fusionNombre = conFusion.nombre; wrap.dataset.fusionImg = conFusion.img;
+      }
 
       const alt = getSolvedAlt(item, catData.name);
       // Solo al resolver en directo (animar) y si hay foto alternativa distinta de la base: se
@@ -9395,6 +9572,7 @@
     label.dataset.fullText = getTagValueOnly(catData.name);
     label.innerText = label.dataset.fullText;
 
+    if (conFusion && !animar) ajustarColumnasFusion(imgsWrap);
     el.appendChild(imgsWrap);
     el.appendChild(label);
     return el;
@@ -9407,7 +9585,8 @@
     document.getElementById("grid").appendChild(el);
     fixSolvedLabelOverflow(el);
     voltearFotosAlternativas(el);
-    if (el.querySelector('[data-fusion]')) animarFusionWapol(el);
+    const marcada = el.querySelector('[data-fusion]');
+    if (marcada) { animarFusionWapol(el); recordFusionSeen(marcada.dataset.fusionId === "chessmarino" ? "chessmarinoSeen" : (marcada.dataset.fusionNombre === "Big Emperor" ? "dockingSeen" : "dockingFallidoSeen")); }
   }
 
   // Anima el paso de la foto base a la alternativa: la tarjeta crece un poco, se voltea (un
@@ -9422,6 +9601,7 @@
     const terminar = w => {
       w.classList.remove("wrap-flip");
       w.style.zIndex = "";
+      if (w._dxFinal) { w.style.transform = "translateX(" + w._dxFinal + "px)"; w.dataset.viaja = "1"; } // se quita al recolocar la fusión
       w.replaceChildren(w._mkImg(w._fotoFinal));
     };
     if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) { wraps.forEach(terminar); return; }
@@ -9437,6 +9617,10 @@
       inners.forEach((f, i) => {
         const t = Math.min(1, Math.max(0, (ms - i * DESFASE) / DURACION));
         f.style.transform = "scale(" + (1 + 0.16 * Math.sin(Math.PI * t)) + ") rotateY(" + (180 * ease(t)) + "deg)";
+        // Si la foto acaba en otro sitio (Robin en la fusión), se coge desde su sitio inicial y se deja,
+        // ya girada, en el final: viaja mientras gira.
+        const w = wraps[i];
+        if (w._dxFinal) w.style.transform = "translateX(" + (w._dxFinal * ease(t)) + "px)";
       });
       if (ms < total) requestAnimationFrame(paso); else wraps.forEach(terminar);
     };
@@ -9968,10 +10152,26 @@
       // "mantener pulsado para ver el nombre", igual que en el tablero.
       const itemsEl = document.createElement("div");
       itemsEl.className = "solution-items";
-      const itemsFila = hayFusion(cat.name, cat.items) ? itemsFusionados(cat.items, FUSION_IMG_MODAL) : cat.items;
+      const fusionModal = hayFusion(cat.name, cat.items);
+      const itemsFila = fusionModal ? itemsFusionados(cat.items, fusionModal, true) : cat.items;
       itemsFila.forEach(item => {
         const wrap = document.createElement("div");
         wrap.className = "solution-img-wrap";
+        if (item.zoomModal) {
+          // Foto fusionada con zoom: mismo archivo que el tablero, recortado con CSS para que se vean las dos caras.
+          const z = item.zoom, d = document.createElement("div");
+          d.className = "solution-img";
+          d.title = item.name;
+          d.style.backgroundImage = "url(" + item.img + ")";
+          d.style.backgroundRepeat = "no-repeat";
+          d.style.backgroundSize = (z.w / z.lado * 100) + "% " + (z.h / z.lado * 100) + "%";
+          d.style.backgroundPosition = (z.x / (z.w - z.lado) * 100) + "% " + (z.y / (z.h - z.lado) * 100) + "%";
+          d.oncontextmenu = () => false;
+          wrap.appendChild(d);
+          attachLongPressName(wrap, item.name, null);
+          itemsEl.appendChild(wrap);
+          return;
+        }
         if (item.id === PANDAMAN_ID) wrap.classList.add("wrap-especial");
         const alt = getSolvedAlt(item, cat.name);
         const img = document.createElement("img");
