@@ -18782,6 +18782,22 @@
     }
   },
   {
+    "id": "lady_tree",
+    "name": "Lady Tree",
+    "img": "imagenes/LadyTree.webp",
+    "tags": {
+      "Banda": [
+        {"val": "Piratas de Big Mom", "dif": "media"}
+      ],
+      "Raza": [
+        {"val": "Homies de Big Mom", "dif": "facil"}
+      ],
+      "Color": [
+        {"val": "Personajes con pelo rosa", "dif": "media"}
+      ]
+    }
+  },
+  {
     "id": "pandaman",
     "name": "Pandaman",
     "img": "imagenes/Pandaman.webp",
