@@ -7236,6 +7236,31 @@
   // Para algunas categorías con nombres largos, si el texto completo no cabe en una sola
   // línea (por ejemplo, en móviles con pantalla más alta que ancha), lo sustituimos por una
   // versión más corta que sigue teniendo sentido por sí sola.
+  // Encuadre vertical de ciertas fotos en las categorías resueltas y en el modal de resultados
+  // (por defecto se enseña la parte de arriba). Clave: ruta de la foto; valor: % de desplazamiento
+  // vertical (0 = arriba, 100 = abajo).
+  const FOTO_ENCUADRE = {
+    "imagenes/Usoland.webp": 100,
+    "imagenes/TaruTiger.webp": 85,
+    "imagenes/Pleasures.webp": 70,
+    "imagenes/Bluegrass.webp": 55,
+    "imagenes/Happosai.webp": 50,
+    "imagenes/SharkSubmergeIII.webp": 65,
+    "imagenes/ShimashimaShopping.webp": 60,
+    "imagenes/QueenMamaChanter.webp": 30,
+    "imagenes/Turco.webp": 30,
+    "imagenes/Kentauros.webp": 40,
+    "imagenes/Hasami.webp": 60,
+    "imagenes/MiniMerryII.webp": 10,
+    "imagenes/GoingMerry.webp": 35,
+    "imagenes/Sunny.webp": 20,
+    "imagenes/Karasumaru.webp": 100
+  };
+  function aplicarEncuadre(im, src) {
+    const y = FOTO_ENCUADRE[src];
+    if (y !== undefined) im.style.objectPosition = "center " + y + "%";
+  }
+
   const SHORT_LABEL_OVERRIDES = {
     "Personajes que fueron convertidos en juguetes por Sugar": "Personajes convertidos en juguetes",
     "Personajes a los que Luffy ha invitado a unirse a su banda": "Personajes a los que Luffy ha invitado a unirse",
@@ -9133,6 +9158,7 @@
         im.draggable = false;
         im.oncontextmenu = () => false; // mismo refuerzo que en las cartas sin resolver
         im.className = "solved-img";
+        aplicarEncuadre(im, src);
         setupImageRetry(im, "https://dummyimage.com/100x100/334155/ffffff.png&text=?");
         return im;
       };
@@ -9740,6 +9766,7 @@
         img.src = alt.img;
         img.title = alt.name;
         img.className = "solution-img";
+        aplicarEncuadre(img, alt.img);
         img.draggable = false;
         img.oncontextmenu = () => false;
         setupImageRetry(img, "https://dummyimage.com/100x100/334155/ffffff.png&text=?");
