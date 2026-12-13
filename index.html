@@ -9206,6 +9206,9 @@
   // Anima el paso de la foto base a la alternativa: la tarjeta crece un poco, se voltea (un
   // pequeño desfase entre unas y otras) y queda la alternativa. Con "reducir movimiento"
   // activado en el dispositivo se muestra la alternativa directamente.
+  // Momento (performance.now) en que acaba el último volteo de fotos; openModal() espera a él
+  // para que el modal de resultados no tape la animación de la última categoría resuelta.
+  let flipTerminaEn = 0;
   function voltearFotosAlternativas(el) {
     const wraps = Array.from(el.querySelectorAll(".wrap-flip"));
     if (!wraps.length) return;
@@ -9219,6 +9222,7 @@
     const ease = t => t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
     const inners = wraps.map(w => w.querySelector(".flip-inner"));
     const total = DURACION + DESFASE * (wraps.length - 1);
+    flipTerminaEn = performance.now() + RETRASO + total + 700; // 700 ms de pausa antes del modal
     let inicio = null;
     const paso = ts => {
       if (inicio === null) inicio = ts;
@@ -9792,6 +9796,10 @@
   async function openModal(silent = false) {
     if (gameOver || awaitingNextPanel) {
       if (silent) return; // relleno silencioso (renderFinishedDailyPanel): no se muestra nada
+      // Si acaba de voltearse alguna foto, se espera a que termine la animación. Sin volteo
+      // (flipTerminaEn en el pasado) el modal sale al instante, como siempre.
+      const esperaFlip = flipTerminaEn - performance.now();
+      if (esperaFlip > 0) await new Promise(r => setTimeout(r, esperaFlip));
 
       // El modal se abre AL INSTANTE (sin esperar a la barra de estadísticas): un retraso, por
       // pequeño que sea, se nota más que dejar la barra ya puesta desde el primer momento. Por
