@@ -18400,6 +18400,9 @@
       ],
       "Viaje": [
         {"val": "Barcos en los que viajaron los Sombrero de Paja", "dif": "media"}
+      ],
+      "Banda": [
+        {"val": "Banda: Sombrero de Paja", "dif": "media"}
       ]
     }
   },
@@ -18420,6 +18423,9 @@
       ],
       "Viaje": [
         {"val": "Barcos en los que viajaron los Sombrero de Paja", "dif": "media"}
+      ],
+      "Banda": [
+        {"val": "Banda: Sombrero de Paja", "dif": "media"}
       ]
     }
   },
@@ -18437,6 +18443,9 @@
       ],
       "Viaje": [
         {"val": "Barcos en los que viajaron los Sombrero de Paja", "dif": "media"}
+      ],
+      "Banda": [
+        {"val": "Banda: Sombrero de Paja", "dif": "media"}
       ]
     }
   },
@@ -18448,6 +18457,9 @@
       "Inventos": [
         {"val": "Inventos de Franky", "dif": "media"},
         {"val": "Partes del Soldier Dock System", "dif": "facil"}
+      ],
+      "Banda": [
+        {"val": "Banda: Sombrero de Paja", "dif": "media"}
       ]
     }
   },
@@ -18459,6 +18471,9 @@
       "Inventos": [
         {"val": "Inventos de Franky", "dif": "media"},
         {"val": "Partes del Soldier Dock System", "dif": "facil"}
+      ],
+      "Banda": [
+        {"val": "Banda: Sombrero de Paja", "dif": "media"}
       ]
     }
   },
@@ -18480,6 +18495,9 @@
       "Inventos": [
         {"val": "Inventos de Franky", "dif": "media"},
         {"val": "Partes del Soldier Dock System", "dif": "facil"}
+      ],
+      "Banda": [
+        {"val": "Banda: Sombrero de Paja", "dif": "media"}
       ]
     }
   },
@@ -18505,7 +18523,8 @@
     "img": "imagenes/Zeus.webp",
     "tags": {
       "Banda": [
-        {"val": "Piratas de Big Mom", "dif": "media"}
+        {"val": "Piratas de Big Mom", "dif": "media"},
+        {"val": "Banda: Sombrero de Paja", "dif": "media"}
       ],
       "Marcas": [
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
