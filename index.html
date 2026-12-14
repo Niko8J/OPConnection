@@ -4078,6 +4078,8 @@
   function buildPandamanAchievements() {
     return [{
       id: "encuentra_pandaman",
+      pista: "Un panda se ha perdido entre tanto panel infinito",
+      nombreVisible: true,
       tier: "pandaman",
       foto: "Pandaman",
       coins: 1000,
@@ -4101,7 +4103,7 @@
     }, {
       id: "ve_pirate_docking_six_fallido",
       tier: "pandaman",
-      pista: "Eso heriría mi orgullo como ser humano.",
+      pista: "Eso heriría mi orgullo como ser humano",
       foto: "PirateDockingSixFallido",
       icon: "🤖",
       coins: 500,
@@ -4114,7 +4116,7 @@
     }, {
       id: "ve_chessmarino",
       tier: "pandaman",
-      pista: "Alguien con mucho apetito anda suelto por los paneles.",
+      pista: "Alguien con mucho apetito anda suelto por los paneles",
       foto: "Chessmarino",
       icon: "🔨",
       coins: 500,
@@ -4242,15 +4244,32 @@
   // en escalera, en el mismo orden en que salieron.
   const TOAST_STAGGER_MS = 700;
   let toastNextStart = 0;
-  // Pista de los logros/estadísticas secretos: al tocar (o clic) sale un aviso con la pista.
-  document.addEventListener("click", e => {
-    const el = e.target.closest && e.target.closest("[data-pista]");
-    if (!el) return;
-    const ahora = Date.now();
-    if (ahora - (window._ultimaPista || 0) < 1500) return;
-    window._ultimaPista = ahora;
-    showToast(`🔒 ${el.getAttribute("data-pista")}`, undefined, 3200);
-  });
+  // Pista de los logros/estadísticas secretos: manteniendo pulsado sale una burbuja ENCIMA de la
+  // tarjeta (igual que los nombres de los personajes) y al soltar se quita.
+  (function () {
+    let timer = null, bubble = null;
+    const quitar = () => { clearTimeout(timer); timer = null; if (bubble) { bubble.remove(); bubble = null; } };
+    document.addEventListener("pointerdown", e => {
+      const el = e.target.closest && e.target.closest("[data-pista]");
+      quitar();
+      if (!el) return;
+      timer = setTimeout(() => {
+        const rect = el.getBoundingClientRect();
+        bubble = document.createElement("div");
+        bubble.className = "card-name-overlay";
+        bubble.innerText = el.getAttribute("data-pista");
+        document.body.appendChild(bubble);
+        const ov = bubble.getBoundingClientRect();
+        let top = rect.top - ov.height - 8;
+        if (top < 4) top = rect.bottom + 8;
+        bubble.style.top = top + "px";
+        bubble.style.left = Math.max(4, Math.min(rect.left + rect.width / 2 - ov.width / 2, window.innerWidth - ov.width - 4)) + "px";
+      }, 450);
+    });
+    ["pointerup", "pointercancel", "pointerleave", "scroll"].forEach(t => document.addEventListener(t, quitar, true));
+    // el menú contextual del móvil (pulsación larga) taparía la burbuja
+    document.addEventListener("contextmenu", e => { if (e.target.closest && e.target.closest("[data-pista]")) e.preventDefault(); });
+  })();
   function showToast(innerHtml, extraClass, durationMs = 2800) {
     const container = document.getElementById("toast-container");
     if (!container) return;
@@ -4945,7 +4964,7 @@
     const icon = a.foto ? `<span class="ach-foto"><img src="imagenes/${a.foto}.webp" alt="" onerror="this.style.display='none'"></span>` : iconEmoji; // por si algún día se añade un logro sin nivel definido
     // Logros secretos (las fusiones): sin conseguir, ni nombre ni descripción, solo una pista vaga.
     const oculto = !!a.pista && !unlocked;
-    const nameHtml = oculto ? "???" : a.nameLines.map(escapeHtml).join("<br>");
+    const nameHtml = oculto && !a.nombreVisible ? "???" : a.nameLines.map(escapeHtml).join("<br>");
     // Con muy pocos jugadores compitiendo entre sí, no tiene sentido enseñar todavía los logros
     // de Ranking (ver RANKING_ACHIEVEMENTS_ENABLED, más arriba) — sin tocar el logro en sí, que
     // se sigue calculando exactamente igual por debajo (en cuanto se reactive, "comingSoon" deja
@@ -4960,9 +4979,9 @@
     // insignia tiene siempre los mismos elementos y no cambia de tamaño ni de aspecto según el
     // estado, solo el color se atenúa un poco si está bloqueado (ver el CSS).
     return `
-      <div class="achievement-badge tier-${a.tier} ${unlocked ? 'unlocked' : 'locked'}${comingSoon ? ' achievement-coming-soon' : ''}"${oculto ? ` data-pista="${escapeHtml(a.pista)}"` : ""} title="${comingSoon ? 'Próximamente' : `${oculto ? "???: " + escapeHtml(a.pista) : escapeHtml(a.name) + ": " + escapeHtml(a.description)}`}">
+      <div class="achievement-badge tier-${a.tier} ${unlocked ? 'unlocked' : 'locked'}${comingSoon ? ' achievement-coming-soon' : ''}"${oculto ? ` data-pista="${escapeHtml(a.pista)}"` : ""} title="${comingSoon ? 'Próximamente' : `${oculto ? (a.nombreVisible ? escapeHtml(a.name) : "???") + ": " + escapeHtml(a.pista) : escapeHtml(a.name) + ": " + escapeHtml(a.description)}`}">
         <div class="achievement-icon">${icon}</div>
-        <div class="achievement-name${a.smallName && !oculto ? " achievement-name-small" : ""}">${nameHtml}</div>
+        <div class="achievement-name${a.smallName && !(oculto && !a.nombreVisible) ? " achievement-name-small" : ""}">${nameHtml}</div>
         ${buildProgressBarHtml(a, profile, unlocked)}
         <div class="achievement-coins">
           +${a.coins || 0}
@@ -5134,7 +5153,7 @@
     const collectibles = [
       { name: "Personajes", foto: "Luffy", icon: "👁️", value: `${viewedCount}/${database.length}` },
       { name: "Categorías", foto: "Sanji", icon: "🗂️", value: `${viewedCategoriesCount}/${getTotalCategoryValues()}` },
-      { name: "Pandaman", foto: "Pandaman", silueta: !(profile.pandamanSeen > 0), icon: "🐼", value: `${profile.pandamanSeen || 0}` },
+      { name: "Pandaman", pista: pistaDe("encuentra_pandaman"), foto: "Pandaman", silueta: !(profile.pandamanSeen > 0), icon: "🐼", value: `${profile.pandamanSeen || 0}` },
       { name: "Pirate Docking 6", secreto: true, pista: pistaDe("ve_pirate_docking_six"), foto: "BigEmperor", silueta: !(profile.dockingSeen > 0), smallName: true, icon: "🤖", value: `${profile.dockingSeen || 0}` },
       { name: "Pirate Docking 6 fallido", secreto: true, pista: pistaDe("ve_pirate_docking_six_fallido"), foto: "Robin", smallName: true, silueta: !(profile.dockingFallidoSeen > 0), icon: "🤖", value: `${profile.dockingFallidoSeen || 0}` },
       { name: "Chessmarino", secreto: true, pista: pistaDe("ve_chessmarino"), foto: "Chessmarino", silueta: !(profile.chessmarinoSeen > 0), icon: "🔨", value: `${profile.chessmarinoSeen || 0}` },
@@ -5146,7 +5165,7 @@
       { name: "Berries ganados", foto: "Nami", img: "berries.webp", value: `${profile.totalBerriesEarned || 0}` }
     ];
     const statCardHtml = c => `
-      <div class="profile-stat-card${c.foto ? " profile-stat-card-foto" : ""}"${c.secreto && c.silueta && c.pista ? ` data-pista="${escapeHtml(c.pista)}"` : ""}>
+      <div class="profile-stat-card${c.foto ? " profile-stat-card-foto" : ""}"${c.silueta && c.pista ? ` data-pista="${escapeHtml(c.pista)}"` : ""}>
         ${c.foto ? `<img class="profile-stat-foto${c.silueta ? " profile-stat-foto-silueta" : ""}" src="imagenes/${c.foto}.webp" alt="" onerror="this.style.display='none'">` : ""}
         <div class="profile-stat-card-name${c.smallName && !(c.secreto && c.silueta) ? " profile-stat-card-name-small" : ""}">${c.secreto && c.silueta ? "???" : escapeHtml(c.name)}</div>
         ${c.foto ? "" : `<div class="profile-collectible-icon">${c.img ? `<img src="${c.img}" class="profile-collectible-icon-img" onerror="this.style.display='none'">` : c.icon}</div>`}
