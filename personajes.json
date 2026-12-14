@@ -18478,16 +18478,6 @@
     }
   },
   {
-    "id": "pirates_docking_6",
-    "name": "Big Emperor",
-    "img": "imagenes/BigEmperor.webp",
-    "tags": {
-      "Inventos": [
-        {"val": "Inventos de Franky", "dif": "media"}
-      ]
-    }
-  },
-  {
     "id": "franky_shogun",
     "name": "Franky Shogun",
     "img": "imagenes/FrankyShogun.webp",
