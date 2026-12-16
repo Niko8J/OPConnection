@@ -1186,18 +1186,23 @@
     }
     /* Pandaman entra boca abajo (con el logo) y se da la vuelta como un naipe antes del destello.
        Mientras está boca abajo no se puede pulsar. */
-    .card.card-pandaman { perspective: 700px; }
-    .card.card-pandaman.boca-abajo { pointer-events: none; }
+    /* Al entrar, TODA la carta (marco, fondo y foto) se da la vuelta como un naipe: durante la
+       entrada (.boca-abajo) la carta normal se vuelve transparente y son las dos caras las que
+       dibujan el marco y el fondo; al terminar, la carta recupera su marco y las caras quedan
+       transparentes (con el mismo hueco, para que la foto no se mueva). */
+    .card.card-pandaman { perspective: 700px; position: relative; transition: none; }
+    .card.card-pandaman.boca-abajo { pointer-events: none; overflow: visible; border-color: transparent; background-color: transparent; }
     .card-pandaman .flipper {
-      position: relative; width: 100%; height: 100%; transform-style: preserve-3d;
+      position: absolute; inset: -3px; transform-style: preserve-3d;
       transition: transform 0.9s cubic-bezier(.3,.1,.2,1);
     }
     .card-pandaman.volteada .flipper { transform: rotateY(180deg); }
     .card-pandaman .face {
-      position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden;
-      display: flex; justify-content: center; align-items: center; border-radius: 4px; overflow: hidden;
+      position: absolute; inset: 0; box-sizing: border-box; padding: 7px; backface-visibility: hidden; -webkit-backface-visibility: hidden;
+      display: flex; justify-content: center; align-items: center; border-radius: 8px;
     }
-    .card-pandaman .face.back { background: radial-gradient(circle at 50% 40%, #1e3a5f, #0f172a); }
+    .card-pandaman.boca-abajo .face.front { background: #1e293b; box-shadow: inset 0 0 0 3px #334155; }
+    .card-pandaman.boca-abajo .face.back { background: radial-gradient(circle at 50% 40%, #081a38, #02050d); box-shadow: inset 0 0 0 3px #12254a; }
     .card-pandaman .face.back img { width: 70%; height: 70%; object-fit: contain; border-radius: 0; }
     .card-pandaman .face.front { transform: rotateY(180deg); }
     @keyframes especial-entrada {
@@ -2930,9 +2935,13 @@
     }
   }
 
+  // Si se llegó desde la Aventura (index.html?volver=aventura), al terminar de conectarse
+  // (login, o registro con su paso de avatar) se vuelve a ella; la sesión es la misma.
+  const VOLVER_A_AVENTURA = new URLSearchParams(location.search).get("volver") === "aventura";
   function closeAuthModal() {
     document.getElementById("auth-modal").style.display = "none";
     updateSignupBubble();
+    if (VOLVER_A_AVENTURA && auth.currentUser && !pendingGoogleUser) location.href = "aventura.html";
   }
 
   function closeAuthModalOnOverlay(event) {
@@ -6444,6 +6453,18 @@
   // Se resuelve la primera vez que Firebase confirma si había sesión guardada en el navegador.
   let resolveAuthReady;
   const authReadyPromise = new Promise(resolve => { resolveAuthReady = resolve; });
+  // Llegada desde la Aventura: con sesión y perfil, se vuelve directo; si no, se abre el modal.
+  if (VOLVER_A_AVENTURA) {
+    authReadyPromise.then(async () => {
+      const u = auth.currentUser;
+      if (!u) { openAuthModal("login"); return; }
+      try {
+        const snap = await db.collection("users").doc(u.uid).get();
+        if (snap.exists) location.replace("aventura.html");
+        else enterGoogleSetupMode(u);
+      } catch (e) { location.replace("aventura.html"); }
+    });
+  }
   let authListenerFired = false;
 
   auth.onAuthStateChanged(async user => {

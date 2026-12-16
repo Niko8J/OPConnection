@@ -73,14 +73,18 @@
   .vict{position:absolute;inset:0;background:#0f172af0;display:none;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:10px;z-index:5}
   .vict.on{display:flex}.vict .st{font-size:3.4rem}
   .vict .btn{flex:none;padding:10px 26px}
-  #gate{position:absolute;inset:0;z-index:70;background:#0f172af2;display:none;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:12px;padding:30px}
-  #gate.on{display:flex}
-  #gate .btn{flex:none;text-decoration:none;padding:10px 26px;display:inline-block}
   #logpose{position:absolute;right:10px;bottom:12px;z-index:30;width:96px;height:86px;padding:0;border:none;background:none;cursor:pointer;filter:drop-shadow(0 3px 5px #000a)}
   #logpose svg{width:100%;height:100%;display:block}
   .lp3{display:none}#logpose.tri .lp3{display:inline}#logpose.tri .lp1{display:none}
   #logpose.swap{animation:lpswap 1.1s ease-out}
   @keyframes lpswap{0%{transform:scale(1)}30%{transform:scale(1.9) rotate(20deg);filter:drop-shadow(0 0 18px #fbbf24)}100%{transform:scale(1)}}
+  #gate{position:fixed;inset:0;z-index:500;background:#0f172af5;display:none;align-items:center;justify-content:center;padding:20px}
+  #gate.on{display:flex}
+  #gate.wait .gate-card{display:none}
+  .gate-card{background:var(--card);border:3px solid var(--amber);border-radius:18px;padding:22px;width:100%;max-width:380px;text-align:center;box-shadow:0 10px 40px #000a}
+  .gate-txt{color:var(--text-dim);font-size:.88rem;margin:0 0 16px}
+  .gate-btns{display:flex;gap:10px;flex-wrap:wrap}
+  .gate-btns .btn{text-decoration:none;display:flex;align-items:center;justify-content:center;min-width:130px}
   #toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,16px);background:var(--card);border:2px solid var(--amber);color:var(--text);padding:8px 16px;border-radius:16px;font-weight:bold;font-size:.9rem;z-index:300;opacity:0;transition:all .3s;text-align:center;max-width:90vw;pointer-events:none}
   #toast.on{opacity:1;transform:translate(-50%,0)}
 </style>
@@ -105,7 +109,14 @@
     <div class="controls"><button class="btn secondary" id="btn-clear" onclick="clearSel()">Limpiar</button><button class="btn" id="btn-send" onclick="sendSel()" disabled>Enviar</button></div>
     <div class="vict" id="vict"><div class="st" id="v-st"></div><h2>¡Panel superado!</h2><span id="v-sub" style="color:var(--text-dim)"></span><button class="btn" onclick="afterVictory()">Continuar</button></div>
   </div>
-  <div id="gate"><div style="font-size:2.6rem">🔒</div><h2 style="margin:0">La Aventura es solo para usuarios registrados</h2><span style="color:var(--text-dim)">Inicia sesión en el juego y vuelve aquí.</span><a class="btn" href="index.html">Ir al juego</a></div>
+  <div id="gate" class="on wait">
+    <div class="gate-card" role="dialog" aria-modal="true" aria-labelledby="gate-title">
+      <div style="font-size:2.6rem">🔒</div>
+      <h2 id="gate-title" style="margin:6px 0">La Aventura es solo para usuarios registrados</h2>
+      <p class="gate-txt">Conéctate para jugar los paneles y guardar tu progreso en el mapa.</p>
+      <div class="gate-btns"><a class="btn secondary" href="index.html">Volver a los paneles</a><a class="btn" href="index.html?volver=aventura">Conectarse</a></div>
+    </div>
+  </div>
 </div>
 <div id="toast"></div>
 
@@ -194,14 +205,24 @@ world.innerHTML='<svg width="414" height="2620" viewBox="0 0 414 2620"><defs>'+
  '<g font-family="Georgia,serif" font-size="9" fill="#e6fffb" opacity=".85" letter-spacing="5"><text transform="translate(119 2050) rotate(-90)">C A L M&#160;&#160;&#160;&#160;B E L T</text><text transform="translate(119 800) rotate(-90)">C A L M&#160;&#160;&#160;&#160;B E L T</text><text transform="translate(306 2050) rotate(90)">C A L M&#160;&#160;&#160;&#160;B E L T</text><text transform="translate(306 800) rotate(90)">C A L M&#160;&#160;&#160;&#160;B E L T</text></g>'+
  '<g font-family="Georgia,serif" font-size="16" font-weight="700" fill="#cdf3fb" opacity=".85" letter-spacing="9"><text transform="translate(20 2150) rotate(-90)">E A S T&#160;&#160;&#160;&#160;B L U E</text><text transform="translate(392 1700) rotate(90)">S O U T H&#160;&#160;&#160;&#160;B L U E</text><text transform="translate(20 1040) rotate(-90)">N O R T H&#160;&#160;&#160;&#160;B L U E</text><text transform="translate(392 500) rotate(90)">W E S T&#160;&#160;&#160;&#160;B L U E</text></g>'+
  '<g font-family="Georgia,serif" font-size="14" font-weight="700" fill="#8fdcf0" opacity=".75" letter-spacing="6"><text x="207" y="1790" text-anchor="middle">P A R A Í S O</text><text x="207" y="610" text-anchor="middle">N U E V O&#160;&#160;&#160;&#160;M U N D O</text></g>'+
- routeS+rail+doneSegs+
+ routeS+rail+
  red(2440,50,true)+red(1235,36,false)+red(0,56,false)+
  '<g>'+halo+'</g><g>'+g+'</g>'+clouds+
  ship(80,2300,.95,'#a1673a')+thriller(250,1485)+
  lbl('Isla de las Kuja',270,1372)+lbl('Monte Corvo',64,2105)+lbl('Villa Syrup',6,2166)+lbl('Cocoyasi',6,2082)+lbl('Loguetown',36,2428)+lbl('Baratie',72,2342)+lbl('Isla de los animales raros',14,2020)+lbl('Twin Capes',160,2478)+lbl('Isla Gyojin',130,1170)+lbl('Impel Down',282,1228)+
  '</svg>';
-const svg=world.querySelector('svg');
-const dsegs=[...svg.querySelectorAll('.dseg')];dsegs.forEach(p=>{const L=p.getTotalLength();p.dataset.L=L;p.style.strokeDasharray=L;p.style.strokeDashoffset=L;p.style.transition='stroke-dashoffset .8s ease-in-out'});
+const baseSvg=world.querySelector('svg');
+world.insertAdjacentHTML('beforeend','<svg id="route-ov" width="414" height="2620" viewBox="0 0 414 2620" style="pointer-events:none">'+doneSegs+'</svg>');
+const dsegs=[...world.querySelectorAll('.dseg')];dsegs.forEach(p=>{const L=p.getTotalLength();p.dataset.L=L;p.style.strokeDasharray=L;p.style.strokeDashoffset=L;p.style.transition='stroke-dashoffset .8s ease-in-out'});
+
+// El fondo (mar con texturas, islas, Red Line) es pesado de dibujar: se pinta UNA vez en un lienzo
+// y a partir de ahí moverlo es solo desplazar una imagen.
+(function rasterizar(){try{const k=Math.min(2,window.devicePixelRatio||1);
+ const xml=new XMLSerializer().serializeToString(baseSvg);const im=new Image();
+ im.onload=()=>{try{const c=document.createElement('canvas');c.width=Math.round(414*k);c.height=Math.round(2620*k);
+  c.style.cssText='position:absolute;left:0;top:0;width:414px;height:2620px;pointer-events:none';
+  c.getContext('2d').drawImage(im,0,0,c.width,c.height);world.insertBefore(c,baseSvg);baseSvg.remove()}catch(e){}};
+ im.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(xml)}catch(e){}})();
 
 // ---------- Nodos en el DOM ----------
 const mk=(o,cls)=>{const e=document.createElement('div');e.className='node '+cls+(o.big?' big':'');e.style.left=o.x+'px';e.style.top=o.y+'px';
@@ -242,7 +263,7 @@ const view=document.getElementById('view');
 let sc=1,camY=2300;
 function layout(){const w=view.clientWidth,h=view.clientHeight;sc=w/414;clampCam();apply()}
 function clampCam(){const h=view.clientHeight/sc;camY=Math.max(h/2,Math.min(2620-h/2,camY))}
-function apply(){world.style.transform='translate(0px,'+(view.clientHeight/2-camY*sc)+'px) scale('+sc+')';lpUpdate()}
+function apply(){world.style.transform='translate3d(0px,'+(view.clientHeight/2-camY*sc)+'px,0) scale('+sc+')';lpUpdate()}
 let lpTri=false,lpSel=0;
 function bonusCercanos(){const c=N[currentIdx()];return B.map((o,i)=>({o,i,d:Math.hypot(o.x-c.x,o.y-c.y)})).sort((a,b)=>a.d-b.d).slice(0,2).map(x=>x.o)}
 function lpTargets(){const l=[N[currentIdx()]];if(lpTri)l.push(...bonusCercanos());return l}
@@ -364,13 +385,20 @@ const firebaseConfig={apiKey:"AIzaSyCuksk-Eeon3Si4f8SJgevvYo-D41fycm8",authDomai
 firebase.initializeApp(firebaseConfig);
 layout();centrar(N[0].y,false);pintar();
 cargarPersonajes();
-firebase.auth().onAuthStateChanged(async u=>{
- user=u;
- if(!u){document.getElementById('gate').classList.add('on');document.getElementById('av-progress').textContent='Solo para registrados';return}
- document.getElementById('gate').classList.remove('on');
- try{const s=await firebase.firestore().collection('users').doc(u.uid).get();done=((s.data()||{}).aventura||{}).done||{}}catch(e){done={}}
+async function entrar(u){
+ user=u;const gate=document.getElementById('gate');
+ let sn=null;
+ if(u){try{sn=await firebase.firestore().collection('users').doc(u.uid).get()}catch(e){}}
+ if(!u||(sn&&!sn.exists)){gate.classList.remove('wait');gate.classList.add('on');document.getElementById('av-progress').textContent='Solo para registrados';return}
+ done=(sn&&sn.exists?((sn.data()||{}).aventura||{}).done:null)||{};
+ gate.classList.remove('on');
  pintar();layout();centrar(N[currentIdx()].y,false);
-});
+}
+firebase.auth().onAuthStateChanged(u=>{entrar(u)});
+// El modal no se puede cerrar: ni pulsando fuera ni con Escape.
+document.getElementById('gate').addEventListener('click',e=>e.stopPropagation());
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&document.getElementById('gate').classList.contains('on'))e.preventDefault()});
+
 </script>
 </body>
 </html>
