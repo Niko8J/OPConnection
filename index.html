@@ -4265,7 +4265,7 @@
       quitar();
       if (!el) return;
       timer = setTimeout(() => {
-        const rect = el.getBoundingClientRect();
+        const rect = (el.querySelector("[data-pista-ancla]") || el).getBoundingClientRect();
         bubble = document.createElement("div");
         bubble.className = "card-name-overlay";
         bubble.innerText = el.getAttribute("data-pista");
@@ -4750,7 +4750,7 @@
     } else if (owned) {
       actionHtml = `<button class="action-btn" onclick="handleEquipClick('titles', '${title.id}')">Equipar</button>`;
     } else if (title.unavailable) {
-      actionHtml = `<button class="action-btn shop-item-unavailable-btn">No disponible</button>`;
+      actionHtml = `<button class="action-btn shop-item-unavailable-btn" data-pista-ancla>No disponible</button>`;
     } else {
       const canAfford = (profile.berries || 0) >= title.price;
       actionHtml = `
