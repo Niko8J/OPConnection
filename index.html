@@ -2436,8 +2436,14 @@
     }
   }
 
+  // Uid de la cuenta cuyo progreso de Infinito ya se ha LEÍDO de la nube en esta sesión. Mientras
+  // no se haya leído, NO se escribe nada de Infinito en la nube: si la sesión llega tarde (mala
+  // conexión) y la partida ya había arrancado como invitado, guardar el tablero vacío pisaba la
+  // racha real de la cuenta.
+  let infiniteCloudSyncedFor = null;
+
   async function saveInfiniteStateCloud(state) {
-    if (!currentUser) return;
+    if (!currentUser || infiniteCloudSyncedFor !== currentUser.uid) return;
     try {
       await db.collection("users").doc(currentUser.uid).set({ infiniteState: state }, { merge: true });
     } catch (e) {
@@ -2454,6 +2460,7 @@
       // fallo genuino (sin conexión de ningún tipo, permiso denegado...), no una simple demora.
       const snap = await db.collection("users").doc(currentUser.uid).get();
       const state = snap.exists && snap.data().infiniteState ? snap.data().infiniteState : null;
+      infiniteCloudSyncedFor = currentUser.uid;
       return { state, timedOut: false };
     } catch (e) {
       console.error("No se pudo cargar el progreso de la nube:", e);
@@ -2462,7 +2469,7 @@
   }
 
   async function clearInfiniteStateCloud() {
-    if (!currentUser) return;
+    if (!currentUser || infiniteCloudSyncedFor !== currentUser.uid) return;
     try {
       await db.collection("users").doc(currentUser.uid).set(
         { infiniteState: firebase.firestore.FieldValue.delete() }, { merge: true }
@@ -6468,6 +6475,22 @@
     });
   }
   let authListenerFired = false;
+  // true si el arranque se rindió esperando a la sesión (mala conexión) y siguió como invitado.
+  let authBootGaveUp = false;
+
+  // Sesión que llega tarde: el arranque ya montó la partida como invitado. Aquí se recupera lo de
+  // la cuenta (racha de Infinito en la nube, o el panel diario con su resultado/progreso).
+  async function recoverAfterLateAuth() {
+    const uid = currentUser && currentUser.uid;
+    if (!uid) return;
+    if (isInfiniteMode) {
+      const r = await loadInfiniteStateCloud();
+      if (r.timedOut || !currentUser || currentUser.uid !== uid || !isInfiniteMode) return;
+      if (r.state) resumeInfiniteFromSaved(r.state);
+    } else {
+      loadDailyChallenge(currentDifficulty);
+    }
+  }
 
   auth.onAuthStateChanged(async user => {
     const isFirstCall = !authListenerFired;
@@ -6532,6 +6555,9 @@
         updateInfiniteScoreDisplay();
       }
       resolveAuthReady();
+      // La sesión llegó después de que el arranque se rindiera: ya hay una partida montada como
+      // invitado. Se recupera lo de la cuenta sin pisar nada en la nube.
+      if (authBootGaveUp && user && currentUserProfile && !pendingGoogleUser) recoverAfterLateAuth();
       return;
     }
 
@@ -6553,9 +6579,8 @@
     }
 
     // Si el usuario inicia sesión durante la partida, recuperamos su progreso Infinito guardado en la nube.
-    if (user && isInfiniteMode) {
-      const saved = await loadInfiniteStateCloud();
-      if (saved) resumeInfiniteFromSaved(saved);
+    if (user && currentUserProfile && !pendingGoogleUser && isInfiniteMode) {
+      recoverAfterLateAuth();
     }
 
     // Si el usuario CIERRA sesión teniendo una partida Infinito en curso, no la dejamos
@@ -7080,6 +7105,7 @@
           // Firebase ya había confirmado la sesión. Con un límite de tiempo, por si Firebase no
           // llega a responder nunca.
           await withTimeout(authReadyPromise, 4000);
+          if (!authListenerFired) authBootGaveUp = true;
           if (bootRequestId !== difficultySwitchRequestId) { hideBoardLoading(); return; }
 
           currentDifficulty = lastDifficulty;
@@ -7101,6 +7127,7 @@
         // si hay sesión iniciada antes de decidir qué partida recuperar. Con un límite de
         // tiempo, por si Firebase no llega a responder nunca.
         await withTimeout(authReadyPromise, 4000);
+        if (!authListenerFired) authBootGaveUp = true;
         const { state: saved } = await loadInfiniteState();
         if (bootRequestId !== difficultySwitchRequestId) { hideBoardLoading(); return; }
 
@@ -7453,7 +7480,8 @@
     "imagenes/MiniMerryII.webp": 10,
     "imagenes/GoingMerry.webp": 35,
     "imagenes/Sunny.webp": 20,
-    "imagenes/Karasumaru.webp": 100
+    "imagenes/Karasumaru.webp": 100,
+    "imagenes/Gismonda.webp": 45
   };
   function aplicarEncuadre(im, src) {
     const y = FOTO_ENCUADRE[src];
