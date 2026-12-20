@@ -171,32 +171,66 @@
     "img": "imagenes/Nami.webp",
     "tags": {
       "Banda": [
-        {"val": "Banda: Sombrero de Paja", "dif": "facil"},
-        {"val": "Banda: Sombrero de Paja", "dif": "media"},
-        {"val": "Piratas de Arlong", "dif": "media"}
+        {
+          "val": "Banda: Sombrero de Paja",
+          "dif": "facil"
+        },
+        {
+          "val": "Banda: Sombrero de Paja",
+          "dif": "media"
+        },
+        {
+          "val": "Piratas de Arlong",
+          "dif": "media"
+        }
       ],
       "Origen": [
-        {"val": "Origen: East Blue", "dif": "facil"},
-        {"val": "Origen: Villa Cocoyasi", "dif": "facil"}
+        {
+          "val": "Origen: East Blue",
+          "dif": "facil"
+        },
+        {
+          "val": "Origen: Villa Cocoyasi",
+          "dif": "facil"
+        }
       ],
       "Especialidad": [
-        {"val": "Navegantes", "dif": "dificil"}
+        {
+          "val": "Navegantes",
+          "dif": "dificil"
+        }
       ],
       "Recompensa": [
-        {"val": "Recompensa: entre 100M y 499M", "dif": "dificil"}
+        {
+          "val": "Recompensa: entre 100M y 499M",
+          "dif": "dificil"
+        }
       ],
       "Marcas": [
-        {"val": "Personajes con tatuajes", "dif": "dificil"},
-        {"val": "Personajes que han llevado el sombrero de paja", "dif": "dificil"},
-        {"val": "Personajes modificados por Law", "dif": "dificil"}
+        {
+          "val": "Personajes con tatuajes",
+          "dif": "dificil"
+        },
+        {
+          "val": "Personajes que han llevado el sombrero de paja",
+          "dif": "dificil"
+        },
+        {
+          "val": "Personajes modificados por Law",
+          "dif": "dificil"
+        }
       ],
       "Color": [
-        {"val": "Personajes con pelo rojo", "dif": "media"}
+        {
+          "val": "Personajes con pelo rojo",
+          "dif": "media"
+        }
       ]
     },
     "imgAlt": {
       "Marcas: Personajes que han llevado el sombrero de paja": "imagenes/NamiSombrero.webp",
-      "Marcas: Personajes modificados por Law": "imagenes/NamiLaw.webp"
+      "Marcas: Personajes modificados por Law": "imagenes/NamiLaw.webp",
+      "Banda: Piratas de Arlong": "imagenes/NamiSombrero.webp"
     }
   },
   {
@@ -400,46 +434,101 @@
     "img": "imagenes/Franky.webp",
     "tags": {
       "Banda": [
-        {"val": "Banda: Sombrero de Paja", "dif": "facil"},
-        {"val": "Banda: Sombrero de Paja", "dif": "media"},
-        {"val": "Franky Family", "dif": "facil"},
-        {"val": "Tom's Workers", "dif": "media"}
+        {
+          "val": "Banda: Sombrero de Paja",
+          "dif": "facil"
+        },
+        {
+          "val": "Banda: Sombrero de Paja",
+          "dif": "media"
+        },
+        {
+          "val": "Franky Family",
+          "dif": "facil"
+        },
+        {
+          "val": "Tom's Workers",
+          "dif": "media"
+        }
       ],
       "Origen": [
-        {"val": "Origen: South Blue", "dif": "dificil"}
+        {
+          "val": "Origen: South Blue",
+          "dif": "dificil"
+        }
       ],
       "Especialidad": [
-        {"val": "Carpinteros", "dif": "dificil"}
+        {
+          "val": "Carpinteros",
+          "dif": "dificil"
+        }
       ],
       "Raza": [
-        {"val": "Cyborgs", "dif": "media"}
+        {
+          "val": "Cyborgs",
+          "dif": "media"
+        }
       ],
       "Recompensa": [
-        {"val": "Recompensa: entre 100M y 499M", "dif": "dificil"}
+        {
+          "val": "Recompensa: entre 100M y 499M",
+          "dif": "dificil"
+        }
       ],
       "Marcas": [
-        {"val": "Personajes con cicatrices", "dif": "dificil"},
-        {"val": "Personajes con tatuajes", "dif": "dificil"},
-        {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"},
-        {"val": "Personajes con gafas", "dif": "dificil"},
-        {"val": "Personajes modificados por Law", "dif": "dificil"},
-        {"val": "Pervertidos", "dif": "dificil"}
+        {
+          "val": "Personajes con cicatrices",
+          "dif": "dificil"
+        },
+        {
+          "val": "Personajes con tatuajes",
+          "dif": "dificil"
+        },
+        {
+          "val": "Personajes que han usado máscara o antifaz",
+          "dif": "dificil"
+        },
+        {
+          "val": "Personajes con gafas",
+          "dif": "dificil"
+        },
+        {
+          "val": "Personajes modificados por Law",
+          "dif": "dificil"
+        },
+        {
+          "val": "Pervertidos",
+          "dif": "dificil"
+        }
       ],
       "Color": [
-        {"val": "Personajes con pelo azul", "dif": "media"}
+        {
+          "val": "Personajes con pelo azul",
+          "dif": "media"
+        }
       ],
       "Titulo": [
-        {"val": "Cazarrecompensas", "dif": "media"}
+        {
+          "val": "Cazarrecompensas",
+          "dif": "media"
+        }
       ],
       "Inventos": [
-        {"val": "Inventos de Franky", "dif": "media"},
-        {"val": "Partes del Pirate Docking Six", "dif": "media"}
+        {
+          "val": "Inventos de Franky",
+          "dif": "media"
+        },
+        {
+          "val": "Partes del Pirate Docking Six",
+          "dif": "media"
+        }
       ]
     },
     "imgAlt": {
       "Banda: Franky Family": "imagenes/FrankyFamily.webp",
       "Titulo: Cazarrecompensas": "imagenes/FrankyFamily.webp",
-      "Banda: Tom's Workers": "imagenes/FrankyTom.webp"
+      "Banda: Tom's Workers": "imagenes/FrankyTom.webp",
+      "Marcas: Pervertidos": "imagenes/FrankyPervertido.webp"
     }
   },
   {
@@ -829,41 +918,92 @@
     "img": "imagenes/Barbanegra.webp",
     "tags": {
       "Banda": [
-        {"val": "Piratas de Barbanegra", "dif": "facil"},
-        {"val": "Piratas de Barbablanca", "dif": "media"}
+        {
+          "val": "Piratas de Barbanegra",
+          "dif": "facil"
+        },
+        {
+          "val": "Piratas de Barbablanca",
+          "dif": "media"
+        }
       ],
       "Titulo": [
-        {"val": "Shichibukais", "dif": "facil"},
-        {"val": "Shichibukais", "dif": "dificil"},
-        {"val": "Yonko", "dif": "facil"}
+        {
+          "val": "Shichibukais",
+          "dif": "facil"
+        },
+        {
+          "val": "Shichibukais",
+          "dif": "dificil"
+        },
+        {
+          "val": "Yonko",
+          "dif": "facil"
+        }
       ],
       "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"}
+        {
+          "val": "Origen: Grand Line",
+          "dif": "dificil"
+        }
       ],
       "Haki": [
-        {"val": "Usuarios de haki del conquistador", "dif": "dificil"},
-        {"val": "Usuarios de haki de armadura", "dif": "dificil"},
-        {"val": "Usuarios de haki de observación", "dif": "dificil"}
+        {
+          "val": "Usuarios de haki del conquistador",
+          "dif": "dificil"
+        },
+        {
+          "val": "Usuarios de haki de armadura",
+          "dif": "dificil"
+        },
+        {
+          "val": "Usuarios de haki de observación",
+          "dif": "dificil"
+        }
       ],
       "Fruta": [
-        {"val": "Fruta del diablo: Paramecia", "dif": "dificil"},
-        {"val": "Fruta del diablo: Logia", "dif": "media"}
+        {
+          "val": "Fruta del diablo: Paramecia",
+          "dif": "dificil"
+        },
+        {
+          "val": "Fruta del diablo: Logia",
+          "dif": "media"
+        }
       ],
       "Especialidad": [
-        {"val": "Capitanes pirata", "dif": "dificil"}
+        {
+          "val": "Capitanes pirata",
+          "dif": "dificil"
+        }
       ],
       "Recompensa": [
-        {"val": "Recompensa: tres mil millones o más", "dif": "dificil"}
+        {
+          "val": "Recompensa: tres mil millones o más",
+          "dif": "dificil"
+        }
       ],
       "Marcas": [
-        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+        {
+          "val": "Personajes que han llevado sombrero, gorro, corona...",
+          "dif": "dificil"
+        }
       ],
       "D": [
-        {"val": "Voluntad de la D.", "dif": "media"}
+        {
+          "val": "Voluntad de la D.",
+          "dif": "media"
+        }
       ],
       "Color": [
-        {"val": "Personajes con pelo moreno", "dif": "media"}
+        {
+          "val": "Personajes con pelo moreno",
+          "dif": "media"
+        }
       ]
+    },
+    "imgAlt": {
+      "Banda: Piratas de Barbablanca": "imagenes/BarbanegraBarbablanca.webp"
     }
   },
   {
@@ -1022,36 +1162,76 @@
     "img": "imagenes/DazBonez.webp",
     "tags": {
       "Banda": [
-        {"val": "Agentes de Baroque Works", "dif": "facil"},
-        {"val": "Agentes de Baroque Works", "dif": "media"},
-        {"val": "Banda: Cross Guild", "dif": "facil"}
+        {
+          "val": "Agentes de Baroque Works",
+          "dif": "facil"
+        },
+        {
+          "val": "Agentes de Baroque Works",
+          "dif": "media"
+        },
+        {
+          "val": "Banda: Cross Guild",
+          "dif": "facil"
+        }
       ],
       "Origen": [
-        {"val": "Origen: West Blue", "dif": "dificil"}
+        {
+          "val": "Origen: West Blue",
+          "dif": "dificil"
+        }
       ],
       "Fruta": [
-        {"val": "Fruta del diablo: Paramecia", "dif": "dificil"}
+        {
+          "val": "Fruta del diablo: Paramecia",
+          "dif": "dificil"
+        }
       ],
       "Especialidad": [
-        {"val": "Espadachines", "dif": "dificil"}
+        {
+          "val": "Espadachines",
+          "dif": "dificil"
+        }
       ],
       "Recompensa": [
-        {"val": "Recompensa: menos de 100M", "dif": "dificil"}
+        {
+          "val": "Recompensa: menos de 100M",
+          "dif": "dificil"
+        }
       ],
       "Cárcel": [
-        {"val": "Presos de Impel Down", "dif": "dificil"}
+        {
+          "val": "Presos de Impel Down",
+          "dif": "dificil"
+        }
       ],
       "Peleas": [
-        {"val": "Peleas de Zoro", "dif": "dificil"}
+        {
+          "val": "Peleas de Zoro",
+          "dif": "dificil"
+        }
       ],
       "Marcas": [
-        {"val": "Personajes con tatuajes", "dif": "dificil"}
+        {
+          "val": "Personajes con tatuajes",
+          "dif": "dificil"
+        },
+        {
+          "val": "Personajes con cicatrices",
+          "dif": "dificil"
+        }
       ],
       "Color": [
-        {"val": "Personajes con pelo blanco", "dif": "media"}
+        {
+          "val": "Personajes con pelo blanco",
+          "dif": "media"
+        }
       ],
       "Titulo": [
-        {"val": "Cazarrecompensas", "dif": "media"}
+        {
+          "val": "Cazarrecompensas",
+          "dif": "media"
+        }
       ]
     }
   },
@@ -3220,31 +3400,64 @@
     "img": "imagenes/Hawkins.webp",
     "tags": {
       "Banda": [
-        {"val": "Piratas Bestia", "dif": "media"}
+        {
+          "val": "Piratas Bestia",
+          "dif": "media"
+        }
       ],
       "Titulo": [
-        {"val": "Supernovas", "dif": "facil"},
-        {"val": "Shinuchis de los Piratas Bestia", "dif": "dificil"}
+        {
+          "val": "Supernovas",
+          "dif": "facil"
+        },
+        {
+          "val": "Shinuchis de los Piratas Bestia",
+          "dif": "dificil"
+        }
       ],
       "Origen": [
-        {"val": "Origen: North Blue", "dif": "dificil"}
+        {
+          "val": "Origen: North Blue",
+          "dif": "dificil"
+        }
       ],
       "Haki": [
-        {"val": "Usuarios de haki de armadura", "dif": "dificil"},
-        {"val": "Usuarios de haki de observación", "dif": "dificil"}
+        {
+          "val": "Usuarios de haki de armadura",
+          "dif": "dificil"
+        },
+        {
+          "val": "Usuarios de haki de observación",
+          "dif": "dificil"
+        }
       ],
       "Fruta": [
-        {"val": "Fruta del diablo: Paramecia", "dif": "dificil"}
+        {
+          "val": "Fruta del diablo: Paramecia",
+          "dif": "dificil"
+        }
       ],
       "Especialidad": [
-        {"val": "Capitanes pirata", "dif": "dificil"}
+        {
+          "val": "Capitanes pirata",
+          "dif": "dificil"
+        }
       ],
       "Recompensa": [
-        {"val": "Recompensa: entre 100M y 499M", "dif": "dificil"}
+        {
+          "val": "Recompensa: entre 100M y 499M",
+          "dif": "dificil"
+        }
       ],
       "Color": [
-        {"val": "Personajes con pelo rubio", "dif": "media"}
+        {
+          "val": "Personajes con pelo rubio",
+          "dif": "media"
+        }
       ]
+    },
+    "imgAlt": {
+      "Fruta: Fruta del diablo: Paramecia": "imagenes/HawkinsFruta.webp"
     }
   },
   {
@@ -3253,38 +3466,86 @@
     "img": "imagenes/Drake.webp",
     "tags": {
       "Banda": [
-        {"val": "Miembros de SWORD", "dif": "media"},
-        {"val": "Piratas Bestia", "dif": "media"}
+        {
+          "val": "Miembros de SWORD",
+          "dif": "media"
+        },
+        {
+          "val": "Piratas Bestia",
+          "dif": "media"
+        }
       ],
       "Titulo": [
-        {"val": "Supernovas", "dif": "facil"},
-        {"val": "Tobiroppos de los Piratas Bestia", "dif": "media"}
+        {
+          "val": "Supernovas",
+          "dif": "facil"
+        },
+        {
+          "val": "Tobiroppos de los Piratas Bestia",
+          "dif": "media"
+        }
       ],
       "Origen": [
-        {"val": "Origen: North Blue", "dif": "dificil"}
+        {
+          "val": "Origen: North Blue",
+          "dif": "dificil"
+        }
       ],
       "Haki": [
-        {"val": "Usuarios de haki de armadura", "dif": "dificil"},
-        {"val": "Usuarios de haki de observación", "dif": "dificil"}
+        {
+          "val": "Usuarios de haki de armadura",
+          "dif": "dificil"
+        },
+        {
+          "val": "Usuarios de haki de observación",
+          "dif": "dificil"
+        }
       ],
       "Fruta": [
-        {"val": "Fruta del diablo: Zoan prehistórica", "dif": "dificil"}
+        {
+          "val": "Fruta del diablo: Zoan prehistórica",
+          "dif": "dificil"
+        }
       ],
       "Especialidad": [
-        {"val": "Capitanes pirata", "dif": "dificil"}
+        {
+          "val": "Capitanes pirata",
+          "dif": "dificil"
+        }
       ],
       "Recompensa": [
-        {"val": "Recompensa: entre 100M y 499M", "dif": "dificil"}
+        {
+          "val": "Recompensa: entre 100M y 499M",
+          "dif": "dificil"
+        }
       ],
       "Marcas": [
-        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
-        {"val": "Personajes con tatuajes", "dif": "dificil"},
-        {"val": "Personajes con gafas", "dif": "dificil"},
-        {"val": "Personajes con cicatrices", "dif": "dificil"}
+        {
+          "val": "Personajes que han llevado sombrero, gorro, corona...",
+          "dif": "dificil"
+        },
+        {
+          "val": "Personajes con tatuajes",
+          "dif": "dificil"
+        },
+        {
+          "val": "Personajes con gafas",
+          "dif": "dificil"
+        },
+        {
+          "val": "Personajes con cicatrices",
+          "dif": "dificil"
+        }
       ],
       "Color": [
-        {"val": "Personajes con pelo rojo", "dif": "media"}
+        {
+          "val": "Personajes con pelo rojo",
+          "dif": "media"
+        }
       ]
+    },
+    "imgAlt": {
+      "Fruta: Fruta del diablo: Zoan prehistórica": "imagenes/DrakeZoan.webp"
     }
   },
   {
@@ -3964,36 +4225,78 @@
     "img": "imagenes/Hachi.webp",
     "tags": {
       "Banda": [
-        {"val": "Piratas de Arlong", "dif": "facil"},
-        {"val": "Piratas de Arlong", "dif": "media"},
-        {"val": "Piratas del Sol", "dif": "media"}
+        {
+          "val": "Piratas de Arlong",
+          "dif": "facil"
+        },
+        {
+          "val": "Piratas de Arlong",
+          "dif": "media"
+        },
+        {
+          "val": "Piratas del Sol",
+          "dif": "media"
+        }
       ],
       "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"}
+        {
+          "val": "Origen: Grand Line",
+          "dif": "dificil"
+        }
       ],
       "Especialidad": [
-        {"val": "Espadachines", "dif": "dificil"}
+        {
+          "val": "Espadachines",
+          "dif": "dificil"
+        }
       ],
       "Raza": [
-        {"val": "Gyojins", "dif": "facil"}
+        {
+          "val": "Gyojins",
+          "dif": "facil"
+        }
       ],
       "Recompensa": [
-        {"val": "Recompensa: menos de 100M", "dif": "dificil"}
+        {
+          "val": "Recompensa: menos de 100M",
+          "dif": "dificil"
+        }
       ],
       "Marcas": [
-        {"val": "Personajes con tatuajes", "dif": "dificil"},
-        {"val": "Personajes con más de dos brazos", "dif": "media"}
+        {
+          "val": "Personajes con tatuajes",
+          "dif": "dificil"
+        },
+        {
+          "val": "Personajes con más de dos brazos",
+          "dif": "media"
+        }
       ],
       "Viaje": [
-        {"val": "Personajes que viajaron con los Sombrero de Paja", "dif": "dificil"}
+        {
+          "val": "Personajes que viajaron con los Sombrero de Paja",
+          "dif": "dificil"
+        }
       ],
       "Peleas": [
-        {"val": "Peleas de Zoro", "dif": "dificil"}
+        {
+          "val": "Peleas de Zoro",
+          "dif": "dificil"
+        }
       ],
       "Color": [
-        {"val": "Personajes con pelo blanco", "dif": "media"},
-        {"val": "Personajes con piel rosa", "dif": "media"}
+        {
+          "val": "Personajes con pelo blanco",
+          "dif": "media"
+        },
+        {
+          "val": "Personajes con piel rosa",
+          "dif": "media"
+        }
       ]
+    },
+    "imgAlt": {
+      "Especialidad: Espadachines": "imagenes/HachiEspadachin.webp"
     }
   },
   {
@@ -4898,14 +5201,22 @@
     "img": "imagenes/Lassoo.webp",
     "tags": {
       "Banda": [
-        {"val": "Agentes de Baroque Works", "dif": "facil"},
-        {"val": "Agentes de Baroque Works", "dif": "media"}
+        {
+          "val": "Agentes de Baroque Works",
+          "dif": "media"
+        }
       ],
       "Fruta": [
-        {"val": "Fruta del diablo: Zoan", "dif": "dificil"}
+        {
+          "val": "Fruta del diablo: Zoan",
+          "dif": "dificil"
+        }
       ],
       "Raza": [
-        {"val": "Objetos que han consumido una fruta", "dif": "media"}
+        {
+          "val": "Objetos que han consumido una fruta",
+          "dif": "media"
+        }
       ]
     }
   },
@@ -6593,26 +6904,50 @@
     "img": "imagenes/Enel.webp",
     "tags": {
       "Banda": [
-        {"val": "Ejército de Enel", "dif": "facil"}
+        {
+          "val": "Ejército de Enel",
+          "dif": "facil"
+        }
       ],
       "Origen": [
-        {"val": "Origen: Islas del Cielo", "dif": "facil"}
+        {
+          "val": "Origen: Islas del Cielo",
+          "dif": "facil"
+        }
       ],
       "Haki": [
-        {"val": "Usuarios de haki de observación", "dif": "dificil"}
+        {
+          "val": "Usuarios de haki de observación",
+          "dif": "dificil"
+        }
       ],
       "Fruta": [
-        {"val": "Fruta del diablo: Logia", "dif": "media"}
+        {
+          "val": "Fruta del diablo: Logia",
+          "dif": "media"
+        }
       ],
       "Peleas": [
-        {"val": "Peleas de Luffy", "dif": "dificil"}
+        {
+          "val": "Peleas de Luffy",
+          "dif": "dificil"
+        }
       ],
       "Color": [
-        {"val": "Personajes con pelo rubio", "dif": "media"}
+        {
+          "val": "Personajes con pelo rubio",
+          "dif": "media"
+        }
       ],
       "Marcas": [
-        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+        {
+          "val": "Personajes que han llevado sombrero, gorro, corona...",
+          "dif": "dificil"
+        }
       ]
+    },
+    "imgAlt": {
+      "Fruta: Fruta del diablo: Logia": "imagenes/EnelLogia.webp"
     }
   },
   {
@@ -6917,25 +7252,52 @@
     "img": "imagenes/Jozu.webp",
     "tags": {
       "Banda": [
-        {"val": "Piratas de Barbablanca", "dif": "facil"},
-        {"val": "Piratas de Barbablanca", "dif": "media"}
+        {
+          "val": "Piratas de Barbablanca",
+          "dif": "facil"
+        },
+        {
+          "val": "Piratas de Barbablanca",
+          "dif": "media"
+        }
       ],
       "Origen": [
-        {"val": "Origen: West Blue", "dif": "dificil"}
+        {
+          "val": "Origen: West Blue",
+          "dif": "dificil"
+        }
       ],
       "Haki": [
-        {"val": "Usuarios de haki de armadura", "dif": "dificil"},
-        {"val": "Usuarios de haki de observación", "dif": "dificil"}
+        {
+          "val": "Usuarios de haki de armadura",
+          "dif": "dificil"
+        },
+        {
+          "val": "Usuarios de haki de observación",
+          "dif": "dificil"
+        }
       ],
       "Fruta": [
-        {"val": "Fruta del diablo: Paramecia", "dif": "dificil"}
+        {
+          "val": "Fruta del diablo: Paramecia",
+          "dif": "dificil"
+        }
       ],
       "Afiliacion": [
-        {"val": "Comandantes de Barbablanca", "dif": "dificil"}
+        {
+          "val": "Comandantes de Barbablanca",
+          "dif": "dificil"
+        }
       ],
       "Color": [
-        {"val": "Personajes con pelo moreno", "dif": "media"}
+        {
+          "val": "Personajes con pelo moreno",
+          "dif": "media"
+        }
       ]
+    },
+    "imgAlt": {
+      "Fruta: Fruta del diablo: Paramecia": "imagenes/JozuFruta.webp"
     }
   },
   {
@@ -6944,36 +7306,78 @@
     "img": "imagenes/Kinemon.webp",
     "tags": {
       "Titulo": [
-        {"val": "Vainas Rojas", "dif": "facil"}
+        {
+          "val": "Vainas Rojas",
+          "dif": "facil"
+        }
       ],
       "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"}
+        {
+          "val": "Origen: Grand Line",
+          "dif": "dificil"
+        }
       ],
       "Haki": [
-        {"val": "Usuarios de haki de armadura", "dif": "dificil"},
-        {"val": "Usuarios de haki de observación", "dif": "dificil"}
+        {
+          "val": "Usuarios de haki de armadura",
+          "dif": "dificil"
+        },
+        {
+          "val": "Usuarios de haki de observación",
+          "dif": "dificil"
+        }
       ],
       "Fruta": [
-        {"val": "Fruta del diablo: Paramecia", "dif": "dificil"}
+        {
+          "val": "Fruta del diablo: Paramecia",
+          "dif": "dificil"
+        }
       ],
       "Especialidad": [
-        {"val": "Espadachines", "dif": "dificil"},
-        {"val": "Samurais", "dif": "dificil"}
+        {
+          "val": "Espadachines",
+          "dif": "dificil"
+        },
+        {
+          "val": "Samurais",
+          "dif": "dificil"
+        }
       ],
       "Luffy": [
-        {"val": "Personajes a los que Luffy ha invitado a unirse a su banda", "dif": "dificil"}
+        {
+          "val": "Personajes a los que Luffy ha invitado a unirse a su banda",
+          "dif": "dificil"
+        }
       ],
       "Marcas": [
-        {"val": "Personajes con tatuajes", "dif": "dificil"},
-        {"val": "Personajes modificados por Law", "dif": "dificil"},
-        {"val": "Pervertidos", "dif": "dificil"}
+        {
+          "val": "Personajes con tatuajes",
+          "dif": "dificil"
+        },
+        {
+          "val": "Personajes modificados por Law",
+          "dif": "dificil"
+        },
+        {
+          "val": "Pervertidos",
+          "dif": "dificil"
+        }
       ],
       "Viaje": [
-        {"val": "Personajes que viajaron con los Sombrero de Paja", "dif": "dificil"}
+        {
+          "val": "Personajes que viajaron con los Sombrero de Paja",
+          "dif": "dificil"
+        }
       ],
       "Color": [
-        {"val": "Personajes con pelo moreno", "dif": "media"}
+        {
+          "val": "Personajes con pelo moreno",
+          "dif": "media"
+        }
       ]
+    },
+    "imgAlt": {
+      "Marcas: Personajes con tatuajes": "imagenes/KinemonTatuaje.webp"
     }
   },
   {
@@ -7299,33 +7703,66 @@
     "img": "imagenes/Pica.webp",
     "tags": {
       "Banda": [
-        {"val": "Donquixote Family", "dif": "facil"}
+        {
+          "val": "Donquixote Family",
+          "dif": "facil"
+        }
       ],
       "Origen": [
-        {"val": "Origen: North Blue", "dif": "dificil"}
+        {
+          "val": "Origen: North Blue",
+          "dif": "dificil"
+        }
       ],
       "Haki": [
-        {"val": "Usuarios de haki de armadura", "dif": "dificil"},
-        {"val": "Usuarios de haki de observación", "dif": "dificil"}
+        {
+          "val": "Usuarios de haki de armadura",
+          "dif": "dificil"
+        },
+        {
+          "val": "Usuarios de haki de observación",
+          "dif": "dificil"
+        }
       ],
       "Fruta": [
-        {"val": "Fruta del diablo: Paramecia", "dif": "dificil"}
+        {
+          "val": "Fruta del diablo: Paramecia",
+          "dif": "dificil"
+        }
       ],
       "Especialidad": [
-        {"val": "Espadachines", "dif": "dificil"}
+        {
+          "val": "Espadachines",
+          "dif": "dificil"
+        }
       ],
       "Recompensa": [
-        {"val": "Recompensa: menos de 100M", "dif": "dificil"}
+        {
+          "val": "Recompensa: menos de 100M",
+          "dif": "dificil"
+        }
       ],
       "Marcas": [
-        {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"}
+        {
+          "val": "Personajes que han usado máscara o antifaz",
+          "dif": "dificil"
+        }
       ],
       "Peleas": [
-        {"val": "Peleas de Zoro", "dif": "dificil"}
+        {
+          "val": "Peleas de Zoro",
+          "dif": "dificil"
+        }
       ],
       "Color": [
-        {"val": "Personajes con pelo morado", "dif": "media"}
+        {
+          "val": "Personajes con pelo morado",
+          "dif": "media"
+        }
       ]
+    },
+    "imgAlt": {
+      "Fruta: Fruta del diablo: Paramecia": "imagenes/PicaFruta.webp"
     }
   },
   {
@@ -8839,14 +9276,26 @@
     "img": "imagenes/GanFall.webp",
     "tags": {
       "Origen": [
-        {"val": "Origen: Islas del Cielo", "dif": "facil"}
+        {
+          "val": "Origen: Islas del Cielo",
+          "dif": "facil"
+        }
       ],
       "Marcas": [
-        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+        {
+          "val": "Personajes que han llevado sombrero, gorro, corona...",
+          "dif": "dificil"
+        }
       ],
       "Color": [
-        {"val": "Personajes con pelo blanco", "dif": "media"}
+        {
+          "val": "Personajes con pelo blanco",
+          "dif": "media"
+        }
       ]
+    },
+    "imgAlt": {
+      "Color: Personajes con pelo blanco": "imagenes/GanFallBlanco.webp"
     }
   },
   {
@@ -10140,20 +10589,42 @@
     "img": "imagenes/PeepleyLulu.webp",
     "tags": {
       "Banda": [
-        {"val": "Galley-La Company", "dif": "facil"}
+        {
+          "val": "Galley-La Company",
+          "dif": "facil"
+        }
       ],
       "Especialidad": [
-        {"val": "Carpinteros", "dif": "dificil"},
-        {"val": "Espadachines", "dif": "dificil"}
+        {
+          "val": "Carpinteros",
+          "dif": "dificil"
+        },
+        {
+          "val": "Espadachines",
+          "dif": "dificil"
+        }
       ],
       "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"}
+        {
+          "val": "Origen: Grand Line",
+          "dif": "dificil"
+        }
       ],
       "Color": [
-        {"val": "Personajes con pelo moreno", "dif": "media"}
+        {
+          "val": "Personajes con pelo moreno",
+          "dif": "media"
+        }
       ],
       "Marcas": [
-        {"val": "Personajes con gafas", "dif": "dificil"}
+        {
+          "val": "Personajes con gafas",
+          "dif": "dificil"
+        },
+        {
+          "val": "Personajes con tatuajes",
+          "dif": "dificil"
+        }
       ]
     }
   },
@@ -15594,23 +16065,50 @@
     "img": "imagenes/Zeff.webp",
     "tags": {
       "Banda": [
-        {"val": "Trabajadores del Baratie", "dif": "facil"},
-        {"val": "Trabajadores del Baratie", "dif": "media"}
+        {
+          "val": "Trabajadores del Baratie",
+          "dif": "facil"
+        },
+        {
+          "val": "Trabajadores del Baratie",
+          "dif": "media"
+        }
       ],
       "Especialidad": [
-        {"val": "Cocineros", "dif": "facil"},
-        {"val": "Cocineros", "dif": "media"},
-        {"val": "Capitanes pirata", "dif": "dificil"}
+        {
+          "val": "Cocineros",
+          "dif": "facil"
+        },
+        {
+          "val": "Cocineros",
+          "dif": "media"
+        },
+        {
+          "val": "Capitanes pirata",
+          "dif": "dificil"
+        }
       ],
       "Origen": [
-        {"val": "Origen: East Blue", "dif": "dificil"}
+        {
+          "val": "Origen: East Blue",
+          "dif": "dificil"
+        }
       ],
       "Color": [
-        {"val": "Personajes con pelo rubio", "dif": "media"}
+        {
+          "val": "Personajes con pelo rubio",
+          "dif": "media"
+        }
       ],
       "Marcas": [
-        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+        {
+          "val": "Personajes que han llevado sombrero, gorro, corona...",
+          "dif": "dificil"
+        }
       ]
+    },
+    "imgAlt": {
+      "Especialidad: Capitanes pirata": "imagenes/ZeffCapitan.webp"
     }
   },
   {
@@ -17655,19 +18153,34 @@
     "img": "imagenes/Mr7Antiguo.webp",
     "tags": {
       "Banda": [
-        {"val": "Agentes de Baroque Works", "dif": "facil"}
+        {
+          "val": "Agentes de Baroque Works",
+          "dif": "media"
+        }
       ],
       "Color": [
-        {"val": "Personajes con pelo rojo", "dif": "media"}
+        {
+          "val": "Personajes con pelo rojo",
+          "dif": "media"
+        }
       ],
       "Estado": [
-        {"val": "Personajes fallecidos", "dif": "media"}
+        {
+          "val": "Personajes fallecidos",
+          "dif": "media"
+        }
       ],
       "Especialidad": [
-        {"val": "Espadachines", "dif": "dificil"}
+        {
+          "val": "Espadachines",
+          "dif": "dificil"
+        }
       ],
       "Marcas": [
-        {"val": "Personajes con tatuajes", "dif": "dificil"}
+        {
+          "val": "Personajes con tatuajes",
+          "dif": "dificil"
+        }
       ]
     }
   },
@@ -17677,13 +18190,22 @@
     "img": "imagenes/MissThursday.webp",
     "tags": {
       "Banda": [
-        {"val": "Agentes de Baroque Works", "dif": "facil"}
+        {
+          "val": "Agentes de Baroque Works",
+          "dif": "media"
+        }
       ],
       "Especialidad": [
-        {"val": "Tiradores", "dif": "dificil"}
+        {
+          "val": "Tiradores",
+          "dif": "dificil"
+        }
       ],
       "Color": [
-        {"val": "Personajes con pelo verde", "dif": "media"}
+        {
+          "val": "Personajes con pelo verde",
+          "dif": "media"
+        }
       ]
     }
   },
@@ -17693,26 +18215,50 @@
     "img": "imagenes/Mr11.webp",
     "tags": {
       "Banda": [
-        {"val": "Agentes de Baroque Works", "dif": "facil"}
+        {
+          "val": "Agentes de Baroque Works",
+          "dif": "media"
+        }
       ],
       "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"}
+        {
+          "val": "Origen: Grand Line",
+          "dif": "dificil"
+        }
       ],
       "Estado": [
-        {"val": "Personajes fallecidos", "dif": "media"}
+        {
+          "val": "Personajes fallecidos",
+          "dif": "media"
+        }
       ],
       "Especialidad": [
-        {"val": "Espadachines", "dif": "dificil"}
+        {
+          "val": "Espadachines",
+          "dif": "dificil"
+        }
       ],
       "Marcas": [
-        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
-        {"val": "Personajes con tatuajes", "dif": "dificil"}
+        {
+          "val": "Personajes que han llevado sombrero, gorro, corona...",
+          "dif": "dificil"
+        },
+        {
+          "val": "Personajes con tatuajes",
+          "dif": "dificil"
+        }
       ],
       "Color": [
-        {"val": "Personajes con pelo blanco", "dif": "media"}
+        {
+          "val": "Personajes con pelo blanco",
+          "dif": "media"
+        }
       ],
       "Espadas": [
-        {"val": "Poseedores de una espada Ryo Wazamono", "dif": "dificil"}
+        {
+          "val": "Poseedores de una espada Ryo Wazamono",
+          "dif": "dificil"
+        }
       ]
     }
   },
@@ -17722,17 +18268,32 @@
     "img": "imagenes/Banchi.webp",
     "tags": {
       "Banda": [
-        {"val": "Agentes de Baroque Works", "dif": "facil"}
+        {
+          "val": "Agentes de Baroque Works",
+          "dif": "media"
+        }
       ],
       "Origen": [
-        {"val": "Origen: West Blue", "dif": "dificil"}
+        {
+          "val": "Origen: West Blue",
+          "dif": "dificil"
+        }
       ],
       "Raza": [
-        {"val": "Animales", "dif": "facil"}
+        {
+          "val": "Animales",
+          "dif": "facil"
+        }
       ],
       "Marcas": [
-        {"val": "Personajes que fuman", "dif": "dificil"},
-        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+        {
+          "val": "Personajes que fuman",
+          "dif": "dificil"
+        },
+        {
+          "val": "Personajes que han llevado sombrero, gorro, corona...",
+          "dif": "dificil"
+        }
       ]
     }
   },
@@ -19813,6 +20374,179 @@
       "Marcas": [
         {
           "val": "Personajes con tatuajes",
+          "dif": "dificil"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pudding_pudding",
+    "name": "Pudding Pudding",
+    "img": "imagenes/PuddingPudding.webp",
+    "tags": {
+      "Banda": [
+        {
+          "val": "Marines",
+          "dif": "facil"
+        }
+      ],
+      "Estado": [
+        {
+          "val": "Personajes fallecidos",
+          "dif": "media"
+        }
+      ],
+      "Origen": [
+        {
+          "val": "Origen: East Blue",
+          "dif": "dificil"
+        }
+      ],
+      "Color": [
+        {
+          "val": "Personajes con pelo morado",
+          "dif": "media"
+        }
+      ]
+    }
+  },
+  {
+    "id": "shioyaki",
+    "name": "Shioyaki",
+    "img": "imagenes/Shioyaki.webp",
+    "tags": {
+      "Banda": [
+        {
+          "val": "Piratas de Arlong",
+          "dif": "media"
+        }
+      ],
+      "Origen": [
+        {
+          "val": "Origen: Grand Line",
+          "dif": "dificil"
+        }
+      ],
+      "Raza": [
+        {
+          "val": "Gyojins",
+          "dif": "facil"
+        }
+      ],
+      "Marcas": [
+        {
+          "val": "Personajes con tatuajes",
+          "dif": "dificil"
+        }
+      ],
+      "Color": [
+        {
+          "val": "Personajes con pelo moreno",
+          "dif": "media"
+        },
+        {
+          "val": "Personajes con piel rosa",
+          "dif": "media"
+        }
+      ]
+    }
+  },
+  {
+    "id": "kaneshiro",
+    "name": "Kaneshiro",
+    "img": "imagenes/Kaneshiro.webp",
+    "tags": {
+      "Banda": [
+        {
+          "val": "Piratas de Arlong",
+          "dif": "media"
+        },
+        {
+          "val": "Piratas del Sol",
+          "dif": "media"
+        }
+      ],
+      "Origen": [
+        {
+          "val": "Origen: Grand Line",
+          "dif": "dificil"
+        }
+      ],
+      "Raza": [
+        {
+          "val": "Gyojins",
+          "dif": "facil"
+        }
+      ],
+      "Marcas": [
+        {
+          "val": "Personajes con tatuajes",
+          "dif": "dificil"
+        }
+      ],
+      "Color": [
+        {
+          "val": "Personajes con pelo azul",
+          "dif": "media"
+        },
+        {
+          "val": "Personajes con piel rosa",
+          "dif": "media"
+        }
+      ]
+    }
+  },
+  {
+    "id": "mr_mellow",
+    "name": "Mr. Mellow",
+    "img": "imagenes/MrMellow.webp",
+    "tags": {
+      "Banda": [
+        {
+          "val": "Agentes de Baroque Works",
+          "dif": "media"
+        }
+      ],
+      "Marcas": [
+        {
+          "val": "Personajes que han llevado sombrero, gorro, corona...",
+          "dif": "dificil"
+        }
+      ],
+      "Color": [
+        {
+          "val": "Personajes con pelo moreno",
+          "dif": "media"
+        }
+      ]
+    }
+  },
+  {
+    "id": "miss_catherina",
+    "name": "Miss Catherina",
+    "img": "imagenes/MissCatherina.webp",
+    "tags": {
+      "Banda": [
+        {
+          "val": "Agentes de Baroque Works",
+          "dif": "media"
+        }
+      ],
+      "Origen": [
+        {
+          "val": "Origen: East Blue",
+          "dif": "dificil"
+        }
+      ],
+      "Especialidad": [
+        {
+          "val": "Espadachines",
+          "dif": "dificil"
+        }
+      ],
+      "Marcas": [
+        {
+          "val": "Personajes que fuman",
           "dif": "dificil"
         }
       ]
