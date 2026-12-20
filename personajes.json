@@ -1604,44 +1604,84 @@
     "img": "imagenes/King.webp",
     "tags": {
       "Banda": [
-        {"val": "Piratas Bestia", "dif": "media"}
+        {
+          "val": "Piratas Bestia",
+          "dif": "media"
+        }
       ],
       "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"}
+        {
+          "val": "Origen: Grand Line",
+          "dif": "dificil"
+        }
       ],
       "Haki": [
-        {"val": "Usuarios de haki de armadura", "dif": "dificil"},
-        {"val": "Usuarios de haki de observación", "dif": "dificil"}
+        {
+          "val": "Usuarios de haki de armadura",
+          "dif": "dificil"
+        },
+        {
+          "val": "Usuarios de haki de observación",
+          "dif": "dificil"
+        }
       ],
       "Fruta": [
-        {"val": "Fruta del diablo: Zoan prehistórica", "dif": "dificil"}
+        {
+          "val": "Fruta del diablo: Zoan prehistórica",
+          "dif": "dificil"
+        }
       ],
       "Raza": [
-        {"val": "Lunarian", "dif": "media"}
+        {
+          "val": "Lunarian",
+          "dif": "media"
+        }
       ],
       "Recompensa": [
-        {"val": "Recompensa: entre mil millones y menos de tres mil millones", "dif": "dificil"}
+        {
+          "val": "Recompensa: entre mil millones y menos de tres mil millones",
+          "dif": "dificil"
+        }
       ],
       "Marcas": [
-        {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"},
-        {"val": "Personajes con alas", "dif": "dificil"},
-        {"val": "Personajes con tatuajes", "dif": "dificil"}
+        {
+          "val": "Personajes que han usado máscara o antifaz",
+          "dif": "dificil"
+        },
+        {
+          "val": "Personajes con alas",
+          "dif": "dificil"
+        },
+        {
+          "val": "Personajes con tatuajes",
+          "dif": "dificil"
+        }
       ],
       "Especialidad": [
-        {"val": "Espadachines", "dif": "dificil"}
+        {
+          "val": "Espadachines",
+          "dif": "dificil"
+        }
       ],
       "Peleas": [
-        {"val": "Peleas de Zoro", "dif": "dificil"}
+        {
+          "val": "Peleas de Zoro",
+          "dif": "dificil"
+        }
       ],
       "Color": [
-        {"val": "Personajes con pelo blanco", "dif": "media"}
+        {
+          "val": "Personajes con pelo blanco",
+          "dif": "media"
+        }
       ]
     },
     "imgAlt": {
       "Color: Personajes con pelo blanco": "imagenes/KingLunarian.webp",
       "Raza: Lunarian": "imagenes/KingLunarian.webp",
       "Marcas: Personajes con alas": "imagenes/KingLunarian.webp",
-      "Marcas: Personajes con tatuajes": "imagenes/KingLunarian.webp"
+      "Marcas: Personajes con tatuajes": "imagenes/KingLunarian.webp",
+      "Fruta: Fruta del diablo: Zoan prehistórica": "imagenes/KingZoan.webp"
     }
   },
   {
@@ -6665,34 +6705,82 @@
     "img": "imagenes/Inuarashi.webp",
     "tags": {
       "Banda": [
-        {"val": "Piratas de Roger", "dif": "media"},
-        {"val": "Piratas de Barbablanca", "dif": "media"}
+        {
+          "val": "Piratas de Roger",
+          "dif": "media"
+        },
+        {
+          "val": "Piratas de Barbablanca",
+          "dif": "media"
+        }
       ],
       "Titulo": [
-        {"val": "Vainas Rojas", "dif": "facil"}
+        {
+          "val": "Vainas Rojas",
+          "dif": "facil"
+        }
       ],
       "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"}
+        {
+          "val": "Origen: Grand Line",
+          "dif": "dificil"
+        }
       ],
       "Haki": [
-        {"val": "Usuarios de haki de armadura", "dif": "dificil"},
-        {"val": "Usuarios de haki de observación", "dif": "dificil"}
+        {
+          "val": "Usuarios de haki de armadura",
+          "dif": "dificil"
+        },
+        {
+          "val": "Usuarios de haki de observación",
+          "dif": "dificil"
+        }
       ],
       "Especialidad": [
-        {"val": "Espadachines", "dif": "dificil"},
-        {"val": "Samurais", "dif": "dificil"}
+        {
+          "val": "Espadachines",
+          "dif": "dificil"
+        },
+        {
+          "val": "Samurais",
+          "dif": "dificil"
+        }
       ],
       "Raza": [
-        {"val": "Minks", "dif": "facil"}
+        {
+          "val": "Minks",
+          "dif": "facil"
+        }
       ],
       "Marcas": [
-        {"val": "Personajes con tatuajes", "dif": "dificil"},
-        {"val": "Personajes con cicatrices", "dif": "dificil"},
-        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+        {
+          "val": "Personajes con tatuajes",
+          "dif": "dificil"
+        },
+        {
+          "val": "Personajes con cicatrices",
+          "dif": "dificil"
+        },
+        {
+          "val": "Personajes que han llevado sombrero, gorro, corona...",
+          "dif": "dificil"
+        }
       ],
       "Color": [
-        {"val": "Personajes con pelo castaño", "dif": "media"}
+        {
+          "val": "Personajes con pelo castaño",
+          "dif": "media"
+        },
+        {
+          "val": "Personajes con pelo blanco",
+          "dif": "media"
+        }
       ]
+    },
+    "imgAlt": {
+      "Banda: Piratas de Barbablanca": "imagenes/InuarashiAlt.webp",
+      "Banda: Piratas de Roger": "imagenes/InuarashiAlt.webp",
+      "Color: Personajes con pelo blanco": "imagenes/InuarashiBlanco.webp"
     }
   },
   {
@@ -6942,34 +7030,82 @@
     "img": "imagenes/Nekomamushi.webp",
     "tags": {
       "Banda": [
-        {"val": "Piratas de Roger", "dif": "media"},
-        {"val": "Piratas de Barbablanca", "dif": "media"}
+        {
+          "val": "Piratas de Roger",
+          "dif": "media"
+        },
+        {
+          "val": "Piratas de Barbablanca",
+          "dif": "media"
+        }
       ],
       "Titulo": [
-        {"val": "Vainas Rojas", "dif": "facil"}
+        {
+          "val": "Vainas Rojas",
+          "dif": "facil"
+        }
       ],
       "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"}
+        {
+          "val": "Origen: Grand Line",
+          "dif": "dificil"
+        }
       ],
       "Haki": [
-        {"val": "Usuarios de haki de armadura", "dif": "dificil"},
-        {"val": "Usuarios de haki de observación", "dif": "dificil"}
+        {
+          "val": "Usuarios de haki de armadura",
+          "dif": "dificil"
+        },
+        {
+          "val": "Usuarios de haki de observación",
+          "dif": "dificil"
+        }
       ],
       "Raza": [
-        {"val": "Minks", "dif": "facil"},
-        {"val": "Cyborgs", "dif": "media"}
+        {
+          "val": "Minks",
+          "dif": "facil"
+        },
+        {
+          "val": "Cyborgs",
+          "dif": "media"
+        }
       ],
       "Marcas": [
-        {"val": "Personajes con tatuajes", "dif": "dificil"},
-        {"val": "Personajes con cicatrices", "dif": "dificil"},
-        {"val": "Personajes que fuman", "dif": "dificil"}
+        {
+          "val": "Personajes con tatuajes",
+          "dif": "dificil"
+        },
+        {
+          "val": "Personajes con cicatrices",
+          "dif": "dificil"
+        },
+        {
+          "val": "Personajes que fuman",
+          "dif": "dificil"
+        }
       ],
       "Especialidad": [
-        {"val": "Yakuzas", "dif": "dificil"}
+        {
+          "val": "Yakuzas",
+          "dif": "dificil"
+        }
       ],
       "Color": [
-        {"val": "Personajes con pelo rubio", "dif": "media"}
+        {
+          "val": "Personajes con pelo rubio",
+          "dif": "media"
+        },
+        {
+          "val": "Personajes con pelo blanco",
+          "dif": "media"
+        }
       ]
+    },
+    "imgAlt": {
+      "Banda: Piratas de Barbablanca": "imagenes/NekomamushiAlt.webp",
+      "Banda: Piratas de Roger": "imagenes/NekomamushiAlt.webp",
+      "Color: Personajes con pelo blanco": "imagenes/NekomamushiBlanco.webp"
     }
   },
   {
@@ -7083,6 +7219,9 @@
       "Color": [
         {"val": "Personajes con pelo rosa", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Banda: Piratas de Thriller Bark": "imagenes/PeronaThrillerBark.webp"
     }
   },
   {
@@ -7255,8 +7394,12 @@
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
       ],
       "Color": [
-        {"val": "Personajes con pelo rojo", "dif": "media"}
+        {"val": "Personajes con pelo rojo", "dif": "media"},
+        {"val": "Personajes con pelo blanco", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Color: Personajes con pelo blanco": "imagenes/ShishilianBlanco.webp"
     }
   },
   {
@@ -18960,6 +19103,419 @@
     "tags": {
       "Recompensa": [
         {"val": "Recompensa: tres mil millones o más", "dif": "dificil"}
+      ]
+    }
+  },
+  {
+    "id": "roddy",
+    "name": "Roddy",
+    "img": "imagenes/Roddy.webp",
+    "tags": {
+      "Origen": [
+        {
+          "val": "Origen: Grand Line",
+          "dif": "dificil"
+        }
+      ],
+      "Especialidad": [
+        {
+          "val": "Espadachines",
+          "dif": "dificil"
+        }
+      ],
+      "Raza": [
+        {
+          "val": "Minks",
+          "dif": "facil"
+        }
+      ],
+      "Marcas": [
+        {
+          "val": "Personajes con cuernos",
+          "dif": "dificil"
+        }
+      ],
+      "Color": [
+        {
+          "val": "Personajes con pelo castaño",
+          "dif": "media"
+        },
+        {
+          "val": "Personajes con pelo blanco",
+          "dif": "media"
+        }
+      ]
+    },
+    "imgAlt": {
+      "Color: Personajes con pelo blanco": "imagenes/RoddyBlanco.webp"
+    }
+  },
+  {
+    "id": "blackback",
+    "name": "Blackback",
+    "img": "imagenes/Blackback.webp",
+    "tags": {
+      "Origen": [
+        {
+          "val": "Origen: Grand Line",
+          "dif": "dificil"
+        }
+      ],
+      "Raza": [
+        {
+          "val": "Minks",
+          "dif": "facil"
+        }
+      ],
+      "Color": [
+        {
+          "val": "Personajes con pelo moreno",
+          "dif": "media"
+        },
+        {
+          "val": "Personajes con pelo blanco",
+          "dif": "media"
+        }
+      ]
+    },
+    "imgAlt": {
+      "Color: Personajes con pelo blanco": "imagenes/BlackbackBlanco.webp"
+    }
+  },
+  {
+    "id": "concelot",
+    "name": "Concelot",
+    "img": "imagenes/Concelot.webp",
+    "tags": {
+      "Origen": [
+        {
+          "val": "Origen: Grand Line",
+          "dif": "dificil"
+        }
+      ],
+      "Especialidad": [
+        {
+          "val": "Espadachines",
+          "dif": "dificil"
+        }
+      ],
+      "Raza": [
+        {
+          "val": "Minks",
+          "dif": "facil"
+        }
+      ],
+      "Marcas": [
+        {
+          "val": "Personajes que han llevado sombrero, gorro, corona...",
+          "dif": "dificil"
+        }
+      ],
+      "Color": [
+        {
+          "val": "Personajes con pelo castaño",
+          "dif": "media"
+        },
+        {
+          "val": "Personajes con pelo blanco",
+          "dif": "media"
+        }
+      ]
+    },
+    "imgAlt": {
+      "Color: Personajes con pelo blanco": "imagenes/ConcelotBlanco.webp"
+    }
+  },
+  {
+    "id": "giovanni",
+    "name": "Giovanni",
+    "img": "imagenes/Giovanni.webp",
+    "tags": {
+      "Origen": [
+        {
+          "val": "Origen: Grand Line",
+          "dif": "dificil"
+        }
+      ],
+      "Especialidad": [
+        {
+          "val": "Espadachines",
+          "dif": "dificil"
+        }
+      ],
+      "Raza": [
+        {
+          "val": "Minks",
+          "dif": "facil"
+        }
+      ],
+      "Marcas": [
+        {
+          "val": "Personajes que han llevado sombrero, gorro, corona...",
+          "dif": "dificil"
+        }
+      ],
+      "Color": [
+        {
+          "val": "Personajes con pelo rubio",
+          "dif": "media"
+        },
+        {
+          "val": "Personajes con pelo blanco",
+          "dif": "media"
+        }
+      ]
+    },
+    "imgAlt": {
+      "Color: Personajes con pelo blanco": "imagenes/GiovanniBlanco.webp"
+    }
+  },
+  {
+    "id": "millet_pine",
+    "name": "Millet Pine",
+    "img": "imagenes/MilletPine.webp",
+    "tags": {
+      "Banda": [
+        {
+          "val": "Piratas de Roger",
+          "dif": "media"
+        }
+      ],
+      "Marcas": [
+        {
+          "val": "Personajes con cuernos",
+          "dif": "dificil"
+        },
+        {
+          "val": "Personajes que han llevado sombrero, gorro, corona...",
+          "dif": "dificil"
+        }
+      ],
+      "Color": [
+        {
+          "val": "Personajes con pelo moreno",
+          "dif": "media"
+        }
+      ]
+    }
+  },
+  {
+    "id": "erio",
+    "name": "Erio",
+    "img": "imagenes/Erio.webp",
+    "tags": {
+      "Banda": [
+        {
+          "val": "Piratas de Roger",
+          "dif": "media"
+        }
+      ],
+      "Especialidad": [
+        {
+          "val": "Tiradores",
+          "dif": "dificil"
+        }
+      ],
+      "Marcas": [
+        {
+          "val": "Personajes que han llevado sombrero, gorro, corona...",
+          "dif": "dificil"
+        }
+      ],
+      "Color": [
+        {
+          "val": "Personajes con pelo azul",
+          "dif": "media"
+        }
+      ]
+    }
+  },
+  {
+    "id": "spencer",
+    "name": "Spencer",
+    "img": "imagenes/Spencer.webp",
+    "tags": {
+      "Banda": [
+        {
+          "val": "Piratas de Roger",
+          "dif": "media"
+        }
+      ],
+      "Especialidad": [
+        {
+          "val": "Espadachines",
+          "dif": "dificil"
+        },
+        {
+          "val": "Tiradores",
+          "dif": "dificil"
+        }
+      ],
+      "Color": [
+        {
+          "val": "Personajes con pelo rojo",
+          "dif": "media"
+        }
+      ]
+    }
+  },
+  {
+    "id": "petermoo",
+    "name": "Petermoo",
+    "img": "imagenes/Petermoo.webp",
+    "tags": {
+      "Banda": [
+        {
+          "val": "Piratas de Roger",
+          "dif": "media"
+        }
+      ],
+      "Especialidad": [
+        {
+          "val": "Tiradores",
+          "dif": "dificil"
+        }
+      ],
+      "Marcas": [
+        {
+          "val": "Personajes que han llevado sombrero, gorro, corona...",
+          "dif": "dificil"
+        }
+      ],
+      "Color": [
+        {
+          "val": "Personajes con pelo rubio",
+          "dif": "media"
+        }
+      ]
+    }
+  },
+  {
+    "id": "jacksonbanner",
+    "name": "Jacksonbanner",
+    "img": "imagenes/Jacksonbanner.webp",
+    "tags": {
+      "Banda": [
+        {
+          "val": "Piratas de Roger",
+          "dif": "media"
+        }
+      ],
+      "Especialidad": [
+        {
+          "val": "Espadachines",
+          "dif": "dificil"
+        },
+        {
+          "val": "Músicos",
+          "dif": "dificil"
+        }
+      ],
+      "Color": [
+        {
+          "val": "Personajes con pelo rubio",
+          "dif": "media"
+        }
+      ]
+    }
+  },
+  {
+    "id": "blumarine",
+    "name": "Blumarine",
+    "img": "imagenes/Blumarine.webp",
+    "tags": {
+      "Banda": [
+        {
+          "val": "Piratas de Roger",
+          "dif": "media"
+        }
+      ],
+      "Especialidad": [
+        {
+          "val": "Carpinteros",
+          "dif": "dificil"
+        }
+      ]
+    }
+  },
+  {
+    "id": "taro",
+    "name": "Taro",
+    "img": "imagenes/Taro.webp",
+    "tags": {
+      "Banda": [
+        {
+          "val": "Piratas de Roger",
+          "dif": "media"
+        }
+      ],
+      "Especialidad": [
+        {
+          "val": "Espadachines",
+          "dif": "dificil"
+        }
+      ],
+      "Marcas": [
+        {
+          "val": "Personajes con gafas",
+          "dif": "dificil"
+        }
+      ],
+      "Color": [
+        {
+          "val": "Personajes con pelo rubio",
+          "dif": "media"
+        }
+      ]
+    }
+  },
+  {
+    "id": "mr_momora",
+    "name": "Mr. Momora",
+    "img": "imagenes/MrMomora.webp",
+    "tags": {
+      "Banda": [
+        {
+          "val": "Piratas de Roger",
+          "dif": "media"
+        }
+      ],
+      "Marcas": [
+        {
+          "val": "Personajes que han llevado sombrero, gorro, corona...",
+          "dif": "dificil"
+        }
+      ],
+      "Color": [
+        {
+          "val": "Personajes con pelo rosa",
+          "dif": "media"
+        }
+      ]
+    }
+  },
+  {
+    "id": "bankuro",
+    "name": "Bankuro",
+    "img": "imagenes/Bankuro.webp",
+    "tags": {
+      "Banda": [
+        {
+          "val": "Piratas de Roger",
+          "dif": "media"
+        }
+      ],
+      "Marcas": [
+        {
+          "val": "Personajes con cuernos",
+          "dif": "dificil"
+        }
+      ],
+      "Color": [
+        {
+          "val": "Personajes con pelo blanco",
+          "dif": "media"
+        }
       ]
     }
   }
