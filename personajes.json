@@ -71,40 +71,94 @@
     "img": "imagenes/Zoro.webp",
     "tags": {
       "Banda": [
-        {"val": "Banda: Sombrero de Paja", "dif": "facil"},
-        {"val": "Banda: Sombrero de Paja", "dif": "media"}
+        {
+          "val": "Banda: Sombrero de Paja",
+          "dif": "facil"
+        },
+        {
+          "val": "Banda: Sombrero de Paja",
+          "dif": "media"
+        }
       ],
       "Titulo": [
-        {"val": "Supernovas", "dif": "facil"},
-        {"val": "Cazarrecompensas", "dif": "media"}
+        {
+          "val": "Supernovas",
+          "dif": "facil"
+        },
+        {
+          "val": "Cazarrecompensas",
+          "dif": "media"
+        }
       ],
       "Origen": [
-        {"val": "Origen: East Blue", "dif": "facil"}
+        {
+          "val": "Origen: East Blue",
+          "dif": "facil"
+        }
       ],
       "Haki": [
-        {"val": "Usuarios de haki del conquistador", "dif": "dificil"},
-        {"val": "Usuarios de haki de armadura", "dif": "dificil"},
-        {"val": "Usuarios de haki de observación", "dif": "dificil"}
+        {
+          "val": "Usuarios de haki del conquistador",
+          "dif": "dificil"
+        },
+        {
+          "val": "Usuarios de haki de armadura",
+          "dif": "dificil"
+        },
+        {
+          "val": "Usuarios de haki de observación",
+          "dif": "dificil"
+        }
       ],
       "Especialidad": [
-        {"val": "Espadachines", "dif": "dificil"}
+        {
+          "val": "Espadachines",
+          "dif": "dificil"
+        }
       ],
       "Recompensa": [
-        {"val": "Recompensa: entre mil millones y menos de tres mil millones", "dif": "dificil"}
+        {
+          "val": "Recompensa: entre mil millones y menos de tres mil millones",
+          "dif": "dificil"
+        }
       ],
       "Marcas": [
-        {"val": "Personajes con cicatrices", "dif": "dificil"},
-        {"val": "Personajes a los que Moriah robó su sombra", "dif": "dificil"}
+        {
+          "val": "Personajes con cicatrices",
+          "dif": "dificil"
+        },
+        {
+          "val": "Personajes a los que Moriah robó su sombra",
+          "dif": "dificil"
+        }
       ],
       "Color": [
-        {"val": "Personajes con pelo verde", "dif": "media"}
+        {
+          "val": "Personajes con pelo verde",
+          "dif": "media"
+        }
       ],
       "Espadas": [
-        {"val": "Poseedores de una espada O Wazamono", "dif": "dificil"},
-        {"val": "Poseedores de una espada Ryo Wazamono", "dif": "dificil"}
+        {
+          "val": "Poseedores de una espada O Wazamono",
+          "dif": "dificil"
+        },
+        {
+          "val": "Poseedores de una espada Ryo Wazamono",
+          "dif": "dificil"
+        }
       ],
       "Inventos": [
-        {"val": "Partes del Pirate Docking Six", "dif": "media"}
+        {
+          "val": "Partes del Pirate Docking Six",
+          "dif": "media"
+        }
+      ],
+      "Afiliacion": [
+        {
+          "val": "Familia Shimotsuki",
+          "dif": "media"
+        }
       ]
     },
     "imgAlt": {
@@ -5892,13 +5946,28 @@
     "img": "imagenes/Monster.webp",
     "tags": {
       "Banda": [
-        {"val": "Piratas del Pelirrojo", "dif": "media"}
+        {
+          "val": "Piratas del Pelirrojo",
+          "dif": "media"
+        }
+      ],
+      "Origen": [
+        {
+          "val": "Origen: East Blue",
+          "dif": "dificil"
+        }
       ],
       "Raza": [
-        {"val": "Animales", "dif": "facil"}
+        {
+          "val": "Animales",
+          "dif": "facil"
+        }
       ],
       "Color": [
-        {"val": "Personajes con pelo castaño", "dif": "media"}
+        {
+          "val": "Personajes con pelo castaño",
+          "dif": "media"
+        }
       ]
     }
   },
@@ -9749,20 +9818,44 @@
     "img": "imagenes/YasuieShimotsuki.webp",
     "tags": {
       "Fruta": [
-        {"val": "Fruta del diablo: SMILE defectuosa", "dif": "facil"}
+        {
+          "val": "Fruta del diablo: SMILE defectuosa",
+          "dif": "facil"
+        }
       ],
       "Estado": [
-        {"val": "Personajes fallecidos", "dif": "media"}
+        {
+          "val": "Personajes fallecidos",
+          "dif": "media"
+        }
       ],
       "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"},
-        {"val": "Origen: Wano", "dif": "facil"}
+        {
+          "val": "Origen: Grand Line",
+          "dif": "dificil"
+        },
+        {
+          "val": "Origen: Wano",
+          "dif": "facil"
+        }
       ],
       "SMILE": [
-        {"val": "Consumidores de una fruta del diablo artificial", "dif": "media"}
+        {
+          "val": "Consumidores de una fruta del diablo artificial",
+          "dif": "media"
+        }
       ],
       "Marcas": [
-        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+        {
+          "val": "Personajes que han llevado sombrero, gorro, corona...",
+          "dif": "dificil"
+        }
+      ],
+      "Afiliacion": [
+        {
+          "val": "Familia Shimotsuki",
+          "dif": "media"
+        }
       ]
     }
   },
@@ -14101,31 +14194,70 @@
     "img": "imagenes/Ryuma.webp",
     "tags": {
       "Banda": [
-        {"val": "Piratas de Thriller Bark", "dif": "facil"},
-        {"val": "Piratas de Thriller Bark", "dif": "media"}
+        {
+          "val": "Piratas de Thriller Bark",
+          "dif": "facil"
+        },
+        {
+          "val": "Piratas de Thriller Bark",
+          "dif": "media"
+        }
       ],
       "Marcas": [
-        {"val": "Personajes con cicatrices", "dif": "dificil"}
+        {
+          "val": "Personajes con cicatrices",
+          "dif": "dificil"
+        }
       ],
       "Especialidad": [
-        {"val": "Espadachines", "dif": "dificil"}
+        {
+          "val": "Espadachines",
+          "dif": "dificil"
+        }
       ],
       "Raza": [
-        {"val": "Zombies", "dif": "facil"},
-        {"val": "Zombies", "dif": "dificil"}
+        {
+          "val": "Zombies",
+          "dif": "facil"
+        },
+        {
+          "val": "Zombies",
+          "dif": "dificil"
+        }
       ],
       "Peleas": [
-        {"val": "Peleas de Zoro", "dif": "dificil"}
+        {
+          "val": "Peleas de Zoro",
+          "dif": "dificil"
+        }
       ],
       "Origen": [
-        {"val": "Origen: Wano", "dif": "facil"}
+        {
+          "val": "Origen: Wano",
+          "dif": "facil"
+        }
       ],
       "Color": [
-        {"val": "Personajes con pelo blanco", "dif": "media"},
-        {"val": "Personajes con pelo moreno", "dif": "media"}
+        {
+          "val": "Personajes con pelo blanco",
+          "dif": "media"
+        },
+        {
+          "val": "Personajes con pelo moreno",
+          "dif": "media"
+        }
       ],
       "Espadas": [
-        {"val": "Poseedores de una espada O Wazamono", "dif": "dificil"}
+        {
+          "val": "Poseedores de una espada O Wazamono",
+          "dif": "dificil"
+        }
+      ],
+      "Afiliacion": [
+        {
+          "val": "Familia Shimotsuki",
+          "dif": "media"
+        }
       ]
     },
     "imgAlt": {
@@ -16698,23 +16830,44 @@
   },
   {
     "id": "kuina",
-    "name": "Kuina",
+    "name": "Shimotsuki Kuina",
     "img": "imagenes/Kuina.webp",
     "tags": {
       "Origen": [
-        {"val": "Origen: East Blue", "dif": "dificil"}
+        {
+          "val": "Origen: East Blue",
+          "dif": "dificil"
+        }
       ],
       "Estado": [
-        {"val": "Personajes fallecidos", "dif": "media"}
+        {
+          "val": "Personajes fallecidos",
+          "dif": "media"
+        }
       ],
       "Edad": [
-        {"val": "Menores de edad", "dif": "media"}
+        {
+          "val": "Menores de edad",
+          "dif": "media"
+        }
       ],
       "Color": [
-        {"val": "Personajes con pelo moreno", "dif": "media"}
+        {
+          "val": "Personajes con pelo moreno",
+          "dif": "media"
+        }
       ],
       "Espadas": [
-        {"val": "Poseedores de una espada O Wazamono", "dif": "dificil"}
+        {
+          "val": "Poseedores de una espada O Wazamono",
+          "dif": "dificil"
+        }
+      ],
+      "Afiliacion": [
+        {
+          "val": "Familia Shimotsuki",
+          "dif": "media"
+        }
       ]
     }
   },
@@ -19514,6 +19667,146 @@
       "Color": [
         {
           "val": "Personajes con pelo blanco",
+          "dif": "media"
+        }
+      ]
+    }
+  },
+  {
+    "id": "senor_de_la_costa",
+    "name": "Señor de la Costa",
+    "img": "imagenes/SenorDeLaCosta.webp",
+    "tags": {
+      "Origen": [
+        {
+          "val": "Origen: East Blue",
+          "dif": "dificil"
+        },
+        {
+          "val": "Origen: Reino de Goa",
+          "dif": "media"
+        }
+      ],
+      "Raza": [
+        {
+          "val": "Animales",
+          "dif": "facil"
+        }
+      ]
+    }
+  },
+  {
+    "id": "shimotsuki_koushirou",
+    "name": "Shimotsuki Koushirou",
+    "img": "imagenes/ShimotsukiKoushirou.webp",
+    "tags": {
+      "Afiliacion": [
+        {
+          "val": "Familia Shimotsuki",
+          "dif": "media"
+        }
+      ],
+      "Origen": [
+        {
+          "val": "Origen: East Blue",
+          "dif": "dificil"
+        }
+      ],
+      "Especialidad": [
+        {
+          "val": "Espadachines",
+          "dif": "dificil"
+        }
+      ],
+      "Marcas": [
+        {
+          "val": "Personajes con gafas",
+          "dif": "dificil"
+        }
+      ],
+      "Color": [
+        {
+          "val": "Personajes con pelo moreno",
+          "dif": "media"
+        }
+      ]
+    }
+  },
+  {
+    "id": "shimotsuki_kozaburo",
+    "name": "Shimotsuki Kozaburo",
+    "img": "imagenes/ShimotsukiKozaburo.webp",
+    "tags": {
+      "Afiliacion": [
+        {
+          "val": "Familia Shimotsuki",
+          "dif": "media"
+        }
+      ],
+      "Origen": [
+        {
+          "val": "Origen: Wano",
+          "dif": "facil"
+        }
+      ],
+      "Estado": [
+        {
+          "val": "Personajes fallecidos",
+          "dif": "media"
+        }
+      ],
+      "Especialidad": [
+        {
+          "val": "Espadachines",
+          "dif": "dificil"
+        }
+      ],
+      "Marcas": [
+        {
+          "val": "Personajes que fuman",
+          "dif": "dificil"
+        }
+      ],
+      "Color": [
+        {
+          "val": "Personajes con pelo blanco",
+          "dif": "media"
+        }
+      ]
+    }
+  },
+  {
+    "id": "shimotsuki_ushimaru",
+    "name": "Shimotsuki Ushimaru",
+    "img": "imagenes/ShimotsukiUshimaru.webp",
+    "tags": {
+      "Afiliacion": [
+        {
+          "val": "Familia Shimotsuki",
+          "dif": "media"
+        }
+      ],
+      "Origen": [
+        {
+          "val": "Origen: Wano",
+          "dif": "facil"
+        }
+      ],
+      "Estado": [
+        {
+          "val": "Personajes fallecidos",
+          "dif": "media"
+        }
+      ],
+      "Especialidad": [
+        {
+          "val": "Espadachines",
+          "dif": "dificil"
+        }
+      ],
+      "Color": [
+        {
+          "val": "Personajes con pelo azul",
           "dif": "media"
         }
       ]
