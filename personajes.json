@@ -19809,6 +19809,12 @@
           "val": "Personajes con pelo azul",
           "dif": "media"
         }
+      ],
+      "Marcas": [
+        {
+          "val": "Personajes con tatuajes",
+          "dif": "dificil"
+        }
       ]
     }
   }
