@@ -2441,18 +2441,28 @@
   // conexión) y la partida ya había arrancado como invitado, guardar el tablero vacío pisaba la
   // racha real de la cuenta.
   let infiniteCloudSyncedFor = null;
+  // Última copia conocida del progreso de Infinito en la nube (solo válida si infiniteCloudSyncedFor
+  // es la cuenta actual). Se actualiza en cada guardado/borrado, para que volver a pulsar Infinito
+  // no tenga que esperar a Firestore cada vez: el progreso ya lo tenemos aquí, al instante.
+  let infiniteCloudCache = null;
 
   async function saveInfiniteStateCloud(state) {
     if (!currentUser || infiniteCloudSyncedFor !== currentUser.uid) return;
     try {
+      infiniteCloudCache = JSON.parse(JSON.stringify(state));
       await db.collection("users").doc(currentUser.uid).set({ infiniteState: state }, { merge: true });
     } catch (e) {
       console.error("No se pudo guardar el progreso en la nube:", e);
     }
   }
 
-  async function loadInfiniteStateCloud() {
+  async function loadInfiniteStateCloud(useCache) {
     if (!currentUser) return { state: null, timedOut: false };
+    // Con caché (solo al volver a pulsar Infinito): si en esta sesión ya hemos leído o guardado
+    // el progreso de esta cuenta, lo usamos directamente, sin esperar a Firestore.
+    if (useCache && infiniteCloudSyncedFor === currentUser.uid) {
+      return { state: infiniteCloudCache ? JSON.parse(JSON.stringify(infiniteCloudCache)) : null, timedOut: false };
+    }
     try {
       // Sin límite de tiempo artificial a propósito: mejor esperar de verdad a la respuesta
       // (aunque tarde) que dar por perdido tu progreso solo porque la conexión iba lenta ese
@@ -2461,6 +2471,7 @@
       const snap = await db.collection("users").doc(currentUser.uid).get();
       const state = snap.exists && snap.data().infiniteState ? snap.data().infiniteState : null;
       infiniteCloudSyncedFor = currentUser.uid;
+      infiniteCloudCache = state ? JSON.parse(JSON.stringify(state)) : null;
       return { state, timedOut: false };
     } catch (e) {
       console.error("No se pudo cargar el progreso de la nube:", e);
@@ -2471,6 +2482,7 @@
   async function clearInfiniteStateCloud() {
     if (!currentUser || infiniteCloudSyncedFor !== currentUser.uid) return;
     try {
+      infiniteCloudCache = null;
       await db.collection("users").doc(currentUser.uid).set(
         { infiniteState: firebase.firestore.FieldValue.delete() }, { merge: true }
       );
@@ -2498,9 +2510,9 @@
     }
   }
 
-  async function loadInfiniteState() {
+  async function loadInfiniteState(useCache) {
     if (!currentUser) return { state: loadInfiniteStateLocal(), timedOut: false };
-    return await loadInfiniteStateCloud();
+    return await loadInfiniteStateCloud(useCache);
   }
 
   function clearInfiniteStorage() {
@@ -7241,7 +7253,7 @@
       event.target.classList.add('active');
 
       showBoardLoading("Cargando tu partida de Infinito…");
-      const { state: saved, timedOut } = await loadInfiniteState();
+      const { state: saved, timedOut } = await loadInfiniteState(true);
 
       if (myRequestId !== difficultySwitchRequestId) {
         // Mientras esperábamos, ya se ha pedido otra dificultad distinta más reciente — no
@@ -9374,7 +9386,7 @@
   // siempre "img". Se busca en "database" por id por si el objeto viene de una partida guardada
   // antes de que existiera "imgAlt".
   function getSolvedAlt(item, groupName) {
-    const full = (item && item.imgAlt) ? item : database.find(c => c.id === (item && item.id));
+    const full = database.find(c => c.id === (item && item.id)) || item;
     let alt = full && full.imgAlt && full.imgAlt[groupName];
     // "alt" puede ser solo la ruta de la foto, o { img, name } si además cambia el nombre.
     if (typeof alt === "string") alt = { img: alt };
