@@ -220,7 +220,8 @@
         {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"},
         {"val": "Personajes a los que Moriah robó su sombra", "dif": "dificil"},
         {"val": "Personajes que fuman", "dif": "dificil"},
-        {"val": "Personajes modificados por Law", "dif": "dificil"}
+        {"val": "Personajes modificados por Law", "dif": "dificil"},
+        {"val": "Pervertidos", "dif": "dificil"}
       ],
       "Color": [
         {"val": "Personajes con pelo rubio", "dif": "media"}
@@ -235,7 +236,8 @@
     "imgAlt": {
       "Afiliacion: Okamas": "imagenes/SanjiOkama.webp",
       "Banda: Germa 66": "imagenes/SanjiGerma66.webp",
-      "Marcas: Personajes que han usado máscara o antifaz": "imagenes/SanjiGerma66.webp"
+      "Marcas: Personajes que han usado máscara o antifaz": "imagenes/SanjiGerma66.webp",
+      "Marcas: Pervertidos": "imagenes/SanjiPervertido.webp"
     }
   },
   {
@@ -334,7 +336,8 @@
       "Marcas: Personajes con más de dos brazos": "imagenes/RobinBrazos.webp",
       "Marcas: Personajes con alas": "imagenes/RobinAlasCuernos.webp",
       "Marcas: Personajes con cuernos": "imagenes/RobinAlasCuernos.webp",
-      "Inventos: Partes del Pirate Docking Six": {"img": "imagenes/RobinPirateDocking.webp", "name": "Eso heriría mi orgullo como ser humano"}
+      "Inventos: Partes del Pirate Docking Six": {"img": "imagenes/RobinPirateDocking.webp", "name": "Eso heriría mi orgullo como ser humano"},
+      "Afiliacion: Antiguos esclavos": "imagenes/RobinEsclava.webp"
     }
   },
   {
@@ -365,7 +368,8 @@
         {"val": "Personajes con tatuajes", "dif": "dificil"},
         {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"},
         {"val": "Personajes con gafas", "dif": "dificil"},
-        {"val": "Personajes modificados por Law", "dif": "dificil"}
+        {"val": "Personajes modificados por Law", "dif": "dificil"},
+        {"val": "Pervertidos", "dif": "dificil"}
       ],
       "Color": [
         {"val": "Personajes con pelo azul", "dif": "media"}
@@ -411,7 +415,8 @@
         {"val": "Personajes con cicatrices", "dif": "dificil"},
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
         {"val": "Personajes a los que Moriah robó su sombra", "dif": "dificil"},
-        {"val": "Personajes con gafas", "dif": "dificil"}
+        {"val": "Personajes con gafas", "dif": "dificil"},
+        {"val": "Pervertidos", "dif": "dificil"}
       ],
       "Color": [
         {"val": "Personajes con afro", "dif": "media"},
@@ -553,7 +558,8 @@
       ]
     },
     "imgAlt": {
-      "Marcas: Personajes con alas": "imagenes/PellAlas.webp"
+      "Marcas: Personajes con alas": "imagenes/PellAlas.webp",
+      "Fruta: Fruta del diablo: Zoan": "imagenes/PellAlas.webp"
     }
   },
   {
@@ -571,6 +577,9 @@
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Fruta: Fruta del diablo: Zoan": "imagenes/ChakaZoan.webp"
     }
   },
   {
@@ -916,7 +925,8 @@
       ]
     },
     "imgAlt": {
-      "Cárcel: Presos de Impel Down": "imagenes/CrocodileImpel.webp"
+      "Cárcel: Presos de Impel Down": "imagenes/CrocodileImpel.webp",
+      "Fruta: Fruta del diablo: Logia": "imagenes/CrocodileLogia.webp"
     }
   },
   {
@@ -1387,7 +1397,8 @@
     "imgAlt": {
       "Peleas: Participantes del Coliseo Corrida": {"img": "imagenes/SaboColiseo.webp", "name": "Lucy (Sabo)"},
       "Origen: Reino de Goa": "imagenes/SaboGoa.webp",
-      "Banda: Familia Dadan": "imagenes/SaboGoa.webp"
+      "Banda: Familia Dadan": "imagenes/SaboGoa.webp",
+      "Fruta: Fruta del diablo: Logia": "imagenes/SaboLogia.webp"
     }
   },
   {
@@ -1426,6 +1437,10 @@
       "Color": [
         {"val": "Personajes con pelo rubio", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Fruta: Fruta del diablo: Zoan mitológica": "imagenes/MarcoZoan.webp",
+      "Marcas: Personajes con alas": "imagenes/MarcoZoan.webp"
     }
   },
   {
@@ -1464,7 +1479,9 @@
       ],
       "Marcas": [
         {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"},
-        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
+        {"val": "Personajes con cicatrices", "dif": "dificil"},
+        {"val": "Personajes con tatuajes", "dif": "dificil"}
       ],
       "Peleas": [
         {"val": "Peleas de Luffy", "dif": "dificil"}
@@ -1475,7 +1492,10 @@
     },
     "imgAlt": {
       "Banda: Galley-La Company": "imagenes/LucciGalleyLa.webp",
-      "Banda: CP9": "imagenes/LucciCP9.webp"
+      "Banda: CP9": "imagenes/LucciCP9.webp",
+      "Fruta: Fruta del diablo: Zoan": "imagenes/LucciZoan.webp",
+      "Marcas: Personajes con cicatrices": "imagenes/LucciCicatrices.webp",
+      "Marcas: Personajes con tatuajes": "imagenes/LucciCicatrices.webp"
     }
   },
   {
@@ -1566,11 +1586,15 @@
         {"val": "Peleas de Luffy", "dif": "dificil"}
       ],
       "Color": [
-        {"val": "Personajes con pelo moreno", "dif": "media"}
+        {"val": "Personajes con pelo moreno", "dif": "media"},
+        {"val": "Personajes con piel azul", "dif": "media"}
       ]
     },
     "imgAlt": {
-      "Banda: Piratas de Rocks": "imagenes/KaidoRocks.webp"
+      "Banda: Piratas de Rocks": "imagenes/KaidoRocks.webp",
+      "Fruta: Fruta del diablo: Zoan mitológica": "imagenes/KaidoZoan.webp",
+      "Marcas: Personajes con cuernos": "imagenes/KaidoZoan.webp",
+      "Color: Personajes con piel azul": "imagenes/KaidoZoan.webp"
     }
   },
   {
@@ -1611,6 +1635,12 @@
       "Color": [
         {"val": "Personajes con pelo blanco", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Color: Personajes con pelo blanco": "imagenes/KingLunarian.webp",
+      "Raza: Lunarian": "imagenes/KingLunarian.webp",
+      "Marcas: Personajes con alas": "imagenes/KingLunarian.webp",
+      "Marcas: Personajes con tatuajes": "imagenes/KingLunarian.webp"
     }
   },
   {
@@ -1656,6 +1686,9 @@
       "Color": [
         {"val": "Personajes con pelo rubio", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Fruta: Fruta del diablo: Zoan prehistórica": "imagenes/QueenZoan.webp"
     }
   },
   {
@@ -1948,7 +1981,8 @@
       ]
     },
     "imgAlt": {
-      "Marcas: Personajes que han usado máscara o antifaz": "imagenes/YamatoMascara.webp"
+      "Marcas: Personajes que han usado máscara o antifaz": "imagenes/YamatoMascara.webp",
+      "Fruta: Fruta del diablo: Zoan mitológica": "imagenes/YamatoZoan.webp"
     }
   },
   {
@@ -2034,6 +2068,9 @@
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Fruta: Fruta del diablo: Logia": "imagenes/AkainuLogia.webp"
     }
   },
   {
@@ -2188,7 +2225,8 @@
     },
     "imgAlt": {
       "Banda: Galley-La Company": "imagenes/KakuGalleyLa.webp",
-      "Banda: CP9": "imagenes/KakuCP9.webp"
+      "Banda: CP9": "imagenes/KakuCP9.webp",
+      "Fruta: Fruta del diablo: Zoan": "imagenes/KakuZoan.webp"
     }
   },
   {
@@ -2224,7 +2262,8 @@
       ]
     },
     "imgAlt": {
-      "Banda: CP9": "imagenes/JabraCP9.webp"
+      "Banda: CP9": "imagenes/JabraCP9.webp",
+      "Fruta: Fruta del diablo: Zoan": "imagenes/JabraZoan.webp"
     }
   },
   {
@@ -2258,6 +2297,9 @@
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Fruta: Fruta del diablo: Paramecia": "imagenes/BluenoParamecia.webp"
     }
   },
   {
@@ -2349,7 +2391,8 @@
     },
     "imgAlt": {
       "Banda: Galley-La Company": "imagenes/KalifaGalleyLa.webp",
-      "Banda: CP9": "imagenes/KalifaCP9.webp"
+      "Banda: CP9": "imagenes/KalifaCP9.webp",
+      "Fruta: Fruta del diablo: Paramecia": "imagenes/KalifaParamecia.webp"
     }
   },
   {
@@ -2774,6 +2817,9 @@
         {"val": "Personajes con afro", "dif": "media"},
         {"val": "Personajes con pelo blanco", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Fruta: Fruta del diablo: Zoan mitológica": "imagenes/SengokuZoan.webp"
     }
   },
   {
@@ -3392,6 +3438,9 @@
         {"val": "Personajes con pelo rojo", "dif": "media"},
         {"val": "Personajes con afro", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Fruta: Fruta del diablo: Zoan": "imagenes/MissMerryChristmasZoan.webp"
     }
   },
   {
@@ -3883,6 +3932,9 @@
       "Color": [
         {"val": "Personajes con pelo rubio", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Fruta: Fruta del diablo: Zoan prehistórica": "imagenes/JackZoan.webp"
     }
   },
   {
@@ -3951,8 +4003,13 @@
         {"val": "Peleas de Nami", "dif": "dificil"}
       ],
       "Color": [
-        {"val": "Personajes con pelo azul", "dif": "media"}
+        {"val": "Personajes con pelo azul", "dif": "media"},
+        {"val": "Personajes con piel amarilla", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Fruta: Fruta del diablo: Zoan prehistórica": "imagenes/UltiZoan.webp",
+      "Color: Personajes con piel amarilla": "imagenes/UltiZoan.webp"
     }
   },
   {
@@ -4080,6 +4137,9 @@
       "Color": [
         {"val": "Personajes con pelo morado", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Fruta: Fruta del diablo: Zoan mitológica": "imagenes/OrochiZoan.webp"
     }
   },
   {
@@ -4271,6 +4331,9 @@
       ],
       "Color": [
         {"val": "Personajes con pelo castaño", "dif": "media"}
+      ],
+      "Marcas": [
+        {"val": "Pervertidos", "dif": "dificil"}
       ]
     }
   },
@@ -4285,6 +4348,9 @@
       ],
       "Raza": [
         {"val": "Animales", "dif": "facil"}
+      ],
+      "Marcas": [
+        {"val": "Pervertidos", "dif": "dificil"}
       ]
     }
   },
@@ -4354,7 +4420,8 @@
         {"val": "Nobles mundiales", "dif": "dificil"}
       ],
       "Marcas": [
-        {"val": "Personajes con tatuajes", "dif": "dificil"}
+        {"val": "Personajes con tatuajes", "dif": "dificil"},
+        {"val": "Personajes con alas", "dif": "dificil"}
       ],
       "Fruta": [
         {"val": "Fruta del diablo: Zoan mitológica", "dif": "dificil"}
@@ -4372,6 +4439,10 @@
       "Color": [
         {"val": "Personajes con pelo blanco", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Fruta: Fruta del diablo: Zoan mitológica": "imagenes/MarsZoan.webp",
+      "Marcas: Personajes con alas": "imagenes/MarsZoan.webp"
     }
   },
   {
@@ -4405,6 +4476,9 @@
       "Color": [
         {"val": "Personajes calvos", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Fruta: Fruta del diablo: Zoan mitológica": "imagenes/WarcuryZoan.webp"
     }
   },
   {
@@ -4439,6 +4513,9 @@
       "Color": [
         {"val": "Personajes con pelo rubio", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Fruta: Fruta del diablo: Zoan mitológica": "imagenes/JuPeterZoan.webp"
     }
   },
   {
@@ -4479,6 +4556,9 @@
       "Espadas": [
         {"val": "Poseedores de una espada Saijo O Wazamono", "dif": "dificil"}
       ]
+    },
+    "imgAlt": {
+      "Fruta: Fruta del diablo: Zoan mitológica": "imagenes/NusjuroZoan.webp"
     }
   },
   {
@@ -4657,7 +4737,8 @@
         {"val": "Hermanos y hermanas de los Sombrero de Paja", "dif": "dificil"}
       ],
       "Marcas": [
-        {"val": "Personajes con gafas", "dif": "dificil"}
+        {"val": "Personajes con gafas", "dif": "dificil"},
+        {"val": "Pervertidos", "dif": "dificil"}
       ],
       "Color": [
         {"val": "Personajes con pelo rojo", "dif": "media"}
@@ -4682,7 +4763,8 @@
         {"val": "Hermanos y hermanas de los Sombrero de Paja", "dif": "dificil"}
       ],
       "Marcas": [
-        {"val": "Personajes con gafas", "dif": "dificil"}
+        {"val": "Personajes con gafas", "dif": "dificil"},
+        {"val": "Pervertidos", "dif": "dificil"}
       ],
       "Color": [
         {"val": "Personajes con pelo azul", "dif": "media"}
@@ -4707,7 +4789,8 @@
         {"val": "Hermanos y hermanas de los Sombrero de Paja", "dif": "dificil"}
       ],
       "Marcas": [
-        {"val": "Personajes con gafas", "dif": "dificil"}
+        {"val": "Personajes con gafas", "dif": "dificil"},
+        {"val": "Pervertidos", "dif": "dificil"}
       ],
       "Color": [
         {"val": "Personajes con pelo verde", "dif": "media"}
@@ -6018,6 +6101,9 @@
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Fruta: Fruta del diablo: Logia": "imagenes/CaesarLogia.webp"
     }
   },
   {
@@ -6721,7 +6807,8 @@
       ],
       "Marcas": [
         {"val": "Personajes con tatuajes", "dif": "dificil"},
-        {"val": "Personajes modificados por Law", "dif": "dificil"}
+        {"val": "Personajes modificados por Law", "dif": "dificil"},
+        {"val": "Pervertidos", "dif": "dificil"}
       ],
       "Viaje": [
         {"val": "Personajes que viajaron con los Sombrero de Paja", "dif": "dificil"}
@@ -7292,7 +7379,8 @@
         {"val": "Gyojins", "dif": "facil"}
       ],
       "Marcas": [
-        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
+        {"val": "Pervertidos", "dif": "dificil"}
       ],
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
@@ -7627,6 +7715,9 @@
       "Color": [
         {"val": "Personajes con pelo blanco", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Banda: Piratas de Rocks": "imagenes/StreusenRocks.webp"
     }
   },
   {
@@ -8807,6 +8898,9 @@
       "Afiliacion": [
         {"val": "Antiguos esclavos", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Fruta: Fruta del diablo: Zoan": "imagenes/SandersoniaZoan.webp"
     }
   },
   {
@@ -8826,11 +8920,16 @@
         {"val": "Personajes con tatuajes", "dif": "dificil"}
       ],
       "Color": [
-        {"val": "Personajes con pelo rojo", "dif": "media"}
+        {"val": "Personajes con pelo rojo", "dif": "media"},
+        {"val": "Personajes con piel amarilla", "dif": "media"}
       ],
       "Afiliacion": [
         {"val": "Antiguos esclavos", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Fruta: Fruta del diablo: Zoan": "imagenes/MarigoldZoan.webp",
+      "Color: Personajes con piel amarilla": "imagenes/MarigoldZoan.webp"
     }
   },
   {
@@ -8944,7 +9043,8 @@
       ],
       "Marcas": [
         {"val": "Personajes con cicatrices", "dif": "dificil"},
-        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
+        {"val": "Pervertidos", "dif": "dificil"}
       ],
       "Peleas": [
         {"val": "Peleas de Sanji", "dif": "dificil"}
@@ -8972,7 +9072,8 @@
       "Marcas": [
         {"val": "Personajes con cicatrices", "dif": "dificil"},
         {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"},
-        {"val": "Personajes con gafas", "dif": "dificil"}
+        {"val": "Personajes con gafas", "dif": "dificil"},
+        {"val": "Pervertidos", "dif": "dificil"}
       ],
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
@@ -10068,6 +10169,9 @@
       "Color": [
         {"val": "Personajes con pelo blanco", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Banda: Piratas de Roger": "imagenes/CrocusRoger.webp"
     }
   },
   {
@@ -10102,11 +10206,22 @@
         {"val": "Menores de edad", "dif": "media"}
       ],
       "Color": [
-        {"val": "Personajes con pelo moreno", "dif": "media"}
+        {"val": "Personajes con pelo moreno", "dif": "media"},
+        {"val": "Personajes con piel rosa", "dif": "media"}
       ],
       "Espadas": [
         {"val": "Poseedores de una espada O Wazamono", "dif": "dificil"}
+      ],
+      "Marcas": [
+        {"val": "Pervertidos", "dif": "dificil"},
+        {"val": "Personajes con cuernos", "dif": "dificil"}
       ]
+    },
+    "imgAlt": {
+      "Fruta: Fruta del diablo: Zoan mitológica": "imagenes/MomonosukeZoan.webp",
+      "SMILE: Consumidores de una fruta del diablo artificial": "imagenes/MomonosukeZoan.webp",
+      "Marcas: Personajes con cuernos": "imagenes/MomonosukeZoan.webp",
+      "Color: Personajes con piel rosa": "imagenes/MomonosukeZoan.webp"
     }
   },
   {
@@ -16834,6 +16949,9 @@
         {"val": "Poseedores de una espada Saijo O Wazamono", "dif": "dificil"},
         {"val": "Poseedores de una espada Ryo Wazamono", "dif": "dificil"}
       ]
+    },
+    "imgAlt": {
+      "Banda: Piratas de Roger": "imagenes/GabanRoger.webp"
     }
   },
   {
