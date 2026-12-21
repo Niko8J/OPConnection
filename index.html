@@ -1525,6 +1525,8 @@
       -webkit-touch-callout: none; -webkit-user-select: none; user-select: none; /* sin la vista ampliada ni el menú nativo del móvil al mantener pulsado */
     }
     .solution-img-wrap { display: block; }
+    /* Foto fusionada ancha (Cross Guild): ocupa el ancho de 2 fotos normales (2 x 66 + el hueco). */
+    .solution-img.ancho-2 { width: auto; aspect-ratio: 2.09 / 1; }
     .solution-label {
       font-size: 0.95rem;
       white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%;
@@ -2276,7 +2278,12 @@
   // desbloqueado al resolver la categoría correspondiente (guardadas en "unlockedAltAvatars",
   // una lista de rutas de foto). Se comprueba contra el JSON, así que si se quita una foto
   // alternativa de allí, deja de ofrecerse. Cada opción es { img, name }.
-  const AVATARES_FUSION = [{ img: "imagenes/PirateDockingSixFallido.webp", name: "Big Emperor incompleto" }];
+  // "despuesDe": foto tras la que se coloca en el selector (por defecto, tras el Big Emperor).
+  const AVATARES_FUSION = [
+    { img: "imagenes/PirateDockingSixFallido.webp", name: "Big Emperor incompleto" },
+    { img: "imagenes/Chessmarino.webp", name: "Chessmarino", busca: "Chess Kuromarimo" },
+    { img: "imagenes/BuggyCrocodileMihawk.webp", name: "Cross Guild", busca: "Buggy Mihawk Crocodile", despuesDe: "imagenes/Mihawk.webp" }
+  ];
   function getAvailableAvatarOptions(profile) {
     const unlocked = new Set((profile && profile.unlockedAltAvatars) || []);
     const options = [];
@@ -2295,8 +2302,8 @@
     // cuando el jugador las ha visto (se guardan en la misma lista de fotos desbloqueadas).
     AVATARES_FUSION.forEach(a => {
       if (!unlocked.has(a.img) || options.some(o => o.img === a.img)) return;
-      const k = options.findIndex(o => o.img === "imagenes/BigEmperor.webp");
-      options.splice(k >= 0 ? k + 1 : options.length, 0, { img: a.img, name: a.name, search: a.name + " Big Emperor" });
+      const k = options.findIndex(o => o.img === (a.despuesDe || "imagenes/BigEmperor.webp"));
+      options.splice(k >= 0 ? k + 1 : options.length, 0, { img: a.img, name: a.name, search: a.name + " " + (a.busca || "Big Emperor") });
     });
     return options;
   }
@@ -4156,6 +4163,18 @@
       description: "Resuelve «Peleas de Chopper» con Chess y Kuromarimo y mira cómo se fusionan",
       check: profile => (profile.chessmarinoSeen || 0) >= 1,
       progress: profile => ({ current: Math.min(1, profile.chessmarinoSeen || 0), target: 1 })
+    }, {
+      id: "ve_crocodile_buggy",
+      tier: "pandaman",
+      pista: "Tres de los más temidos se juntan, y juntos dan más miedo",
+      foto: "BuggyCrocodileMihawk",
+      icon: "🪝",
+      coins: 500,
+      name: "Ve Cross Guild",
+      nameLines: ["Ve", "Cross Guild"],
+      description: "Resuelve «Cross Guild» con Crocodile, Buggy y Mihawk y mira cómo se fusionan",
+      check: profile => (profile.crossGuildSeen || 0) >= 1,
+      progress: profile => ({ current: Math.min(1, profile.crossGuildSeen || 0), target: 1 })
     }];
   }
 
@@ -5188,6 +5207,7 @@
       { name: "Pirate Docking 6", secreto: true, pista: pistaDe("ve_pirate_docking_six"), foto: "BigEmperor", silueta: !(profile.dockingSeen > 0), smallName: true, icon: "🤖", value: `${profile.dockingSeen || 0}` },
       { name: "Pirate Docking 6 fallido", secreto: true, pista: pistaDe("ve_pirate_docking_six_fallido"), foto: "Robin", smallName: true, silueta: !(profile.dockingFallidoSeen > 0), icon: "🤖", value: `${profile.dockingFallidoSeen || 0}` },
       { name: "Chessmarino", secreto: true, pista: pistaDe("ve_chessmarino"), foto: "Chessmarino", silueta: !(profile.chessmarinoSeen > 0), icon: "🔨", value: `${profile.chessmarinoSeen || 0}` },
+      { name: "Cross Guild", secreto: true, pista: pistaDe("ve_crocodile_buggy"), foto: "BuggyCrocodileMihawk", silueta: !(profile.crossGuildSeen > 0), icon: "🪝", value: `${profile.crossGuildSeen || 0}` },
       { name: "Avatares exclusivos", foto: "Chopper", icon: "👤", value: `${(profile.ownedAvatars || []).length}/${SHOP_AVATARS.length}` },
       { name: "Marcos", foto: "Franky", icon: "🖼️", value: `${(profile.ownedFrames || []).length}/${SHOP_FRAMES.length}` },
       { name: "Títulos", foto: "Brook", icon: "🏷️", value: `${(profile.ownedTitles || []).length}/${SHOP_TITLES.length}` },
@@ -7460,6 +7480,7 @@
     "imagenes/Sphinx.webp": 40,
     "imagenes/GillBastar.webp": 60,
     "imagenes/IvankovRevolucionario.webp": 60,
+    "imagenes/BuggyCrocodileMihawk.webp": 40,
     "imagenes/TropaDeLobos.webp": 40,
     "imagenes/Manticora.webp": 40,
     "imagenes/Basilisk.webp": 40,
@@ -7923,7 +7944,7 @@
   }
 
   // Cuenta cada vez que a un usuario registrado se le fusiona algo al resolver una categoría
-  // (campo = "chessmarinoSeen", "dockingSeen" o "dockingFallidoSeen") y comprueba los logros.
+  // (campo = "chessmarinoSeen", "dockingSeen", "dockingFallidoSeen" o "crossGuildSeen") y comprueba los logros.
   async function recordFusionSeen(campo) {
     if (!currentUser) return;
     try {
@@ -9438,7 +9459,11 @@
     { id: "docking", cat: "Inventos: Partes del Pirate Docking Six", ids: ["franky", "chopper", "usopp", "sanji", "zoro"], minimo: 3, wapol: false, primero: "robin", // Robin siempre a la izquierda
       resultado: items => items.some(i => i.id === "robin")
         ? { nombre: "Big Emperor incompleto", img: "imagenes/PirateDockingSixFallido.webp" }
-        : { nombre: "Big Emperor", img: "imagenes/BigEmperor.webp" } }
+        : { nombre: "Big Emperor", img: "imagenes/BigEmperor.webp" } },
+    // Cross Guild: si salen Crocodile, Buggy y Mihawk, se juntan y se fusionan en una sola foto, más ancha
+    // ("ancho": cuántas columnas ocupa) para que quepan los tres.
+    { id: "crossguild", cat: "Banda: Banda: Cross Guild", ids: ["crocodile", "buggy", "mihawk"], minimo: 3, wapol: false, ancho: 2,
+      resultado: () => ({ nombre: "Cross Guild", img: "imagenes/BuggyCrocodileMihawk.webp" }) }
   ];
   const FUSION_TOTAL_MS = 1780; // igual que el volteo de fotos (350 de espera + 1100 + 3 x 110)
   // Sprites de Wapol: [archivo, ancho, alto, y de los pies]; se alinean por el borde izquierdo y los pies.
@@ -9474,13 +9499,15 @@
     const lista = ordenarParaFusion(items, fu.f, true);
     const n = lista.filter(i => fu.f.ids.includes(i.id)).length;
     const k = lista.findIndex(i => fu.f.ids.includes(i.id));
-    lista.splice(k, n, { id: "fusion_" + fu.f.id, name: fu.nombre, img: fu.img, zoomModal: !!(zoom && fu.f.zoom), zoom: fu.f.zoom });
+    lista.splice(k, n, { id: "fusion_" + fu.f.id, name: fu.nombre, img: fu.img, zoomModal: !!(zoom && fu.f.zoom), zoom: fu.f.zoom, ancho: fu.f.ancho || 1 });
     return lista;
   }
   // Deja las columnas justas (centradas) cuando la categoría tiene menos de 4 elementos tras fusionar.
   function ajustarColumnasFusion(box) {
     box.classList.add("fusionada");
-    box.style.gridTemplateColumns = "repeat(" + box.children.length + ", calc((100% - 18px) / 4))";
+    // Cada elemento ocupa 1 columna, salvo la fusionada ancha (p. ej. Cross Guild), que ocupa varias.
+    const cols = Array.from(box.children).reduce((n, c) => n + (parseInt((c.style.gridColumn || "").replace("span ", "")) || 1), 0);
+    box.style.gridTemplateColumns = "repeat(" + cols + ", calc((100% - 18px) / 4))";
     box.style.justifyContent = "center";
   }
   // Capa para los efectos: se queda dentro de la página (sin crear barra horizontal) y no bloquea toques.
@@ -9504,6 +9531,8 @@
     const antes = new Map(Array.from(box.children).map(e => [e, e.getBoundingClientRect()]));
     const wrap = document.createElement("div");
     wrap.className = "solved-img-wrap";
+    const fuAncho = (FUSIONES.find(x => x.id === miembros[0].dataset.fusionId) || {}).ancho;
+    if (fuAncho > 1) wrap.style.gridColumn = "span " + fuAncho;
     const im = document.createElement("img");
     im.src = imgFusion;
     im.title = nombreFusion;
@@ -9672,6 +9701,7 @@
       const wrap = document.createElement("div");
       wrap.className = "solved-img-wrap";
       wrap._itemId = item.id;
+      if (item.ancho > 1) wrap.style.gridColumn = "span " + item.ancho;
       if (item.id === PANDAMAN_ID) wrap.classList.add("wrap-especial");
       if (conFusion && animar && conFusion.f.ids.includes(item.id)) {
         wrap.dataset.fusion = "1"; wrap.dataset.fusionId = conFusion.f.id;
@@ -9735,7 +9765,7 @@
     fixSolvedLabelOverflow(el);
     voltearFotosAlternativas(el);
     const marcada = el.querySelector('[data-fusion]');
-    if (marcada) { animarFusionWapol(el); recordFusionSeen(marcada.dataset.fusionId === "chessmarino" ? "chessmarinoSeen" : (marcada.dataset.fusionNombre === "Big Emperor" ? "dockingSeen" : "dockingFallidoSeen")); }
+    if (marcada) { animarFusionWapol(el); recordFusionSeen(marcada.dataset.fusionId === "chessmarino" ? "chessmarinoSeen" : marcada.dataset.fusionId === "crossguild" ? "crossGuildSeen" : (marcada.dataset.fusionNombre === "Big Emperor" ? "dockingSeen" : "dockingFallidoSeen")); }
   }
 
   // Anima el paso de la foto base a la alternativa: la tarjeta crece un poco, se voltea (un
@@ -10326,7 +10356,7 @@
         const img = document.createElement("img");
         img.src = alt.img;
         img.title = alt.name;
-        img.className = "solution-img";
+        img.className = "solution-img" + (item.ancho > 1 ? " ancho-" + item.ancho : "");
         aplicarEncuadre(img, alt.img);
         img.draggable = false;
         img.oncontextmenu = () => false;
