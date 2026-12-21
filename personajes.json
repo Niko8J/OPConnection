@@ -20982,5 +20982,44 @@
         }
       ]
     }
+  },
+  {
+    "id": "urashima",
+    "name": "Urashima",
+    "img": "imagenes/Urashima.webp",
+    "tags": {
+      "Origen": [
+        {
+          "val": "Origen: Grand Line",
+          "dif": "dificil"
+        },
+        {
+          "val": "Origen: Wano",
+          "dif": "facil"
+        }
+      ],
+      "Especialidad": [
+        {
+          "val": "Espadachines",
+          "dif": "dificil"
+        },
+        {
+          "val": "Samuráis",
+          "dif": "dificil"
+        }
+      ],
+      "Marcas": [
+        {
+          "val": "Personajes con tatuajes",
+          "dif": "dificil"
+        }
+      ],
+      "Color": [
+        {
+          "val": "Personajes con pelo rosa",
+          "dif": "media"
+        }
+      ]
+    }
   }
 ]
