@@ -2619,6 +2619,7 @@
       renderAllSolvedBlocks();
       renderLives();
       renderGrid();
+      preloadPanelPhotos();
     }
   }
 
@@ -7458,6 +7459,7 @@
     "imagenes/Robson.webp": 60,
     "imagenes/Sphinx.webp": 40,
     "imagenes/GillBastar.webp": 60,
+    "imagenes/IvankovRevolucionario.webp": 60,
     "imagenes/TropaDeLobos.webp": 40,
     "imagenes/Manticora.webp": 40,
     "imagenes/Basilisk.webp": 40,
@@ -8244,6 +8246,7 @@
     renderAllSolvedBlocks();
     renderLives();
     renderGrid();
+    preloadPanelPhotos();
   }
 
   // Guarda el resultado del reto diario de hoy: en tu CUENTA (Firestore) si has iniciado
@@ -9199,6 +9202,27 @@
     }
   }
 
+  // Precarga las fotos que saldrán al ir resolviendo las categorías del panel (las fotos de cada
+  // personaje y su foto alternativa para la categoría en la que está), una vez ya pintado el
+  // tablero y cuando el navegador está libre, para que no tarden en aparecer al acertar.
+  const photosPreloaded = new Map(); // ruta -> Image (se guarda la referencia para que no se descarte)
+  function preloadPanelPhotos() {
+    const run = () => {
+      try {
+        (currentCategories || []).forEach(cat => cat.items.forEach(item => {
+          [item.img, getSolvedAlt(item, cat.name).img].forEach(src => {
+            if (!src || photosPreloaded.has(src)) return;
+            const im = new Image();
+            im.src = src;
+            photosPreloaded.set(src, im);
+          });
+        }));
+      } catch (e) { /* no es crítico */ }
+    };
+    if (window.requestIdleCallback) requestIdleCallback(run, { timeout: 1500 });
+    else setTimeout(run, 300);
+  }
+
   function initGame() {
     lives = MAX_LIVES;
     gameOver = false;
@@ -9229,6 +9253,7 @@
     renderLives();
     renderGrid();
     saveInfiniteState();
+    preloadPanelPhotos();
   }
 
   function renderLives() {
