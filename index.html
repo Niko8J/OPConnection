@@ -602,6 +602,8 @@
     /* Tarjeta con la foto del personaje de fondo (difuminada), el nombre arriba y el número abajo. */
     .profile-stat-card-foto { position: relative; overflow: hidden; min-height: 78px; display: flex; flex-direction: column; justify-content: space-between; }
     .profile-stat-foto { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 15%; opacity: 0.28; pointer-events: none; }
+    .profile-stat-card-ancha { grid-column: 1 / -1; }
+    .profile-stat-card-ancha .profile-stat-foto { object-position: 50% 30%; }
     .profile-stat-foto-silueta { filter: brightness(0) invert(0.3); opacity: 0.5; }
     .profile-stat-card-foto .profile-stat-card-name, .profile-stat-card-foto .profile-collectible-value { position: relative; text-shadow: 0 1px 3px #000; }
     .profile-stat-card-foto .profile-collectible-value { font-size: 1.05rem; }
@@ -4166,7 +4168,7 @@
     }, {
       id: "ve_crocodile_buggy",
       tier: "pandaman",
-      pista: "Tres de los más temidos se juntan, y juntos dan más miedo",
+      pista: "Un cocodrilo, un payaso y un halcón entran en un bar… y salen con una banda",
       foto: "BuggyCrocodileMihawk",
       icon: "🪝",
       coins: 500,
@@ -5029,7 +5031,7 @@
     // insignia tiene siempre los mismos elementos y no cambia de tamaño ni de aspecto según el
     // estado, solo el color se atenúa un poco si está bloqueado (ver el CSS).
     return `
-      <div class="achievement-badge tier-${a.tier} ${unlocked ? 'unlocked' : 'locked'}${comingSoon ? ' achievement-coming-soon' : ''}"${comingSoon ? "" : ` data-pista="${oculto ? escapeHtml(a.pista) : escapeHtml(a.name) + ": " + escapeHtml(a.description)}"`} title="${comingSoon ? 'Próximamente' : `${oculto ? (a.nombreVisible ? escapeHtml(a.name) : "???") + ": " + escapeHtml(a.pista) : escapeHtml(a.name) + ": " + escapeHtml(a.description)}`}">
+      <div class="achievement-badge tier-${a.tier} ${unlocked ? 'unlocked' : 'locked'}${comingSoon ? ' achievement-coming-soon' : ''}"${comingSoon || unlocked ? "" : ` data-pista="${oculto ? escapeHtml(a.pista) : escapeHtml(a.name) + ": " + escapeHtml(a.description)}"`}${unlocked && !comingSoon ? "" : ` title="${comingSoon ? 'Próximamente' : `${oculto ? (a.nombreVisible ? escapeHtml(a.name) : "???") + ": " + escapeHtml(a.pista) : escapeHtml(a.name) + ": " + escapeHtml(a.description)}`}"`}>
         <div class="achievement-icon">${icon}</div>
         <div class="achievement-name${a.smallName && !(oculto && !a.nombreVisible) ? " achievement-name-small" : ""}">${nameHtml}</div>
         ${buildProgressBarHtml(a, profile, unlocked)}
@@ -5207,7 +5209,7 @@
       { name: "Pirate Docking 6", secreto: true, pista: pistaDe("ve_pirate_docking_six"), foto: "BigEmperor", silueta: !(profile.dockingSeen > 0), smallName: true, icon: "🤖", value: `${profile.dockingSeen || 0}` },
       { name: "Pirate Docking 6 fallido", secreto: true, pista: pistaDe("ve_pirate_docking_six_fallido"), foto: "Robin", smallName: true, silueta: !(profile.dockingFallidoSeen > 0), icon: "🤖", value: `${profile.dockingFallidoSeen || 0}` },
       { name: "Chessmarino", secreto: true, pista: pistaDe("ve_chessmarino"), foto: "Chessmarino", silueta: !(profile.chessmarinoSeen > 0), icon: "🔨", value: `${profile.chessmarinoSeen || 0}` },
-      { name: "Cross Guild", secreto: true, pista: pistaDe("ve_crocodile_buggy"), foto: "BuggyCrocodileMihawk", silueta: !(profile.crossGuildSeen > 0), icon: "🪝", value: `${profile.crossGuildSeen || 0}` },
+      { name: "Cross Guild", secreto: true, pista: pistaDe("ve_crocodile_buggy"), foto: "BuggyCrocodileMihawk", ancho: true, silueta: !(profile.crossGuildSeen > 0), icon: "🪝", value: `${profile.crossGuildSeen || 0}` },
       { name: "Avatares exclusivos", foto: "Chopper", icon: "👤", value: `${(profile.ownedAvatars || []).length}/${SHOP_AVATARS.length}` },
       { name: "Marcos", foto: "Franky", icon: "🖼️", value: `${(profile.ownedFrames || []).length}/${SHOP_FRAMES.length}` },
       { name: "Títulos", foto: "Brook", icon: "🏷️", value: `${(profile.ownedTitles || []).length}/${SHOP_TITLES.length}` },
@@ -5216,7 +5218,7 @@
       { name: "Berries ganados", foto: "Nami", img: "berries.webp", value: `${profile.totalBerriesEarned || 0}` }
     ];
     const statCardHtml = c => `
-      <div class="profile-stat-card${c.foto ? " profile-stat-card-foto" : ""}"${c.silueta && c.pista ? ` data-pista="${escapeHtml(c.pista)}"` : ""}>
+      <div class="profile-stat-card${c.foto ? " profile-stat-card-foto" : ""}${c.ancho ? " profile-stat-card-ancha" : ""}"${c.silueta && c.pista ? ` data-pista="${escapeHtml(c.pista)}"` : ""}>
         ${c.foto ? `<img class="profile-stat-foto${c.silueta ? " profile-stat-foto-silueta" : ""}" src="imagenes/${c.foto}.webp" alt="" onerror="this.style.display='none'">` : ""}
         <div class="profile-stat-card-name${c.smallName && !(c.secreto && c.silueta) ? " profile-stat-card-name-small" : ""}">${c.secreto && c.silueta ? "???" : escapeHtml(c.name)}</div>
         ${c.foto ? "" : `<div class="profile-collectible-icon">${c.img ? `<img src="${c.img}" class="profile-collectible-icon-img" onerror="this.style.display='none'">` : c.icon}</div>`}
@@ -5229,9 +5231,9 @@
 
     return {
       html: sectionHtml("Paneles", `${summaryHtml}<div class="profile-stats-grid">${cardsHtml}</div>`) +
-            sectionHtml("Personajes", gridHtml(collectibles.slice(0, 6))) +
-            sectionHtml("Tienda", gridHtml(collectibles.slice(6, 9))) +
-            sectionHtml("Perfil", gridHtml(collectibles.slice(9, 12))),
+            sectionHtml("Personajes", gridHtml(collectibles.slice(0, 7))) +
+            sectionHtml("Tienda", gridHtml(collectibles.slice(7, 10))) +
+            sectionHtml("Perfil", gridHtml(collectibles.slice(10, 13))),
       totalWins, totalLosses
     };
   }
