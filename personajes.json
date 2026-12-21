@@ -3332,23 +3332,44 @@
     "img": "imagenes/Alpha.webp",
     "tags": {
       "Afiliacion": [
-        {"val": "Gobierno Mundial", "dif": "dificil"}
+        {
+          "val": "Gobierno Mundial",
+          "dif": "dificil"
+        }
       ],
       "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"}
+        {
+          "val": "Origen: Grand Line",
+          "dif": "dificil"
+        }
       ],
       "Habilidades": [
-        {"val": "Usuarios de rokushiki", "dif": "dificil"}
+        {
+          "val": "Usuarios de rokushiki",
+          "dif": "dificil"
+        }
       ],
       "Marcas": [
-        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
-        {"val": "Personajes con gafas", "dif": "dificil"}
+        {
+          "val": "Personajes que han llevado sombrero, gorro, corona...",
+          "dif": "dificil"
+        },
+        {
+          "val": "Personajes con gafas",
+          "dif": "dificil"
+        }
       ],
       "Especialidad": [
-        {"val": "Médicos", "dif": "media"}
+        {
+          "val": "Médicos",
+          "dif": "media"
+        }
       ],
       "Color": [
-        {"val": "Personajes con pelo verde", "dif": "media"}
+        {
+          "val": "Personajes con pelo azul",
+          "dif": "media"
+        }
       ]
     }
   },
@@ -7371,7 +7392,7 @@
           "dif": "dificil"
         },
         {
-          "val": "Samurais",
+          "val": "Samuráis",
           "dif": "dificil"
         }
       ],
@@ -7564,7 +7585,7 @@
           "dif": "dificil"
         },
         {
-          "val": "Samurais",
+          "val": "Samuráis",
           "dif": "dificil"
         }
       ],
@@ -11150,7 +11171,7 @@
       ],
       "Especialidad": [
         {"val": "Espadachines", "dif": "dificil"},
-        {"val": "Samurais", "dif": "dificil"}
+        {"val": "Samuráis", "dif": "dificil"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"},
@@ -11306,7 +11327,7 @@
       ],
       "Especialidad": [
         {"val": "Espadachines", "dif": "dificil"},
-        {"val": "Samurais", "dif": "dificil"}
+        {"val": "Samuráis", "dif": "dificil"}
       ],
       "Marcas": [
         {"val": "Personajes con tatuajes", "dif": "dificil"},
@@ -11339,7 +11360,7 @@
       "Especialidad": [
         {"val": "Espadachines", "dif": "dificil"},
         {"val": "Yakuzas", "dif": "dificil"},
-        {"val": "Samurais", "dif": "dificil"}
+        {"val": "Samuráis", "dif": "dificil"}
       ],
       "Color": [
         {"val": "Personajes con pelo azul", "dif": "media"}
@@ -11401,7 +11422,7 @@
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
       ],
       "Especialidad": [
-        {"val": "Samurais", "dif": "dificil"}
+        {"val": "Samuráis", "dif": "dificil"}
       ],
       "Color": [
         {"val": "Personajes con pelo rojo", "dif": "media"},
@@ -13779,7 +13800,7 @@
         {"val": "Origen: Wano", "dif": "facil"}
       ],
       "Especialidad": [
-        {"val": "Samurais", "dif": "dificil"}
+        {"val": "Samuráis", "dif": "dificil"}
       ],
       "Marcas": [
         {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"}
@@ -15585,7 +15606,7 @@
       "Especialidad": [
         {"val": "Espadachines", "dif": "dificil"},
         {"val": "Yakuzas", "dif": "dificil"},
-        {"val": "Samurais", "dif": "dificil"}
+        {"val": "Samuráis", "dif": "dificil"}
       ],
       "Marcas": [
         {"val": "Personajes con gafas", "dif": "dificil"},
@@ -19565,7 +19586,7 @@
       ],
       "Especialidad": [
         {"val": "Espadachines", "dif": "dificil"},
-        {"val": "Samurais", "dif": "dificil"}
+        {"val": "Samuráis", "dif": "dificil"}
       ],
       "Estado": [
         {"val": "Personajes fallecidos", "dif": "media"}
