@@ -20893,5 +20893,94 @@
         }
       ]
     }
+  },
+  {
+    "id": "kuni",
+    "name": "Kuni",
+    "img": "imagenes/Kuni.webp",
+    "tags": {
+      "Origen": [
+        {
+          "val": "Origen: Grand Line",
+          "dif": "dificil"
+        },
+        {
+          "val": "Origen: Wano",
+          "dif": "facil"
+        }
+      ],
+      "Especialidad": [
+        {
+          "val": "Espadachines",
+          "dif": "dificil"
+        },
+        {
+          "val": "Yakuzas",
+          "dif": "dificil"
+        }
+      ],
+      "Color": [
+        {
+          "val": "Personajes con pelo morado",
+          "dif": "media"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dios_erizo",
+    "name": "Dios Erizo",
+    "img": "imagenes/DiosErizo.webp",
+    "tags": {
+      "Banda": [
+        {
+          "val": "Origen: Elbaf",
+          "dif": "facil"
+        }
+      ],
+      "Raza": [
+        {
+          "val": "Animales",
+          "dif": "facil"
+        }
+      ],
+      "Color": [
+        {
+          "val": "Personajes con pelo rosa",
+          "dif": "media"
+        }
+      ]
+    }
+  },
+  {
+    "id": "iscat",
+    "name": "Iscat",
+    "img": "imagenes/Iscat.webp",
+    "tags": {
+      "Banda": [
+        {
+          "val": "Origen: Elbaf",
+          "dif": "facil"
+        }
+      ],
+      "Raza": [
+        {
+          "val": "Animales",
+          "dif": "facil"
+        }
+      ],
+      "Marcas": [
+        {
+          "val": "Personajes que han llevado sombrero, gorro, corona...",
+          "dif": "dificil"
+        }
+      ],
+      "Color": [
+        {
+          "val": "Personajes con pelo blanco",
+          "dif": "media"
+        }
+      ]
+    }
   }
 ]
