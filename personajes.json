@@ -379,52 +379,121 @@
     "img": "imagenes/Robin.webp",
     "tags": {
       "Banda": [
-        {"val": "Banda: Sombrero de Paja", "dif": "facil"},
-        {"val": "Banda: Sombrero de Paja", "dif": "media"},
-        {"val": "Agentes de Baroque Works", "dif": "media"}
+        {
+          "val": "Banda: Sombrero de Paja",
+          "dif": "facil"
+        },
+        {
+          "val": "Banda: Sombrero de Paja",
+          "dif": "media"
+        },
+        {
+          "val": "Agentes de Baroque Works",
+          "dif": "media"
+        }
       ],
       "Origen": [
-        {"val": "Origen: West Blue", "dif": "dificil"}
+        {
+          "val": "Origen: West Blue",
+          "dif": "dificil"
+        }
       ],
       "Fruta": [
-        {"val": "Fruta del diablo: Paramecia", "dif": "dificil"}
+        {
+          "val": "Fruta del diablo: Paramecia",
+          "dif": "dificil"
+        }
       ],
       "Especialidad": [
-        {"val": "Eruditos de Ohara", "dif": "dificil"}
+        {
+          "val": "Eruditos de Ohara",
+          "dif": "dificil"
+        }
       ],
       "Recompensa": [
-        {"val": "Recompensa: entre 500M y mil millones", "dif": "dificil"}
+        {
+          "val": "Recompensa: entre 500M y mil millones",
+          "dif": "dificil"
+        }
       ],
       "Sugar": [
-        {"val": "Personajes que fueron convertidos en juguetes por Sugar", "dif": "dificil"}
+        {
+          "val": "Personajes que fueron convertidos en juguetes por Sugar",
+          "dif": "dificil"
+        }
       ],
       "Marcas": [
-        {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"},
-        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
-        {"val": "Personajes a los que Moriah robó su sombra", "dif": "dificil"},
-        {"val": "Personajes con gafas", "dif": "dificil"},
-        {"val": "Personajes con alas", "dif": "dificil"},
-        {"val": "Personajes con cuernos", "dif": "dificil"},
-        {"val": "Personajes que han llevado el sombrero de paja", "dif": "dificil"},
-        {"val": "Personajes con más de dos brazos", "dif": "media"}
+        {
+          "val": "Personajes que han usado máscara o antifaz",
+          "dif": "dificil"
+        },
+        {
+          "val": "Personajes que han llevado sombrero, gorro, corona...",
+          "dif": "dificil"
+        },
+        {
+          "val": "Personajes a los que Moriah robó su sombra",
+          "dif": "dificil"
+        },
+        {
+          "val": "Personajes con gafas",
+          "dif": "dificil"
+        },
+        {
+          "val": "Personajes con alas",
+          "dif": "dificil"
+        },
+        {
+          "val": "Personajes con cuernos",
+          "dif": "dificil"
+        },
+        {
+          "val": "Personajes que han llevado el sombrero de paja",
+          "dif": "dificil"
+        },
+        {
+          "val": "Personajes con más de dos brazos",
+          "dif": "media"
+        }
       ],
       "Color": [
-        {"val": "Personajes con pelo moreno", "dif": "media"}
+        {
+          "val": "Personajes con pelo moreno",
+          "dif": "media"
+        }
       ],
       "Afiliacion": [
-        {"val": "Antiguos esclavos", "dif": "media"}
+        {
+          "val": "Antiguos esclavos",
+          "dif": "media"
+        }
       ],
       "Inventos": [
-        {"val": "Partes del Pirate Docking Six", "dif": "media"}
+        {
+          "val": "Partes del Pirate Docking Six",
+          "dif": "media"
+        }
+      ],
+      "Habilidades": [
+        {
+          "val": "Usuarios de gyojin karate",
+          "dif": "dificil"
+        }
       ]
     },
     "imgAlt": {
       "Marcas: Personajes que han llevado el sombrero de paja": "imagenes/RobinSombrero.webp",
-      "Banda: Agentes de Baroque Works": {"img": "imagenes/MissAllSunday.webp", "name": "Miss All Sunday"},
+      "Banda: Agentes de Baroque Works": {
+        "img": "imagenes/MissAllSunday.webp",
+        "name": "Miss All Sunday"
+      },
       "Marcas: Personajes con más de dos brazos": "imagenes/RobinBrazos.webp",
       "Marcas: Personajes con alas": "imagenes/RobinAlasCuernos.webp",
       "Marcas: Personajes con cuernos": "imagenes/RobinAlasCuernos.webp",
-      "Inventos: Partes del Pirate Docking Six": {"img": "imagenes/RobinPirateDocking.webp", "name": "Eso heriría mi orgullo como ser humano"},
+      "Inventos: Partes del Pirate Docking Six": {
+        "img": "imagenes/RobinPirateDocking.webp",
+        "name": "Eso heriría mi orgullo como ser humano"
+      },
       "Afiliacion: Antiguos esclavos": "imagenes/RobinEsclava.webp"
     }
   },
@@ -576,40 +645,94 @@
     "img": "imagenes/Jinbe.webp",
     "tags": {
       "Banda": [
-        {"val": "Banda: Sombrero de Paja", "dif": "facil"},
-        {"val": "Banda: Sombrero de Paja", "dif": "media"},
-        {"val": "Piratas del Sol", "dif": "media"}
+        {
+          "val": "Banda: Sombrero de Paja",
+          "dif": "facil"
+        },
+        {
+          "val": "Banda: Sombrero de Paja",
+          "dif": "media"
+        },
+        {
+          "val": "Piratas del Sol",
+          "dif": "media"
+        }
       ],
       "Titulo": [
-        {"val": "Shichibukais", "dif": "facil"},
-        {"val": "Shichibukais", "dif": "dificil"}
+        {
+          "val": "Shichibukais",
+          "dif": "facil"
+        },
+        {
+          "val": "Shichibukais",
+          "dif": "dificil"
+        }
       ],
       "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"}
+        {
+          "val": "Origen: Grand Line",
+          "dif": "dificil"
+        }
       ],
       "Haki": [
-        {"val": "Usuarios de haki de armadura", "dif": "dificil"},
-        {"val": "Usuarios de haki de observación", "dif": "dificil"}
+        {
+          "val": "Usuarios de haki de armadura",
+          "dif": "dificil"
+        },
+        {
+          "val": "Usuarios de haki de observación",
+          "dif": "dificil"
+        }
       ],
       "Especialidad": [
-        {"val": "Timoneles", "dif": "dificil"}
+        {
+          "val": "Timoneles",
+          "dif": "dificil"
+        }
       ],
       "Raza": [
-        {"val": "Gyojins", "dif": "facil"}
+        {
+          "val": "Gyojins",
+          "dif": "facil"
+        }
       ],
       "Recompensa": [
-        {"val": "Recompensa: entre mil millones y menos de tres mil millones", "dif": "dificil"}
+        {
+          "val": "Recompensa: entre mil millones y menos de tres mil millones",
+          "dif": "dificil"
+        }
       ],
       "Marcas": [
-        {"val": "Personajes con cicatrices", "dif": "dificil"},
-        {"val": "Personajes con tatuajes", "dif": "dificil"}
+        {
+          "val": "Personajes con cicatrices",
+          "dif": "dificil"
+        },
+        {
+          "val": "Personajes con tatuajes",
+          "dif": "dificil"
+        }
       ],
       "Cárcel": [
-        {"val": "Presos de Impel Down", "dif": "dificil"}
+        {
+          "val": "Presos de Impel Down",
+          "dif": "dificil"
+        }
       ],
       "Color": [
-        {"val": "Personajes con pelo moreno", "dif": "media"},
-        {"val": "Personajes con piel azul", "dif": "media"}
+        {
+          "val": "Personajes con pelo moreno",
+          "dif": "media"
+        },
+        {
+          "val": "Personajes con piel azul",
+          "dif": "media"
+        }
+      ],
+      "Habilidades": [
+        {
+          "val": "Usuarios de gyojin karate",
+          "dif": "dificil"
+        }
       ]
     },
     "imgAlt": {
@@ -2041,30 +2164,66 @@
     "img": "imagenes/SShark.webp",
     "tags": {
       "Titulo": [
-        {"val": "Seraphim", "dif": "facil"}
+        {
+          "val": "Seraphim",
+          "dif": "facil"
+        }
       ],
       "Afiliacion": [
-        {"val": "Gobierno Mundial", "dif": "dificil"}
+        {
+          "val": "Gobierno Mundial",
+          "dif": "dificil"
+        }
       ],
       "Fruta": [
-        {"val": "Fruta del diablo: Paramecia", "dif": "dificil"}
+        {
+          "val": "Fruta del diablo: Paramecia",
+          "dif": "dificil"
+        }
       ],
       "Raza": [
-        {"val": "Lunarian", "dif": "media"},
-        {"val": "Cyborgs", "dif": "media"},
-        {"val": "Clones", "dif": "media"}
+        {
+          "val": "Lunarian",
+          "dif": "media"
+        },
+        {
+          "val": "Cyborgs",
+          "dif": "media"
+        },
+        {
+          "val": "Clones",
+          "dif": "media"
+        }
       ],
       "SMILE": [
-        {"val": "Consumidores de una fruta del diablo artificial", "dif": "media"}
+        {
+          "val": "Consumidores de una fruta del diablo artificial",
+          "dif": "media"
+        }
       ],
       "Marcas": [
-        {"val": "Personajes con alas", "dif": "dificil"}
+        {
+          "val": "Personajes con alas",
+          "dif": "dificil"
+        }
       ],
       "Color": [
-        {"val": "Personajes con pelo blanco", "dif": "media"}
+        {
+          "val": "Personajes con pelo blanco",
+          "dif": "media"
+        }
       ],
       "Inventos": [
-        {"val": "Inventos de Vegapunk", "dif": "dificil"}
+        {
+          "val": "Inventos de Vegapunk",
+          "dif": "dificil"
+        }
+      ],
+      "Habilidades": [
+        {
+          "val": "Usuarios de gyojin karate",
+          "dif": "dificil"
+        }
       ]
     }
   },
@@ -4134,28 +4293,64 @@
     "img": "imagenes/Kuroobi.webp",
     "tags": {
       "Banda": [
-        {"val": "Piratas de Arlong", "dif": "facil"},
-        {"val": "Piratas de Arlong", "dif": "media"},
-        {"val": "Piratas del Sol", "dif": "media"}
+        {
+          "val": "Piratas de Arlong",
+          "dif": "facil"
+        },
+        {
+          "val": "Piratas de Arlong",
+          "dif": "media"
+        },
+        {
+          "val": "Piratas del Sol",
+          "dif": "media"
+        }
       ],
       "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"}
+        {
+          "val": "Origen: Grand Line",
+          "dif": "dificil"
+        }
       ],
       "Raza": [
-        {"val": "Gyojins", "dif": "facil"}
+        {
+          "val": "Gyojins",
+          "dif": "facil"
+        }
       ],
       "Recompensa": [
-        {"val": "Recompensa: menos de 100M", "dif": "dificil"}
+        {
+          "val": "Recompensa: menos de 100M",
+          "dif": "dificil"
+        }
       ],
       "Peleas": [
-        {"val": "Peleas de Sanji", "dif": "dificil"}
+        {
+          "val": "Peleas de Sanji",
+          "dif": "dificil"
+        }
       ],
       "Color": [
-        {"val": "Personajes con pelo moreno", "dif": "media"},
-        {"val": "Personajes con piel azul", "dif": "media"}
+        {
+          "val": "Personajes con pelo moreno",
+          "dif": "media"
+        },
+        {
+          "val": "Personajes con piel azul",
+          "dif": "media"
+        }
       ],
       "Marcas": [
-        {"val": "Personajes con tatuajes", "dif": "dificil"}
+        {
+          "val": "Personajes con tatuajes",
+          "dif": "dificil"
+        }
+      ],
+      "Habilidades": [
+        {
+          "val": "Usuarios de gyojin karate",
+          "dif": "dificil"
+        }
       ]
     },
     "imgAlt": {
@@ -7080,26 +7275,56 @@
     "img": "imagenes/Hody.webp",
     "tags": {
       "Banda": [
-        {"val": "Nuevos Piratas Gyojin", "dif": "media"}
+        {
+          "val": "Nuevos Piratas Gyojin",
+          "dif": "media"
+        }
       ],
       "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"}
+        {
+          "val": "Origen: Grand Line",
+          "dif": "dificil"
+        }
       ],
       "Especialidad": [
-        {"val": "Capitanes pirata", "dif": "dificil"}
+        {
+          "val": "Capitanes pirata",
+          "dif": "dificil"
+        }
       ],
       "Raza": [
-        {"val": "Gyojins", "dif": "facil"}
+        {
+          "val": "Gyojins",
+          "dif": "facil"
+        }
       ],
       "Peleas": [
-        {"val": "Peleas de Luffy", "dif": "dificil"}
+        {
+          "val": "Peleas de Luffy",
+          "dif": "dificil"
+        }
       ],
       "Color": [
-        {"val": "Personajes con pelo moreno", "dif": "media"}
+        {
+          "val": "Personajes con pelo moreno",
+          "dif": "media"
+        }
       ],
       "Marcas": [
-        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
-        {"val": "Personajes con tatuajes", "dif": "dificil"}
+        {
+          "val": "Personajes que han llevado sombrero, gorro, corona...",
+          "dif": "dificil"
+        },
+        {
+          "val": "Personajes con tatuajes",
+          "dif": "dificil"
+        }
+      ],
+      "Habilidades": [
+        {
+          "val": "Usuarios de gyojin karate",
+          "dif": "dificil"
+        }
       ]
     }
   },
@@ -7386,21 +7611,48 @@
     "img": "imagenes/Koala.webp",
     "tags": {
       "Banda": [
-        {"val": "Ejército Revolucionario", "dif": "facil"},
-        {"val": "Piratas del Sol", "dif": "media"}
+        {
+          "val": "Ejército Revolucionario",
+          "dif": "facil"
+        },
+        {
+          "val": "Piratas del Sol",
+          "dif": "media"
+        }
       ],
       "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"}
+        {
+          "val": "Origen: Grand Line",
+          "dif": "dificil"
+        }
       ],
       "Marcas": [
-        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
-        {"val": "Personajes con gafas", "dif": "dificil"}
+        {
+          "val": "Personajes que han llevado sombrero, gorro, corona...",
+          "dif": "dificil"
+        },
+        {
+          "val": "Personajes con gafas",
+          "dif": "dificil"
+        }
       ],
       "Color": [
-        {"val": "Personajes con pelo rubio", "dif": "media"}
+        {
+          "val": "Personajes con pelo rubio",
+          "dif": "media"
+        }
       ],
       "Afiliacion": [
-        {"val": "Antiguos esclavos", "dif": "media"}
+        {
+          "val": "Antiguos esclavos",
+          "dif": "media"
+        }
+      ],
+      "Habilidades": [
+        {
+          "val": "Usuarios de gyojin karate",
+          "dif": "dificil"
+        }
       ]
     }
   },
@@ -12705,23 +12957,50 @@
     "img": "imagenes/Hack.webp",
     "tags": {
       "Banda": [
-        {"val": "Ejército Revolucionario", "dif": "facil"}
+        {
+          "val": "Ejército Revolucionario",
+          "dif": "facil"
+        }
       ],
       "Raza": [
-        {"val": "Gyojins", "dif": "facil"}
+        {
+          "val": "Gyojins",
+          "dif": "facil"
+        }
       ],
       "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"}
+        {
+          "val": "Origen: Grand Line",
+          "dif": "dificil"
+        }
       ],
       "Sugar": [
-        {"val": "Personajes que fueron convertidos en juguetes por Sugar", "dif": "dificil"}
+        {
+          "val": "Personajes que fueron convertidos en juguetes por Sugar",
+          "dif": "dificil"
+        }
       ],
       "Peleas": [
-        {"val": "Participantes del Coliseo Corrida", "dif": "dificil"}
+        {
+          "val": "Participantes del Coliseo Corrida",
+          "dif": "dificil"
+        }
       ],
       "Color": [
-        {"val": "Personajes con pelo blanco", "dif": "media"},
-        {"val": "Personajes con piel amarilla", "dif": "media"}
+        {
+          "val": "Personajes con pelo blanco",
+          "dif": "media"
+        },
+        {
+          "val": "Personajes con piel amarilla",
+          "dif": "media"
+        }
+      ],
+      "Habilidades": [
+        {
+          "val": "Usuarios de gyojin karate",
+          "dif": "dificil"
+        }
       ]
     }
   },
@@ -15796,19 +16075,46 @@
     "img": "imagenes/Capote.webp",
     "tags": {
       "Banda": [
-        {"val": "Piratas de Foxy", "dif": "facil"},
-        {"val": "Piratas de Foxy", "dif": "media"}
+        {
+          "val": "Piratas de Foxy",
+          "dif": "facil"
+        },
+        {
+          "val": "Piratas de Foxy",
+          "dif": "media"
+        }
       ],
       "Raza": [
-        {"val": "Gyojins", "dif": "facil"}
+        {
+          "val": "Gyojins",
+          "dif": "facil"
+        }
       ],
       "Marcas": [
-        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
-        {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"}
+        {
+          "val": "Personajes que han llevado sombrero, gorro, corona...",
+          "dif": "dificil"
+        },
+        {
+          "val": "Personajes que han usado máscara o antifaz",
+          "dif": "dificil"
+        }
       ],
       "Color": [
-        {"val": "Personajes con pelo rojo", "dif": "media"},
-        {"val": "Personajes con piel verde", "dif": "media"}
+        {
+          "val": "Personajes con pelo rojo",
+          "dif": "media"
+        },
+        {
+          "val": "Personajes con piel verde",
+          "dif": "media"
+        }
+      ],
+      "Habilidades": [
+        {
+          "val": "Usuarios de gyojin karate",
+          "dif": "dificil"
+        }
       ]
     }
   },
@@ -16903,13 +17209,28 @@
     "img": "imagenes/Tansui.webp",
     "tags": {
       "Raza": [
-        {"val": "Gyojins", "dif": "facil"}
+        {
+          "val": "Gyojins",
+          "dif": "facil"
+        }
       ],
       "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"}
+        {
+          "val": "Origen: Grand Line",
+          "dif": "dificil"
+        }
       ],
       "Banda": [
-        {"val": "Piratas del Sol", "dif": "media"}
+        {
+          "val": "Piratas del Sol",
+          "dif": "media"
+        }
+      ],
+      "Habilidades": [
+        {
+          "val": "Usuarios de gyojin karate",
+          "dif": "dificil"
+        }
       ]
     }
   },
