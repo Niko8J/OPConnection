@@ -237,6 +237,7 @@
       ]
     },
     "imgAlt": {
+      "Marcas: Personajes alcohólicos": "imagenes/NamiBorracha.webp",
       "Marcas: Personajes que han llevado el sombrero de paja": "imagenes/NamiSombrero.webp",
       "Marcas: Personajes modificados por Law": "imagenes/NamiLaw.webp",
       "Banda: Piratas de Arlong": "imagenes/NamiSombrero.webp"
@@ -1016,6 +1017,7 @@
       ]
     },
     "imgAlt": {
+      "Marcas: Personajes alcohólicos": "imagenes/ShanksBorracho.webp",
       "Marcas: Personajes que han llevado el sombrero de paja": "imagenes/ShanksSombrero.webp",
       "Banda: Piratas de Roger": "imagenes/ShanksRoger.webp"
     }
@@ -1139,6 +1141,7 @@
       ]
     },
     "imgAlt": {
+      "Marcas: Personajes comilones": "imagenes/BarbanegraComilon.webp",
       "Banda: Piratas de Barbablanca": "imagenes/BarbanegraBarbablanca.webp"
     }
   },
@@ -2323,6 +2326,7 @@
       ]
     },
     "imgAlt": {
+      "Marcas: Personajes comilones": "imagenes/BigMomComilona.webp",
       "Banda: Piratas de Rocks": "imagenes/BigMomRocks.webp"
     }
   },
@@ -7208,6 +7212,7 @@
     "name": "Monkey D. Garp",
     "img": "imagenes/Garp.webp",
     "imgAlt": {
+      "Marcas: Personajes comilones": "imagenes/GarpComilon.webp",
       "Origen: East Blue": "imagenes/GarpHawaiana.webp",
       "Origen: Reino de Goa": "imagenes/GarpHawaiana.webp",
       "Marcas: Personajes dormilones": "imagenes/GarpDormilon.webp"
@@ -10462,6 +10467,11 @@
     "id": "kokoro",
     "name": "Kokoro",
     "img": "imagenes/Kokoro.webp",
+    "imgAlt": {
+      "Banda: Tom's Workers": "imagenes/KokoroTomsWorkers.webp",
+      "Raza: Sirenas y sirenos": "imagenes/KokoroSirena.webp",
+      "Marcas: Personajes alcohólicos": "imagenes/KokoroBorracha.webp"
+    },
     "tags": {
       "Raza": [
         {"val": "Sirenas y sirenos", "dif": "facil"}
