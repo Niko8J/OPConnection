@@ -7550,6 +7550,17 @@
     if (y !== undefined) im.style.objectPosition = "center " + y + "%";
   }
 
+  // Encuadre horizontal solo para la pantalla de resultados (casilla cuadrada): 0 = pegado a la izquierda.
+  const FOTO_ENCUADRE_X_RESULTADOS = {
+    "imagenes/KokoroSirena.webp": 0
+  };
+  function aplicarEncuadreResultados(im, src) {
+    const x = FOTO_ENCUADRE_X_RESULTADOS[src];
+    if (x === undefined) return;
+    const y = FOTO_ENCUADRE[src];
+    im.style.objectPosition = x + "% " + (y !== undefined ? y : 0) + "%";
+  }
+
   const SHORT_LABEL_OVERRIDES = {
     "Personajes que fueron convertidos en juguetes por Sugar": "Personajes convertidos en juguetes",
     "Personajes a los que Luffy ha invitado a unirse a su banda": "Personajes a los que Luffy ha invitado a unirse",
@@ -10402,6 +10413,7 @@
         img.title = alt.name;
         img.className = "solution-img" + (item.ancho > 1 ? " ancho-" + item.ancho : "");
         aplicarEncuadre(img, alt.img);
+        aplicarEncuadreResultados(img, alt.img);
         img.draggable = false;
         img.oncontextmenu = () => false;
         setupImageRetry(img, "https://dummyimage.com/100x100/334155/ffffff.png&text=?");

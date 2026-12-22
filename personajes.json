@@ -43,7 +43,9 @@
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
         {"val": "Personajes a los que Moriah robó su sombra", "dif": "dificil"},
         {"val": "Personajes que han llevado el sombrero de paja", "dif": "dificil"},
-        {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"}
+        {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"},
+        {"val": "Personajes comilones", "dif": "dificil"},
+        {"val": "Personajes dormilones", "dif": "dificil"}
       ],
       "Peleas": [
         {"val": "Participantes del Coliseo Corrida", "dif": "dificil"}
@@ -62,7 +64,9 @@
       "Peleas: Participantes del Coliseo Corrida": {"img": "imagenes/LuffyColiseo.webp", "name": "Lucy (Luffy)"},
       "Color: Personajes con pelo blanco": {"img": "imagenes/GearFive.webp", "name": "Luffy Gear Five"},
       "Origen: Reino de Goa": "imagenes/LuffyGoa.webp",
-      "Banda: Familia Dadan": "imagenes/LuffyGoa.webp"
+      "Banda: Familia Dadan": "imagenes/LuffyGoa.webp",
+      "Marcas: Personajes comilones": "imagenes/LuffyGordo.webp",
+      "Marcas: Personajes dormilones": "imagenes/LuffyDormilon.webp"
     }
   },
   {
@@ -130,7 +134,9 @@
         {
           "val": "Personajes a los que Moriah robó su sombra",
           "dif": "dificil"
-        }
+        },
+        {"val": "Personajes alcohólicos", "dif": "dificil"},
+        {"val": "Personajes dormilones", "dif": "dificil"}
       ],
       "Color": [
         {
@@ -162,6 +168,8 @@
       ]
     },
     "imgAlt": {
+      "Marcas: Personajes dormilones": "imagenes/ZoroDormilon.webp",
+      "Marcas: Personajes alcohólicos": "imagenes/ZoroBorracho.webp",
       "Titulo: Cazarrecompensas": "imagenes/ZoroCazarrecompensas.webp"
     }
   },
@@ -218,7 +226,8 @@
         {
           "val": "Personajes modificados por Law",
           "dif": "dificil"
-        }
+        },
+        {"val": "Personajes alcohólicos", "dif": "dificil"}
       ],
       "Color": [
         {
@@ -710,7 +719,8 @@
         {
           "val": "Personajes con tatuajes",
           "dif": "dificil"
-        }
+        },
+        {"val": "Personajes alcohólicos", "dif": "dificil"}
       ],
       "Cárcel": [
         {
@@ -736,6 +746,7 @@
       ]
     },
     "imgAlt": {
+      "Marcas: Personajes alcohólicos": "imagenes/JinbeBorracho.webp",
       "Banda: Piratas del Sol": "imagenes/JinbeSol.webp"
     }
   },
@@ -997,7 +1008,8 @@
         {"val": "Personajes con cicatrices", "dif": "dificil"},
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
         {"val": "Personajes con tatuajes", "dif": "dificil"},
-        {"val": "Personajes que han llevado el sombrero de paja", "dif": "dificil"}
+        {"val": "Personajes que han llevado el sombrero de paja", "dif": "dificil"},
+        {"val": "Personajes alcohólicos", "dif": "dificil"}
       ],
       "Color": [
         {"val": "Personajes con pelo rojo", "dif": "media"}
@@ -1110,7 +1122,8 @@
         {
           "val": "Personajes que han llevado sombrero, gorro, corona...",
           "dif": "dificil"
-        }
+        },
+        {"val": "Personajes comilones", "dif": "dificil"}
       ],
       "D": [
         {
@@ -1453,6 +1466,10 @@
     "id": "bonney",
     "name": "Jewelry Bonney",
     "img": "imagenes/Bonney.webp",
+    "imgAlt": {
+      "Edad: Menores de edad": "imagenes/BonneyMenor.webp",
+      "Marcas: Personajes comilones": "imagenes/BonneyComilona.webp"
+    },
     "tags": {
       "Titulo": [
         {"val": "Supernovas", "dif": "facil"}
@@ -1476,7 +1493,8 @@
         {"val": "Personajes que viajaron con los Sombrero de Paja", "dif": "dificil"}
       ],
       "Marcas": [
-        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
+        {"val": "Personajes comilones", "dif": "dificil"}
       ],
       "Edad": [
         {"val": "Menores de edad", "dif": "media"}
@@ -1938,7 +1956,8 @@
       "Marcas": [
         {"val": "Personajes con cicatrices", "dif": "dificil"},
         {"val": "Personajes con tatuajes", "dif": "dificil"},
-        {"val": "Personajes con cuernos", "dif": "dificil"}
+        {"val": "Personajes con cuernos", "dif": "dificil"},
+        {"val": "Personajes alcohólicos", "dif": "dificil"}
       ],
       "Peleas": [
         {"val": "Peleas de Luffy", "dif": "dificil"}
@@ -1949,6 +1968,7 @@
       ]
     },
     "imgAlt": {
+      "Marcas: Personajes alcohólicos": "imagenes/KaidoBorracho.webp",
       "Banda: Piratas de Rocks": "imagenes/KaidoRocks.webp",
       "Fruta: Fruta del diablo: Zoan mitológica": "imagenes/KaidoZoan.webp",
       "Marcas: Personajes con cuernos": "imagenes/KaidoZoan.webp",
@@ -2295,7 +2315,8 @@
         {"val": "Fruta despertada", "dif": "dificil"}
       ],
       "Marcas": [
-        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
+        {"val": "Personajes comilones", "dif": "dificil"}
       ],
       "Color": [
         {"val": "Personajes con pelo rosa", "dif": "media"}
@@ -2309,6 +2330,9 @@
     "id": "katakuri",
     "name": "Charlotte Katakuri",
     "img": "imagenes/Katakuri.webp",
+    "imgAlt": {
+      "Marcas: Personajes comilones": "imagenes/KatakuriComilon.webp"
+    },
     "tags": {
       "Banda": [
         {"val": "Piratas de Big Mom", "dif": "media"},
@@ -2333,7 +2357,8 @@
       ],
       "Marcas": [
         {"val": "Personajes con cicatrices", "dif": "dificil"},
-        {"val": "Personajes con tatuajes", "dif": "dificil"}
+        {"val": "Personajes con tatuajes", "dif": "dificil"},
+        {"val": "Personajes comilones", "dif": "dificil"}
       ],
       "Peleas": [
         {"val": "Peleas de Luffy", "dif": "dificil"}
@@ -2532,7 +2557,8 @@
       "Marcas": [
         {"val": "Personajes con cicatrices", "dif": "dificil"},
         {"val": "Personajes con gafas", "dif": "dificil"},
-        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
+        {"val": "Personajes dormilones", "dif": "dificil"}
       ],
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"},
@@ -2540,6 +2566,7 @@
       ]
     },
     "imgAlt": {
+      "Marcas: Personajes dormilones": "imagenes/AokijiDormilon.webp",
       "Titulo: Almirantes": "imagenes/KuzanMarina.webp",
       "Banda: Marines": "imagenes/KuzanMarina.webp"
     }
@@ -2566,7 +2593,8 @@
       ],
       "Marcas": [
         {"val": "Personajes con cicatrices", "dif": "dificil"},
-        {"val": "Personajes con gafas", "dif": "dificil"}
+        {"val": "Personajes con gafas", "dif": "dificil"},
+        {"val": "Personajes alcohólicos", "dif": "dificil"}
       ],
       "Color": [
         {"val": "Personajes con pelo blanco", "dif": "media"}
@@ -2579,6 +2607,7 @@
       ]
     },
     "imgAlt": {
+      "Marcas: Personajes alcohólicos": "imagenes/RayleighBorracho.webp",
       "Banda: Piratas de Roger": "imagenes/RayleighRoger.webp"
     }
   },
@@ -4238,6 +4267,9 @@
     "id": "wapol",
     "name": "Wapol",
     "img": "imagenes/Wapol.webp",
+    "imgAlt": {
+      "Marcas: Personajes comilones": "imagenes/WapolComilon.webp"
+    },
     "tags": {
       "Banda": [
         {"val": "Piratas Bliking", "dif": "facil"},
@@ -4263,7 +4295,8 @@
       ],
       "Marcas": [
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
-        {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"}
+        {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"},
+        {"val": "Personajes comilones", "dif": "dificil"}
       ]
     }
   },
@@ -5610,7 +5643,9 @@
       ],
       "Marcas": [
         {"val": "Personajes con tatuajes", "dif": "dificil"},
-        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
+        {"val": "Personajes comilones", "dif": "dificil"},
+        {"val": "Personajes dormilones", "dif": "dificil"}
       ],
       "Cárcel": [
         {"val": "Presos de Impel Down", "dif": "dificil"}
@@ -5625,7 +5660,9 @@
     "imgAlt": {
       "Cárcel: Presos de Impel Down": "imagenes/AceImpel.webp",
       "Banda: Piratas Spade": "imagenes/AcePiratasSpade.webp",
-      "Banda: Familia Dadan": "imagenes/AceDadan.webp"
+      "Banda: Familia Dadan": "imagenes/AceDadan.webp",
+      "Marcas: Personajes comilones": "imagenes/AceComilon.webp",
+      "Marcas: Personajes dormilones": "imagenes/AceDormilon.webp"
     }
   },
   {
@@ -7170,6 +7207,11 @@
     "id": "garp",
     "name": "Monkey D. Garp",
     "img": "imagenes/Garp.webp",
+    "imgAlt": {
+      "Origen: East Blue": "imagenes/GarpHawaiana.webp",
+      "Origen: Reino de Goa": "imagenes/GarpHawaiana.webp",
+      "Marcas: Personajes dormilones": "imagenes/GarpDormilon.webp"
+    },
     "tags": {
       "Banda": [
         {"val": "Marines", "dif": "facil"}
@@ -7190,7 +7232,10 @@
         {"val": "Voluntad de la D.", "dif": "media"}
       ],
       "Marcas": [
-        {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"}
+        {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"},
+        {"val": "Personajes comilones", "dif": "dificil"},
+        {"val": "Personajes dormilones", "dif": "dificil"},
+        {"val": "Personajes que fuman", "dif": "dificil"}
       ],
       "Titulo": [
         {"val": "Vicealmirantes de la marina", "dif": "media"}
@@ -8587,7 +8632,8 @@
         {"val": "Personajes con pelo morado", "dif": "media"}
       ],
       "Marcas": [
-        {"val": "Personajes con cicatrices", "dif": "dificil"}
+        {"val": "Personajes con cicatrices", "dif": "dificil"},
+        {"val": "Personajes alcohólicos", "dif": "dificil"}
       ]
     },
     "imgAlt": {
@@ -10430,7 +10476,8 @@
         {"val": "Personajes con pelo rubio", "dif": "media"}
       ],
       "Marcas": [
-        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
+        {"val": "Personajes alcohólicos", "dif": "dificil"}
       ]
     }
   },
@@ -15651,6 +15698,9 @@
     "id": "vasco_shot",
     "name": "Vasco Shot",
     "img": "imagenes/VascoShot.webp",
+    "imgAlt": {
+      "Marcas: Personajes alcohólicos": "imagenes/VascoShotBorracho.webp"
+    },
     "tags": {
       "Banda": [
         {"val": "Piratas de Barbanegra", "dif": "facil"}
@@ -15668,7 +15718,8 @@
         {"val": "Personajes con pelo moreno", "dif": "media"}
       ],
       "Marcas": [
-        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
+        {"val": "Personajes alcohólicos", "dif": "dificil"}
       ]
     }
   },
