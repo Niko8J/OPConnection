@@ -270,7 +270,8 @@
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
         {"val": "Personajes con gafas", "dif": "dificil"},
         {"val": "Personajes que han llevado el sombrero de paja", "dif": "dificil"},
-        {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"}
+        {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"},
+        {"val": "Personajes comilones", "dif": "dificil"}
       ],
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
@@ -280,6 +281,8 @@
       ]
     },
     "imgAlt": {
+      "Marcas: Personajes comilones": "imagenes/UsoppComilon.webp",
+      "Marcas: Personajes con gafas": "imagenes/UsoppGafas.webp",
       "Marcas: Personajes que han llevado el sombrero de paja": "imagenes/UsoppSombrero.webp",
       "Marcas: Personajes que han usado máscara o antifaz": {"img": "imagenes/Sogeking.webp", "name": "Sogeking"}
     }
@@ -1774,6 +1777,7 @@
       ]
     },
     "imgAlt": {
+      "Marcas: Personajes que han usado máscara o antifaz": {"img": "imagenes/SaboColiseo.webp", "name": "Lucy (Sabo)"},
       "Peleas: Participantes del Coliseo Corrida": {"img": "imagenes/SaboColiseo.webp", "name": "Lucy (Sabo)"},
       "Origen: Reino de Goa": "imagenes/SaboGoa.webp",
       "Banda: Familia Dadan": "imagenes/SaboGoa.webp",
