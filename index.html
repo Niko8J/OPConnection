@@ -623,6 +623,8 @@
     /* Para que al mantener pulsado salga la burbuja y no se seleccione el texto ni salga el menú del móvil */
     [data-pista], [data-pista] * { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent; }
     .ach-foto { display: inline-block; position: relative; width: 46px; height: 46px; vertical-align: top; }
+    /* Foto ancha (Cross Guild): más grande que el cuadrado normal, para que se vean los tres. */
+    .ach-foto.ancha { width: 84px; height: 58px; margin: -6px 0; }
     .ach-foto img { width: 100%; height: 100%; object-fit: contain; filter: drop-shadow(0 0 5px #fbbf2499); }
     /* Mientras la foto del logro / de la estadística todavía no ha cargado, un hueco que respira
        (para que no parezca roto). Al cargar (o fallar) se le añade la clase "cargada" / "foto-lista". */
@@ -4181,6 +4183,7 @@
       tier: "pandaman",
       pista: "Un cocodrilo, un payaso y un halcón entran en un bar… y salen con una banda",
       foto: "BuggyCrocodileMihawk",
+      fotoAncha: true,
       icon: "🪝",
       coins: 500,
       name: "Ve Cross Guild",
@@ -5030,7 +5033,7 @@
     // actual puede dejar de cumplirse, pero quien ya lo consiguió lo conserva.
     const unlocked = (profile.claimedAchievements || []).includes(a.id) || a.check(profile);
     const iconEmoji = a.icon || ACHIEVEMENT_TIER_ICONS[a.tier] || "🏅";
-    const icon = a.foto ? `<span class="ach-foto"><img src="imagenes/${a.foto}.webp" alt="" onload="this.parentNode.classList.add('cargada')" onerror="this.style.display='none';this.parentNode.classList.add('cargada')"></span>` : iconEmoji; // por si algún día se añade un logro sin nivel definido
+    const icon = a.foto ? `<span class="ach-foto${a.fotoAncha ? " ancha" : ""}"><img src="imagenes/${a.foto}.webp" alt="" onload="this.parentNode.classList.add('cargada')" onerror="this.style.display='none';this.parentNode.classList.add('cargada')"></span>` : iconEmoji; // por si algún día se añade un logro sin nivel definido
     // Logros secretos (las fusiones): sin conseguir, ni nombre ni descripción, solo una pista vaga.
     const oculto = !!a.pista && !unlocked;
     const nameHtml = oculto && !a.nombreVisible ? "???" : a.nameLines.map(escapeHtml).join("<br>");
