@@ -734,8 +734,11 @@
     /* Ordenador: la columna "Especiales" va sola en su fila, así que se centra (mismo ancho
        que una de las 5 columnas) en vez de quedarse pegada a la izquierda. */
     @media (min-width: 1100px) {
-      .achievement-column-pandaman { grid-column: 1 / -1; justify-self: center; width: calc((100% - 32px) / 5 * 3); }
-      .achievement-column-pandaman .achievement-column-badges { flex-direction: row; flex-wrap: wrap; justify-content: center; }
+      .achievement-column-pandaman { grid-column: 1 / -1; justify-self: center; width: 100%; }
+      .achievement-column-pandaman .achievement-column-header { height: auto; min-height: 0; }
+      /* Las cinco insignias especiales usan la misma rejilla de 5 columnas de arriba, así cada una cae justo debajo de una columna. */
+      .achievement-column-pandaman .achievement-column-badges { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; justify-items: center; align-items: stretch; }
+      .achievement-column-pandaman .achievement-badge { height: 138px; box-sizing: border-box; justify-content: space-between; }
     }
     .achievement-column { display: flex; flex-direction: column; align-items: center; min-width: 0; }
     .achievement-column-header {
@@ -759,7 +762,7 @@
        de abajo lo pise) se ve el texto normal/corto; el largo de móvil empieza oculto. */
     .achievement-column-label-mobile { display: none; }
     @media (min-width: 1100px) {
-      .achievement-column-header { flex-direction: column; justify-content: flex-start; gap: 2px; height: 5.4rem; box-sizing: border-box; }
+      .achievement-column-header { flex-direction: column; justify-content: flex-start; gap: 2px; }
       /* Con el modal más estrecho, algunos nombres ("Avatares exclusivos") pasan a dos líneas y otros no;
          fijamos el alto de la cabecera (cabe en dos líneas aunque la fuente sea más alta) y de tres en el nombre de cada insignia
          para que todas las columnas queden a la misma altura, fila por fila. */
@@ -4987,7 +4990,7 @@
     { tier: "compartidas", label: "Compartidas", mobileLabel: "Partidas compartidas" },
     { tier: "personajes", label: "Personajes" },
     { tier: "categorias", label: "Categorías" },
-    { tier: "avatares", label: "Avatares exclusivos" },
+    { tier: "avatares", label: "Avatares", mobileLabel: "Avatares exclusivos" },
     { subColumns: [{ tier: "marcos", label: "Marcos" }, { tier: "titulos", label: "Títulos" }], label: "Marcos y Títulos" },
     { tier: "pandaman", label: "Especiales" }
     // Ranking: oculto a propósito mientras RANKING_ACHIEVEMENTS_ENABLED sea false (muy pocos
