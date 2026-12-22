@@ -476,7 +476,7 @@
        por mucho que aquí pusiéramos un valor mayor. Con ".modal-content.profile-modal-content"
        (dos clases en el mismo selector) subimos la especificidad para que este valor gane
        siempre, sin depender del orden de las reglas en el archivo. */
-    .modal-content.profile-modal-content { max-width: 1080px; }
+    .modal-content.profile-modal-content { max-width: 680px; }
     /* Editar perfil, a diferencia del resto de formularios que comparten auth-modal-content
        (iniciar sesión, registrarse), sí lleva su propia clase — para que, al ir y venir entre
        "Perfil" y "Editar perfil", el modal no cambie de alto de golpe: se le da la misma
@@ -604,6 +604,8 @@
     .profile-collectible-icon { font-size: 1.1rem; margin-bottom: 2px; }
     /* Tarjeta con la foto del personaje de fondo (difuminada), el nombre arriba y el número abajo. */
     .profile-stat-card-foto { position: relative; overflow: hidden; min-height: 78px; display: flex; flex-direction: column; justify-content: space-between; }
+    /* Ordenador: las tarjetas son bastante más anchas que en el móvil, así que se alargan para que la foto se vea más (no solo la franja de arriba). */
+    @media (min-width: 600px) { .profile-stat-card-foto { min-height: 112px; } }
     .profile-stat-foto { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 15%; opacity: 0.28; pointer-events: none; }
     .profile-stat-card-ancha { grid-column: span 2; }
     /* Tarjeta alta (Pirate Docking 6): ocupa dos filas en la primera columna y su foto se ve entera. */
@@ -4081,9 +4083,9 @@
   // escalones en vez de forzar 8 que no tendrían sentido. Mismo motivo que en Avatares para
   // que el total vaya fijo, no calculado con SHOP_FRAMES.length.
   const FRAMES_OWNED_TOTAL = 5;
-  const FRAMES_OWNED_MILESTONES = [1, 3, FRAMES_OWNED_TOTAL];
+  const FRAMES_OWNED_MILESTONES = [1, FRAMES_OWNED_TOTAL];
   // Mismo criterio que AVATARS_OWNED_REWARDS (~25% del coste de cada tramo, sin solaparse).
-  const FRAMES_OWNED_REWARDS = [50, 200, 900];
+  const FRAMES_OWNED_REWARDS = [50, 900];
 
   function buildFramesOwnedAchievements() {
     return FRAMES_OWNED_MILESTONES.map((n, index) => ({
