@@ -759,7 +759,11 @@
        de abajo lo pise) se ve el texto normal/corto; el largo de móvil empieza oculto. */
     .achievement-column-label-mobile { display: none; }
     @media (min-width: 1100px) {
-      .achievement-column-header { flex-direction: column; gap: 2px; }
+      .achievement-column-header { flex-direction: column; justify-content: flex-start; gap: 2px; min-height: 4.4rem; box-sizing: border-box; }
+      /* Con el modal más estrecho, algunos nombres ("Avatares exclusivos") pasan a dos líneas y otros no;
+         reservamos siempre el alto de dos líneas en la cabecera y de tres en el nombre de cada insignia
+         para que todas las columnas queden a la misma altura, fila por fila. */
+      .achievement-column .achievement-name:not(.achievement-name-small) { min-height: 3.5em; display: flex; align-items: center; justify-content: center; }
       .achievement-column-icon { font-size: 1.3rem; line-height: 1; }
       /* Los 6 logros nuevos (Compartidas, Personajes, Categorías, Avatares, Marcos y Títulos)
          forman su propia fila, por debajo de los 5 de siempre (Novato...Ranking) — al ser 5
