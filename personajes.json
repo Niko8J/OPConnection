@@ -409,7 +409,8 @@
         {
           "val": "Origen: West Blue",
           "dif": "dificil"
-        }
+        },
+        {"val": "Originarios de islas desaparecidas", "dif": "dificil"}
       ],
       "Fruta": [
         {
@@ -618,13 +619,17 @@
     "name": "Brook",
     "img": "imagenes/Brook.webp",
     "tags": {
+      "Estado": [
+        {"val": "Personajes fallecidos", "dif": "media"}
+      ],
       "Banda": [
         {"val": "Banda: Sombrero de Paja", "dif": "facil"},
         {"val": "Banda: Sombrero de Paja", "dif": "media"},
         {"val": "Piratas Rumbar", "dif": "facil"}
       ],
       "Origen": [
-        {"val": "Origen: West Blue", "dif": "dificil"}
+        {"val": "Origen: West Blue", "dif": "dificil"},
+        {"val": "Originarios de islas desaparecidas", "dif": "dificil"}
       ],
       "Fruta": [
         {"val": "Fruta del diablo: Paramecia", "dif": "dificil"}
@@ -994,7 +999,8 @@
         {"val": "Caballeros de Dios", "dif": "dificil"}
       ],
       "Origen": [
-        {"val": "Origen: West Blue", "dif": "dificil"}
+        {"val": "Origen: West Blue", "dif": "dificil"},
+        {"val": "Originarios de islas desaparecidas", "dif": "dificil"}
       ],
       "Haki": [
         {"val": "Usuarios de haki del conquistador", "dif": "dificil"},
@@ -1085,7 +1091,8 @@
         {
           "val": "Origen: Grand Line",
           "dif": "dificil"
-        }
+        },
+        {"val": "Originarios de islas desaparecidas", "dif": "dificil"}
       ],
       "Haki": [
         {
@@ -1838,8 +1845,8 @@
       ],
       "Afiliacion": [
         {"val": "Gobierno Mundial", "dif": "dificil"},
-        {"val": "Brókers del Inframundo", "dif": "dificil"},
-        {"val": "Miembros del Inframundo", "dif": "dificil"}
+        {"val": "Brókers de los Bajos Fondos", "dif": "dificil"},
+        {"val": "Miembros de los Bajos Fondos", "dif": "dificil"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -2495,8 +2502,8 @@
         {"val": "Peleas de Luffy", "dif": "dificil"}
       ],
       "Afiliacion": [
-        {"val": "Brókers del Inframundo", "dif": "dificil"},
-        {"val": "Miembros del Inframundo", "dif": "dificil"}
+        {"val": "Brókers de los Bajos Fondos", "dif": "dificil"},
+        {"val": "Miembros de los Bajos Fondos", "dif": "dificil"}
       ],
       "Color": [
         {"val": "Personajes con pelo rubio", "dif": "media"}
@@ -3026,8 +3033,8 @@
       ],
       "Afiliacion": [
         {"val": "Gobierno Mundial", "dif": "dificil"},
-        {"val": "Miembros del Inframundo", "dif": "dificil"},
-        {"val": "Emperadores del Inframundo", "dif": "dificil"}
+        {"val": "Miembros de los Bajos Fondos", "dif": "dificil"},
+        {"val": "Emperadores de los Bajos Fondos", "dif": "dificil"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -6777,8 +6784,8 @@
         {"val": "Personajes modificados por Law", "dif": "dificil"}
       ],
       "Afiliacion": [
-        {"val": "Miembros del Inframundo", "dif": "dificil"},
-        {"val": "Proveedores del Inframundo", "dif": "dificil"}
+        {"val": "Miembros de los Bajos Fondos", "dif": "dificil"},
+        {"val": "Proveedores de los Bajos Fondos", "dif": "dificil"}
       ],
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
@@ -7142,8 +7149,8 @@
     "img": "imagenes/Duval.webp",
     "tags": {
       "Afiliacion": [
-        {"val": "Miembros del Inframundo", "dif": "dificil"},
-        {"val": "Proveedores del Inframundo", "dif": "dificil"}
+        {"val": "Miembros de los Bajos Fondos", "dif": "dificil"},
+        {"val": "Proveedores de los Bajos Fondos", "dif": "dificil"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -7174,7 +7181,8 @@
         {
           "val": "Origen: Islas del Cielo",
           "dif": "facil"
-        }
+        },
+        {"val": "Originarios de islas desaparecidas", "dif": "dificil"}
       ],
       "Haki": [
         {
@@ -7263,7 +7271,8 @@
         {"val": "Ejército de Enel", "dif": "facil"}
       ],
       "Origen": [
-        {"val": "Origen: Islas del Cielo", "dif": "facil"}
+        {"val": "Origen: Islas del Cielo", "dif": "facil"},
+        {"val": "Originarios de islas desaparecidas", "dif": "dificil"}
       ],
       "Haki": [
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
@@ -7317,7 +7326,8 @@
         {"val": "Miembros de MADS", "dif": "dificil"}
       ],
       "Origen": [
-        {"val": "Origen: Islas del Cielo", "dif": "facil"}
+        {"val": "Origen: Islas del Cielo", "dif": "facil"},
+        {"val": "Originarios de islas desaparecidas", "dif": "dificil"}
       ],
       "Especialidad": [
         {"val": "Científicos", "dif": "dificil"}
@@ -7917,7 +7927,8 @@
         {"val": "Ejército de Enel", "dif": "facil"}
       ],
       "Origen": [
-        {"val": "Origen: Islas del Cielo", "dif": "facil"}
+        {"val": "Origen: Islas del Cielo", "dif": "facil"},
+        {"val": "Originarios de islas desaparecidas", "dif": "dificil"}
       ],
       "Haki": [
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
@@ -7987,8 +7998,8 @@
         {"val": "Personajes con gafas", "dif": "dificil"}
       ],
       "Afiliacion": [
-        {"val": "Brókers del Inframundo", "dif": "dificil"},
-        {"val": "Miembros del Inframundo", "dif": "dificil"}
+        {"val": "Brókers de los Bajos Fondos", "dif": "dificil"},
+        {"val": "Miembros de los Bajos Fondos", "dif": "dificil"}
       ],
       "Color": [
         {"val": "Personajes con pelo rubio", "dif": "media"}
@@ -8138,7 +8149,8 @@
         {"val": "Ejército de Enel", "dif": "facil"}
       ],
       "Origen": [
-        {"val": "Origen: Islas del Cielo", "dif": "facil"}
+        {"val": "Origen: Islas del Cielo", "dif": "facil"},
+        {"val": "Originarios de islas desaparecidas", "dif": "dificil"}
       ],
       "Haki": [
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
@@ -8193,7 +8205,8 @@
         {"val": "Ejército de Enel", "dif": "facil"}
       ],
       "Origen": [
-        {"val": "Origen: Islas del Cielo", "dif": "facil"}
+        {"val": "Origen: Islas del Cielo", "dif": "facil"},
+        {"val": "Originarios de islas desaparecidas", "dif": "dificil"}
       ],
       "Haki": [
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
@@ -8411,7 +8424,8 @@
     "img": "imagenes/Olvia.webp",
     "tags": {
       "Origen": [
-        {"val": "Origen: West Blue", "dif": "dificil"}
+        {"val": "Origen: West Blue", "dif": "dificil"},
+        {"val": "Originarios de islas desaparecidas", "dif": "dificil"}
       ],
       "Especialidad": [
         {"val": "Eruditos de Ohara", "dif": "dificil"}
@@ -8433,7 +8447,8 @@
     "img": "imagenes/Clover.webp",
     "tags": {
       "Origen": [
-        {"val": "Origen: West Blue", "dif": "dificil"}
+        {"val": "Origen: West Blue", "dif": "dificil"},
+        {"val": "Originarios de islas desaparecidas", "dif": "dificil"}
       ],
       "Especialidad": [
         {"val": "Eruditos de Ohara", "dif": "dificil"}
@@ -8452,7 +8467,8 @@
     "img": "imagenes/Rint.webp",
     "tags": {
       "Origen": [
-        {"val": "Origen: West Blue", "dif": "dificil"}
+        {"val": "Origen: West Blue", "dif": "dificil"},
+        {"val": "Originarios de islas desaparecidas", "dif": "dificil"}
       ],
       "Especialidad": [
         {"val": "Eruditos de Ohara", "dif": "dificil"}
@@ -8474,7 +8490,8 @@
     "img": "imagenes/Zadie.webp",
     "tags": {
       "Origen": [
-        {"val": "Origen: West Blue", "dif": "dificil"}
+        {"val": "Origen: West Blue", "dif": "dificil"},
+        {"val": "Originarios de islas desaparecidas", "dif": "dificil"}
       ],
       "Especialidad": [
         {"val": "Eruditos de Ohara", "dif": "dificil"}
@@ -8493,7 +8510,8 @@
     "img": "imagenes/Roche.webp",
     "tags": {
       "Origen": [
-        {"val": "Origen: West Blue", "dif": "dificil"}
+        {"val": "Origen: West Blue", "dif": "dificil"},
+        {"val": "Originarios de islas desaparecidas", "dif": "dificil"}
       ],
       "Especialidad": [
         {"val": "Eruditos de Ohara", "dif": "dificil"}
@@ -8560,6 +8578,9 @@
     "name": "Rocks D. Xebec",
     "img": "imagenes/Xebec.webp",
     "tags": {
+      "Origen": [
+        {"val": "Originarios de islas desaparecidas", "dif": "dificil"}
+      ],
       "Banda": [
         {"val": "Piratas de Rocks", "dif": "media"}
       ],
@@ -8885,8 +8906,8 @@
         {"val": "Participantes del Coliseo Corrida", "dif": "dificil"}
       ],
       "Afiliacion": [
-        {"val": "Miembros del Inframundo", "dif": "dificil"},
-        {"val": "Mercenarios del Inframundo", "dif": "dificil"}
+        {"val": "Miembros de los Bajos Fondos", "dif": "dificil"},
+        {"val": "Mercenarios de los Bajos Fondos", "dif": "dificil"}
       ],
       "Color": [
         {"val": "Personajes con pelo rubio", "dif": "media"}
@@ -9468,7 +9489,8 @@
         {"val": "Ejército de Enel", "dif": "facil"}
       ],
       "Origen": [
-        {"val": "Origen: Islas del Cielo", "dif": "facil"}
+        {"val": "Origen: Islas del Cielo", "dif": "facil"},
+        {"val": "Originarios de islas desaparecidas", "dif": "dificil"}
       ],
       "Marcas": [
         {"val": "Personajes con alas", "dif": "dificil"}
@@ -9490,7 +9512,8 @@
         {"val": "Ejército de Enel", "dif": "facil"}
       ],
       "Origen": [
-        {"val": "Origen: Islas del Cielo", "dif": "facil"}
+        {"val": "Origen: Islas del Cielo", "dif": "facil"},
+        {"val": "Originarios de islas desaparecidas", "dif": "dificil"}
       ],
       "Haki": [
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
@@ -9514,7 +9537,8 @@
         {"val": "Ejército de Enel", "dif": "facil"}
       ],
       "Origen": [
-        {"val": "Origen: Islas del Cielo", "dif": "facil"}
+        {"val": "Origen: Islas del Cielo", "dif": "facil"},
+        {"val": "Originarios de islas desaparecidas", "dif": "dificil"}
       ],
       "Haki": [
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
@@ -9541,7 +9565,8 @@
         {"val": "Animales", "dif": "facil"}
       ],
       "Origen": [
-        {"val": "Origen: Islas del Cielo", "dif": "facil"}
+        {"val": "Origen: Islas del Cielo", "dif": "facil"},
+        {"val": "Originarios de islas desaparecidas", "dif": "dificil"}
       ],
       "Marcas": [
       ]
@@ -9559,7 +9584,8 @@
         {"val": "Animales", "dif": "facil"}
       ],
       "Origen": [
-        {"val": "Origen: Islas del Cielo", "dif": "facil"}
+        {"val": "Origen: Islas del Cielo", "dif": "facil"},
+        {"val": "Originarios de islas desaparecidas", "dif": "dificil"}
       ],
       "Marcas": [
         {"val": "Personajes con alas", "dif": "dificil"}
@@ -10402,8 +10428,8 @@
         {"val": "Personajes con alas", "dif": "dificil"}
       ],
       "Afiliacion": [
-        {"val": "Brókers del Inframundo", "dif": "dificil"},
-        {"val": "Miembros del Inframundo", "dif": "dificil"}
+        {"val": "Brókers de los Bajos Fondos", "dif": "dificil"},
+        {"val": "Miembros de los Bajos Fondos", "dif": "dificil"}
       ]
     },
     "imgAlt": {
@@ -11508,7 +11534,8 @@
         {"val": "Gobierno Mundial", "dif": "dificil"}
       ],
       "Origen": [
-        {"val": "Origen: West Blue", "dif": "dificil"}
+        {"val": "Origen: West Blue", "dif": "dificil"},
+        {"val": "Originarios de islas desaparecidas", "dif": "dificil"}
       ],
       "Color": [
         {"val": "Personajes con pelo rojo", "dif": "media"}
@@ -11534,7 +11561,8 @@
         {"val": "Fruta del diablo: Paramecia", "dif": "dificil"}
       ],
       "Origen": [
-        {"val": "Origen: West Blue", "dif": "dificil"}
+        {"val": "Origen: West Blue", "dif": "dificil"},
+        {"val": "Originarios de islas desaparecidas", "dif": "dificil"}
       ],
       "Marcas": [
         {"val": "Personajes con gafas", "dif": "dificil"},
@@ -13714,8 +13742,8 @@
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
       ],
       "Afiliacion": [
-        {"val": "Brókers del Inframundo", "dif": "dificil"},
-        {"val": "Miembros del Inframundo", "dif": "dificil"}
+        {"val": "Brókers de los Bajos Fondos", "dif": "dificil"},
+        {"val": "Miembros de los Bajos Fondos", "dif": "dificil"}
       ],
       "Color": [
         {"val": "Personajes con pelo blanco", "dif": "media"}
@@ -14474,8 +14502,8 @@
         {"val": "Participantes del Coliseo Corrida", "dif": "dificil"}
       ],
       "Afiliacion": [
-        {"val": "Miembros del Inframundo", "dif": "dificil"},
-        {"val": "Mercenarios del Inframundo", "dif": "dificil"}
+        {"val": "Miembros de los Bajos Fondos", "dif": "dificil"},
+        {"val": "Mercenarios de los Bajos Fondos", "dif": "dificil"}
       ],
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
@@ -14508,8 +14536,8 @@
         {"val": "Participantes del Coliseo Corrida", "dif": "dificil"}
       ],
       "Afiliacion": [
-        {"val": "Miembros del Inframundo", "dif": "dificil"},
-        {"val": "Mercenarios del Inframundo", "dif": "dificil"}
+        {"val": "Miembros de los Bajos Fondos", "dif": "dificil"},
+        {"val": "Mercenarios de los Bajos Fondos", "dif": "dificil"}
       ],
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
@@ -15876,8 +15904,8 @@
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
       ],
       "Afiliacion": [
-        {"val": "Miembros del Inframundo", "dif": "dificil"},
-        {"val": "Emperadores del Inframundo", "dif": "dificil"}
+        {"val": "Miembros de los Bajos Fondos", "dif": "dificil"},
+        {"val": "Emperadores de los Bajos Fondos", "dif": "dificil"}
       ]
     }
   },
@@ -18394,8 +18422,8 @@
         {"val": "Personajes que fuman", "dif": "dificil"}
       ],
       "Afiliacion": [
-        {"val": "Miembros del Inframundo", "dif": "dificil"},
-        {"val": "Emperadores del Inframundo", "dif": "dificil"}
+        {"val": "Miembros de los Bajos Fondos", "dif": "dificil"},
+        {"val": "Emperadores de los Bajos Fondos", "dif": "dificil"}
       ]
     }
   },
@@ -18405,8 +18433,8 @@
     "img": "imagenes/DrugPeclo.webp",
     "tags": {
       "Afiliacion": [
-        {"val": "Miembros del Inframundo", "dif": "dificil"},
-        {"val": "Emperadores del Inframundo", "dif": "dificil"}
+        {"val": "Miembros de los Bajos Fondos", "dif": "dificil"},
+        {"val": "Emperadores de los Bajos Fondos", "dif": "dificil"}
       ],
       "Marcas": [
         {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"}
@@ -18422,8 +18450,8 @@
     "img": "imagenes/Umit.webp",
     "tags": {
       "Afiliacion": [
-        {"val": "Miembros del Inframundo", "dif": "dificil"},
-        {"val": "Emperadores del Inframundo", "dif": "dificil"}
+        {"val": "Miembros de los Bajos Fondos", "dif": "dificil"},
+        {"val": "Emperadores de los Bajos Fondos", "dif": "dificil"}
       ],
       "Marcas": [
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
@@ -18439,8 +18467,8 @@
     "img": "imagenes/Giberson.webp",
     "tags": {
       "Afiliacion": [
-        {"val": "Miembros del Inframundo", "dif": "dificil"},
-        {"val": "Emperadores del Inframundo", "dif": "dificil"}
+        {"val": "Miembros de los Bajos Fondos", "dif": "dificil"},
+        {"val": "Emperadores de los Bajos Fondos", "dif": "dificil"}
       ],
       "Marcas": [
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
@@ -18453,8 +18481,8 @@
     "img": "imagenes/YetiCoolBrothers.webp",
     "tags": {
       "Afiliacion": [
-        {"val": "Miembros del Inframundo", "dif": "dificil"},
-        {"val": "Mercenarios del Inframundo", "dif": "dificil"}
+        {"val": "Miembros de los Bajos Fondos", "dif": "dificil"},
+        {"val": "Mercenarios de los Bajos Fondos", "dif": "dificil"}
       ],
       "Marcas": [
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
@@ -18479,8 +18507,8 @@
         {"val": "Donquixote Family", "dif": "facil"}
       ],
       "Afiliacion": [
-        {"val": "Miembros del Inframundo", "dif": "dificil"},
-        {"val": "Proveedores del Inframundo", "dif": "dificil"}
+        {"val": "Miembros de los Bajos Fondos", "dif": "dificil"},
+        {"val": "Proveedores de los Bajos Fondos", "dif": "dificil"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -18500,8 +18528,8 @@
     "img": "imagenes/Ibusu.webp",
     "tags": {
       "Afiliacion": [
-        {"val": "Miembros del Inframundo", "dif": "dificil"},
-        {"val": "Proveedores del Inframundo", "dif": "dificil"}
+        {"val": "Miembros de los Bajos Fondos", "dif": "dificil"},
+        {"val": "Proveedores de los Bajos Fondos", "dif": "dificil"}
       ],
       "Especialidad": [
         {"val": "Capitanes pirata", "dif": "dificil"}
@@ -18520,8 +18548,8 @@
     "img": "imagenes/Peterman.webp",
     "tags": {
       "Afiliacion": [
-        {"val": "Miembros del Inframundo", "dif": "dificil"},
-        {"val": "Proveedores del Inframundo", "dif": "dificil"}
+        {"val": "Miembros de los Bajos Fondos", "dif": "dificil"},
+        {"val": "Proveedores de los Bajos Fondos", "dif": "dificil"}
       ],
       "Especialidad": [
         {"val": "Tiradores", "dif": "dificil"}
@@ -19457,7 +19485,8 @@
         {"val": "Ejército de Enel", "dif": "facil"}
       ],
       "Origen": [
-        {"val": "Origen: Islas del Cielo", "dif": "facil"}
+        {"val": "Origen: Islas del Cielo", "dif": "facil"},
+        {"val": "Originarios de islas desaparecidas", "dif": "dificil"}
       ],
       "Marcas": [
         {"val": "Personajes con cuernos", "dif": "dificil"},
@@ -19634,7 +19663,8 @@
         {"val": "Ejército Revolucionario", "dif": "facil"}
       ],
       "Origen": [
-        {"val": "Origen: Grand Line", "dif": "dificil"}
+        {"val": "Origen: Grand Line", "dif": "dificil"},
+        {"val": "Originarios de islas desaparecidas", "dif": "dificil"}
       ],
       "Color": [
         {"val": "Personajes con pelo rubio", "dif": "media"}
