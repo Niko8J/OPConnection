@@ -1415,7 +1415,8 @@
         {"val": "Supernovas", "dif": "facil"}
       ],
       "Origen": [
-        {"val": "Origen: North Blue", "dif": "dificil"}
+        {"val": "Origen: North Blue", "dif": "dificil"},
+        {"val": "Originarios de islas desaparecidas", "dif": "dificil"}
       ],
       "Haki": [
         {"val": "Usuarios de haki del conquistador", "dif": "dificil"},
@@ -1449,6 +1450,12 @@
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Originarios de islas desaparecidas": {
+        "img": "imagenes/LawFlevance.webp",
+        "name": "Law (Flevance)"
+      }
     }
   },
   {
@@ -2489,7 +2496,7 @@
         {"val": "Nobles mundiales", "dif": "dificil"}
       ],
       "Origen": [
-        {"val": "Origen: North Blue", "dif": "dificil"}
+        {"val": "Origen: Red Line", "dif": "dificil"}
       ],
       "Haki": [
         {"val": "Usuarios de haki del conquistador", "dif": "dificil"},
