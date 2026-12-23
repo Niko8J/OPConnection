@@ -72,6 +72,7 @@ export function loadGenerator(indexHtml, database) {
     [/^  function getCategoryFamily\(/, "getCategoryFamily"],
     [/^  function shuffle\(/, "shuffle"],
     [/^  const HARD_MODE_MUST_INCLUDE_ONE_OF\s*=/, "HARD_MODE_MUST_INCLUDE_ONE_OF"],
+    [/^  const CATEGORIAS_SOLO_INFINITO\s*=/, "CATEGORIAS_SOLO_INFINITO"],
     [/^  function pickCharsForGroup\(/, "pickCharsForGroup"],
     [/^  function buildBoardGroups\(/, "buildBoardGroups"],
     [/^  function serializeBoardGroups\(/, "serializeBoardGroups"]
@@ -86,7 +87,7 @@ export function loadGenerator(indexHtml, database) {
   };
   vm.createContext(sandbox);
   vm.runInContext(blocks.join("\n\n"), sandbox, { filename: "index.html (funciones extraídas)" });
-  return vm.runInContext("({ buildBoardGroups, serializeBoardGroups, shuffle, parseTagEntries })", sandbox);
+  return vm.runInContext("({ buildBoardGroups, serializeBoardGroups, shuffle, parseTagEntries, CATEGORIAS_SOLO_INFINITO })", sandbox);
 }
 
 // ---------- Fechas (mismas reglas que la web) ----------
@@ -123,6 +124,8 @@ export function whyPanelInvalid(gen, database, difficulty, groups) {
   const split = name => { const i = name.indexOf(": "); return [name.slice(0, i), name.slice(i + 2)]; };
   const seen = new Set();
   for (const g of groups) {
+    // las categorías con fusión ya no salen en los retos diarios (solo en Infinito): se rehace el panel
+    if (gen.CATEGORIAS_SOLO_INFINITO && gen.CATEGORIAS_SOLO_INFINITO.has(g.name)) return `"${g.name}" solo sale en Infinito`;
     if (!g.characterIds || g.characterIds.length !== 4) return `"${g.name}" no tiene 4 personajes`;
     const [key, value] = split(g.name);
     for (const id of g.characterIds) {
