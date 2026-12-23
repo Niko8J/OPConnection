@@ -7678,6 +7678,10 @@
     return withScores.map(item => item.name);
   }
 
+  // Categorías con fusión (ver FUSIONES): solo salen en el modo Infinito, nunca en los retos diarios,
+  // para que sean un aliciente para jugar ese modo (un panel diario con fusión se quedaría ahí para siempre).
+  // Si se añade una fusión nueva en FUSIONES, hay que añadir aquí también el nombre de su categoría.
+  const CATEGORIAS_SOLO_INFINITO = new Set(["Peleas: Peleas de Chopper", "Inventos: Partes del Pirate Docking Six", "Banda: Banda: Cross Guild"]);
   const HARD_MODE_MUST_INCLUDE_ONE_OF = {
     "Banda: Banda: Sombrero de Paja": ["vivi", "karoo", "sunny", "merry"],
     "Banda: Sombrero de Paja": ["vivi", "karoo", "sunny", "merry"],
@@ -7793,6 +7797,7 @@
           entries.forEach(({ value, difficulty: tagDif }) => {
             if (isInfinite || tagDif === difficulty) {
               const groupName = `${key}: ${value}`;
+              if (!isInfinite && CATEGORIAS_SOLO_INFINITO.has(groupName)) return;
               if (!tagGroups[groupName]) tagGroups[groupName] = [];
               if (!tagGroups[groupName].some(c => c.id === char.id)) {
                 tagGroups[groupName].push(char);
@@ -9540,7 +9545,11 @@
   window.addEventListener("load", () => setTimeout(precargarWapol, 2500));
 
   // Devuelve la fusión que corresponde a esta categoría ya resuelta (o null) con su foto y nombre.
+  // Las fusiones solo existen en el modo Infinito: en los retos diarios (también en los paneles de días
+  // pasados, que pueden llevar esas categorías) los personajes salen por separado, sin fusión, sin foto
+  // nueva y sin avisos ni logros.
   function hayFusion(nombreCat, items) {
+    if (!isInfiniteMode) return null;
     const f = FUSIONES.find(x => x.cat === nombreCat);
     if (!f || items.filter(i => f.ids.includes(i.id)).length < f.minimo) return null;
     return { f, ...f.resultado(items) };
