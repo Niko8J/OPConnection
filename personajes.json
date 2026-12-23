@@ -12,7 +12,8 @@
       ],
       "Titulo": [
         {"val": "Yonko", "dif": "facil"},
-        {"val": "Supernovas", "dif": "facil"}
+        {"val": "Supernovas", "dif": "facil"},
+        {"val": "Personajes considerados dioses", "dif": "dificil"}
       ],
       "Origen": [
         {"val": "Origen: East Blue", "dif": "facil"},
@@ -63,10 +64,14 @@
       "Color: Personajes con afro": "imagenes/LuffyAfro.webp",
       "Peleas: Participantes del Coliseo Corrida": {"img": "imagenes/LuffyColiseo.webp", "name": "Lucy (Luffy)"},
       "Color: Personajes con pelo blanco": {"img": "imagenes/GearFive.webp", "name": "Luffy Gear Five"},
-      "Origen: Reino de Goa": "imagenes/LuffyGoa.webp",
+      "Origen: Origen: Reino de Goa": "imagenes/LuffyGoa.webp",
       "Banda: Familia Dadan": "imagenes/LuffyGoa.webp",
       "Marcas: Personajes comilones": "imagenes/LuffyGordo.webp",
-      "Marcas: Personajes dormilones": "imagenes/LuffyDormilon.webp"
+      "Marcas: Personajes dormilones": "imagenes/LuffyDormilon.webp",
+      "Titulo: Personajes considerados dioses": {
+        "img": "imagenes/GearFive.webp",
+        "name": "Nika"
+      }
     }
   },
   {
@@ -248,6 +253,9 @@
     "name": "Usopp",
     "img": "imagenes/Usopp.webp",
     "tags": {
+      "Titulo": [
+        {"val": "Personajes considerados dioses", "dif": "dificil"}
+      ],
       "Banda": [
         {"val": "Banda: Sombrero de Paja", "dif": "facil"},
         {"val": "Banda: Sombrero de Paja", "dif": "media"},
@@ -284,7 +292,11 @@
       "Marcas: Personajes comilones": "imagenes/UsoppComilon.webp",
       "Marcas: Personajes con gafas": "imagenes/UsoppGafas.webp",
       "Marcas: Personajes que han llevado el sombrero de paja": "imagenes/UsoppSombrero.webp",
-      "Marcas: Personajes que han usado máscara o antifaz": {"img": "imagenes/Sogeking.webp", "name": "Sogeking"}
+      "Marcas: Personajes que han usado máscara o antifaz": {"img": "imagenes/Sogeking.webp", "name": "Sogeking"},
+      "Titulo: Personajes considerados dioses": {
+        "img": "imagenes/GodUsopp.webp",
+        "name": "God Usopp"
+      }
     }
   },
   {
@@ -509,7 +521,7 @@
         "name": "Eso heriría mi orgullo como ser humano"
       },
       "Afiliacion: Antiguos esclavos": "imagenes/RobinEsclava.webp",
-      "Originarios de islas desaparecidas": {
+      "Origen: Originarios de islas desaparecidas": {
         "img": "imagenes/RobinOhara.webp",
         "name": "Nico Robin (Ohara)"
       }
@@ -659,7 +671,7 @@
     },
     "imgAlt": {
       "Banda: Piratas Rumbar": "imagenes/BrookRumbar.webp",
-      "Originarios de islas desaparecidas": {
+      "Origen: Originarios de islas desaparecidas": {
         "img": "imagenes/BrookEsperia.webp",
         "name": "Brook (Esperia)"
       }
@@ -1037,7 +1049,7 @@
       "Marcas: Personajes alcohólicos": "imagenes/ShanksBorracho.webp",
       "Marcas: Personajes que han llevado el sombrero de paja": "imagenes/ShanksSombrero.webp",
       "Banda: Piratas de Roger": "imagenes/ShanksRoger.webp",
-      "Originarios de islas desaparecidas": {
+      "Origen: Originarios de islas desaparecidas": {
         "img": "imagenes/Shanks.webp",
         "name": "Shanks (God Valley)"
       }
@@ -1165,7 +1177,7 @@
     "imgAlt": {
       "Marcas: Personajes comilones": "imagenes/BarbanegraComilon.webp",
       "Banda: Piratas de Barbablanca": "imagenes/BarbanegraBarbablanca.webp",
-      "Originarios de islas desaparecidas": {
+      "Origen: Originarios de islas desaparecidas": {
         "img": "imagenes/Barbanegra.webp",
         "name": "Barbanegra (God Valley)"
       }
@@ -1452,7 +1464,7 @@
       ]
     },
     "imgAlt": {
-      "Originarios de islas desaparecidas": {
+      "Origen: Originarios de islas desaparecidas": {
         "img": "imagenes/LawFlevance.webp",
         "name": "Law (Flevance)"
       }
@@ -1809,7 +1821,7 @@
     "imgAlt": {
       "Marcas: Personajes que han usado máscara o antifaz": {"img": "imagenes/SaboColiseo.webp", "name": "Lucy (Sabo)"},
       "Peleas: Participantes del Coliseo Corrida": {"img": "imagenes/SaboColiseo.webp", "name": "Lucy (Sabo)"},
-      "Origen: Reino de Goa": "imagenes/SaboGoa.webp",
+      "Origen: Origen: Reino de Goa": "imagenes/SaboGoa.webp",
       "Banda: Familia Dadan": "imagenes/SaboGoa.webp",
       "Fruta: Fruta del diablo: Logia": "imagenes/SaboLogia.webp"
     }
@@ -2526,7 +2538,8 @@
       ],
       "Afiliacion": [
         {"val": "Brókers de los Bajos Fondos", "dif": "dificil"},
-        {"val": "Miembros de los Bajos Fondos", "dif": "dificil"}
+        {"val": "Miembros de los Bajos Fondos", "dif": "dificil"},
+        {"val": "Esclavistas", "dif": "dificil"}
       ],
       "Color": [
         {"val": "Personajes con pelo rubio", "dif": "media"}
@@ -4954,7 +4967,8 @@
         {"val": "Personajes a los que Luffy ha invitado a unirse a su banda", "dif": "dificil"}
       ],
       "Titulo": [
-        {"val": "Monarcas", "dif": "dificil"}
+        {"val": "Monarcas", "dif": "dificil"},
+        {"val": "Personajes considerados dioses", "dif": "dificil"}
       ],
       "Color": [
         {"val": "Personajes con pelo morado", "dif": "media"}
@@ -6705,6 +6719,9 @@
     "name": "Baccarat",
     "img": "imagenes/Baccarat.webp",
     "tags": {
+      "Marcas": [
+        {"val": "Personajes con tatuajes", "dif": "dificil"}
+      ],
       "Banda": [
         {"val": "Miembros de Gran Tesoro", "dif": "facil"}
       ],
@@ -7194,6 +7211,9 @@
     "name": "Enel",
     "img": "imagenes/Enel.webp",
     "tags": {
+      "Titulo": [
+        {"val": "Personajes considerados dioses", "dif": "dificil"}
+      ],
       "Banda": [
         {
           "val": "Ejército de Enel",
@@ -7240,7 +7260,7 @@
     },
     "imgAlt": {
       "Fruta: Fruta del diablo: Logia": "imagenes/EnelLogia.webp",
-      "Originarios de islas desaparecidas": {
+      "Origen: Originarios de islas desaparecidas": {
         "img": "imagenes/Enel.webp",
         "name": "Enel (Birka)"
       }
@@ -7252,8 +7272,8 @@
     "img": "imagenes/Garp.webp",
     "imgAlt": {
       "Marcas: Personajes comilones": "imagenes/GarpComilon.webp",
-      "Origen: East Blue": "imagenes/GarpHawaiana.webp",
-      "Origen: Reino de Goa": "imagenes/GarpHawaiana.webp",
+      "Origen: Origen: East Blue": "imagenes/GarpHawaiana.webp",
+      "Origen: Origen: Reino de Goa": "imagenes/GarpHawaiana.webp",
       "Marcas: Personajes dormilones": "imagenes/GarpDormilon.webp"
     },
     "tags": {
@@ -7315,7 +7335,7 @@
       ]
     },
     "imgAlt": {
-      "Originarios de islas desaparecidas": {
+      "Origen: Originarios de islas desaparecidas": {
         "img": "imagenes/Gedatsu.webp",
         "name": "Gedatsu (Birka)"
       }
@@ -7373,7 +7393,7 @@
       ]
     },
     "imgAlt": {
-      "Originarios de islas desaparecidas": {
+      "Origen: Originarios de islas desaparecidas": {
         "img": "imagenes/Haredas.webp",
         "name": "Haredas (Birka)"
       }
@@ -7987,7 +8007,7 @@
       ]
     },
     "imgAlt": {
-      "Originarios de islas desaparecidas": {
+      "Origen: Originarios de islas desaparecidas": {
         "img": "imagenes/Ohm.webp",
         "name": "Ohm (Birka)"
       }
@@ -8210,7 +8230,7 @@
       ]
     },
     "imgAlt": {
-      "Originarios de islas desaparecidas": {
+      "Origen: Originarios de islas desaparecidas": {
         "img": "imagenes/Satori.webp",
         "name": "Satori (Birka)"
       }
@@ -8269,7 +8289,7 @@
       ]
     },
     "imgAlt": {
-      "Originarios de islas desaparecidas": {
+      "Origen: Originarios de islas desaparecidas": {
         "img": "imagenes/Shura.webp",
         "name": "Shura (Birka)"
       }
@@ -8361,6 +8381,9 @@
     "name": "Guild Tesoro",
     "img": "imagenes/Tesoro.webp",
     "tags": {
+      "Afiliacion": [
+        {"val": "Antiguos esclavos", "dif": "media"}
+      ],
       "Banda": [
         {"val": "Miembros de Gran Tesoro", "dif": "facil"}
       ],
@@ -8374,7 +8397,8 @@
         {"val": "Personajes con pelo rubio", "dif": "media"}
       ],
       "Marcas": [
-        {"val": "Personajes con gafas", "dif": "dificil"}
+        {"val": "Personajes con gafas", "dif": "dificil"},
+        {"val": "Personajes con tatuajes", "dif": "dificil"}
       ]
     }
   },
@@ -8498,7 +8522,7 @@
       ]
     },
     "imgAlt": {
-      "Originarios de islas desaparecidas": {
+      "Origen: Originarios de islas desaparecidas": {
         "img": "imagenes/Olvia.webp",
         "name": "Nico Olvia (Ohara)"
       }
@@ -8524,7 +8548,7 @@
       ]
     },
     "imgAlt": {
-      "Originarios de islas desaparecidas": {
+      "Origen: Originarios de islas desaparecidas": {
         "img": "imagenes/Clover.webp",
         "name": "Clou D. Clover (Ohara)"
       }
@@ -8553,7 +8577,7 @@
       ]
     },
     "imgAlt": {
-      "Originarios de islas desaparecidas": {
+      "Origen: Originarios de islas desaparecidas": {
         "img": "imagenes/Rint.webp",
         "name": "Rint (Ohara)"
       }
@@ -8579,7 +8603,7 @@
       ]
     },
     "imgAlt": {
-      "Originarios de islas desaparecidas": {
+      "Origen: Originarios de islas desaparecidas": {
         "img": "imagenes/Zadie.webp",
         "name": "Zadie (Ohara)"
       }
@@ -8608,7 +8632,7 @@
       ]
     },
     "imgAlt": {
-      "Originarios de islas desaparecidas": {
+      "Origen: Originarios de islas desaparecidas": {
         "img": "imagenes/Roche.webp",
         "name": "Roche (Ohara)"
       }
@@ -8690,7 +8714,7 @@
       ]
     },
     "imgAlt": {
-      "Originarios de islas desaparecidas": {
+      "Origen: Originarios de islas desaparecidas": {
         "img": "imagenes/Xebec.webp",
         "name": "Rocks D. Xebec (God Valley)"
       }
@@ -8762,7 +8786,6 @@
     "imgAlt": {
       "Banda: Piratas de Thriller Bark": "imagenes/CapitanJohnAlt.webp",
       "Marcas: Personajes con cicatrices": "imagenes/CapitanJohnAlt.webp",
-      "Marcas: Personajes con más de dos brazos": "imagenes/CapitanJohnAlt.webp",
       "Raza: Zombies": "imagenes/CapitanJohnAlt.webp"
     }
   },
@@ -8912,7 +8935,6 @@
     "imgAlt": {
       "Banda: Piratas de Thriller Bark": "imagenes/GanzuiAlt.webp",
       "Marcas: Personajes con cicatrices": "imagenes/GanzuiAlt.webp",
-      "Marcas: Personajes con más de dos brazos": "imagenes/GanzuiAlt.webp",
       "Raza: Zombies": "imagenes/GanzuiAlt.webp"
     }
   },
@@ -9596,7 +9618,7 @@
       ]
     },
     "imgAlt": {
-      "Originarios de islas desaparecidas": {
+      "Origen: Originarios de islas desaparecidas": {
         "img": "imagenes/Yama.webp",
         "name": "Yama (Birka)"
       }
@@ -9627,7 +9649,7 @@
       ]
     },
     "imgAlt": {
-      "Originarios de islas desaparecidas": {
+      "Origen: Originarios de islas desaparecidas": {
         "img": "imagenes/Hotori.webp",
         "name": "Hotori (Birka)"
       }
@@ -9658,7 +9680,7 @@
       ]
     },
     "imgAlt": {
-      "Originarios de islas desaparecidas": {
+      "Origen: Originarios de islas desaparecidas": {
         "img": "imagenes/Kotori.webp",
         "name": "Kotori (Birka)"
       }
@@ -9683,7 +9705,7 @@
       ]
     },
     "imgAlt": {
-      "Originarios de islas desaparecidas": {
+      "Origen: Originarios de islas desaparecidas": {
         "img": "imagenes/Holy.webp",
         "name": "Holy (Birka)"
       }
@@ -9709,7 +9731,7 @@
       ]
     },
     "imgAlt": {
-      "Originarios de islas desaparecidas": {
+      "Origen: Originarios de islas desaparecidas": {
         "img": "imagenes/Fuza.webp",
         "name": "Fuza (Birka)"
       }
@@ -9752,6 +9774,9 @@
     "name": "Gan Fall",
     "img": "imagenes/GanFall.webp",
     "tags": {
+      "Titulo": [
+        {"val": "Personajes considerados dioses", "dif": "dificil"}
+      ],
       "Origen": [
         {
           "val": "Origen: Islas del Cielo",
@@ -9986,7 +10011,8 @@
         {"val": "Origen: Islas del Cielo", "dif": "facil"}
       ],
       "Raza": [
-        {"val": "Animales", "dif": "facil"}
+        {"val": "Animales", "dif": "facil"},
+        {"val": "Shandians", "dif": "facil"}
       ],
       "Color": [
         {"val": "Personajes con piel azul", "dif": "media"}
@@ -10411,6 +10437,9 @@
     "name": "Binz",
     "img": "imagenes/Binz.webp",
     "tags": {
+      "Habilidades": [
+        {"val": "Usuarios de rokushiki", "dif": "dificil"}
+      ],
       "Fruta": [
         {"val": "Fruta del diablo: Paramecia", "dif": "dificil"}
       ]
@@ -11665,7 +11694,7 @@
       ]
     },
     "imgAlt": {
-      "Originarios de islas desaparecidas": {
+      "Origen: Originarios de islas desaparecidas": {
         "img": "imagenes/Shamrock.webp",
         "name": "Figarland Shamrock (God Valley)"
       }
@@ -11704,7 +11733,7 @@
       ]
     },
     "imgAlt": {
-      "Originarios de islas desaparecidas": {
+      "Origen: Originarios de islas desaparecidas": {
         "img": "imagenes/GunkoEsperia.webp",
         "name": "Gunko (Esperia)"
       }
@@ -11956,7 +11985,8 @@
     "img": "imagenes/Imu.webp",
     "tags": {
       "Titulo": [
-        {"val": "Nobles mundiales", "dif": "dificil"}
+        {"val": "Nobles mundiales", "dif": "dificil"},
+        {"val": "Personajes considerados dioses", "dif": "dificil"}
       ],
       "Afiliacion": [
         {"val": "Gobierno Mundial", "dif": "dificil"}
@@ -13878,7 +13908,8 @@
       ],
       "Afiliacion": [
         {"val": "Brókers de los Bajos Fondos", "dif": "dificil"},
-        {"val": "Miembros de los Bajos Fondos", "dif": "dificil"}
+        {"val": "Miembros de los Bajos Fondos", "dif": "dificil"},
+        {"val": "Esclavistas", "dif": "dificil"}
       ],
       "Color": [
         {"val": "Personajes con pelo blanco", "dif": "media"}
@@ -14788,6 +14819,9 @@
     "name": "Sancrin",
     "img": "imagenes/Sancrin.webp",
     "tags": {
+      "Afiliacion": [
+        {"val": "Esclavistas", "dif": "dificil"}
+      ],
       "Raza": [
         {"val": "Tribu de brazos largos", "dif": "media"}
       ],
@@ -14964,6 +14998,9 @@
     "name": "Helmeppo",
     "img": "imagenes/Helmeppo.webp",
     "tags": {
+      "Habilidades": [
+        {"val": "Usuarios de rokushiki", "dif": "dificil"}
+      ],
       "Banda": [
         {"val": "Marines", "dif": "facil"},
         {"val": "Miembros de SWORD", "dif": "media"}
@@ -18643,7 +18680,8 @@
       ],
       "Afiliacion": [
         {"val": "Miembros de los Bajos Fondos", "dif": "dificil"},
-        {"val": "Proveedores de los Bajos Fondos", "dif": "dificil"}
+        {"val": "Proveedores de los Bajos Fondos", "dif": "dificil"},
+        {"val": "Esclavistas", "dif": "dificil"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -18684,7 +18722,8 @@
     "tags": {
       "Afiliacion": [
         {"val": "Miembros de los Bajos Fondos", "dif": "dificil"},
-        {"val": "Proveedores de los Bajos Fondos", "dif": "dificil"}
+        {"val": "Proveedores de los Bajos Fondos", "dif": "dificil"},
+        {"val": "Esclavistas", "dif": "dificil"}
       ],
       "Especialidad": [
         {"val": "Tiradores", "dif": "dificil"}
@@ -19629,7 +19668,7 @@
       ]
     },
     "imgAlt": {
-      "Originarios de islas desaparecidas": {
+      "Origen: Originarios de islas desaparecidas": {
         "img": "imagenes/SoldadoDivino.webp",
         "name": "Soldado divino (Birka)"
       }
@@ -19812,7 +19851,7 @@
       ]
     },
     "imgAlt": {
-      "Originarios de islas desaparecidas": {
+      "Origen: Originarios de islas desaparecidas": {
         "img": "imagenes/Moda.webp",
         "name": "Moda (Lulusia)"
       }
@@ -21263,6 +21302,20 @@
           "dif": "media"
         }
       ]
+    }
+  },
+  {
+    "id": "kashigami",
+    "name": "Kashigami",
+    "img": "imagenes/Kashigami.webp",
+    "tags": {
+      "Raza": [
+        {"val": "Animales", "dif": "facil"},
+        {"val": "Shandians", "dif": "facil"}
+      ],
+      "Estado": [{"val": "Personajes fallecidos", "dif": "media"}],
+      "Color": [{"val": "Personajes con piel azul", "dif": "media"}],
+      "Titulo": [{"val": "Personajes considerados dioses", "dif": "dificil"}]
     }
   }
 ]
