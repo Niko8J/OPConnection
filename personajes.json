@@ -660,7 +660,7 @@
     "imgAlt": {
       "Banda: Piratas Rumbar": "imagenes/BrookRumbar.webp",
       "Originarios de islas desaparecidas": {
-        "img": "imagenes/Brook.webp",
+        "img": "imagenes/BrookEsperia.webp",
         "name": "Brook (Esperia)"
       }
     }
@@ -1036,7 +1036,11 @@
     "imgAlt": {
       "Marcas: Personajes alcohólicos": "imagenes/ShanksBorracho.webp",
       "Marcas: Personajes que han llevado el sombrero de paja": "imagenes/ShanksSombrero.webp",
-      "Banda: Piratas de Roger": "imagenes/ShanksRoger.webp"
+      "Banda: Piratas de Roger": "imagenes/ShanksRoger.webp",
+      "Originarios de islas desaparecidas": {
+        "img": "imagenes/Shanks.webp",
+        "name": "Shanks (God Valley)"
+      }
     }
   },
   {
@@ -1160,7 +1164,11 @@
     },
     "imgAlt": {
       "Marcas: Personajes comilones": "imagenes/BarbanegraComilon.webp",
-      "Banda: Piratas de Barbablanca": "imagenes/BarbanegraBarbablanca.webp"
+      "Banda: Piratas de Barbablanca": "imagenes/BarbanegraBarbablanca.webp",
+      "Originarios de islas desaparecidas": {
+        "img": "imagenes/Barbanegra.webp",
+        "name": "Barbanegra (God Valley)"
+      }
     }
   },
   {
@@ -8673,6 +8681,12 @@
       "Color": [
         {"val": "Personajes con pelo blanco", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Originarios de islas desaparecidas": {
+        "img": "imagenes/Xebec.webp",
+        "name": "Rocks D. Xebec (God Valley)"
+      }
     }
   },
   {
@@ -11642,6 +11656,12 @@
       "Color": [
         {"val": "Personajes con pelo rojo", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Originarios de islas desaparecidas": {
+        "img": "imagenes/Shamrock.webp",
+        "name": "Figarland Shamrock (God Valley)"
+      }
     }
   },
   {
@@ -11678,7 +11698,7 @@
     },
     "imgAlt": {
       "Originarios de islas desaparecidas": {
-        "img": "imagenes/Gunko.webp",
+        "img": "imagenes/GunkoEsperia.webp",
         "name": "Gunko (Esperia)"
       }
     }
