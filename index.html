@@ -4328,12 +4328,13 @@
   // Pista de los logros/estadísticas secretos: manteniendo pulsado sale una burbuja ENCIMA de la
   // tarjeta (igual que los nombres de los personajes) y al soltar se quita.
   (function () {
-    let timer = null, bubble = null;
-    const quitar = () => { clearTimeout(timer); timer = null; if (bubble) { bubble.remove(); bubble = null; } };
+    let timer = null, bubble = null, tarjeta = null;
+    const quitar = () => { clearTimeout(timer); timer = null; tarjeta = null; if (bubble) { bubble.remove(); bubble = null; } };
     document.addEventListener("pointerdown", e => {
       const el = e.target.closest && e.target.closest("[data-pista]");
       quitar();
       if (!el) return;
+      tarjeta = el;
       timer = setTimeout(() => {
         const rect = (el.querySelector("[data-pista-ancla]") || el).getBoundingClientRect();
         bubble = document.createElement("div");
@@ -4348,6 +4349,14 @@
       }, 450);
     });
     ["pointerup", "pointercancel", "pointerleave", "scroll"].forEach(t => document.addEventListener(t, quitar, true));
+    // Con la burbuja ya fuera, mover el dedo NO la quita: se queda hasta que sueltes o el dedo salga
+    // de la tarjeta. Mientras está visible tampoco se deja que el gesto desplace la lista.
+    document.addEventListener("pointermove", e => {
+      if (!bubble || !tarjeta) return;
+      const r = tarjeta.getBoundingClientRect();
+      if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) quitar();
+    }, true);
+    document.addEventListener("touchmove", e => { if (bubble && e.cancelable) e.preventDefault(); }, { passive: false, capture: true });
     // el menú contextual del móvil (pulsación larga) taparía la burbuja
     document.addEventListener("contextmenu", e => { if (e.target.closest && e.target.closest("[data-pista]")) e.preventDefault(); });
   })();
@@ -9484,11 +9493,22 @@
 
     // Si el dedo se desplaza (p. ej. para hacer scroll), cancelamos: ni pulsación mantenida ni
     // toque normal deben dispararse — moverse es señal de que no era una pulsación de verdad.
-    el.addEventListener("touchmove", () => {
+    // Excepción: si el nombre ya está en pantalla (pulsación mantenida), mover el dedo NO lo quita:
+    // se queda hasta que sueltes o el dedo salga de la tarjeta, y el gesto no desplaza la página.
+    el.addEventListener("touchmove", e => {
+      if (longPressTriggered) {
+        if (e.cancelable) e.preventDefault();
+        const t = e.touches[0];
+        if (overlay && t) {
+          const r = el.getBoundingClientRect();
+          if (t.clientX < r.left || t.clientX > r.right || t.clientY < r.top || t.clientY > r.bottom) removeOverlay();
+        }
+        return;
+      }
       moved = true;
       clearTimeout(pressTimer);
       removeOverlay();
-    }, { passive: true });
+    }, { passive: false });
   }
 
   // Foto alternativa de un personaje según el grupo en el que se ha resuelto. Si el personaje
