@@ -508,7 +508,11 @@
         "img": "imagenes/RobinPirateDocking.webp",
         "name": "Eso heriría mi orgullo como ser humano"
       },
-      "Afiliacion: Antiguos esclavos": "imagenes/RobinEsclava.webp"
+      "Afiliacion: Antiguos esclavos": "imagenes/RobinEsclava.webp",
+      "Originarios de islas desaparecidas": {
+        "img": "imagenes/RobinOhara.webp",
+        "name": "Nico Robin (Ohara)"
+      }
     }
   },
   {
@@ -654,7 +658,11 @@
       ]
     },
     "imgAlt": {
-      "Banda: Piratas Rumbar": "imagenes/BrookRumbar.webp"
+      "Banda: Piratas Rumbar": "imagenes/BrookRumbar.webp",
+      "Originarios de islas desaparecidas": {
+        "img": "imagenes/Brook.webp",
+        "name": "Brook (Esperia)"
+      }
     }
   },
   {
@@ -7216,7 +7224,11 @@
       ]
     },
     "imgAlt": {
-      "Fruta: Fruta del diablo: Logia": "imagenes/EnelLogia.webp"
+      "Fruta: Fruta del diablo: Logia": "imagenes/EnelLogia.webp",
+      "Originarios de islas desaparecidas": {
+        "img": "imagenes/Enel.webp",
+        "name": "Enel (Birka)"
+      }
     }
   },
   {
@@ -7286,6 +7298,12 @@
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Originarios de islas desaparecidas": {
+        "img": "imagenes/Gedatsu.webp",
+        "name": "Gedatsu (Birka)"
+      }
     }
   },
   {
@@ -7338,6 +7356,12 @@
       "Color": [
         {"val": "Personajes con pelo blanco", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Originarios de islas desaparecidas": {
+        "img": "imagenes/Haredas.webp",
+        "name": "Haredas (Birka)"
+      }
     }
   },
   {
@@ -7946,6 +7970,12 @@
       "Color": [
         {"val": "Personajes calvos", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Originarios de islas desaparecidas": {
+        "img": "imagenes/Ohm.webp",
+        "name": "Ohm (Birka)"
+      }
     }
   },
   {
@@ -8163,6 +8193,12 @@
       "Color": [
         {"val": "Personajes con pelo rojo", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Originarios de islas desaparecidas": {
+        "img": "imagenes/Satori.webp",
+        "name": "Satori (Birka)"
+      }
     }
   },
   {
@@ -8216,6 +8252,12 @@
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
         {"val": "Personajes con gafas", "dif": "dificil"}
       ]
+    },
+    "imgAlt": {
+      "Originarios de islas desaparecidas": {
+        "img": "imagenes/Shura.webp",
+        "name": "Shura (Birka)"
+      }
     }
   },
   {
@@ -8439,6 +8481,12 @@
       "Color": [
         {"val": "Personajes con pelo blanco", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Originarios de islas desaparecidas": {
+        "img": "imagenes/Olvia.webp",
+        "name": "Nico Olvia (Ohara)"
+      }
     }
   },
   {
@@ -8459,6 +8507,12 @@
       "Color": [
         {"val": "Personajes con pelo verde", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Originarios de islas desaparecidas": {
+        "img": "imagenes/Clover.webp",
+        "name": "Clou D. Clover (Ohara)"
+      }
     }
   },
   {
@@ -8482,6 +8536,12 @@
       "Color": [
         {"val": "Personajes con pelo morado", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Originarios de islas desaparecidas": {
+        "img": "imagenes/Rint.webp",
+        "name": "Rint (Ohara)"
+      }
     }
   },
   {
@@ -8502,6 +8562,12 @@
       "Marcas": [
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
       ]
+    },
+    "imgAlt": {
+      "Originarios de islas desaparecidas": {
+        "img": "imagenes/Zadie.webp",
+        "name": "Zadie (Ohara)"
+      }
     }
   },
   {
@@ -8525,6 +8591,12 @@
       "Color": [
         {"val": "Personajes con pelo rubio", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Originarios de islas desaparecidas": {
+        "img": "imagenes/Roche.webp",
+        "name": "Roche (Ohara)"
+      }
     }
   },
   {
@@ -9501,6 +9573,12 @@
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Originarios de islas desaparecidas": {
+        "img": "imagenes/Yama.webp",
+        "name": "Yama (Birka)"
+      }
     }
   },
   {
@@ -9526,6 +9604,12 @@
       "Peleas": [
         {"val": "Peleas de Nami", "dif": "dificil"}
       ]
+    },
+    "imgAlt": {
+      "Originarios de islas desaparecidas": {
+        "img": "imagenes/Hotori.webp",
+        "name": "Hotori (Birka)"
+      }
     }
   },
   {
@@ -9551,6 +9635,12 @@
       "Peleas": [
         {"val": "Peleas de Nami", "dif": "dificil"}
       ]
+    },
+    "imgAlt": {
+      "Originarios de islas desaparecidas": {
+        "img": "imagenes/Kotori.webp",
+        "name": "Kotori (Birka)"
+      }
     }
   },
   {
@@ -9570,6 +9660,12 @@
       ],
       "Marcas": [
       ]
+    },
+    "imgAlt": {
+      "Originarios de islas desaparecidas": {
+        "img": "imagenes/Holy.webp",
+        "name": "Holy (Birka)"
+      }
     }
   },
   {
@@ -9590,6 +9686,12 @@
       "Marcas": [
         {"val": "Personajes con alas", "dif": "dificil"}
       ]
+    },
+    "imgAlt": {
+      "Originarios de islas desaparecidas": {
+        "img": "imagenes/Fuza.webp",
+        "name": "Fuza (Birka)"
+      }
     }
   },
   {
@@ -11573,6 +11675,12 @@
       "Color": [
         {"val": "Personajes con pelo azul", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Originarios de islas desaparecidas": {
+        "img": "imagenes/Gunko.webp",
+        "name": "Gunko (Esperia)"
+      }
     }
   },
   {
@@ -19492,6 +19600,12 @@
         {"val": "Personajes con cuernos", "dif": "dificil"},
         {"val": "Personajes con alas", "dif": "dificil"}
       ]
+    },
+    "imgAlt": {
+      "Originarios de islas desaparecidas": {
+        "img": "imagenes/SoldadoDivino.webp",
+        "name": "Soldado divino (Birka)"
+      }
     }
   },
   {
@@ -19669,6 +19783,12 @@
       "Color": [
         {"val": "Personajes con pelo rubio", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Originarios de islas desaparecidas": {
+        "img": "imagenes/Moda.webp",
+        "name": "Moda (Lulusia)"
+      }
     }
   },
   {
