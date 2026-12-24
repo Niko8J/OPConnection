@@ -4276,7 +4276,8 @@
         {"val": "Personajes a los que Luffy ha invitado a unirse a su banda", "dif": "dificil"}
       ],
       "Marcas": [
-        {"val": "Personajes con gafas", "dif": "dificil"}
+        {"val": "Personajes con gafas", "dif": "dificil"},
+        {"val": "Personajes alcohólicos", "dif": "dificil"}
       ],
       "Familiares": [
         {"val": "Madres de los Sombrero de Paja", "dif": "dificil"}
@@ -4284,6 +4285,9 @@
       "Color": [
         {"val": "Personajes con pelo blanco", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Marcas: Personajes alcohólicos": "imagenes/KurehaBorracha.webp"
     }
   },
   {
