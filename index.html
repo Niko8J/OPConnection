@@ -4140,8 +4140,7 @@
   function buildPandamanAchievements() {
     return [{
       id: "encuentra_pandaman",
-      pista: "Un panda se ha perdido entre tanto panel infinito",
-      nombreVisible: true,
+      pista: "Un panda se ha perdido en el infinito",
       tier: "pandaman",
       foto: "Pandaman",
       coins: 1000,
@@ -4190,7 +4189,7 @@
     }, {
       id: "ve_crocodile_buggy",
       tier: "pandaman",
-      pista: "Un cocodrilo, un payaso y un halcón entran en un bar infinito… y salen con una banda",
+      pista: "Un payaso, un cocodrilo y un halcón entran en infinito… y salen con una banda",
       foto: "BuggyCrocodileMihawk",
       fotoAncha: true,
       icon: "🪝",
@@ -5243,7 +5242,7 @@
     const collectibles = [
       { name: "Personajes", foto: "Luffy", icon: "👁️", value: `${viewedCount}/${database.length}` },
       { name: "Categorías", foto: "Sanji", icon: "🗂️", value: `${viewedCategoriesCount}/${getTotalCategoryValues()}` },
-      { name: "Pandaman", pista: pistaDe("encuentra_pandaman"), foto: "Pandaman", silueta: !(profile.pandamanSeen > 0), icon: "🐼", value: `${profile.pandamanSeen || 0}` },
+      { name: "Pandaman", secreto: true, pista: pistaDe("encuentra_pandaman"), foto: "Pandaman", silueta: !(profile.pandamanSeen > 0), icon: "🐼", value: `${profile.pandamanSeen || 0}` },
       { name: "Pirate Docking 6", secreto: true, pista: pistaDe("ve_pirate_docking_six"), foto: "BigEmperorEntero", alta: true, silueta: !(profile.dockingSeen > 0), smallName: true, icon: "🤖", value: `${profile.dockingSeen || 0}` },
       { name: "Pirate Docking 6 fallido", secreto: true, pista: pistaDe("ve_pirate_docking_six_fallido"), foto: "Robin", smallName: true, silueta: !(profile.dockingFallidoSeen > 0), icon: "🤖", value: `${profile.dockingFallidoSeen || 0}` },
       { name: "Chessmarimo", secreto: true, pista: pistaDe("ve_chessmarino"), foto: "Chessmarino", silueta: !(profile.chessmarinoSeen > 0), icon: "🔨", value: `${profile.chessmarinoSeen || 0}` },
