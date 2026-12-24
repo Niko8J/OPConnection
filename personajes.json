@@ -7802,6 +7802,10 @@
           "dif": "dificil"
         }
       ]
+    },
+    "imgAlt": {
+      "Afiliacion: Antiguos esclavos": "imagenes/KoalaEsclava.webp",
+      "Banda: Piratas del Sol": "imagenes/KoalaEsclava.webp"
     }
   },
   {
