@@ -5069,7 +5069,7 @@
     // insignia tiene siempre los mismos elementos y no cambia de tamaño ni de aspecto según el
     // estado, solo el color se atenúa un poco si está bloqueado (ver el CSS).
     return `
-      <div class="achievement-badge tier-${a.tier} ${unlocked ? 'unlocked' : 'locked'}${comingSoon ? ' achievement-coming-soon' : ''}"${comingSoon || unlocked ? "" : ` data-pista="${oculto ? escapeHtml(a.pista) : escapeHtml(a.name) + ": " + escapeHtml(a.description)}"`}${unlocked && !comingSoon ? "" : ` title="${comingSoon ? 'Próximamente' : `${oculto ? (a.nombreVisible ? escapeHtml(a.name) : "???") + ": " + escapeHtml(a.pista) : escapeHtml(a.name) + ": " + escapeHtml(a.description)}`}"`}>
+      <div class="achievement-badge tier-${a.tier} ${unlocked ? 'unlocked' : 'locked'}${comingSoon ? ' achievement-coming-soon' : ''}"${comingSoon || unlocked || !oculto ? "" : ` data-pista="${escapeHtml(a.pista)}"`}${(unlocked && !comingSoon) || (!comingSoon && !oculto) ? "" : ` title="${comingSoon ? 'Próximamente' : `${(a.nombreVisible ? escapeHtml(a.name) : "???") + ": " + escapeHtml(a.pista)}`}"`}>
         <div class="achievement-icon">${icon}</div>
         <div class="achievement-name${a.smallName && !(oculto && !a.nombreVisible) ? " achievement-name-small" : ""}">${nameHtml}</div>
         ${buildProgressBarHtml(a, profile, unlocked)}
