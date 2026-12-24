@@ -1108,7 +1108,7 @@
       gap: 6px;
       width: 100%; flex: 1; min-height: 0;
     }
-    /* Categoría con fusión (Chess + Kuromarimo = Chessmarino): una foto menos, las tres centradas con el mismo ancho de columna. */
+    /* Categoría con fusión (Chess + Kuromarimo = Chessmarimo): una foto menos, las tres centradas con el mismo ancho de columna. */
     .solved-items-list.fusionada { grid-template-columns: repeat(3, calc((100% - 18px) / 4)); justify-content: center; }
     .solved-img-wrap { position: relative; width: 100%; height: 100%; min-width: 0; }
     .solved-img {
@@ -2305,7 +2305,7 @@
   // "despuesDe": foto tras la que se coloca en el selector (por defecto, tras el Big Emperor).
   const AVATARES_FUSION = [
     { img: "imagenes/PirateDockingSixFallido.webp", name: "Big Emperor incompleto" },
-    { img: "imagenes/Chessmarino.webp", name: "Chessmarino", busca: "Chess Kuromarimo" },
+    { img: "imagenes/Chessmarino.webp", name: "Chessmarimo", busca: "Chess Kuromarimo" },
     { img: "imagenes/BuggyCrocodileMihawk.webp", name: "Cross Guild", busca: "Buggy Mihawk Crocodile", despuesDe: "imagenes/Mihawk.webp" }
   ];
   function getAvailableAvatarOptions(profile) {
@@ -4182,8 +4182,8 @@
       foto: "Chessmarino",
       icon: "🔨",
       coins: 500,
-      name: "Ve a Chessmarino",
-      nameLines: ["Ve a", "Chessmarino"],
+      name: "Ve a Chessmarimo",
+      nameLines: ["Ve a", "Chessmarimo"],
       description: "Resuelve «Peleas de Chopper» con Chess y Kuromarimo y mira cómo se fusionan",
       check: profile => (profile.chessmarinoSeen || 0) >= 1,
       progress: profile => ({ current: Math.min(1, profile.chessmarinoSeen || 0), target: 1 })
@@ -5246,7 +5246,7 @@
       { name: "Pandaman", pista: pistaDe("encuentra_pandaman"), foto: "Pandaman", silueta: !(profile.pandamanSeen > 0), icon: "🐼", value: `${profile.pandamanSeen || 0}` },
       { name: "Pirate Docking 6", secreto: true, pista: pistaDe("ve_pirate_docking_six"), foto: "BigEmperorEntero", alta: true, silueta: !(profile.dockingSeen > 0), smallName: true, icon: "🤖", value: `${profile.dockingSeen || 0}` },
       { name: "Pirate Docking 6 fallido", secreto: true, pista: pistaDe("ve_pirate_docking_six_fallido"), foto: "Robin", smallName: true, silueta: !(profile.dockingFallidoSeen > 0), icon: "🤖", value: `${profile.dockingFallidoSeen || 0}` },
-      { name: "Chessmarino", secreto: true, pista: pistaDe("ve_chessmarino"), foto: "Chessmarino", silueta: !(profile.chessmarinoSeen > 0), icon: "🔨", value: `${profile.chessmarinoSeen || 0}` },
+      { name: "Chessmarimo", secreto: true, pista: pistaDe("ve_chessmarino"), foto: "Chessmarino", silueta: !(profile.chessmarinoSeen > 0), icon: "🔨", value: `${profile.chessmarinoSeen || 0}` },
       { name: "Cross Guild", secreto: true, pista: pistaDe("ve_crocodile_buggy"), foto: "BuggyCrocodileMihawk", ancho: true, silueta: !(profile.crossGuildSeen > 0), icon: "🪝", value: `${profile.crossGuildSeen || 0}` },
       { name: "Avatares exclusivos", foto: "Chopper", icon: "👤", value: `${(profile.ownedAvatars || []).length}/${SHOP_AVATARS.length}` },
       { name: "Marcos", foto: "Franky", icon: "🖼️", value: `${(profile.ownedFrames || []).length}/${SHOP_FRAMES.length}` },
@@ -9528,7 +9528,7 @@
     };
   }
 
-  // ---- Fusión especial: Chess + Kuromarimo = Chessmarino (categoría "Peleas de Chopper") ----
+  // ---- Fusión especial: Chess + Kuromarimo = Chessmarimo (categoría "Peleas de Chopper") ----
   // Si salen los dos en esa categoría, en el tablero se juntan (uno al lado del otro) y Wapol cruza
   // la categoría dando bocados: al pasar su boca por encima, las dos fotos pasan a ser una sola.
   // En el modal de resultados, y al restaurar una partida, sale ya fusionada (sin animación).
@@ -9536,7 +9536,7 @@
   // y la foto/nombre resultante (puede depender de quién más haya salido en la categoría).
   const FUSIONES = [
     { id: "chessmarino", cat: "Peleas: Peleas de Chopper", ids: ["chess", "kuromarimo"], minimo: 2, wapol: true,
-      resultado: () => ({ nombre: "Chessmarino", img: "imagenes/Chessmarino.webp" }),
+      resultado: () => ({ nombre: "Chessmarimo", img: "imagenes/Chessmarino.webp" }),
       // En el modal se usa la misma foto con zoom (recorte de 154x154 dentro del sprite de 254x234), sin otro archivo.
       zoom: { w: 254, h: 234, x: 66, y: 38, lado: 154 } },
     // Partes del Pirate Docking Six: se fusionan todos menos Robin. Si Robin sale, enseña su foto alternativa
