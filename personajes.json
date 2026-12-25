@@ -76,7 +76,8 @@
         "img": "imagenes/GearFive.webp",
         "name": "Nika"
       },
-      "Titulo: Supernovas": "imagenes/LuffySupernova.webp"
+      "Titulo: Supernovas": "imagenes/LuffySupernova.webp",
+      "Origen: Origen: East Blue": "imagenes/LuffyGoa.webp"
     }
   },
   {
@@ -183,7 +184,8 @@
       "Adicciones: Personajes dormilones": "imagenes/ZoroDormilon.webp",
       "Adicciones: Personajes alcohólicos": "imagenes/ZoroBorracho.webp",
       "Titulo: Cazarrecompensas": "imagenes/ZoroCazarrecompensas.webp",
-      "Titulo: Supernovas": "imagenes/ZoroSupernova.webp"
+      "Titulo: Supernovas": "imagenes/ZoroSupernova.webp",
+      "Origen: Origen: East Blue": "imagenes/ZoroEastBlue.webp"
     }
   },
   {
@@ -817,7 +819,8 @@
     },
     "imgAlt": {
       "Adicciones: Personajes alcohólicos": "imagenes/JinbeBorracho.webp",
-      "Banda: Piratas del Sol": "imagenes/JinbeSol.webp"
+      "Banda: Piratas del Sol": "imagenes/JinbeSol.webp",
+      "Origen: Origen: Grand Line": "imagenes/JinbeSol.webp"
     }
   },
   {
@@ -852,7 +855,8 @@
     },
     "imgAlt": {
       "Origen: Origen: Reino de Alabasta": "imagenes/ViviAlabasta.webp",
-      "Banda: Agentes de Baroque Works": {"img": "imagenes/MissWednesday.webp", "name": "Miss Wednesday"}
+      "Banda: Agentes de Baroque Works": {"img": "imagenes/MissWednesday.webp", "name": "Miss Wednesday"},
+      "Origen: Origen: Grand Line": "imagenes/ViviAlabasta.webp"
     }
   },
   {
@@ -2467,7 +2471,8 @@
     },
     "imgAlt": {
       "Adicciones: Personajes comilones": "imagenes/BigMomComilona.webp",
-      "Banda: Piratas de Rocks": "imagenes/BigMomRocks.webp"
+      "Banda: Piratas de Rocks": "imagenes/BigMomRocks.webp",
+      "Origen: Origen: Grand Line": "imagenes/BigMomComilona.webp"
     }
   },
   {
@@ -12035,12 +12040,9 @@
     "imgAlt": {
       "Origen: Originarios de islas desaparecidas": {
         "img": "imagenes/GunkoEsperia.webp",
-        "name": "Gunko (Esperia)"
+        "name": "Shuri (Esperia)"
       },
-      "Origen: Origen: West Blue": {
-        "img": "imagenes/GunkoEsperia.webp",
-        "name": "Gunko (Esperia)"
-      }
+      "Origen: Origen: West Blue": "imagenes/GunkoEsperia.webp"
     }
   },
   {
@@ -14374,7 +14376,9 @@
       ]
     },
     "imgAlt": {
-      "Marcas: Personajes que han usado máscara o antifaz": "imagenes/HiyoriMascara.webp"
+      "Marcas: Personajes que han usado máscara o antifaz": "imagenes/HiyoriMascara.webp",
+      "Origen: Origen: Grand Line": "imagenes/HiyoriWano.webp",
+      "Origen: Origen: Wano": "imagenes/HiyoriWano.webp"
     }
   },
   {
