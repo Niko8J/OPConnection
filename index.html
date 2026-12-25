@@ -1031,6 +1031,51 @@
        resto — sin esto, se vería subrayado y no vertical-centrado como sus vecinos. */
     a.diff-btn { text-decoration: none; display: inline-flex; align-items: center; }
 
+    /* ===== Sudoku integrado (solo se ve con body.modo-sudoku; no mueve nada del resto) ===== */
+    .sdk-slot, .sdk-pal, .sdk-tag { display: none; }
+    body.modo-sudoku .board > *:not(.sdk-slot) { visibility: hidden; }
+    body.modo-sudoku .sdk-slot { display: flex; position: absolute; inset: 0; align-items: flex-start; justify-content: center; }
+    .sdk-grid {
+      width: min(100%, var(--board-height, 100%)); aspect-ratio: 1 / 1;
+      display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); grid-template-rows: repeat(9, minmax(0, 1fr));
+      gap: 1px; background: #334155; border: 2px solid #64748b; border-radius: 8px; overflow: hidden;
+    }
+    .sdk-cell { background: #1e293b; display: flex; align-items: center; justify-content: center; position: relative; cursor: pointer; padding: 2px; overflow: hidden; min-width: 0; min-height: 0; box-sizing: border-box; }
+    .sdk-cell img { width: 100%; height: 100%; object-fit: cover; object-position: top center; border-radius: 3px; transform: scale(1.35); transform-origin: top center; }
+    .sdk-cell img.sdk-usopp { object-position: top right; transform-origin: top right; }
+    .sdk-cell.given { cursor: default; background: #141c2b; }
+    .sdk-cell.given img { opacity: 0.55; filter: saturate(0.6); }
+    .sdk-cell[data-col="2"], .sdk-cell[data-col="5"] { border-right: 2px solid #64748b; }
+    .sdk-cell[data-row="2"], .sdk-cell[data-row="5"] { border-bottom: 2px solid #64748b; }
+    .sdk-cell.selected { outline: 2px solid #f59e0b; outline-offset: -2px; z-index: 2; }
+    .sdk-cell.peer { background: #35476b; }
+    .sdk-cell.same-value { background: rgba(56, 189, 248, 0.28); }
+    .sdk-cell.conflict { background: #ef4444; }
+    .sdk-grid.sdk-win { border-color: #22c55e; }
+    .sdk-fallback { font-size: 0.55rem; font-weight: bold; text-align: center; color: #94a3b8; line-height: 1.15; }
+
+    body.modo-sudoku .controls { position: relative; }
+    body.modo-sudoku .controls > *:not(.sdk-pal) { visibility: hidden; }
+    body.modo-sudoku .sdk-pal { display: flex; position: absolute; inset: 0; align-items: center; justify-content: center; gap: 3px; }
+    .sdk-pal.disabled { opacity: 0.35; pointer-events: none; }
+    .sdk-pal button { flex: 1 1 0; min-width: 0; max-width: 40px; height: 100%; max-height: 36px; padding: 0; border: 2px solid #334155; border-radius: 8px; background: #1e293b; color: #94a3b8; font-weight: bold; cursor: pointer; overflow: hidden; }
+    .sdk-pal button img { width: 100%; height: 100%; object-fit: cover; object-position: top center; display: block; transform: scale(1.1); transform-origin: top center; }
+    .sdk-pal button img.sdk-usopp { object-position: top right; transform-origin: top right; }
+    .sdk-pal button:disabled { opacity: 0.35; cursor: not-allowed; }
+    @media (hover: hover) and (pointer: fine) { .sdk-pal button:hover:not(:disabled) { border-color: #f59e0b; } }
+
+    body.modo-sudoku #infinite-score { display: flex; align-items: center; justify-content: center; gap: 8px; overflow: visible; visibility: visible !important; }
+    .sdk-mini { height: 24px; padding: 0 10px; border-radius: 14px; border: 2px solid #334155; background: #1e293b; color: #f8fafc; font-size: 0.72rem; font-weight: bold; line-height: 1; cursor: pointer; flex-shrink: 0; }
+    .sdk-mini:disabled { opacity: 0.45; cursor: not-allowed; color: #64748b; }
+    @media (hover: hover) and (pointer: fine) { .sdk-mini:hover:not(:disabled) { border-color: #f59e0b; } }
+
+    body.modo-sudoku #sdk-tag-orig { visibility: hidden; }
+    body.modo-sudoku .site-tagline { position: relative; }
+    body.modo-sudoku .sdk-tag { display: block; position: absolute; left: 0; right: 0; top: 0; }
+
+    body.modo-sudoku .diff-btn.active:not(#sdk-tab) { background: #1e293b; color: #94a3b8; border-color: #334155; }
+    body.modo-sudoku #sdk-tab { background: #f59e0b; color: #0f172a; border-color: #f59e0b; }
+
     .infinite-score {
       height: 1.15em;
       line-height: 1.15em;
@@ -1743,7 +1788,7 @@
     <button class="diff-btn" onclick="setDifficulty('media', event)">Supernova</button>
     <button class="diff-btn" onclick="setDifficulty('dificil', event)">Yonko</button>
     <button class="diff-btn" onclick="setDifficulty('infinito', event)">Infinito</button>
-    <a class="diff-btn" href="sudoku.html">Sudoku</a>
+    <button class="diff-btn" id="sdk-tab" onclick="sdkOpen(event)">Sudoku</button>
   </div>
 
   <div id="infinite-score" class="infinite-score" style="visibility: hidden;"></div>
@@ -1756,9 +1801,11 @@
       <p id="board-loading-text">Cargando partida...</p>
     </div>
     <div id="grid" class="grid"></div>
+    <div id="sdk-slot" class="sdk-slot"><div id="sdk-grid" class="sdk-grid"></div></div>
   </div>
 
   <div class="controls">
+    <div id="sdk-pal" class="sdk-pal"></div>
     <div class="controls-left">
       <button class="action-btn submit" id="submit-btn" onclick="checkGuess()">Enviar</button>
       <button class="action-btn" id="deselect-btn" onclick="deselectAll()">Limpiar</button>
@@ -1782,7 +1829,8 @@
   </div>
 
   <p class="site-tagline">
-    Encuentra los 4 grupos de personajes de <i>One Piece</i> conectados entre sí. Juego gratis hecho por fans. <a href="como-jugar.html" onclick="openHowToPlayModal(); return false;">Aprende a jugar</a>.
+    <span id="sdk-tag-orig">Encuentra los 4 grupos de personajes de <i>One Piece</i> conectados entre sí. Juego gratis hecho por fans. <a href="como-jugar.html" onclick="openHowToPlayModal(); return false;">Aprende a jugar</a>.</span>
+    <span id="sdk-tag" class="sdk-tag">Un tripulante por casilla, sin repetir en fila, columna ni recuadro. Juego gratis hecho por fans. <a href="como-jugar.html" onclick="openHowToPlayModal(); return false;">Aprende a jugar</a>.</span>
   </p>
 
   <footer class="site-footer">
@@ -10594,6 +10642,433 @@
     }
   });
 
+
+  // ===================== SUDOKU INTEGRADO =====================
+  // Mismo juego que sudoku.html, pero dentro de esta página: usa los mismos huecos de siempre
+  // (la línea de la racha, el tablero, la fila de botones y la frase de debajo) y no mueve
+  // nada fijo. Todo lleva el prefijo "sdk" para no chocar con nada del juego principal.
+  // Mismos datos guardados que sudoku.html (sudokuStreak, sudokuBoard...), así que se comparte
+  // todo con aquella página.
+  const SDK_CREW = [
+    { name: "Luffy", img: "imagenes/Luffy.webp" },
+    { name: "Zoro", img: "imagenes/Zoro.webp" },
+    { name: "Nami", img: "imagenes/Nami.webp" },
+    { name: "Usopp", img: "imagenes/Usopp.webp" },
+    { name: "Sanji", img: "imagenes/Sanji.webp" },
+    { name: "Chopper", img: "imagenes/Chopper.webp" },
+    { name: "Robin", img: "imagenes/Robin.webp" },
+    { name: "Franky", img: "imagenes/Franky.webp" },
+    { name: "Brook", img: "imagenes/Brook.webp" }
+  ];
+  const SDK_GIVENS_TO_REMOVE = 42;
+  const SDK_STREAK_LOCAL_KEY = "opc_sudoku_streak";
+  const SDK_BOARD_LOCAL_KEY = "opc_sudoku_board";
+  const SDK_MILESTONES = [1, 10, 25, 50, 100, 150, 200, 300];
+  const SDK_COIN_REWARDS = [25, 50, 75, 150, 250, 400, 600, 1000];
+
+  let sdkActive = false;
+  let sdkBuilt = false;
+  let sdkBoard = [], sdkGivenMask = [], sdkSelected = null;
+  let sdkStreak = 0;
+  let sdkSolved = true;
+  let sdkLoaded = false;
+  let sdkUnsub = null;
+  let sdkUnsubUid = null;
+  let sdkWriting = false;
+
+  // --- Generación ---
+  function sdkEmptyGrid() { return Array.from({ length: 9 }, () => Array(9).fill(0)); }
+  function sdkIsSafe(g, row, col, val) {
+    for (let i = 0; i < 9; i++) { if (g[row][i] === val || g[i][col] === val) return false; }
+    const br = Math.floor(row / 3) * 3, bc = Math.floor(col / 3) * 3;
+    for (let r = br; r < br + 3; r++) for (let c = bc; c < bc + 3; c++) { if (g[r][c] === val) return false; }
+    return true;
+  }
+  function sdkShuffledDigits() {
+    const a = [1, 2, 3, 4, 5, 6, 7, 8, 9];
+    for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+    return a;
+  }
+  function sdkFillGrid(g) {
+    for (let row = 0; row < 9; row++) {
+      for (let col = 0; col < 9; col++) {
+        if (g[row][col] !== 0) continue;
+        for (const val of sdkShuffledDigits()) {
+          if (sdkIsSafe(g, row, col, val)) {
+            g[row][col] = val;
+            if (sdkFillGrid(g)) return true;
+            g[row][col] = 0;
+          }
+        }
+        return false;
+      }
+    }
+    return true;
+  }
+  function sdkGeneratePuzzle() {
+    const solution = sdkEmptyGrid();
+    sdkFillGrid(solution);
+    sdkBoard = solution.map(r => r.slice());
+    sdkGivenMask = Array.from({ length: 9 }, () => Array(9).fill(true));
+    const pos = [];
+    for (let r = 0; r < 9; r++) for (let c = 0; c < 9; c++) pos.push([r, c]);
+    for (let i = pos.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [pos[i], pos[j]] = [pos[j], pos[i]]; }
+    for (let i = 0; i < SDK_GIVENS_TO_REMOVE; i++) { const [r, c] = pos[i]; sdkBoard[r][c] = 0; sdkGivenMask[r][c] = false; }
+  }
+
+  // --- Validación ---
+  function sdkHasConflict(row, col) {
+    const val = sdkBoard[row][col];
+    if (!val) return false;
+    for (let i = 0; i < 9; i++) {
+      if (i !== col && sdkBoard[row][i] === val) return true;
+      if (i !== row && sdkBoard[i][col] === val) return true;
+    }
+    const br = Math.floor(row / 3) * 3, bc = Math.floor(col / 3) * 3;
+    for (let r = br; r < br + 3; r++) for (let c = bc; c < bc + 3; c++) {
+      if ((r !== row || c !== col) && sdkBoard[r][c] === val) return true;
+    }
+    return false;
+  }
+  function sdkAnyConflict() {
+    for (let r = 0; r < 9; r++) for (let c = 0; c < 9; c++) { if (sdkHasConflict(r, c)) return true; }
+    return false;
+  }
+  function sdkIsFull() { return sdkBoard.every(row => row.every(v => v !== 0)); }
+  function sdkHasAnswers() { return sdkBoard.some((row, r) => row.some((v, c) => v && !sdkGivenMask[r][c])); }
+
+  // --- Pintado ---
+  function sdkImgHtml(val) {
+    const crew = SDK_CREW[val - 1];
+    const cls = crew.name === "Usopp" ? ' class="sdk-usopp"' : "";
+    return `<img${cls} src="${crew.img}" alt="${crew.name}" title="${crew.name}" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'sdk-fallback',textContent:'${crew.name}'}))">`;
+  }
+
+  function sdkBuildPalette() {
+    const pal = document.getElementById("sdk-pal");
+    if (!pal || sdkBuilt) return;
+    sdkBuilt = true;
+    pal.innerHTML = "";
+    SDK_CREW.forEach((crew, i) => {
+      const b = document.createElement("button");
+      b.type = "button";
+      b.innerHTML = sdkImgHtml(i + 1);
+      b.title = crew.name;
+      b.onclick = () => sdkPlace(i + 1);
+      pal.appendChild(b);
+    });
+    const x = document.createElement("button");
+    x.type = "button";
+    x.id = "sdk-clear-cell";
+    x.textContent = "✕";
+    x.title = "Vaciar esta casilla";
+    x.onclick = () => sdkClearCell();
+    pal.appendChild(x);
+  }
+
+  function sdkRender() {
+    const grid = document.getElementById("sdk-grid");
+    if (!grid) return;
+    const selVal = sdkSelected ? sdkBoard[sdkSelected.r][sdkSelected.c] : 0;
+    grid.innerHTML = "";
+    for (let r = 0; r < 9; r++) {
+      for (let c = 0; c < 9; c++) {
+        const cell = document.createElement("div");
+        cell.className = "sdk-cell";
+        cell.dataset.row = r;
+        cell.dataset.col = c;
+        if (sdkGivenMask[r][c]) cell.classList.add("given");
+        if (sdkSelected && sdkSelected.r === r && sdkSelected.c === c) cell.classList.add("selected");
+        else if (sdkSelected && (sdkSelected.r === r || sdkSelected.c === c ||
+          (Math.floor(sdkSelected.r / 3) === Math.floor(r / 3) && Math.floor(sdkSelected.c / 3) === Math.floor(c / 3)))) {
+          cell.classList.add("peer");
+        }
+        if (selVal && sdkBoard[r][c] === selVal) cell.classList.add("same-value");
+        if (sdkHasConflict(r, c)) cell.classList.add("conflict");
+        if (sdkBoard[r][c]) cell.innerHTML = sdkImgHtml(sdkBoard[r][c]);
+        cell.onclick = () => sdkSelect(r, c);
+        grid.appendChild(cell);
+      }
+    }
+    grid.classList.toggle("sdk-win", sdkSolved && sdkLoaded);
+    const pal = document.getElementById("sdk-pal");
+    if (pal) pal.classList.toggle("disabled", !sdkSelected || sdkSolved);
+    const cellHas = sdkSelected && !!sdkBoard[sdkSelected.r][sdkSelected.c];
+    const clearBtn = document.getElementById("sdk-clear-cell");
+    if (clearBtn) clearBtn.disabled = sdkSolved || !cellHas;
+    sdkRenderStreak();
+  }
+
+  // La línea de arriba del tablero (la de la racha de paneles): aquí, la racha de sudokus y
+  // los dos botones pequeños.
+  function sdkRenderStreak() {
+    if (!sdkActive) return;
+    const el = document.getElementById("infinite-score");
+    if (!el) return;
+    sdkWriting = true;
+    el.style.visibility = "visible";
+    el.innerHTML = `<span>🔥 Racha: ${sdkStreak}</span>` +
+      `<button class="sdk-mini" type="button" onclick="sdkNewPuzzle()">Nuevo tablero</button>` +
+      `<button class="sdk-mini" type="button" onclick="sdkClearAnswers()"${(sdkSolved || !sdkHasAnswers()) ? " disabled" : ""}>Borrar</button>`;
+    setTimeout(() => { sdkWriting = false; }, 0);
+  }
+
+  // Si el juego principal reescribe esa línea mientras estamos en Sudoku (por ejemplo, al
+  // terminar de cargar algo en segundo plano), la volvemos a poner.
+  new MutationObserver(() => { if (sdkActive && !sdkWriting) sdkRenderStreak(); })
+    .observe(document.getElementById("infinite-score"), { childList: true, characterData: true, subtree: true });
+
+  // --- Interacción ---
+  function sdkSelect(r, c) {
+    if (sdkGivenMask[r][c] || sdkSolved) return;
+    sdkSelected = { r, c };
+    sdkRender();
+  }
+  function sdkPlace(val) {
+    if (!sdkSelected || sdkSolved) return;
+    sdkBoard[sdkSelected.r][sdkSelected.c] = val;
+    sdkRender();
+    sdkCheckWin();
+    sdkSaveBoard();
+  }
+  function sdkClearCell() {
+    if (!sdkSelected || sdkSolved) return;
+    sdkBoard[sdkSelected.r][sdkSelected.c] = 0;
+    sdkRender();
+    sdkSaveBoard();
+  }
+  function sdkClearAnswers() {
+    if (sdkSolved) return;
+    for (let r = 0; r < 9; r++) for (let c = 0; c < 9; c++) { if (!sdkGivenMask[r][c]) sdkBoard[r][c] = 0; }
+    sdkSelected = null;
+    sdkRender();
+    sdkSaveBoard();
+  }
+  function sdkNewPuzzle() {
+    if (!sdkSolved) {
+      const seguro = confirm("Todavía no has resuelto este sudoku. Si generas uno nuevo ahora, tu racha actual (" + sdkStreak + ") se reiniciará a 0. ¿Quieres continuar?");
+      if (!seguro) return;
+      sdkResetStreak();
+      sdkRecordLoss();
+    }
+    sdkGeneratePuzzle();
+    sdkSelected = null;
+    sdkSolved = false;
+    sdkRender();
+    sdkSaveBoard();
+  }
+  function sdkCheckWin() {
+    if (!sdkIsFull() || sdkAnyConflict()) return;
+    if (!sdkSolved) {
+      sdkSolved = true;
+      showToast("🎉 ¡Sudoku resuelto!");
+      sdkRender();
+      sdkHandleWin();
+    }
+  }
+
+  // --- Racha, premios y guardado (igual que sudoku.html) ---
+  function sdkLocalStreak() {
+    try { const v = parseInt(localStorage.getItem(SDK_STREAK_LOCAL_KEY) || "0", 10); return isNaN(v) ? 0 : v; } catch (e) { return 0; }
+  }
+  function sdkSaveLocalStreak(v) { try { localStorage.setItem(SDK_STREAK_LOCAL_KEY, String(v)); } catch (e) {} }
+
+  function sdkStartStreakSync() {
+    const uid = currentUser ? currentUser.uid : null;
+    if (sdkUnsub && sdkUnsubUid === uid) return;
+    if (sdkUnsub) { sdkUnsub(); sdkUnsub = null; }
+    sdkUnsubUid = uid;
+    if (uid) {
+      sdkUnsub = db.collection("users").doc(uid).onSnapshot(
+        snap => {
+          sdkStreak = (snap.exists && snap.data().sudokuStreak) || 0;
+          if (currentUserProfile) currentUserProfile.sudokuStreak = sdkStreak;
+          sdkRenderStreak();
+        },
+        () => { sdkStreak = sdkLocalStreak(); sdkRenderStreak(); }
+      );
+    } else {
+      sdkStreak = sdkLocalStreak();
+      sdkRenderStreak();
+    }
+  }
+
+  async function sdkHandleWin() {
+    if (currentUser) {
+      try {
+        const docRef = db.collection("users").doc(currentUser.uid);
+        const res = await db.runTransaction(async tx => {
+          const snap = await tx.get(docRef);
+          const data = snap.exists ? snap.data() : {};
+          const newStreak = (data.sudokuStreak || 0) + 1;
+          const newBest = Math.max(newStreak, data.sudokuBestStreak || 0);
+          const prevWins = (data.modeStats && data.modeStats.sudoku && data.modeStats.sudoku.wins) || 0;
+          const claimed = new Set(data.claimedAchievements || []);
+          let coinsLogros = 0;
+          const nuevos = [];
+          SDK_MILESTONES.forEach((n, i) => {
+            const id = `racha_sudoku_${n}`;
+            // Solo se cobra UN logro por victoria; si queda alguno más, el juego principal lo cobra después.
+            if (nuevos.length === 0 && newBest >= n && !claimed.has(id)) {
+              claimed.add(id);
+              coinsLogros += SDK_COIN_REWARDS[i];
+              nuevos.push({ name: n === 1 ? "Gana tu primer sudoku" : `Racha de ${n} sudokus`, coins: SDK_COIN_REWARDS[i] });
+            }
+          });
+          tx.set(docRef, {
+            sudokuStreak: newStreak,
+            sudokuBestStreak: newBest,
+            berries: firebase.firestore.FieldValue.increment(5 + coinsLogros),
+            totalBerriesEarned: firebase.firestore.FieldValue.increment(5 + coinsLogros),
+            modeStats: { sudoku: { wins: prevWins + 1 } },
+            claimedAchievements: Array.from(claimed)
+          }, { merge: true });
+          return { newStreak, newBest, prevWins, coinsLogros, nuevos, claimed: Array.from(claimed) };
+        });
+        // Dejamos también al día la copia local del perfil, para que el menú y los logros lo vean.
+        const p = currentUserProfile || {};
+        const ms = p.modeStats || {};
+        currentUserProfile = {
+          ...p,
+          sudokuStreak: res.newStreak,
+          sudokuBestStreak: res.newBest,
+          berries: (p.berries || 0) + 5 + res.coinsLogros,
+          totalBerriesEarned: (p.totalBerriesEarned || 0) + 5 + res.coinsLogros,
+          modeStats: { ...ms, sudoku: { ...(ms.sudoku || {}), wins: res.prevWins + 1 } },
+          claimedAchievements: res.claimed
+        };
+        try { updateAuthUI(); } catch (e) {}
+        try { showCoinToast(5); } catch (e) {}
+        res.nuevos.forEach(a => { try { showAchievementToast(a); } catch (e) {} });
+      } catch (e) {
+        sdkStreak += 1; sdkSaveLocalStreak(sdkStreak); sdkRenderStreak();
+      }
+    } else {
+      sdkStreak += 1; sdkSaveLocalStreak(sdkStreak); sdkRenderStreak();
+    }
+  }
+
+  async function sdkResetStreak() {
+    sdkStreak = 0;
+    sdkRenderStreak();
+    if (currentUser) {
+      try {
+        await db.collection("users").doc(currentUser.uid).set({ sudokuStreak: 0 }, { merge: true });
+        if (currentUserProfile) currentUserProfile.sudokuStreak = 0;
+      } catch (e) {}
+    } else {
+      sdkSaveLocalStreak(0);
+    }
+  }
+
+  async function sdkRecordLoss() {
+    if (!currentUser) return;
+    try {
+      await db.collection("users").doc(currentUser.uid).set(
+        { modeStats: { sudoku: { losses: firebase.firestore.FieldValue.increment(1) } } }, { merge: true });
+    } catch (e) {}
+  }
+
+  async function sdkSaveBoard() {
+    const data = { sudokuBoard: sdkBoard.flat(), sudokuGivenMask: sdkGivenMask.flat(), sudokuSolved: sdkSolved };
+    if (currentUser) {
+      try { await db.collection("users").doc(currentUser.uid).set(data, { merge: true }); }
+      catch (e) { try { localStorage.setItem(SDK_BOARD_LOCAL_KEY, JSON.stringify(data)); } catch (e2) {} }
+    } else {
+      try { localStorage.setItem(SDK_BOARD_LOCAL_KEY, JSON.stringify(data)); } catch (e) {}
+    }
+  }
+
+  function sdkApplySaved(data) {
+    if (Array.isArray(data.sudokuBoard[0])) {
+      sdkBoard = data.sudokuBoard;
+      sdkGivenMask = data.sudokuGivenMask;
+    } else {
+      sdkBoard = Array.from({ length: 9 }, (_, r) => data.sudokuBoard.slice(r * 9, r * 9 + 9));
+      sdkGivenMask = Array.from({ length: 9 }, (_, r) => data.sudokuGivenMask.slice(r * 9, r * 9 + 9));
+    }
+    sdkSolved = !!data.sudokuSolved;
+  }
+
+  async function sdkInitialLoad() {
+    if (sdkLoaded) return;
+    try { await withTimeout(authReadyPromise, 4000); } catch (e) {}
+    if (sdkLoaded) return;
+    sdkStartStreakSync();
+    let saved = null;
+    if (currentUser) {
+      try {
+        const snap = await db.collection("users").doc(currentUser.uid).get();
+        if (snap.exists && snap.data().sudokuBoard) saved = snap.data();
+      } catch (e) {}
+    }
+    if (!saved) {
+      try { const raw = localStorage.getItem(SDK_BOARD_LOCAL_KEY); if (raw) saved = JSON.parse(raw); } catch (e) {}
+    }
+    if (saved && saved.sudokuBoard && saved.sudokuBoard.length === 81) {
+      sdkApplySaved(saved);
+      if (currentUser) sdkSaveBoard();
+    } else {
+      sdkGeneratePuzzle();
+      sdkSolved = false;
+    }
+    sdkSelected = null;
+    sdkLoaded = true;
+    sdkRender();
+  }
+
+  // --- Entrar y salir del modo Sudoku ---
+  function sdkOpen(event) {
+    if (sdkActive) return;
+    sdkActive = true;
+    sdkBuildPalette();
+    document.querySelectorAll('.diff-btn').forEach(btn => btn.classList.remove('active'));
+    document.getElementById("sdk-tab").classList.add('active');
+    document.body.classList.add("modo-sudoku");
+    if (sdkLoaded) { sdkStartStreakSync(); sdkRender(); }
+    else { sdkRenderStreak(); sdkInitialLoad(); }
+  }
+
+  function sdkClose() {
+    if (!sdkActive) return;
+    sdkActive = false;
+    document.body.classList.remove("modo-sudoku");
+    const el = document.getElementById("infinite-score");
+    el.style.overflow = "";
+    document.getElementById("sdk-tab").classList.remove('active');
+    document.querySelectorAll('.diff-btn').forEach(btn => btn.classList.remove('active'));
+    const key = isInfiniteMode ? "infinito" : currentDifficulty;
+    const btn = document.querySelector(`.diff-btn[onclick*="'${key}'"]`);
+    if (btn) btn.classList.add('active');
+    sdkOrigUpdateScore();
+  }
+
+  // Cuando se pulsa una pestaña normal estando en Sudoku: si es la misma partida en la que
+  // estabas antes, solo se vuelve a ella tal cual (sin barajar ni recargar nada); si es otra,
+  // se sale de Sudoku y se hace el cambio de siempre.
+  const sdkOrigSetDifficulty = setDifficulty;
+  setDifficulty = async function (level, event) {
+    if (sdkActive) {
+      const same = (level === "infinito" && isInfiniteMode) || (level !== "infinito" && !isInfiniteMode && currentDifficulty === level);
+      sdkClose();
+      if (same) return;
+    }
+    return sdkOrigSetDifficulty(level, event);
+  };
+
+  // Mientras Sudoku está abierto, la línea de la racha es la de Sudoku.
+  const sdkOrigUpdateScore = updateInfiniteScoreDisplay;
+  updateInfiniteScoreDisplay = function () {
+    if (sdkActive) { sdkRenderStreak(); return; }
+    return sdkOrigUpdateScore();
+  };
+
+  // Si cambia la sesión (entrar/salir de la cuenta), la racha y el tablero de Sudoku se vuelven a leer.
+  auth.onAuthStateChanged(() => {
+    if (sdkUnsub) { sdkUnsub(); sdkUnsub = null; sdkUnsubUid = null; }
+    sdkLoaded = false;
+    if (sdkActive) sdkInitialLoad();
+  });
 </script>
 <script>
   // Guarda las fotos en el dispositivo (ver sw.js). Si falla, el juego funciona igual.
