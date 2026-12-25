@@ -75,7 +75,8 @@
       "Titulo: Personajes considerados dioses": {
         "img": "imagenes/GearFive.webp",
         "name": "Nika"
-      }
+      },
+      "Titulo: Supernovas": "imagenes/LuffySupernova.webp"
     }
   },
   {
@@ -181,7 +182,8 @@
     "imgAlt": {
       "Adicciones: Personajes dormilones": "imagenes/ZoroDormilon.webp",
       "Adicciones: Personajes alcohólicos": "imagenes/ZoroBorracho.webp",
-      "Titulo: Cazarrecompensas": "imagenes/ZoroCazarrecompensas.webp"
+      "Titulo: Cazarrecompensas": "imagenes/ZoroCazarrecompensas.webp",
+      "Titulo: Supernovas": "imagenes/ZoroSupernova.webp"
     }
   },
   {
@@ -1531,7 +1533,8 @@
       "Origen: Origen: North Blue": {
         "img": "imagenes/LawFlevance.webp",
         "name": "Law (Flevance)"
-      }
+      },
+      "Titulo: Supernovas": "imagenes/LawSupernova.webp"
     }
   },
   {
@@ -1572,6 +1575,9 @@
       "Color": [
         {"val": "Personajes con pelo rojo", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Titulo: Supernovas": "imagenes/KidSupernova.webp"
     }
   },
   {
@@ -1581,7 +1587,8 @@
     "imgAlt": {
       "Edad: Menores de edad": "imagenes/BonneyMenor.webp",
       "Origen: Origen: Red Line": "imagenes/BonneyMenor.webp",
-      "Adicciones: Personajes comilones": "imagenes/BonneyComilona.webp"
+      "Adicciones: Personajes comilones": "imagenes/BonneyComilona.webp",
+      "Titulo: Supernovas": "imagenes/BonneySupernova.webp"
     },
     "tags": {
       "Titulo": [
@@ -1654,6 +1661,9 @@
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Titulo: Supernovas": "imagenes/BegeSupernova.webp"
     }
   },
   {
@@ -1692,7 +1702,8 @@
     },
     "imgAlt": {
       "SMILE: Consumidores de una fruta del diablo artificial": "imagenes/KillerSmile.webp",
-      "Fruta: Fruta del diablo: SMILE defectuosa": "imagenes/KillerSmile.webp"
+      "Fruta: Fruta del diablo: SMILE defectuosa": "imagenes/KillerSmile.webp",
+      "Titulo: Supernovas": "imagenes/KillerSupernova.webp"
     }
   },
   {
@@ -3831,7 +3842,8 @@
       ]
     },
     "imgAlt": {
-      "Fruta: Fruta del diablo: Paramecia": "imagenes/HawkinsFruta.webp"
+      "Fruta: Fruta del diablo: Paramecia": "imagenes/HawkinsFruta.webp",
+      "Titulo: Supernovas": "imagenes/HawkinsSupernova.webp"
     }
   },
   {
@@ -3919,7 +3931,8 @@
       ]
     },
     "imgAlt": {
-      "Fruta: Fruta del diablo: Zoan prehistórica": "imagenes/DrakeZoan.webp"
+      "Fruta: Fruta del diablo: Zoan prehistórica": "imagenes/DrakeZoan.webp",
+      "Titulo: Supernovas": "imagenes/DrakeSupernova.webp"
     }
   },
   {
@@ -3959,6 +3972,9 @@
       "Color": [
         {"val": "Personajes con pelo castaño", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Titulo: Supernovas": "imagenes/ApooSupernova.webp"
     }
   },
   {
@@ -3992,6 +4008,9 @@
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Titulo: Supernovas": "imagenes/UrougeSupernova.webp"
     }
   },
   {
@@ -5889,7 +5908,8 @@
       "Banda: Familia Dadan": "imagenes/AceDadan.webp",
       "Adicciones: Personajes comilones": "imagenes/AceComilon.webp",
       "Adicciones: Personajes dormilones": "imagenes/AceDormilon.webp",
-      "Origen: Origen: South Blue": "imagenes/AceDadan.webp"
+      "Origen: Origen: South Blue": "imagenes/AceDadan.webp",
+      "Fruta: Fruta del diablo: Logia": "imagenes/AceLogia.webp"
     }
   },
   {
