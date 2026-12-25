@@ -4287,6 +4287,9 @@
       ],
       "Color": [
         {"val": "Personajes con pelo blanco", "dif": "media"}
+      ],
+      "Edad": [
+        {"val": "Personajes con más de 100 años", "dif": "dificil"}
       ]
     },
     "imgAlt": {
@@ -5110,6 +5113,9 @@
       ],
       "Color": [
         {"val": "Personajes con pelo blanco", "dif": "media"}
+      ],
+      "Edad": [
+        {"val": "Personajes con más de 100 años", "dif": "dificil"}
       ]
     }
   },
@@ -5144,6 +5150,9 @@
       ],
       "Color": [
         {"val": "Personajes con pelo blanco", "dif": "media"}
+      ],
+      "Edad": [
+        {"val": "Personajes con más de 100 años", "dif": "dificil"}
       ]
     },
     "imgAlt": {
@@ -5181,6 +5190,9 @@
       ],
       "Color": [
         {"val": "Personajes calvos", "dif": "media"}
+      ],
+      "Edad": [
+        {"val": "Personajes con más de 100 años", "dif": "dificil"}
       ]
     },
     "imgAlt": {
@@ -5218,6 +5230,9 @@
       ],
       "Color": [
         {"val": "Personajes con pelo rubio", "dif": "media"}
+      ],
+      "Edad": [
+        {"val": "Personajes con más de 100 años", "dif": "dificil"}
       ]
     },
     "imgAlt": {
@@ -5261,6 +5276,9 @@
       ],
       "Espadas": [
         {"val": "Poseedores de una espada Saijo O Wazamono", "dif": "dificil"}
+      ],
+      "Edad": [
+        {"val": "Personajes con más de 100 años", "dif": "dificil"}
       ]
     },
     "imgAlt": {
@@ -6219,6 +6237,9 @@
       ],
       "Marcas": [
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+      ],
+      "Edad": [
+        {"val": "Personajes con más de 100 años", "dif": "dificil"}
       ]
     }
   },
@@ -6250,6 +6271,9 @@
       "Marcas": [
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
         {"val": "Personajes con cuernos", "dif": "dificil"}
+      ],
+      "Edad": [
+        {"val": "Personajes con más de 100 años", "dif": "dificil"}
       ]
     }
   },
@@ -6278,6 +6302,9 @@
       ],
       "Color": [
         {"val": "Personajes con pelo rojo", "dif": "media"}
+      ],
+      "Edad": [
+        {"val": "Personajes con más de 100 años", "dif": "dificil"}
       ]
     }
   },
@@ -6323,6 +6350,9 @@
       ],
       "Color": [
         {"val": "Personajes con pelo rojo", "dif": "media"}
+      ],
+      "Edad": [
+        {"val": "Personajes con más de 100 años", "dif": "dificil"}
       ]
     }
   },
@@ -6346,6 +6376,9 @@
       ],
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
+      ],
+      "Edad": [
+        {"val": "Personajes con más de 100 años", "dif": "dificil"}
       ]
     }
   },
@@ -6370,6 +6403,9 @@
       ],
       "Color": [
         {"val": "Personajes con pelo blanco", "dif": "media"}
+      ],
+      "Edad": [
+        {"val": "Personajes con más de 100 años", "dif": "dificil"}
       ]
     }
   },
@@ -8695,6 +8731,9 @@
       ],
       "Banda": [
         {"val": "Familia Nefertari", "dif": "facil"}
+      ],
+      "Edad": [
+        {"val": "Personajes nacidos en el Siglo Vacío", "dif": "dificil"}
       ]
     }
   },
@@ -12023,6 +12062,10 @@
       "Color": [
         {"val": "Personajes con piel roja", "dif": "media"},
         {"val": "Personajes con pelo blanco", "dif": "media"}
+      ],
+      "Edad": [
+        {"val": "Personajes con más de 100 años", "dif": "dificil"},
+        {"val": "Personajes nacidos en el Siglo Vacío", "dif": "dificil"}
       ]
     }
   },
@@ -13182,6 +13225,9 @@
       "Afiliacion": [
         {"val": "Okamas", "dif": "facil"},
         {"val": "Comandantes del Ejército Revolucionario", "dif": "facil"}
+      ],
+      "Edad": [
+        {"val": "Personajes con más de 100 años", "dif": "dificil"}
       ]
     }
   },
@@ -13557,6 +13603,9 @@
       ],
       "Afiliacion": [
         {"val": "Antiguos esclavos", "dif": "media"}
+      ],
+      "Edad": [
+        {"val": "Personajes con más de 100 años", "dif": "dificil"}
       ]
     }
   },
@@ -13729,6 +13778,9 @@
       ],
       "Color": [
         {"val": "Personajes calvos", "dif": "media"}
+      ],
+      "Edad": [
+        {"val": "Personajes con más de 100 años", "dif": "dificil"}
       ]
     }
   },
@@ -14006,6 +14058,9 @@
       ],
       "Especialidad": [
         {"val": "Espadachines", "dif": "dificil"}
+      ],
+      "Edad": [
+        {"val": "Personajes con más de 100 años", "dif": "dificil"}
       ]
     }
   },
@@ -14030,6 +14085,9 @@
       ],
       "Color": [
         {"val": "Personajes con pelo verde", "dif": "media"}
+      ],
+      "Edad": [
+        {"val": "Personajes nacidos en el Siglo Vacío", "dif": "dificil"}
       ]
     }
   },
@@ -15234,6 +15292,9 @@
       "Color": [
         {"val": "Personajes con pelo rubio", "dif": "media"},
         {"val": "Personajes con piel rosa", "dif": "media"}
+      ],
+      "Edad": [
+        {"val": "Personajes con más de 100 años", "dif": "dificil"}
       ]
     }
   },
@@ -19062,6 +19123,9 @@
       ],
       "Color": [
         {"val": "Personajes con pelo azul", "dif": "media"}
+      ],
+      "Edad": [
+        {"val": "Personajes con más de 100 años", "dif": "dificil"}
       ]
     }
   },
@@ -21332,6 +21396,41 @@
       "Estado": [{"val": "Personajes fallecidos", "dif": "media"}],
       "Color": [{"val": "Personajes con piel azul", "dif": "media"}],
       "Titulo": [{"val": "Personajes considerados dioses", "dif": "dificil"}]
+    }
+  },
+  {
+    "id": "zunesha",
+    "name": "Zunesha",
+    "img": "imagenes/Zunesha.webp",
+    "tags": {
+      "Origen": [{"val": "Origen: Grand Line", "dif": "dificil"}],
+      "Raza": [{"val": "Animales", "dif": "facil"}],
+      "Edad": [{"val": "Personajes con más de 100 años", "dif": "dificil"}, {"val": "Personajes nacidos en el Siglo Vacío", "dif": "dificil"}]
+    }
+  },
+  {
+    "id": "emet",
+    "name": "Emet",
+    "img": "imagenes/Emet.webp",
+    "tags": {
+      "Edad": [{"val": "Personajes con más de 100 años", "dif": "dificil"}, {"val": "Personajes nacidos en el Siglo Vacío", "dif": "dificil"}]
+    }
+  },
+  {
+    "id": "joy_boy",
+    "name": "Joy Boy",
+    "img": "imagenes/JoyBoy.webp",
+    "tags": {
+      "Marcas": [
+        {"val": "Personajes que han llevado el sombrero de paja", "dif": "dificil"},
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+      ],
+      "Edad": [
+        {"val": "Personajes nacidos en el Siglo Vacío", "dif": "dificil"}
+      ],
+      "Estado": [
+        {"val": "Personajes fallecidos", "dif": "media"}
+      ]
     }
   }
 ]
