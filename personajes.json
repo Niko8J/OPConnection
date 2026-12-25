@@ -6475,6 +6475,9 @@
       "Afiliacion": [
         {"val": "Antiguos esclavos", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Afiliacion: Antiguos esclavos": "imagenes/StansenEsclavo.webp"
     }
   },
   {
@@ -10073,7 +10076,8 @@
       ]
     },
     "imgAlt": {
-      "Fruta: Fruta del diablo: Zoan": "imagenes/SandersoniaZoan.webp"
+      "Fruta: Fruta del diablo: Zoan": "imagenes/SandersoniaZoan.webp",
+      "Afiliacion: Antiguos esclavos": "imagenes/SandersoniaEsclava.webp"
     }
   },
   {
@@ -10102,7 +10106,8 @@
     },
     "imgAlt": {
       "Fruta: Fruta del diablo: Zoan": "imagenes/MarigoldZoan.webp",
-      "Color: Personajes con piel amarilla": "imagenes/MarigoldZoan.webp"
+      "Color: Personajes con piel amarilla": "imagenes/MarigoldZoan.webp",
+      "Afiliacion: Antiguos esclavos": "imagenes/MarigoldEsclava.webp"
     }
   },
   {
