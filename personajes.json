@@ -1410,6 +1410,9 @@
           "dif": "media"
         }
       ]
+    },
+    "imgAlt": {
+      "Cárcel: Presos de Impel Down": "imagenes/DazBonezPreso.webp"
     }
   },
   {
