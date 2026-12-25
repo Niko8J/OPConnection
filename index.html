@@ -1047,7 +1047,8 @@
     .sdk-slot, .sdk-pal, .sdk-tag { display: none; }
     /* Lo que se esconde desaparece al instante (sin el fundido de 0,2 s que tienen los botones normales). */
     .modo-sudoku .board > *:not(.sdk-slot), .modo-sudoku .controls > *:not(.sdk-pal), .modo-sudoku .controls > *:not(.sdk-pal) * { transition: none !important; }
-    .modo-sudoku .board > *:not(.sdk-slot) { visibility: hidden; }
+    /* El tablero de paneles se quita con display:none (no ocupa nada porque .board tiene alto fijo): al volver se pinta de cero. */
+    .modo-sudoku .board > *:not(.sdk-slot) { display: none !important; }
     .modo-sudoku .sdk-slot { display: flex; position: absolute; inset: 0; align-items: flex-start; justify-content: center; }
     .sdk-grid {
       width: min(100%, var(--board-height, 100%)); aspect-ratio: 1 / 1;
@@ -11080,6 +11081,9 @@
     const btn = document.querySelector(`.diff-btn[onclick*="'${key}'"]`);
     if (btn) btn.classList.add('active');
     sdkOrigUpdateScore();
+    // Fuerza a repintar el tablero de paneles desde cero al volver.
+    const g = document.getElementById("grid");
+    if (g) { g.style.display = "none"; void g.offsetHeight; g.style.display = ""; }
   }
 
   // Cuando se pulsa una pestaña normal estando en Sudoku: si es la misma partida en la que
