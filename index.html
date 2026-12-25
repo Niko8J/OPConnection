@@ -2,6 +2,11 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
+  <script>
+    // Si la última vez te quedaste en Sudoku, se marca ya desde el principio para que, al recargar,
+    // no se vea ni un instante el tablero de paneles antes de pasar al Sudoku.
+    try { if (localStorage.getItem("opcModoSudoku") === "1") document.documentElement.classList.add("modo-sudoku"); } catch (e) {}
+  </script>
   <!-- Lo antes posible, antes de que el navegador tenga ocasión de restaurar por su cuenta
        una posición de scroll de la visita anterior: en móvil, si la recarga encontraba el
        contenido más alto de lo normal (mientras el hueco del anuncio seguía reservado, antes
@@ -1038,10 +1043,12 @@
        resto — sin esto, se vería subrayado y no vertical-centrado como sus vecinos. */
     a.diff-btn { text-decoration: none; display: inline-flex; align-items: center; }
 
-    /* ===== Sudoku integrado (solo se ve con body.modo-sudoku; no mueve nada del resto) ===== */
+    /* ===== Sudoku integrado (solo se ve con .modo-sudoku; no mueve nada del resto) ===== */
     .sdk-slot, .sdk-pal, .sdk-tag { display: none; }
-    body.modo-sudoku .board > *:not(.sdk-slot) { visibility: hidden; }
-    body.modo-sudoku .sdk-slot { display: flex; position: absolute; inset: 0; align-items: flex-start; justify-content: center; }
+    /* Lo que se esconde desaparece al instante (sin el fundido de 0,2 s que tienen los botones normales). */
+    .modo-sudoku .board > *:not(.sdk-slot), .modo-sudoku .controls > *:not(.sdk-pal), .modo-sudoku .controls > *:not(.sdk-pal) * { transition: none !important; }
+    .modo-sudoku .board > *:not(.sdk-slot) { visibility: hidden; }
+    .modo-sudoku .sdk-slot { display: flex; position: absolute; inset: 0; align-items: flex-start; justify-content: center; }
     .sdk-grid {
       width: min(100%, var(--board-height, 100%)); aspect-ratio: 1 / 1;
       display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); grid-template-rows: repeat(9, minmax(0, 1fr));
@@ -1061,9 +1068,9 @@
     .sdk-grid.sdk-win { border-color: #22c55e; }
     .sdk-fallback { font-size: 0.55rem; font-weight: bold; text-align: center; color: #94a3b8; line-height: 1.15; }
 
-    body.modo-sudoku .controls { position: relative; }
-    body.modo-sudoku .controls > *:not(.sdk-pal) { visibility: hidden; }
-    body.modo-sudoku .sdk-pal { display: flex; position: absolute; inset: 0; align-items: center; justify-content: center; gap: 3px; }
+    .modo-sudoku .controls { position: relative; }
+    .modo-sudoku .controls > *:not(.sdk-pal) { visibility: hidden; }
+    .modo-sudoku .sdk-pal { display: flex; position: absolute; inset: 0; align-items: center; justify-content: center; gap: 3px; }
     .sdk-pal.disabled { opacity: 0.35; pointer-events: none; }
     .sdk-pal button { flex: 1 1 0; min-width: 0; max-width: 40px; height: 100%; max-height: 36px; padding: 0; border: 2px solid #334155; border-radius: 8px; background: #1e293b; color: #94a3b8; font-weight: bold; cursor: pointer; overflow: hidden; }
     .sdk-pal button img { width: 100%; height: 100%; object-fit: cover; object-position: top center; display: block; transform: scale(1.1); transform-origin: top center; }
@@ -1071,19 +1078,19 @@
     .sdk-pal button:disabled { opacity: 0.35; cursor: not-allowed; }
     @media (hover: hover) and (pointer: fine) { .sdk-pal button:hover:not(:disabled) { border-color: #f59e0b; } }
 
-    body.modo-sudoku #infinite-score { display: flex; align-items: center; justify-content: center; gap: 8px; overflow: visible; visibility: visible !important; }
+    .modo-sudoku #infinite-score { display: flex; align-items: center; justify-content: center; gap: 8px; overflow: visible; visibility: visible !important; }
     .sdk-mini { height: 24px; padding: 0 10px; border-radius: 14px; border: 2px solid #334155; background: #1e293b; color: #f8fafc; font-size: 0.72rem; font-weight: bold; line-height: 1; cursor: pointer; flex-shrink: 0; }
     .sdk-mini:disabled { opacity: 0.45; cursor: not-allowed; color: #64748b; }
     @media (hover: hover) and (pointer: fine) { .sdk-mini:hover:not(:disabled) { border-color: #f59e0b; } }
 
-    body.modo-sudoku #sdk-tag-orig { visibility: hidden; }
-    body.modo-sudoku .site-tagline { position: relative; }
-    body.modo-sudoku .sdk-tag { display: block; position: absolute; left: 0; right: 0; top: 0; }
+    .modo-sudoku #sdk-tag-orig { visibility: hidden; }
+    .modo-sudoku .site-tagline { position: relative; }
+    .modo-sudoku .sdk-tag { display: block; position: absolute; left: 0; right: 0; top: 0; }
 
-    body.modo-sudoku .diff-btn.active:not(#sdk-tab) { background: #1e293b; color: #94a3b8; border-color: #334155; }
+    .modo-sudoku .diff-btn.active:not(#sdk-tab) { background: #1e293b; color: #94a3b8; border-color: #334155; }
     /* En pantallas estrechas, las 5 pestañas se encogen un poco para caber en una sola fila. */
     @media (max-width: 380px) { .difficulty-selector { gap: 4px; } .difficulty-selector .diff-btn { padding: 6px 5px; font-size: 0.72rem; } }
-    body.modo-sudoku #sdk-tab { background: #f59e0b; color: #0f172a; border-color: #f59e0b; }
+    .modo-sudoku #sdk-tab { background: #f59e0b; color: #0f172a; border-color: #f59e0b; }
 
     .infinite-score {
       height: 1.15em;
@@ -11054,7 +11061,7 @@
     sdkBuildPalette();
     document.querySelectorAll('.diff-btn').forEach(btn => btn.classList.remove('active'));
     document.getElementById("sdk-tab").classList.add('active');
-    document.body.classList.add("modo-sudoku");
+    document.body.classList.add("modo-sudoku"); document.documentElement.classList.add("modo-sudoku");
     try { localStorage.setItem("opcModoSudoku", "1"); } catch (e) {}
     if (sdkLoaded) { sdkStartStreakSync(); sdkRender(); }
     else { sdkRenderStreak(); sdkInitialLoad(); }
@@ -11063,7 +11070,7 @@
   function sdkClose() {
     if (!sdkActive) return;
     sdkActive = false;
-    document.body.classList.remove("modo-sudoku");
+    document.body.classList.remove("modo-sudoku"); document.documentElement.classList.remove("modo-sudoku");
     try { localStorage.removeItem("opcModoSudoku"); } catch (e) {}
     const el = document.getElementById("infinite-score");
     el.style.overflow = "";
