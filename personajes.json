@@ -44,7 +44,9 @@
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
         {"val": "Personajes a los que Moriah robó su sombra", "dif": "dificil"},
         {"val": "Personajes que han llevado el sombrero de paja", "dif": "dificil"},
-        {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"},
+        {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"}
+      ],
+      "Adicciones": [
         {"val": "Personajes comilones", "dif": "dificil"},
         {"val": "Personajes dormilones", "dif": "dificil"}
       ],
@@ -59,15 +61,17 @@
       ]
     },
     "imgAlt": {
+      "Marcas: Personajes que han usado máscara o antifaz": {"img": "imagenes/LuffyColiseo.webp", "name": "Lucy (Luffy)"},
       "Banda: Trabajadores del Baratie": "imagenes/LuffyBaratie.webp",
       "Color: Personajes con piel azul": "imagenes/LuffyPielAzul.webp",
       "Color: Personajes con afro": "imagenes/LuffyAfro.webp",
       "Peleas: Participantes del Coliseo Corrida": {"img": "imagenes/LuffyColiseo.webp", "name": "Lucy (Luffy)"},
       "Color: Personajes con pelo blanco": {"img": "imagenes/GearFive.webp", "name": "Luffy Gear Five"},
+      "Fruta: Fruta del diablo: Zoan mitológica": {"img": "imagenes/GearFive.webp", "name": "Luffy Gear Five"},
       "Origen: Origen: Reino de Goa": "imagenes/LuffyGoa.webp",
       "Banda: Familia Dadan": "imagenes/LuffyGoa.webp",
-      "Marcas: Personajes comilones": "imagenes/LuffyGordo.webp",
-      "Marcas: Personajes dormilones": "imagenes/LuffyDormilon.webp",
+      "Adicciones: Personajes comilones": "imagenes/LuffyGordo.webp",
+      "Adicciones: Personajes dormilones": "imagenes/LuffyDormilon.webp",
       "Titulo: Personajes considerados dioses": {
         "img": "imagenes/GearFive.webp",
         "name": "Nika"
@@ -139,7 +143,9 @@
         {
           "val": "Personajes a los que Moriah robó su sombra",
           "dif": "dificil"
-        },
+        }
+      ],
+      "Adicciones": [
         {"val": "Personajes alcohólicos", "dif": "dificil"},
         {"val": "Personajes dormilones", "dif": "dificil"}
       ],
@@ -173,8 +179,8 @@
       ]
     },
     "imgAlt": {
-      "Marcas: Personajes dormilones": "imagenes/ZoroDormilon.webp",
-      "Marcas: Personajes alcohólicos": "imagenes/ZoroBorracho.webp",
+      "Adicciones: Personajes dormilones": "imagenes/ZoroDormilon.webp",
+      "Adicciones: Personajes alcohólicos": "imagenes/ZoroBorracho.webp",
       "Titulo: Cazarrecompensas": "imagenes/ZoroCazarrecompensas.webp"
     }
   },
@@ -231,7 +237,9 @@
         {
           "val": "Personajes modificados por Law",
           "dif": "dificil"
-        },
+        }
+      ],
+      "Adicciones": [
         {"val": "Personajes alcohólicos", "dif": "dificil"}
       ],
       "Color": [
@@ -242,10 +250,12 @@
       ]
     },
     "imgAlt": {
-      "Marcas: Personajes alcohólicos": "imagenes/NamiBorracha.webp",
+      "Adicciones: Personajes alcohólicos": "imagenes/NamiBorracha.webp",
       "Marcas: Personajes que han llevado el sombrero de paja": "imagenes/NamiSombrero.webp",
       "Marcas: Personajes modificados por Law": "imagenes/NamiLaw.webp",
-      "Banda: Piratas de Arlong": "imagenes/NamiSombrero.webp"
+      "Banda: Piratas de Arlong": "imagenes/NamiSombrero.webp",
+      "Origen: Origen: Villa Cocoyasi": "imagenes/NamiCocoyasi.webp",
+      "Origen: Origen: East Blue": "imagenes/NamiCocoyasi.webp"
     }
   },
   {
@@ -278,8 +288,11 @@
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
         {"val": "Personajes con gafas", "dif": "dificil"},
         {"val": "Personajes que han llevado el sombrero de paja", "dif": "dificil"},
-        {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"},
-        {"val": "Personajes comilones", "dif": "dificil"}
+        {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"}
+      ],
+      "Adicciones": [
+        {"val": "Personajes comilones", "dif": "dificil"},
+        {"val": "Mentirosos profesionales", "dif": "dificil"}
       ],
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
@@ -289,14 +302,16 @@
       ]
     },
     "imgAlt": {
-      "Marcas: Personajes comilones": "imagenes/UsoppComilon.webp",
+      "Adicciones: Personajes comilones": "imagenes/UsoppComilon.webp",
       "Marcas: Personajes con gafas": "imagenes/UsoppGafas.webp",
       "Marcas: Personajes que han llevado el sombrero de paja": "imagenes/UsoppSombrero.webp",
       "Marcas: Personajes que han usado máscara o antifaz": {"img": "imagenes/Sogeking.webp", "name": "Sogeking"},
       "Titulo: Personajes considerados dioses": {
         "img": "imagenes/GodUsopp.webp",
         "name": "God Usopp"
-      }
+      },
+      "Origen: Origen: Villa Syrup": "imagenes/UsoppSyrup.webp",
+      "Origen: Origen: East Blue": "imagenes/UsoppSyrup.webp"
     }
   },
   {
@@ -332,8 +347,10 @@
       "Marcas": [
         {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"},
         {"val": "Personajes a los que Moriah robó su sombra", "dif": "dificil"},
+        {"val": "Personajes modificados por Law", "dif": "dificil"}
+      ],
+      "Adicciones": [
         {"val": "Personajes que fuman", "dif": "dificil"},
-        {"val": "Personajes modificados por Law", "dif": "dificil"},
         {"val": "Pervertidos", "dif": "dificil"}
       ],
       "Color": [
@@ -350,7 +367,9 @@
       "Afiliacion: Okamas": "imagenes/SanjiOkama.webp",
       "Banda: Germa 66": "imagenes/SanjiGerma66.webp",
       "Marcas: Personajes que han usado máscara o antifaz": "imagenes/SanjiGerma66.webp",
-      "Marcas: Pervertidos": "imagenes/SanjiPervertido.webp"
+      "Adicciones: Pervertidos": "imagenes/SanjiPervertido.webp",
+      "Banda: Trabajadores del Baratie": "imagenes/SanjiBaratie.webp",
+      "Origen: Origen: North Blue": "imagenes/SanjiBaratie.webp"
     }
   },
   {
@@ -395,7 +414,9 @@
       ]
     },
     "imgAlt": {
-      "Banda: Piratas de Foxy": "imagenes/ChopperFoxy.webp"
+      "Banda: Piratas de Foxy": "imagenes/ChopperFoxy.webp",
+      "Banda: Reino de Sakura": "imagenes/ChopperSakura.webp",
+      "Origen: Origen: Grand Line": "imagenes/ChopperSakura.webp"
     }
   },
   {
@@ -508,6 +529,7 @@
       ]
     },
     "imgAlt": {
+      "Marcas: Personajes que han usado máscara o antifaz": "imagenes/RobinMascara.webp",
       "Marcas: Personajes que han llevado el sombrero de paja": "imagenes/RobinSombrero.webp",
       "Banda: Agentes de Baroque Works": {
         "img": "imagenes/MissAllSunday.webp",
@@ -522,6 +544,10 @@
       },
       "Afiliacion: Antiguos esclavos": "imagenes/RobinEsclava.webp",
       "Origen: Originarios de islas desaparecidas": {
+        "img": "imagenes/RobinOhara.webp",
+        "name": "Nico Robin (Ohara)"
+      },
+      "Origen: Origen: West Blue": {
         "img": "imagenes/RobinOhara.webp",
         "name": "Nico Robin (Ohara)"
       }
@@ -594,11 +620,10 @@
         {
           "val": "Personajes modificados por Law",
           "dif": "dificil"
-        },
-        {
-          "val": "Pervertidos",
-          "dif": "dificil"
         }
+      ],
+      "Adicciones": [
+        {"val": "Pervertidos", "dif": "dificil"}
       ],
       "Color": [
         {
@@ -624,10 +649,12 @@
       ]
     },
     "imgAlt": {
+      "Marcas: Personajes que han usado máscara o antifaz": "imagenes/FrankyMascara.webp",
       "Banda: Franky Family": "imagenes/FrankyFamily.webp",
       "Titulo: Cazarrecompensas": "imagenes/FrankyFamily.webp",
       "Banda: Tom's Workers": "imagenes/FrankyTom.webp",
-      "Marcas: Pervertidos": "imagenes/FrankyPervertido.webp"
+      "Adicciones: Pervertidos": "imagenes/FrankyPervertido.webp",
+      "Origen: Origen: South Blue": "imagenes/FrankyTom.webp"
     }
   },
   {
@@ -661,7 +688,9 @@
         {"val": "Personajes con cicatrices", "dif": "dificil"},
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
         {"val": "Personajes a los que Moriah robó su sombra", "dif": "dificil"},
-        {"val": "Personajes con gafas", "dif": "dificil"},
+        {"val": "Personajes con gafas", "dif": "dificil"}
+      ],
+      "Adicciones": [
         {"val": "Pervertidos", "dif": "dificil"}
       ],
       "Color": [
@@ -672,6 +701,10 @@
     "imgAlt": {
       "Banda: Piratas Rumbar": "imagenes/BrookRumbar.webp",
       "Origen: Originarios de islas desaparecidas": {
+        "img": "imagenes/BrookEsperia.webp",
+        "name": "Brook (Esperia)"
+      },
+      "Origen: Origen: West Blue": {
         "img": "imagenes/BrookEsperia.webp",
         "name": "Brook (Esperia)"
       }
@@ -732,6 +765,10 @@
         {
           "val": "Gyojins",
           "dif": "facil"
+        },
+        {
+          "val": "Tiburones",
+          "dif": "media"
         }
       ],
       "Recompensa": [
@@ -748,7 +785,9 @@
         {
           "val": "Personajes con tatuajes",
           "dif": "dificil"
-        },
+        }
+      ],
+      "Adicciones": [
         {"val": "Personajes alcohólicos", "dif": "dificil"}
       ],
       "Cárcel": [
@@ -775,7 +814,7 @@
       ]
     },
     "imgAlt": {
-      "Marcas: Personajes alcohólicos": "imagenes/JinbeBorracho.webp",
+      "Adicciones: Personajes alcohólicos": "imagenes/JinbeBorracho.webp",
       "Banda: Piratas del Sol": "imagenes/JinbeSol.webp"
     }
   },
@@ -810,6 +849,7 @@
       ]
     },
     "imgAlt": {
+      "Origen: Origen: Reino de Alabasta": "imagenes/ViviAlabasta.webp",
       "Banda: Agentes de Baroque Works": {"img": "imagenes/MissWednesday.webp", "name": "Miss Wednesday"}
     }
   },
@@ -987,6 +1027,9 @@
       "Marcas": [
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
       ],
+      "Adicciones": [
+        {"val": "Mentirosos profesionales", "dif": "dificil"}
+      ],
       "Cárcel": [
         {"val": "Presos de Impel Down", "dif": "dificil"}
       ],
@@ -1038,7 +1081,9 @@
         {"val": "Personajes con cicatrices", "dif": "dificil"},
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
         {"val": "Personajes con tatuajes", "dif": "dificil"},
-        {"val": "Personajes que han llevado el sombrero de paja", "dif": "dificil"},
+        {"val": "Personajes que han llevado el sombrero de paja", "dif": "dificil"}
+      ],
+      "Adicciones": [
         {"val": "Personajes alcohólicos", "dif": "dificil"}
       ],
       "Color": [
@@ -1046,11 +1091,15 @@
       ]
     },
     "imgAlt": {
-      "Marcas: Personajes alcohólicos": "imagenes/ShanksBorracho.webp",
+      "Adicciones: Personajes alcohólicos": "imagenes/ShanksBorracho.webp",
       "Marcas: Personajes que han llevado el sombrero de paja": "imagenes/ShanksSombrero.webp",
       "Banda: Piratas de Roger": "imagenes/ShanksRoger.webp",
       "Origen: Originarios de islas desaparecidas": {
-        "img": "imagenes/Shanks.webp",
+        "img": "imagenes/ShanksRoger.webp",
+        "name": "Shanks (God Valley)"
+      },
+      "Origen: Origen: West Blue": {
+        "img": "imagenes/ShanksRoger.webp",
         "name": "Shanks (God Valley)"
       }
     }
@@ -1080,6 +1129,10 @@
       "Color": [
         {"val": "Personajes con pelo rubio", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Origen: Origen: East Blue": "imagenes/YasoppOrigen.webp",
+      "Origen: Origen: Villa Syrup": "imagenes/YasoppOrigen.webp"
     }
   },
   {
@@ -1158,7 +1211,9 @@
         {
           "val": "Personajes que han llevado sombrero, gorro, corona...",
           "dif": "dificil"
-        },
+        }
+      ],
+      "Adicciones": [
         {"val": "Personajes comilones", "dif": "dificil"}
       ],
       "D": [
@@ -1175,7 +1230,7 @@
       ]
     },
     "imgAlt": {
-      "Marcas: Personajes comilones": "imagenes/BarbanegraComilon.webp",
+      "Adicciones: Personajes comilones": "imagenes/BarbanegraComilon.webp",
       "Banda: Piratas de Barbablanca": "imagenes/BarbanegraBarbablanca.webp",
       "Origen: Originarios de islas desaparecidas": {
         "img": "imagenes/Barbanegra.webp",
@@ -1282,7 +1337,9 @@
         {"val": "Recompensa: entre mil millones y menos de tres mil millones", "dif": "dificil"}
       ],
       "Marcas": [
-        {"val": "Personajes con cicatrices", "dif": "dificil"},
+        {"val": "Personajes con cicatrices", "dif": "dificil"}
+      ],
+      "Adicciones": [
         {"val": "Personajes que fuman", "dif": "dificil"}
       ],
       "Cárcel": [
@@ -1470,6 +1527,10 @@
       "Origen: Originarios de islas desaparecidas": {
         "img": "imagenes/LawFlevance.webp",
         "name": "Law (Flevance)"
+      },
+      "Origen: Origen: North Blue": {
+        "img": "imagenes/LawFlevance.webp",
+        "name": "Law (Flevance)"
       }
     }
   },
@@ -1519,7 +1580,8 @@
     "img": "imagenes/Bonney.webp",
     "imgAlt": {
       "Edad: Menores de edad": "imagenes/BonneyMenor.webp",
-      "Marcas: Personajes comilones": "imagenes/BonneyComilona.webp"
+      "Origen: Origen: Red Line": "imagenes/BonneyMenor.webp",
+      "Adicciones: Personajes comilones": "imagenes/BonneyComilona.webp"
     },
     "tags": {
       "Titulo": [
@@ -1544,7 +1606,9 @@
         {"val": "Personajes que viajaron con los Sombrero de Paja", "dif": "dificil"}
       ],
       "Marcas": [
-        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+      ],
+      "Adicciones": [
         {"val": "Personajes comilones", "dif": "dificil"}
       ],
       "Edad": [
@@ -1582,7 +1646,9 @@
         {"val": "Recompensa: entre 100M y 499M", "dif": "dificil"}
       ],
       "Marcas": [
-        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+      ],
+      "Adicciones": [
         {"val": "Personajes que fuman", "dif": "dificil"}
       ],
       "Color": [
@@ -1652,8 +1718,10 @@
       ],
       "Marcas": [
         {"val": "Personajes con cicatrices", "dif": "dificil"},
-        {"val": "Personajes que fuman", "dif": "dificil"},
         {"val": "Personajes modificados por Law", "dif": "dificil"}
+      ],
+      "Adicciones": [
+        {"val": "Personajes que fuman", "dif": "dificil"}
       ],
       "Peleas": [
         {"val": "Peleas de Luffy", "dif": "dificil"}
@@ -1919,6 +1987,7 @@
       ]
     },
     "imgAlt": {
+      "Marcas: Personajes que han usado máscara o antifaz": "imagenes/LucciMascara.webp",
       "Banda: Galley-La Company": "imagenes/LucciGalleyLa.webp",
       "Banda: CP9": "imagenes/LucciCP9.webp",
       "Fruta: Fruta del diablo: Zoan": "imagenes/LucciZoan.webp",
@@ -2008,7 +2077,9 @@
       "Marcas": [
         {"val": "Personajes con cicatrices", "dif": "dificil"},
         {"val": "Personajes con tatuajes", "dif": "dificil"},
-        {"val": "Personajes con cuernos", "dif": "dificil"},
+        {"val": "Personajes con cuernos", "dif": "dificil"}
+      ],
+      "Adicciones": [
         {"val": "Personajes alcohólicos", "dif": "dificil"}
       ],
       "Peleas": [
@@ -2020,7 +2091,7 @@
       ]
     },
     "imgAlt": {
-      "Marcas: Personajes alcohólicos": "imagenes/KaidoBorracho.webp",
+      "Adicciones: Personajes alcohólicos": "imagenes/KaidoBorracho.webp",
       "Banda: Piratas de Rocks": "imagenes/KaidoRocks.webp",
       "Fruta: Fruta del diablo: Zoan mitológica": "imagenes/KaidoZoan.webp",
       "Marcas: Personajes con cuernos": "imagenes/KaidoZoan.webp",
@@ -2138,7 +2209,9 @@
       "Marcas": [
         {"val": "Personajes con cicatrices", "dif": "dificil"},
         {"val": "Personajes con tatuajes", "dif": "dificil"},
-        {"val": "Personajes con gafas", "dif": "dificil"},
+        {"val": "Personajes con gafas", "dif": "dificil"}
+      ],
+      "Adicciones": [
         {"val": "Personajes que fuman", "dif": "dificil"}
       ],
       "Recompensa": [
@@ -2265,6 +2338,10 @@
         {
           "val": "Clones",
           "dif": "media"
+        },
+        {
+          "val": "Tiburones",
+          "dif": "media"
         }
       ],
       "SMILE": [
@@ -2367,7 +2444,9 @@
         {"val": "Fruta despertada", "dif": "dificil"}
       ],
       "Marcas": [
-        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+      ],
+      "Adicciones": [
         {"val": "Personajes comilones", "dif": "dificil"}
       ],
       "Color": [
@@ -2375,7 +2454,7 @@
       ]
     },
     "imgAlt": {
-      "Marcas: Personajes comilones": "imagenes/BigMomComilona.webp",
+      "Adicciones: Personajes comilones": "imagenes/BigMomComilona.webp",
       "Banda: Piratas de Rocks": "imagenes/BigMomRocks.webp"
     }
   },
@@ -2384,7 +2463,7 @@
     "name": "Charlotte Katakuri",
     "img": "imagenes/Katakuri.webp",
     "imgAlt": {
-      "Marcas: Personajes comilones": "imagenes/KatakuriComilon.webp"
+      "Adicciones: Personajes comilones": "imagenes/KatakuriComilon.webp"
     },
     "tags": {
       "Banda": [
@@ -2410,7 +2489,9 @@
       ],
       "Marcas": [
         {"val": "Personajes con cicatrices", "dif": "dificil"},
-        {"val": "Personajes con tatuajes", "dif": "dificil"},
+        {"val": "Personajes con tatuajes", "dif": "dificil"}
+      ],
+      "Adicciones": [
         {"val": "Personajes comilones", "dif": "dificil"}
       ],
       "Peleas": [
@@ -2549,7 +2630,8 @@
       ]
     },
     "imgAlt": {
-      "Cárcel: Presos de Impel Down": "imagenes/DoflamingoImpel.webp"
+      "Cárcel: Presos de Impel Down": "imagenes/DoflamingoImpel.webp",
+      "Origen: Origen: Red Line": "imagenes/DoflamingoRedLine.webp"
     }
   },
   {
@@ -2575,7 +2657,9 @@
       ],
       "Marcas": [
         {"val": "Personajes con tatuajes", "dif": "dificil"},
-        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+      ],
+      "Adicciones": [
         {"val": "Personajes que fuman", "dif": "dificil"}
       ],
       "Color": [
@@ -2611,7 +2695,9 @@
       "Marcas": [
         {"val": "Personajes con cicatrices", "dif": "dificil"},
         {"val": "Personajes con gafas", "dif": "dificil"},
-        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+      ],
+      "Adicciones": [
         {"val": "Personajes dormilones", "dif": "dificil"}
       ],
       "Color": [
@@ -2620,7 +2706,7 @@
       ]
     },
     "imgAlt": {
-      "Marcas: Personajes dormilones": "imagenes/AokijiDormilon.webp",
+      "Adicciones: Personajes dormilones": "imagenes/AokijiDormilon.webp",
       "Titulo: Almirantes": "imagenes/KuzanMarina.webp",
       "Banda: Marines": "imagenes/KuzanMarina.webp"
     }
@@ -2647,7 +2733,9 @@
       ],
       "Marcas": [
         {"val": "Personajes con cicatrices", "dif": "dificil"},
-        {"val": "Personajes con gafas", "dif": "dificil"},
+        {"val": "Personajes con gafas", "dif": "dificil"}
+      ],
+      "Adicciones": [
         {"val": "Personajes alcohólicos", "dif": "dificil"}
       ],
       "Color": [
@@ -2661,7 +2749,7 @@
       ]
     },
     "imgAlt": {
-      "Marcas: Personajes alcohólicos": "imagenes/RayleighBorracho.webp",
+      "Adicciones: Personajes alcohólicos": "imagenes/RayleighBorracho.webp",
       "Banda: Piratas de Roger": "imagenes/RayleighRoger.webp"
     }
   },
@@ -2741,6 +2829,7 @@
       ]
     },
     "imgAlt": {
+      "Marcas: Personajes que han usado máscara o antifaz": "imagenes/KakuMascara.webp",
       "Banda: Galley-La Company": "imagenes/KakuGalleyLa.webp",
       "Banda: CP9": "imagenes/KakuCP9.webp",
       "Fruta: Fruta del diablo: Zoan": "imagenes/KakuZoan.webp"
@@ -2776,6 +2865,9 @@
       ],
       "Marcas": [
         {"val": "Personajes con gafas", "dif": "dificil"}
+      ],
+      "Adicciones": [
+        {"val": "Mentirosos profesionales", "dif": "dificil"}
       ]
     },
     "imgAlt": {
@@ -2816,6 +2908,8 @@
       ]
     },
     "imgAlt": {
+      "Banda: CP0": "imagenes/BluenoCP0.webp",
+      "Marcas: Personajes que han usado máscara o antifaz": "imagenes/BluenoMascara.webp",
       "Fruta: Fruta del diablo: Paramecia": "imagenes/BluenoParamecia.webp"
     }
   },
@@ -2844,6 +2938,9 @@
       "Color": [
         {"val": "Personajes con pelo rosa", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Banda: CP0": "imagenes/KumadoriCP0.webp"
     }
   },
   {
@@ -2870,6 +2967,9 @@
       "Color": [
         {"val": "Personajes con pelo verde", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Banda: CP0": "imagenes/FukurouCP0.webp"
     }
   },
   {
@@ -2907,6 +3007,7 @@
       ]
     },
     "imgAlt": {
+      "Marcas: Personajes que han usado máscara o antifaz": "imagenes/KalifaMascara.webp",
       "Banda: Galley-La Company": "imagenes/KalifaGalleyLa.webp",
       "Banda: CP9": "imagenes/KalifaCP9.webp",
       "Fruta: Fruta del diablo: Paramecia": "imagenes/KalifaParamecia.webp"
@@ -2966,6 +3067,9 @@
       "Color": [
         {"val": "Personajes con pelo rosa", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Origen: Origen: East Blue": "imagenes/KobyEastBlue.webp"
     }
   },
   {
@@ -3100,6 +3204,8 @@
       ]
     },
     "imgAlt": {
+      "Marcas: Personajes que han usado máscara o antifaz": "imagenes/StussyMascara.webp",
+      "Fruta: Fruta del diablo: Zoan": "imagenes/StussyAlas.webp",
       "Marcas: Personajes con alas": "imagenes/StussyAlas.webp"
     }
   },
@@ -3130,7 +3236,9 @@
       ],
       "Marcas": [
         {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"},
-        {"val": "Personajes con cuernos", "dif": "dificil"},
+        {"val": "Personajes con cuernos", "dif": "dificil"}
+      ],
+      "Adicciones": [
         {"val": "Personajes que fuman", "dif": "dificil"}
       ],
       "Color": [
@@ -3268,7 +3376,9 @@
         {"val": "Personajes fallecidos", "dif": "media"}
       ],
       "Marcas": [
-        {"val": "Personajes con gafas", "dif": "dificil"},
+        {"val": "Personajes con gafas", "dif": "dificil"}
+      ],
+      "Adicciones": [
         {"val": "Personajes que fuman", "dif": "dificil"}
       ],
       "Color": [
@@ -3996,7 +4106,7 @@
       "Peleas": [
         {"val": "Peleas de Nami", "dif": "dificil"}
       ],
-      "Marcas": [
+      "Adicciones": [
         {"val": "Personajes que fuman", "dif": "dificil"}
       ],
       "Color": [
@@ -4279,7 +4389,9 @@
         {"val": "Personajes a los que Luffy ha invitado a unirse a su banda", "dif": "dificil"}
       ],
       "Marcas": [
-        {"val": "Personajes con gafas", "dif": "dificil"},
+        {"val": "Personajes con gafas", "dif": "dificil"}
+      ],
+      "Adicciones": [
         {"val": "Personajes alcohólicos", "dif": "dificil"}
       ],
       "Familiares": [
@@ -4293,7 +4405,7 @@
       ]
     },
     "imgAlt": {
-      "Marcas: Personajes alcohólicos": "imagenes/KurehaBorracha.webp"
+      "Adicciones: Personajes alcohólicos": "imagenes/KurehaBorracha.webp"
     }
   },
   {
@@ -4321,6 +4433,7 @@
       ]
     },
     "imgAlt": {
+      "Fruta: Fruta del diablo: Zoan": "imagenes/DaltonCuernos.webp",
       "Marcas: Personajes con cuernos": "imagenes/DaltonCuernos.webp"
     }
   },
@@ -4329,7 +4442,7 @@
     "name": "Wapol",
     "img": "imagenes/Wapol.webp",
     "imgAlt": {
-      "Marcas: Personajes comilones": "imagenes/WapolComilon.webp"
+      "Adicciones: Personajes comilones": "imagenes/WapolComilon.webp"
     },
     "tags": {
       "Banda": [
@@ -4356,7 +4469,9 @@
       ],
       "Marcas": [
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
-        {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"},
+        {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"}
+      ],
+      "Adicciones": [
         {"val": "Personajes comilones", "dif": "dificil"}
       ]
     }
@@ -4378,7 +4493,8 @@
         {"val": "Capitanes pirata", "dif": "dificil"}
       ],
       "Raza": [
-        {"val": "Gyojins", "dif": "facil"}
+        {"val": "Gyojins", "dif": "facil"},
+        {"val": "Tiburones", "dif": "media"}
       ],
       "Recompensa": [
         {"val": "Recompensa: menos de 100M", "dif": "dificil"}
@@ -4748,7 +4864,9 @@
         {"val": "Peleas de Robin", "dif": "dificil"}
       ],
       "Marcas": [
-        {"val": "Personajes con cuernos", "dif": "dificil"},
+        {"val": "Personajes con cuernos", "dif": "dificil"}
+      ],
+      "Adicciones": [
         {"val": "Personajes que fuman", "dif": "dificil"}
       ],
       "Color": [
@@ -4884,6 +5002,10 @@
       "Marcas": [
         {"val": "Personajes con alas", "dif": "dificil"}
       ]
+    },
+    "imgAlt": {
+      "Fruta: Fruta del diablo: Zoan mitológica": "imagenes/StrongerAlas.webp",
+      "Marcas: Personajes con alas": "imagenes/StrongerAlas.webp"
     }
   },
   {
@@ -4970,6 +5092,9 @@
         {"val": "Personajes con cuernos", "dif": "dificil"},
         {"val": "Personajes con tatuajes", "dif": "dificil"}
       ],
+      "Adicciones": [
+        {"val": "Mentirosos profesionales", "dif": "dificil"}
+      ],
       "Recompensa": [
         {"val": "Recompensa: entre mil millones y menos de tres mil millones", "dif": "dificil"}
       ],
@@ -5004,6 +5129,9 @@
         {"val": "Personajes con gafas", "dif": "dificil"},
         {"val": "Personajes con cicatrices", "dif": "dificil"}
       ]
+    },
+    "imgAlt": {
+      "Origen: Origen: Reino de Alabasta": "imagenes/KozaAlabasta.webp"
     }
   },
   {
@@ -5041,7 +5169,7 @@
       "Color": [
         {"val": "Personajes con pelo castaño", "dif": "media"}
       ],
-      "Marcas": [
+      "Adicciones": [
         {"val": "Pervertidos", "dif": "dificil"}
       ]
     }
@@ -5058,7 +5186,7 @@
       "Raza": [
         {"val": "Animales", "dif": "facil"}
       ],
-      "Marcas": [
+      "Adicciones": [
         {"val": "Pervertidos", "dif": "dificil"}
       ]
     }
@@ -5441,6 +5569,9 @@
       "Color": [
         {"val": "Personajes con pelo rosa", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Origen: Origen: North Blue": "imagenes/ReijuNorthBlue.webp"
     }
   },
   {
@@ -5461,12 +5592,17 @@
         {"val": "Hermanos y hermanas de los Sombrero de Paja", "dif": "dificil"}
       ],
       "Marcas": [
-        {"val": "Personajes con gafas", "dif": "dificil"},
+        {"val": "Personajes con gafas", "dif": "dificil"}
+      ],
+      "Adicciones": [
         {"val": "Pervertidos", "dif": "dificil"}
       ],
       "Color": [
         {"val": "Personajes con pelo rojo", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Origen: Origen: North Blue": "imagenes/IchijiNorthBlue.webp"
     }
   },
   {
@@ -5487,12 +5623,17 @@
         {"val": "Hermanos y hermanas de los Sombrero de Paja", "dif": "dificil"}
       ],
       "Marcas": [
-        {"val": "Personajes con gafas", "dif": "dificil"},
+        {"val": "Personajes con gafas", "dif": "dificil"}
+      ],
+      "Adicciones": [
         {"val": "Pervertidos", "dif": "dificil"}
       ],
       "Color": [
         {"val": "Personajes con pelo azul", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Origen: Origen: North Blue": "imagenes/NijiNorthBlue.webp"
     }
   },
   {
@@ -5513,12 +5654,17 @@
         {"val": "Hermanos y hermanas de los Sombrero de Paja", "dif": "dificil"}
       ],
       "Marcas": [
-        {"val": "Personajes con gafas", "dif": "dificil"},
+        {"val": "Personajes con gafas", "dif": "dificil"}
+      ],
+      "Adicciones": [
         {"val": "Pervertidos", "dif": "dificil"}
       ],
       "Color": [
         {"val": "Personajes con pelo verde", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Origen: Origen: North Blue": "imagenes/YonjiNorthBlue.webp"
     }
   },
   {
@@ -5720,7 +5866,9 @@
       ],
       "Marcas": [
         {"val": "Personajes con tatuajes", "dif": "dificil"},
-        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+      ],
+      "Adicciones": [
         {"val": "Personajes comilones", "dif": "dificil"},
         {"val": "Personajes dormilones", "dif": "dificil"}
       ],
@@ -5738,8 +5886,9 @@
       "Cárcel: Presos de Impel Down": "imagenes/AceImpel.webp",
       "Banda: Piratas Spade": "imagenes/AcePiratasSpade.webp",
       "Banda: Familia Dadan": "imagenes/AceDadan.webp",
-      "Marcas: Personajes comilones": "imagenes/AceComilon.webp",
-      "Marcas: Personajes dormilones": "imagenes/AceDormilon.webp"
+      "Adicciones: Personajes comilones": "imagenes/AceComilon.webp",
+      "Adicciones: Personajes dormilones": "imagenes/AceDormilon.webp",
+      "Origen: Origen: South Blue": "imagenes/AceDadan.webp"
     }
   },
   {
@@ -6171,12 +6320,15 @@
       "Especialidad": [
         {"val": "Tiradores", "dif": "dificil"}
       ],
-      "Marcas": [
+      "Adicciones": [
         {"val": "Personajes que fuman", "dif": "dificil"}
       ],
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Origen: Origen: North Blue": "imagenes/Baby5NorthBlue.webp"
     }
   },
   {
@@ -6306,6 +6458,10 @@
       "Edad": [
         {"val": "Personajes con más de 100 años", "dif": "dificil"}
       ]
+    },
+    "imgAlt": {
+      "Banda: Marines": "imagenes/SaulMarine.webp",
+      "Titulo: Vicealmirantes de la marina": "imagenes/SaulMarine.webp"
     }
   },
   {
@@ -6536,9 +6692,14 @@
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
       ],
       "Marcas": [
-        {"val": "Personajes que fuman", "dif": "dificil"},
         {"val": "Personajes con cicatrices", "dif": "dificil"}
+      ],
+      "Adicciones": [
+        {"val": "Personajes que fuman", "dif": "dificil"}
       ]
+    },
+    "imgAlt": {
+      "Origen: Origen: North Blue": "imagenes/BeckmanNorthBlue.webp"
     }
   },
   {
@@ -6564,6 +6725,9 @@
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
         {"val": "Personajes con gafas", "dif": "dificil"}
       ]
+    },
+    "imgAlt": {
+      "Origen: Origen: South Blue": "imagenes/LuckyRouxOrigen.webp"
     }
   },
   {
@@ -7003,6 +7167,9 @@
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
         {"val": "Personajes con cicatrices", "dif": "dificil"}
       ],
+      "Adicciones": [
+        {"val": "Mentirosos profesionales", "dif": "dificil"}
+      ],
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
       ]
@@ -7065,7 +7232,7 @@
         {"val": "Personajes con pelo rubio", "dif": "media"},
         {"val": "Personajes con afro", "dif": "media"}
       ],
-      "Marcas": [
+      "Adicciones": [
         {"val": "Personajes que fuman", "dif": "dificil"}
       ]
     }
@@ -7108,7 +7275,7 @@
       "Color": [
         {"val": "Personajes con pelo azul", "dif": "media"}
       ],
-      "Marcas": [
+      "Adicciones": [
         {"val": "Personajes que fuman", "dif": "dificil"}
       ]
     }
@@ -7317,10 +7484,12 @@
     "name": "Monkey D. Garp",
     "img": "imagenes/Garp.webp",
     "imgAlt": {
-      "Marcas: Personajes comilones": "imagenes/GarpComilon.webp",
+      "Marcas: Personajes que han usado máscara o antifaz": "imagenes/GarpMascara.webp",
+      "Adicciones: Personajes que fuman": "imagenes/GarpMascara.webp",
+      "Adicciones: Personajes comilones": "imagenes/GarpComilon.webp",
       "Origen: Origen: East Blue": "imagenes/GarpHawaiana.webp",
       "Origen: Origen: Reino de Goa": "imagenes/GarpHawaiana.webp",
-      "Marcas: Personajes dormilones": "imagenes/GarpDormilon.webp"
+      "Adicciones: Personajes dormilones": "imagenes/GarpDormilon.webp"
     },
     "tags": {
       "Banda": [
@@ -7342,7 +7511,9 @@
         {"val": "Voluntad de la D.", "dif": "media"}
       ],
       "Marcas": [
-        {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"},
+        {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"}
+      ],
+      "Adicciones": [
         {"val": "Personajes comilones", "dif": "dificil"},
         {"val": "Personajes dormilones", "dif": "dificil"},
         {"val": "Personajes que fuman", "dif": "dificil"}
@@ -7486,6 +7657,10 @@
         {
           "val": "Gyojins",
           "dif": "facil"
+        },
+        {
+          "val": "Tiburones",
+          "dif": "media"
         }
       ],
       "Peleas": [
@@ -7772,11 +7947,10 @@
         {
           "val": "Personajes modificados por Law",
           "dif": "dificil"
-        },
-        {
-          "val": "Pervertidos",
-          "dif": "dificil"
         }
+      ],
+      "Adicciones": [
+        {"val": "Pervertidos", "dif": "dificil"}
       ],
       "Viaje": [
         {
@@ -7861,9 +8035,6 @@
       "Origen": [
         {"val": "Origen: West Blue", "dif": "dificil"}
       ],
-      "Fruta": [
-        {"val": "Fruta del diablo: Zoan", "dif": "dificil"}
-      ],
       "Especialidad": [
         {"val": "Navegantes", "dif": "dificil"}
       ],
@@ -7874,6 +8045,9 @@
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Marcas: Personajes con alas": "imagenes/LaffitteAlas.webp"
     }
   },
   {
@@ -7998,11 +8172,10 @@
         {
           "val": "Personajes con cicatrices",
           "dif": "dificil"
-        },
-        {
-          "val": "Personajes que fuman",
-          "dif": "dificil"
         }
+      ],
+      "Adicciones": [
+        {"val": "Personajes que fuman", "dif": "dificil"}
       ],
       "Especialidad": [
         {
@@ -8117,8 +8290,12 @@
         {"val": "Miembros de los Bajos Fondos", "dif": "dificil"}
       ],
       "Color": [
-        {"val": "Personajes con pelo rubio", "dif": "media"}
+        {"val": "Personajes con pelo rubio", "dif": "media"},
+        {"val": "Personajes con pelo blanco", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Color: Personajes con pelo blanco": "imagenes/PekomsPelo.webp"
     }
   },
   {
@@ -8147,7 +8324,8 @@
       ]
     },
     "imgAlt": {
-      "Banda: Piratas de Thriller Bark": "imagenes/PeronaThrillerBark.webp"
+      "Banda: Piratas de Thriller Bark": "imagenes/PeronaThrillerBark.webp",
+      "Origen: Origen: West Blue": "imagenes/PeronaThrillerBark.webp"
     }
   },
   {
@@ -8253,6 +8431,9 @@
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Origen: Origen: North Blue": "imagenes/SenorPinkNorthBlue.webp"
     }
   },
   {
@@ -8309,7 +8490,9 @@
         {"val": "Espadachines", "dif": "dificil"}
       ],
       "Marcas": [
-        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+      ],
+      "Adicciones": [
         {"val": "Personajes que fuman", "dif": "dificil"}
       ],
       "Cárcel": [
@@ -8399,6 +8582,9 @@
       "Color": [
         {"val": "Personajes con pelo morado", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Banda: CP0": "imagenes/SpandamCP0.webp"
     }
   },
   {
@@ -8497,10 +8683,13 @@
         {"val": "Capitanes pirata", "dif": "dificil"}
       ],
       "Raza": [
-        {"val": "Gyojins", "dif": "facil"}
+        {"val": "Gyojins", "dif": "facil"},
+        {"val": "Tiburones", "dif": "media"}
       ],
       "Marcas": [
-        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+      ],
+      "Adicciones": [
         {"val": "Pervertidos", "dif": "dificil"}
       ],
       "Color": [
@@ -8793,8 +8982,10 @@
         {"val": "Presos de Impel Down", "dif": "dificil"}
       ],
       "Marcas": [
-        {"val": "Personajes que fuman", "dif": "dificil"},
         {"val": "Personajes con cicatrices", "dif": "dificil"}
+      ],
+      "Adicciones": [
+        {"val": "Personajes que fuman", "dif": "dificil"}
       ],
       "Color": [
         {"val": "Personajes con pelo rubio", "dif": "media"}
@@ -8832,7 +9023,9 @@
         {"val": "Personajes con pelo morado", "dif": "media"}
       ],
       "Marcas": [
-        {"val": "Personajes con cicatrices", "dif": "dificil"},
+        {"val": "Personajes con cicatrices", "dif": "dificil"}
+      ],
+      "Adicciones": [
         {"val": "Personajes alcohólicos", "dif": "dificil"}
       ]
     },
@@ -9012,7 +9205,9 @@
         {"val": "Personajes con pelo azul", "dif": "media"}
       ],
       "Marcas": [
-        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+      ],
+      "Adicciones": [
         {"val": "Personajes que fuman", "dif": "dificil"}
       ]
     }
@@ -9870,6 +10065,9 @@
       "Marcas": [
         {"val": "Personajes con alas", "dif": "dificil"}
       ]
+    },
+    "imgAlt": {
+      "Fruta: Fruta del diablo: Zoan": "imagenes/PierreZoan.webp"
     }
   },
   {
@@ -9936,8 +10134,10 @@
       "Marcas": [
         {"val": "Personajes con tatuajes", "dif": "dificil"},
         {"val": "Personajes con alas", "dif": "dificil"},
-        {"val": "Personajes que fuman", "dif": "dificil"},
         {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"}
+      ],
+      "Adicciones": [
+        {"val": "Personajes que fuman", "dif": "dificil"}
       ],
       "Raza": [
         {"val": "Shandians", "dif": "facil"}
@@ -9945,6 +10145,9 @@
       "Color": [
         {"val": "Personajes con pelo castaño", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Marcas: Personajes que han usado máscara o antifaz": "imagenes/WyperMascara.webp"
     }
   },
   {
@@ -10263,7 +10466,9 @@
       ],
       "Marcas": [
         {"val": "Personajes con cicatrices", "dif": "dificil"},
-        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+      ],
+      "Adicciones": [
         {"val": "Pervertidos", "dif": "dificil"}
       ],
       "Peleas": [
@@ -10292,7 +10497,9 @@
       "Marcas": [
         {"val": "Personajes con cicatrices", "dif": "dificil"},
         {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"},
-        {"val": "Personajes con gafas", "dif": "dificil"},
+        {"val": "Personajes con gafas", "dif": "dificil"}
+      ],
+      "Adicciones": [
         {"val": "Pervertidos", "dif": "dificil"}
       ],
       "Color": [
@@ -10309,7 +10516,8 @@
         {"val": "Nuevos Piratas Gyojin", "dif": "media"}
       ],
       "Raza": [
-        {"val": "Gyojins", "dif": "facil"}
+        {"val": "Gyojins", "dif": "facil"},
+        {"val": "Tiburones", "dif": "media"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -10332,7 +10540,8 @@
         {"val": "Nuevos Piratas Gyojin", "dif": "media"}
       ],
       "Raza": [
-        {"val": "Gyojins", "dif": "facil"}
+        {"val": "Gyojins", "dif": "facil"},
+        {"val": "Tiburones", "dif": "media"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -10351,7 +10560,8 @@
         {"val": "Nuevos Piratas Gyojin", "dif": "media"}
       ],
       "Raza": [
-        {"val": "Gyojins", "dif": "facil"}
+        {"val": "Gyojins", "dif": "facil"},
+        {"val": "Tiburones", "dif": "media"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -10707,7 +10917,7 @@
     "imgAlt": {
       "Banda: Tom's Workers": "imagenes/KokoroTomsWorkers.webp",
       "Raza: Sirenas y sirenos": "imagenes/KokoroSirena.webp",
-      "Marcas: Personajes alcohólicos": "imagenes/KokoroBorracha.webp"
+      "Adicciones: Personajes alcohólicos": "imagenes/KokoroBorracha.webp"
     },
     "tags": {
       "Raza": [
@@ -10723,7 +10933,9 @@
         {"val": "Personajes con pelo rubio", "dif": "media"}
       ],
       "Marcas": [
-        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+      ],
+      "Adicciones": [
         {"val": "Personajes alcohólicos", "dif": "dificil"}
       ]
     }
@@ -11123,8 +11335,10 @@
         {"val": "Origen: Grand Line", "dif": "dificil"}
       ],
       "Marcas": [
-        {"val": "Personajes que fuman", "dif": "dificil"},
         {"val": "Personajes con gafas", "dif": "dificil"}
+      ],
+      "Adicciones": [
+        {"val": "Personajes que fuman", "dif": "dificil"}
       ],
       "Color": [
         {"val": "Personajes con pelo rubio", "dif": "media"}
@@ -11488,8 +11702,10 @@
         {"val": "Poseedores de una espada O Wazamono", "dif": "dificil"}
       ],
       "Marcas": [
-        {"val": "Pervertidos", "dif": "dificil"},
         {"val": "Personajes con cuernos", "dif": "dificil"}
+      ],
+      "Adicciones": [
+        {"val": "Pervertidos", "dif": "dificil"}
       ]
     },
     "imgAlt": {
@@ -11497,7 +11713,7 @@
       "SMILE: Consumidores de una fruta del diablo artificial": "imagenes/MomonosukeZoan.webp",
       "Marcas: Personajes con cuernos": "imagenes/MomonosukeZoan.webp",
       "Color: Personajes con piel rosa": "imagenes/MomonosukeZoan.webp",
-    "Marcas: Pervertidos": "imagenes/MomonosukePervertido.webp"
+    "Adicciones: Pervertidos": "imagenes/MomonosukePervertido.webp"
     }
   },
   {
@@ -11593,6 +11809,9 @@
       "Marcas": [
         {"val": "Personajes con tatuajes", "dif": "dificil"}
       ],
+      "Adicciones": [
+        {"val": "Mentirosos profesionales", "dif": "dificil"}
+      ],
       "Estado": [
         {"val": "Personajes fallecidos", "dif": "media"}
       ],
@@ -11626,11 +11845,16 @@
       ],
       "Marcas": [
         {"val": "Personajes con tatuajes", "dif": "dificil"},
-        {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"}
+        {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"},
+        {"val": "Personajes con cuernos", "dif": "dificil"}
       ],
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Marcas: Personajes que han usado máscara o antifaz": "imagenes/KikuArmadura.webp",
+      "Marcas: Personajes con cuernos": "imagenes/KikuArmadura.webp"
     }
   },
   {
@@ -11791,6 +12015,10 @@
       "Origen: Originarios de islas desaparecidas": {
         "img": "imagenes/GunkoEsperia.webp",
         "name": "Gunko (Esperia)"
+      },
+      "Origen: Origen: West Blue": {
+        "img": "imagenes/GunkoEsperia.webp",
+        "name": "Gunko (Esperia)"
       }
     }
   },
@@ -11908,12 +12136,17 @@
         {"val": "Origen: Red Line", "dif": "dificil"}
       ],
       "Marcas": [
-        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+      ],
+      "Adicciones": [
         {"val": "Personajes que fuman", "dif": "dificil"}
       ],
       "Color": [
         {"val": "Personajes con pelo rubio", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Origen: Origen: Red Line": "imagenes/RosinanteRedLine.webp"
     }
   },
   {
@@ -11995,7 +12228,8 @@
       ]
     },
     "imgAlt": {
-      "Banda: Piratas Rumbar": "imagenes/LaboonRumbar.webp"
+      "Banda: Piratas Rumbar": "imagenes/LaboonRumbar.webp",
+      "Origen: Origen: West Blue": "imagenes/LaboonRumbar.webp"
     }
   },
   {
@@ -12105,7 +12339,7 @@
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
       ],
-      "Marcas": [
+      "Adicciones": [
         {"val": "Personajes que fuman", "dif": "dificil"}
       ]
     }
@@ -13156,8 +13390,10 @@
       "Marcas": [
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
         {"val": "Personajes con gafas", "dif": "dificil"},
-        {"val": "Personajes que fuman", "dif": "dificil"},
         {"val": "Personajes con cuernos", "dif": "dificil"}
+      ],
+      "Adicciones": [
+        {"val": "Personajes que fuman", "dif": "dificil"}
       ],
       "Color": [
         {"val": "Personajes con pelo morado", "dif": "media"}
@@ -13802,7 +14038,7 @@
       "Familiares": [
         {"val": "Madres de los Sombrero de Paja", "dif": "dificil"}
       ],
-      "Marcas": [
+      "Adicciones": [
         {"val": "Personajes que fuman", "dif": "dificil"}
       ],
       "Color": [
@@ -13833,7 +14069,7 @@
       "Viaje": [
         {"val": "Personajes que viajaron con los Sombrero de Paja", "dif": "dificil"}
       ],
-      "Marcas": [
+      "Adicciones": [
         {"val": "Personajes que fuman", "dif": "dificil"}
       ],
       "Color": [
@@ -13933,6 +14169,7 @@
       ]
     },
     "imgAlt": {
+      "Marcas: Personajes que han usado máscara o antifaz": "imagenes/RikuColiseo.webp",
       "Peleas: Participantes del Coliseo Corrida": "imagenes/RikuColiseo.webp"
     }
   },
@@ -13971,8 +14208,10 @@
         {"val": "Personajes fallecidos", "dif": "media"}
       ],
       "Marcas": [
-        {"val": "Personajes que fuman", "dif": "dificil"},
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+      ],
+      "Adicciones": [
+        {"val": "Personajes que fuman", "dif": "dificil"}
       ],
       "Afiliacion": [
         {"val": "Brókers de los Bajos Fondos", "dif": "dificil"},
@@ -14540,7 +14779,9 @@
         {"val": "Tribu de cuellos de serpiente", "dif": "media"}
       ],
       "Marcas": [
-        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+      ],
+      "Adicciones": [
         {"val": "Personajes que fuman", "dif": "dificil"}
       ],
       "Color": [
@@ -14635,8 +14876,10 @@
         {"val": "Tiradores", "dif": "dificil"}
       ],
       "Marcas": [
-        {"val": "Personajes que fuman", "dif": "dificil"},
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+      ],
+      "Adicciones": [
+        {"val": "Personajes que fuman", "dif": "dificil"}
       ],
       "Raza": [
         {"val": "Tribu de cuellos de serpiente", "dif": "media"}
@@ -15097,6 +15340,9 @@
       "Color": [
         {"val": "Personajes con pelo rubio", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Origen: Origen: East Blue": "imagenes/HelmeppoEastBlue.webp"
     }
   },
   {
@@ -15226,6 +15472,9 @@
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Origen: Origen: North Blue": "imagenes/BuffaloNorthBlue.webp"
     }
   },
   {
@@ -15742,6 +15991,9 @@
       ],
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
+      ],
+      "Adicciones": [
+        {"val": "Mentirosos profesionales", "dif": "dificil"}
       ]
     }
   },
@@ -15918,7 +16170,9 @@
         {"val": "Fruta del diablo: Paramecia", "dif": "dificil"}
       ],
       "Marcas": [
-        {"val": "Personajes con gafas", "dif": "dificil"},
+        {"val": "Personajes con gafas", "dif": "dificil"}
+      ],
+      "Adicciones": [
         {"val": "Personajes que fuman", "dif": "dificil"}
       ],
       "Origen": [
@@ -15990,7 +16244,7 @@
     "name": "Vasco Shot",
     "img": "imagenes/VascoShot.webp",
     "imgAlt": {
-      "Marcas: Personajes alcohólicos": "imagenes/VascoShotBorracho.webp"
+      "Adicciones: Personajes alcohólicos": "imagenes/VascoShotBorracho.webp"
     },
     "tags": {
       "Banda": [
@@ -16009,7 +16263,9 @@
         {"val": "Personajes con pelo moreno", "dif": "media"}
       ],
       "Marcas": [
-        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+      ],
+      "Adicciones": [
         {"val": "Personajes alcohólicos", "dif": "dificil"}
       ]
     }
@@ -16198,10 +16454,12 @@
         {"val": "Fruta del diablo: Zoan", "dif": "dificil"}
       ],
       "Marcas": [
-        {"val": "Personajes que fuman", "dif": "dificil"},
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
         {"val": "Personajes con más de dos brazos", "dif": "media"},
         {"val": "Personajes con cicatrices", "dif": "dificil"}
+      ],
+      "Adicciones": [
+        {"val": "Personajes que fuman", "dif": "dificil"}
       ],
       "Titulo": [
         {"val": "Vicealmirantes de la marina", "dif": "media"}
@@ -16237,6 +16495,9 @@
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Especialidad: Capitanes pirata": "imagenes/KuroCapitan.webp"
     }
   },
   {
@@ -16290,6 +16551,9 @@
       ],
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
+      ],
+      "Adicciones": [
+        {"val": "Mentirosos profesionales", "dif": "dificil"}
       ]
     }
   },
@@ -16594,7 +16858,7 @@
       "Familiares": [
         {"val": "Madres de los Sombrero de Paja", "dif": "dificil"}
       ],
-      "Marcas": [
+      "Adicciones": [
         {"val": "Personajes que fuman", "dif": "dificil"}
       ],
       "Color": [
@@ -16778,7 +17042,8 @@
       ]
     },
     "imgAlt": {
-      "Especialidad: Capitanes pirata": "imagenes/ZeffCapitan.webp"
+      "Especialidad: Capitanes pirata": "imagenes/ZeffCapitan.webp",
+      "Origen: Origen: East Blue": "imagenes/ZeffCapitan.webp"
     }
   },
   {
@@ -16797,6 +17062,9 @@
       "Origen": [
         {"val": "Origen: East Blue", "dif": "dificil"}
       ]
+    },
+    "imgAlt": {
+      "Origen: Origen: East Blue": "imagenes/PattyEastBlue.webp"
     }
   },
   {
@@ -16822,6 +17090,9 @@
       "Color": [
         {"val": "Personajes con pelo castaño", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Origen: Origen: East Blue": "imagenes/CarneEastBlue.webp"
     }
   },
   {
@@ -16972,7 +17243,9 @@
       ],
       "Marcas": [
         {"val": "Personajes con cicatrices", "dif": "dificil"},
-        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+      ],
+      "Adicciones": [
         {"val": "Personajes que fuman", "dif": "dificil"}
       ],
       "Especialidad": [
@@ -17022,9 +17295,11 @@
         {"val": "Vicealmirantes de la marina", "dif": "media"}
       ],
       "Marcas": [
-        {"val": "Personajes que fuman", "dif": "dificil"},
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
         {"val": "Personajes con gafas", "dif": "dificil"}
+      ],
+      "Adicciones": [
+        {"val": "Personajes que fuman", "dif": "dificil"}
       ],
       "Peleas": [
         {"val": "Participantes del Coliseo Corrida", "dif": "dificil"}
@@ -17053,8 +17328,10 @@
         {"val": "Vicealmirantes de la marina", "dif": "media"}
       ],
       "Marcas": [
-        {"val": "Personajes que fuman", "dif": "dificil"},
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+      ],
+      "Adicciones": [
+        {"val": "Personajes que fuman", "dif": "dificil"}
       ],
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
@@ -17147,6 +17424,9 @@
       "Color": [
         {"val": "Personajes con pelo rubio", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Fruta: Fruta del diablo: Zoan": "imagenes/PomskyZoan.webp"
     }
   },
   {
@@ -17683,7 +17963,8 @@
         {"val": "Origen: Grand Line", "dif": "dificil"}
       ],
       "Raza": [
-        {"val": "Gyojins", "dif": "facil"}
+        {"val": "Gyojins", "dif": "facil"},
+        {"val": "Tiburones", "dif": "media"}
       ],
       "Marcas": [
         {"val": "Personajes con tatuajes", "dif": "dificil"}
@@ -17825,8 +18106,10 @@
       ],
       "Marcas": [
         {"val": "Personajes con tatuajes", "dif": "dificil"},
-        {"val": "Personajes que fuman", "dif": "dificil"},
         {"val": "Personajes con cicatrices", "dif": "dificil"}
+      ],
+      "Adicciones": [
+        {"val": "Personajes que fuman", "dif": "dificil"}
       ],
       "Origen": [
         {"val": "Origen: North Blue", "dif": "dificil"}
@@ -18219,7 +18502,8 @@
     "img": "imagenes/Shyarly.webp",
     "tags": {
       "Raza": [
-        {"val": "Sirenas y sirenos", "dif": "facil"}
+        {"val": "Sirenas y sirenos", "dif": "facil"},
+        {"val": "Tiburones", "dif": "media"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -18227,7 +18511,7 @@
       "Color": [
         {"val": "Personajes con pelo azul", "dif": "media"}
       ],
-      "Marcas": [
+      "Adicciones": [
         {"val": "Personajes que fuman", "dif": "dificil"}
       ]
     }
@@ -18499,9 +18783,11 @@
       ],
       "Marcas": [
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
-        {"val": "Personajes que fuman", "dif": "dificil"},
         {"val": "Personajes con alas", "dif": "dificil"},
         {"val": "Personajes con gafas", "dif": "dificil"}
+      ],
+      "Adicciones": [
+        {"val": "Personajes que fuman", "dif": "dificil"}
       ]
     }
   },
@@ -18667,7 +18953,9 @@
       ],
       "Marcas": [
         {"val": "Personajes con cicatrices", "dif": "dificil"},
-        {"val": "Personajes con gafas", "dif": "dificil"},
+        {"val": "Personajes con gafas", "dif": "dificil"}
+      ],
+      "Adicciones": [
         {"val": "Personajes que fuman", "dif": "dificil"}
       ],
       "Afiliacion": [
@@ -18825,9 +19113,11 @@
         {"val": "Timoneles", "dif": "dificil"}
       ],
       "Marcas": [
-        {"val": "Personajes que fuman", "dif": "dificil"},
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
         {"val": "Personajes con tatuajes", "dif": "dificil"}
+      ],
+      "Adicciones": [
+        {"val": "Personajes que fuman", "dif": "dificil"}
       ],
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
@@ -18974,13 +19264,12 @@
       ],
       "Marcas": [
         {
-          "val": "Personajes que fuman",
-          "dif": "dificil"
-        },
-        {
           "val": "Personajes que han llevado sombrero, gorro, corona...",
           "dif": "dificil"
         }
+      ],
+      "Adicciones": [
+        {"val": "Personajes que fuman", "dif": "dificil"}
       ]
     }
   },
@@ -19671,7 +19960,9 @@
         {"val": "Origen: North Blue", "dif": "dificil"}
       ],
       "Marcas": [
-        {"val": "Personajes con tatuajes", "dif": "dificil"},
+        {"val": "Personajes con tatuajes", "dif": "dificil"}
+      ],
+      "Adicciones": [
         {"val": "Personajes que fuman", "dif": "dificil"}
       ]
     }
@@ -20115,7 +20406,8 @@
     "img": "imagenes/SharkSubmergeIII.webp",
     "tags": {
       "Raza": [
-        {"val": "Barcos", "dif": "facil"}
+        {"val": "Barcos", "dif": "facil"},
+        {"val": "Tiburones", "dif": "media"}
       ],
       "Inventos": [
         {"val": "Inventos de Franky", "dif": "media"},
@@ -20227,7 +20519,8 @@
     "img": "imagenes/MechaShark.webp",
     "tags": {
       "Raza": [
-        {"val": "Cyborgs", "dif": "media"}
+        {"val": "Cyborgs", "dif": "media"},
+        {"val": "Tiburones", "dif": "media"}
       ],
       "Inventos": [
         {"val": "Inventos de Vegapunk", "dif": "dificil"}
@@ -20479,7 +20772,9 @@
         {"val": "Homies de Big Mom", "dif": "facil"}
       ],
       "Marcas": [
-        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
+      ],
+      "Adicciones": [
         {"val": "Personajes que fuman", "dif": "dificil"}
       ]
     }
@@ -21026,11 +21321,8 @@
           "dif": "dificil"
         }
       ],
-      "Marcas": [
-        {
-          "val": "Personajes que fuman",
-          "dif": "dificil"
-        }
+      "Adicciones": [
+        {"val": "Personajes que fuman", "dif": "dificil"}
       ],
       "Color": [
         {
@@ -21248,11 +21540,8 @@
           "dif": "dificil"
         }
       ],
-      "Marcas": [
-        {
-          "val": "Personajes que fuman",
-          "dif": "dificil"
-        }
+      "Adicciones": [
+        {"val": "Personajes que fuman", "dif": "dificil"}
       ]
     }
   },
@@ -21430,6 +21719,20 @@
       ],
       "Estado": [
         {"val": "Personajes fallecidos", "dif": "media"}
+      ]
+    }
+  },
+  {
+    "id": "megalo",
+    "name": "Megalo",
+    "img": "imagenes/Megalo.webp",
+    "tags": {
+      "Raza": [
+        {"val": "Animales", "dif": "facil"},
+        {"val": "Tiburones", "dif": "media"}
+      ],
+      "Origen": [
+        {"val": "Origen: Grand Line", "dif": "dificil"}
       ]
     }
   }
