@@ -308,6 +308,11 @@
     .auth-dropdown-item:hover { background: #334155; }
     .auth-dropdown-item-disabled { opacity: 0.5; cursor: not-allowed; }
     .auth-dropdown-item-disabled:hover { background: none; }
+    /* Aventura (próximamente): se ve apagado como un botón desactivado, pero se puede pulsar para ver el aviso. */
+    .auth-dropdown-item-soon { opacity: 0.6; }
+    .adventure-soon-content { max-width: 340px; padding: 0 0 18px; overflow: hidden; text-align: center; }
+    .adventure-soon-img { display: block; width: 100%; height: auto; border-radius: 12px 12px 0 0; }
+    .adventure-soon-text { margin: 16px 20px 0; font-weight: bold; color: #f8fafc; line-height: 1.4; }
     /* Encima del propio icono de cuenta, no dentro del menú desplegable: así se ve siempre,
        sin tener que abrirlo primero, y no queda pegada a "Cerrar sesión" (donde un toque
        impreciso en móvil podía acabar cerrando la sesión sin querer). */
@@ -1074,6 +1079,8 @@
     body.modo-sudoku .sdk-tag { display: block; position: absolute; left: 0; right: 0; top: 0; }
 
     body.modo-sudoku .diff-btn.active:not(#sdk-tab) { background: #1e293b; color: #94a3b8; border-color: #334155; }
+    /* En pantallas estrechas, las 5 pestañas se encogen un poco para caber en una sola fila. */
+    @media (max-width: 380px) { .difficulty-selector { gap: 4px; } .difficulty-selector .diff-btn { padding: 6px 5px; font-size: 0.72rem; } }
     body.modo-sudoku #sdk-tab { background: #f59e0b; color: #0f172a; border-color: #f59e0b; }
 
     .infinite-score {
@@ -1758,6 +1765,7 @@
 
       <div class="auth-dropdown-separator"></div>
 
+      <button class="auth-dropdown-item auth-dropdown-item-soon" onclick="openAdventureSoonModal()">🗺️ Aventura (próximamente)</button>
       <a class="auth-dropdown-item" href="como-jugar.html" onclick="openHowToPlayModal(); return false;">❓ Cómo jugar</a>
       <button id="install-menu-item" class="auth-dropdown-item" onclick="installApp()">📲 Instalar</button>
       <button class="auth-dropdown-item auth-dropdown-item-disabled" disabled title="Disponible próximamente">🌐 Idioma (próximamente)</button>
@@ -2189,7 +2197,7 @@
         <p><strong>🏆 Logros:</strong> en tu perfil hay una sección con logros por racha en cada dificultad diaria, en Infinito y por posición en el <strong>Ranking</strong>. Se desbloquean solos a medida que juegas y te recompensan con Berries la primera vez que lo consigues.</p>
         <p><strong><img src="berries.webp" alt="Berries" class="howto-berries-icon" onerror="this.style.display='none'"> Berries:</strong> es la moneda del juego. Ganas unos pocos por cada panel que superes (en las distintas dificultades y en el modo Infinito), y bastantes más al conseguir un logro. Puedes gastarlos en la <strong>Tienda</strong> (dentro de tu perfil) en avatares exclusivos, marcos brillantes para tu foto y títulos.</p>
         <p><strong>👥 Amigos:</strong> si tienes cuenta, puedes añadir a otros jugadores como amigos desde tu perfil. Podrás ver sus logros, compararte con ellos y competir en un Ranking solo de amigos. Si no quieres que alguien te envíe solicitudes, puedes bloquearlo.</p>
-        <p><strong>🐼 Pandaman:</strong> un personaje secreto que, si tienes cuenta, puede aparecer en el modo Infinito. Si das con él y superas el panel, te llevas un título, un logro y Berries extra.</p>
+        <p><strong>🐼 Secretos:</strong> en el modo Infinito, si tienes cuenta, pueden aparecer personajes o combinaciones de personajes especiales. Si das con ellos y superas el panel, te llevas títulos, logros y Berries extra. ¡A ver cuántos encuentras!</p>
         <p>¿Todavía tienes dudas? Échale un vistazo también a las <button type="button" class="inline-link" onclick="closeHowToModal(); openFaqModal();">Preguntas frecuentes</button>.</p>
       </div>
     </div>
@@ -2214,6 +2222,14 @@
 
       <button class="action-btn submit" id="contact-submit-btn" onclick="submitContactForm()">Enviar</button>
     </div>
+  </div>
+</div>
+
+<div id="adventure-soon-modal" class="modal-overlay" onclick="if (event.target.id === 'adventure-soon-modal') closeAdventureSoonModal()">
+  <div class="modal-content adventure-soon-content">
+    <button class="close-btn" onclick="closeAdventureSoonModal()">&times;</button>
+    <img src="aventura.webp" alt="Modo Aventura" class="adventure-soon-img" draggable="false" onerror="this.style.display='none'">
+    <p class="adventure-soon-text">El modo aventura llegará próximamente solo para usuarios registrados</p>
   </div>
 </div>
 
@@ -6481,6 +6497,14 @@
     document.getElementById("about-modal").style.display = "flex";
   }
 
+  function openAdventureSoonModal() {
+    document.getElementById("auth-dropdown").style.display = "none";
+    document.getElementById("adventure-soon-modal").style.display = "flex";
+  }
+  function closeAdventureSoonModal() {
+    document.getElementById("adventure-soon-modal").style.display = "none";
+  }
+
   function closeAboutModal() {
     document.getElementById("about-modal").style.display = "none";
   }
@@ -9342,6 +9366,9 @@
           if (!src || photosPreloaded.has(src)) return;
           const im = new Image();
           im.src = src;
+          // decode(): deja la foto ya lista para pintar (no solo descargada), así al resolver una
+          // categoría sale al instante. Si falla, no pasa nada: se carga como siempre.
+          if (im.decode) im.decode().catch(() => {});
           photosPreloaded.set(src, im);
         };
         if (!fotosPerfilPrecargadas) {
@@ -10630,6 +10657,7 @@
       { id: "install-modal", close: closeInstallModal },
       { id: "contact-modal", close: closeContactModal },
       { id: "about-modal", close: closeAboutModal },
+      { id: "adventure-soon-modal", close: closeAdventureSoonModal },
       { id: "privacy-modal", close: closePrivacyModal },
     ];
 
@@ -11025,6 +11053,7 @@
     document.querySelectorAll('.diff-btn').forEach(btn => btn.classList.remove('active'));
     document.getElementById("sdk-tab").classList.add('active');
     document.body.classList.add("modo-sudoku");
+    try { localStorage.setItem("opcModoSudoku", "1"); } catch (e) {}
     if (sdkLoaded) { sdkStartStreakSync(); sdkRender(); }
     else { sdkRenderStreak(); sdkInitialLoad(); }
   }
@@ -11033,6 +11062,7 @@
     if (!sdkActive) return;
     sdkActive = false;
     document.body.classList.remove("modo-sudoku");
+    try { localStorage.removeItem("opcModoSudoku"); } catch (e) {}
     const el = document.getElementById("infinite-score");
     el.style.overflow = "";
     document.getElementById("sdk-tab").classList.remove('active');
@@ -11069,6 +11099,10 @@
     sdkLoaded = false;
     if (sdkActive) sdkInitialLoad();
   });
+
+  // Si recargas la página estando en Sudoku, vuelves a Sudoku (y al salir, el juego sigue
+  // en la dificultad en la que estabas, como siempre).
+  try { if (localStorage.getItem("opcModoSudoku") === "1") sdkOpen(); } catch (e) {}
 </script>
 <script>
   // Guarda las fotos en el dispositivo (ver sw.js). Si falla, el juego funciona igual.
