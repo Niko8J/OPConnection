@@ -8733,7 +8733,7 @@
         {"val": "Familia Nefertari", "dif": "facil"}
       ],
       "Edad": [
-        {"val": "Personajes nacidos en el Siglo Vacío", "dif": "dificil"}
+        {"val": "Personajes del Siglo Vacío", "dif": "dificil"}
       ]
     }
   },
@@ -12065,7 +12065,7 @@
       ],
       "Edad": [
         {"val": "Personajes con más de 100 años", "dif": "dificil"},
-        {"val": "Personajes nacidos en el Siglo Vacío", "dif": "dificil"}
+        {"val": "Personajes del Siglo Vacío", "dif": "dificil"}
       ]
     }
   },
@@ -14087,7 +14087,7 @@
         {"val": "Personajes con pelo verde", "dif": "media"}
       ],
       "Edad": [
-        {"val": "Personajes nacidos en el Siglo Vacío", "dif": "dificil"}
+        {"val": "Personajes del Siglo Vacío", "dif": "dificil"}
       ]
     }
   },
@@ -21405,7 +21405,7 @@
     "tags": {
       "Origen": [{"val": "Origen: Grand Line", "dif": "dificil"}],
       "Raza": [{"val": "Animales", "dif": "facil"}],
-      "Edad": [{"val": "Personajes con más de 100 años", "dif": "dificil"}, {"val": "Personajes nacidos en el Siglo Vacío", "dif": "dificil"}]
+      "Edad": [{"val": "Personajes con más de 100 años", "dif": "dificil"}, {"val": "Personajes del Siglo Vacío", "dif": "dificil"}]
     }
   },
   {
@@ -21413,7 +21413,7 @@
     "name": "Emet",
     "img": "imagenes/Emet.webp",
     "tags": {
-      "Edad": [{"val": "Personajes con más de 100 años", "dif": "dificil"}, {"val": "Personajes nacidos en el Siglo Vacío", "dif": "dificil"}]
+      "Edad": [{"val": "Personajes con más de 100 años", "dif": "dificil"}, {"val": "Personajes del Siglo Vacío", "dif": "dificil"}]
     }
   },
   {
@@ -21426,7 +21426,7 @@
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
       ],
       "Edad": [
-        {"val": "Personajes nacidos en el Siglo Vacío", "dif": "dificil"}
+        {"val": "Personajes del Siglo Vacío", "dif": "dificil"}
       ],
       "Estado": [
         {"val": "Personajes fallecidos", "dif": "media"}
