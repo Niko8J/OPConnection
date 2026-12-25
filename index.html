@@ -310,8 +310,10 @@
     .auth-dropdown-item-disabled:hover { background: none; }
     /* Aventura (próximamente): se ve apagado como un botón desactivado, pero se puede pulsar para ver el aviso. */
     .auth-dropdown-item-soon { opacity: 0.6; }
-    .adventure-soon-content { max-width: 340px; padding: 0 0 18px; overflow: hidden; text-align: center; }
-    .adventure-soon-img { display: block; width: 100%; height: auto; border-radius: 12px 12px 0 0; }
+    .modal-content.adventure-soon-content { max-width: 340px; padding: 0 0 18px; overflow: hidden; text-align: center; }
+    .adventure-soon-bar { height: 44px; position: relative; }
+    .adventure-soon-bar .close-btn { top: 6px; left: 12px; }
+    .adventure-soon-img { display: block; width: 100%; height: auto; }
     .adventure-soon-text { margin: 16px 20px 0; font-weight: bold; color: #f8fafc; line-height: 1.4; }
     /* Encima del propio icono de cuenta, no dentro del menú desplegable: así se ve siempre,
        sin tener que abrirlo primero, y no queda pegada a "Cerrar sesión" (donde un toque
@@ -2227,7 +2229,7 @@
 
 <div id="adventure-soon-modal" class="modal-overlay" onclick="if (event.target.id === 'adventure-soon-modal') closeAdventureSoonModal()">
   <div class="modal-content adventure-soon-content">
-    <button class="close-btn" onclick="closeAdventureSoonModal()">&times;</button>
+    <div class="adventure-soon-bar"><button class="close-btn" onclick="closeAdventureSoonModal()">&times;</button></div>
     <img src="aventura.webp" alt="Modo Aventura" class="adventure-soon-img" draggable="false" onerror="this.style.display='none'">
     <p class="adventure-soon-text">El modo aventura llegará próximamente solo para usuarios registrados</p>
   </div>
