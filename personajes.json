@@ -15101,7 +15101,8 @@
       ],
       "Marcas": [
         {"val": "Personajes con alas", "dif": "dificil"},
-        {"val": "Personajes modificados por Law", "dif": "dificil"}
+        {"val": "Personajes modificados por Law", "dif": "dificil"},
+        {"val": "Personajes con gafas", "dif": "dificil"}
       ],
       "Peleas": [
         {"val": "Peleas de Zoro", "dif": "dificil"}
@@ -15109,6 +15110,10 @@
       "Color": [
         {"val": "Personajes con pelo verde", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Fruta: Fruta del diablo: Logia": "imagenes/MonetLogia.webp",
+      "Marcas: Personajes con gafas": "imagenes/MonetGafas.webp"
     }
   },
   {
