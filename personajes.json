@@ -320,7 +320,7 @@
   },
   {
     "id": "sanji",
-    "name": "Vinsmoke Sanji",
+    "name": "Sanji",
     "img": "imagenes/Sanji.webp",
     "tags": {
       "Banda": [
@@ -369,7 +369,8 @@
     },
     "imgAlt": {
       "Afiliacion: Okamas": "imagenes/SanjiOkama.webp",
-      "Banda: Germa 66": "imagenes/SanjiGerma66.webp",
+      "Banda: Germa 66": {"img": "imagenes/SanjiGerma66.webp", "name": "Vinsmoke Sanji"},
+      "Marcas: Personajes modificados por Law": "imagenes/SanjiLaw.webp",
       "Marcas: Personajes que han usado máscara o antifaz": "imagenes/SanjiGerma66.webp",
       "Adicciones: Pervertidos": "imagenes/SanjiPervertido.webp",
       "Banda: Trabajadores del Baratie": "imagenes/SanjiBaratie.webp",
@@ -420,7 +421,8 @@
     "imgAlt": {
       "Banda: Piratas de Foxy": "imagenes/ChopperFoxy.webp",
       "Banda: Reino de Sakura": "imagenes/ChopperSakura.webp",
-      "Origen: Origen: Grand Line": "imagenes/ChopperSakura.webp"
+      "Origen: Origen: Grand Line": "imagenes/ChopperSakura.webp",
+      "Marcas: Personajes modificados por Law": "imagenes/ChopperLaw.webp"
     }
   },
   {
@@ -658,7 +660,8 @@
       "Titulo: Cazarrecompensas": "imagenes/FrankyFamily.webp",
       "Banda: Tom's Workers": "imagenes/FrankyTom.webp",
       "Adicciones: Pervertidos": "imagenes/FrankyPervertido.webp",
-      "Origen: Origen: South Blue": "imagenes/FrankyTom.webp"
+      "Origen: Origen: South Blue": "imagenes/FrankyTom.webp",
+      "Marcas: Personajes modificados por Law": "imagenes/FrankyLaw.webp"
     }
   },
   {
@@ -6116,6 +6119,9 @@
       "Titulo": [
         {"val": "Capitanes de la Gran Flota de Sombrero de Paja", "dif": "facil"}
       ]
+    },
+    "imgAlt": {
+      "Origen: Origen: Grand Line": "imagenes/HajrudinOrigen.webp"
     }
   },
   {
@@ -7992,7 +7998,9 @@
       ]
     },
     "imgAlt": {
-      "Marcas: Personajes con tatuajes": "imagenes/KinemonTatuaje.webp"
+      "Marcas: Personajes con tatuajes": "imagenes/KinemonTatuaje.webp",
+      "Marcas: Personajes modificados por Law": "imagenes/KinemonLaw.webp",
+      "Luffy: Personajes a los que Luffy ha invitado a unirse a su banda": "imagenes/KinemonLaw.webp"
     }
   },
   {
