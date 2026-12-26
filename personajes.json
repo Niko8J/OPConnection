@@ -6756,6 +6756,9 @@
       "Marcas": [
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
         {"val": "Personajes con gafas", "dif": "dificil"}
+      ],
+      "Adicciones": [
+        {"val": "Personajes comilones", "dif": "dificil"}
       ]
     },
     "imgAlt": {
@@ -7517,7 +7520,7 @@
     "img": "imagenes/Garp.webp",
     "imgAlt": {
       "Marcas: Personajes que han usado máscara o antifaz": "imagenes/GarpMascara.webp",
-      "Adicciones: Personajes que fuman": "imagenes/GarpMascara.webp",
+      "Adicciones: Personajes que fuman": "imagenes/GarpDormilon.webp",
       "Adicciones: Personajes comilones": "imagenes/GarpComilon.webp",
       "Origen: Origen: East Blue": "imagenes/GarpHawaiana.webp",
       "Origen: Origen: Reino de Goa": "imagenes/GarpHawaiana.webp",
