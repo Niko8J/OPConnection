@@ -2565,7 +2565,8 @@
       ]
     },
     "imgAlt": {
-      "Afiliacion: Antiguos esclavos": "imagenes/HancockEsclava.webp"
+      "Afiliacion: Antiguos esclavos": "imagenes/HancockEsclava.webp",
+      "Fruta: Fruta del diablo: Paramecia": "imagenes/HancockCorazon.webp"
     }
   },
   {
@@ -2651,7 +2652,8 @@
     },
     "imgAlt": {
       "Cárcel: Presos de Impel Down": "imagenes/DoflamingoImpel.webp",
-      "Origen: Origen: Red Line": "imagenes/DoflamingoRedLine.webp"
+      "Origen: Origen: Red Line": "imagenes/DoflamingoRedLine.webp",
+      "Titulo: Nobles mundiales": "imagenes/DoflamingoRedLine.webp"
     }
   },
   {
@@ -12180,7 +12182,8 @@
       ]
     },
     "imgAlt": {
-      "Origen: Origen: Red Line": "imagenes/RosinanteRedLine.webp"
+      "Origen: Origen: Red Line": "imagenes/RosinanteRedLine.webp",
+      "Titulo: Nobles mundiales": "imagenes/RosinanteRedLine.webp"
     }
   },
   {

@@ -7652,7 +7652,8 @@
     "imagenes/Banchina.webp": 70,
     "imagenes/FrankyLaw.webp": 0,
     "imagenes/SanjiLaw.webp": 10,
-    "imagenes/KinemonLaw.webp": 0
+    "imagenes/KinemonLaw.webp": 0,
+    "imagenes/HancockCorazon.webp": 0
   };
   function aplicarEncuadre(im, src) {
     const y = FOTO_ENCUADRE[src];
@@ -9905,6 +9906,7 @@
       const conCambio = animar && alt.img !== item.img;
       const mkImg = src => {
         const im = document.createElement("img");
+        im.decoding = "sync"; // pinta la foto ya decodificada en el mismo instante (sin el "parpadeo" vacío que se rellena después)
         im.src = src;
         im.title = alt.name;
         im.draggable = false;
@@ -10544,6 +10546,7 @@
         if (item.id === PANDAMAN_ID) wrap.classList.add("wrap-especial");
         const alt = getSolvedAlt(item, cat.name);
         const img = document.createElement("img");
+        img.decoding = "sync"; // igual que en el tablero: sin hueco vacío antes de pintar la foto
         img.src = alt.img;
         img.title = alt.name;
         img.className = "solution-img" + (item.ancho > 1 ? " ancho-" + item.ancho : "");
