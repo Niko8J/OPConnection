@@ -7667,6 +7667,15 @@
     "imagenes/BlackbackBlanco.webp": 100,
     "imagenes/SanjiLaw.webp": 0
   };
+  // Encuadre horizontal en las cartas del tablero (casilla cuadrada): 0 = pegado a la izquierda, 100 = a la derecha.
+  const FOTO_ENCUADRE_X_TABLERO = {
+    "imagenes/Megalo.webp": 100
+  };
+  function aplicarEncuadreTablero(im, src) {
+    const x = FOTO_ENCUADRE_X_TABLERO[src];
+    if (x !== undefined) im.style.objectPosition = x + "% top";
+  }
+
   function aplicarEncuadreResultados(im, src) {
     const x = FOTO_ENCUADRE_X_RESULTADOS[src];
     if (x === undefined) return;
@@ -10034,6 +10043,7 @@
       
       const imgEl = document.createElement("img");
       imgEl.src = card.img;
+      aplicarEncuadreTablero(imgEl, card.img);
       imgEl.alt = card.name;
       imgEl.title = card.name;
       imgEl.draggable = false;
