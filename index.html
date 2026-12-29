@@ -7653,7 +7653,8 @@
     "imagenes/FrankyLaw.webp": 0,
     "imagenes/SanjiLaw.webp": 10,
     "imagenes/KinemonLaw.webp": 0,
-    "imagenes/HancockCorazon.webp": 0
+    "imagenes/HancockCorazon.webp": 0,
+    "imagenes/NashGoldberg.webp": 35
   };
   function aplicarEncuadre(im, src) {
     const y = FOTO_ENCUADRE[src];
@@ -7676,18 +7677,23 @@
     if (x !== undefined) im.style.objectPosition = x + "% top";
   }
 
+  // Encuadre vertical solo para la pantalla de resultados (casilla cuadrada), si debe ser distinto al de la categoría resuelta.
+  const FOTO_ENCUADRE_Y_RESULTADOS = {
+    "imagenes/NashGoldberg.webp": 55
+  };
   function aplicarEncuadreResultados(im, src) {
     const x = FOTO_ENCUADRE_X_RESULTADOS[src];
-    if (x === undefined) return;
-    const y = FOTO_ENCUADRE[src];
-    im.style.objectPosition = x + "% " + (y !== undefined ? y : 0) + "%";
+    const yRes = FOTO_ENCUADRE_Y_RESULTADOS[src];
+    if (x === undefined && yRes === undefined) return;
+    const y = yRes !== undefined ? yRes : FOTO_ENCUADRE[src];
+    im.style.objectPosition = (x !== undefined ? x : 50) + "% " + (y !== undefined ? y : 0) + "%";
   }
 
   const SHORT_LABEL_OVERRIDES = {
     "Personajes que fueron convertidos en juguetes por Sugar": "Personajes convertidos en juguetes",
     "Personajes a los que Luffy ha invitado a unirse a su banda": "Personajes a los que Luffy ha invitado a unirse",
     "Personajes que han llevado sombrero, gorro, corona...": "Personajes que han llevado sombrero",
-    "Personajes que viajaron con los Sombrero de Paja": "Personajes que viajaron con los Mugiwara",
+    "Personajes que han viajado con los Sombrero de Paja": "Personajes que han viajado con los Mugiwara",
     "Barcos en los que viajaron los Sombrero de Paja": "Barcos de los Mugiwara",
     "Capitanes de la Gran Flota de Sombrero de Paja": ["Capitanes de la Flota de Sombrero de Paja", "Capitanes de la Gran Flota Mugiwara"],
     "Poseedores de una espada Saijo O Wazamono": "Espada Saijo O Wazamono",
