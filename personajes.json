@@ -44,7 +44,8 @@
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
         {"val": "Personajes a los que Moriah robó su sombra", "dif": "dificil"},
         {"val": "Personajes que han llevado el sombrero de paja", "dif": "dificil"},
-        {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"}
+        {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"},
+        {"val": "Centauros", "dif": "dificil"}
       ],
       "Adicciones": [
         {"val": "Personajes comilones", "dif": "dificil"},
@@ -77,7 +78,11 @@
         "name": "Nika"
       },
       "Titulo: Supernovas": "imagenes/LuffySupernova.webp",
-      "Origen: Origen: East Blue": "imagenes/LuffyGoa.webp"
+      "Origen: Origen: East Blue": "imagenes/LuffyGoa.webp",
+      "Marcas: Centauros": {
+        "img": "imagenes/LuffyCentauro.webp",
+        "name": "Luffy (con las piernas de Kin'emon)"
+      }
     }
   },
   {
@@ -256,7 +261,7 @@
     "imgAlt": {
       "Adicciones: Personajes alcohólicos": "imagenes/NamiBorracha.webp",
       "Marcas: Personajes que han llevado el sombrero de paja": "imagenes/NamiSombrero.webp",
-      "Marcas: Personajes modificados por Law": "imagenes/NamiLaw.webp",
+      "Marcas: Personajes modificados por Law": {"img": "imagenes/NamiLaw.webp", "name": "Nami (Sanji)"},
       "Banda: Piratas de Arlong": "imagenes/NamiSombrero.webp",
       "Origen: Origen: Villa Cocoyasi": "imagenes/NamiCocoyasi.webp",
       "Origen: Origen: East Blue": "imagenes/NamiCocoyasi.webp"
@@ -370,7 +375,7 @@
     "imgAlt": {
       "Afiliacion: Okamas": "imagenes/SanjiOkama.webp",
       "Banda: Germa 66": {"img": "imagenes/SanjiGerma66.webp", "name": "Vinsmoke Sanji"},
-      "Marcas: Personajes modificados por Law": "imagenes/SanjiLaw.webp",
+      "Marcas: Personajes modificados por Law": {"img": "imagenes/SanjiLaw.webp", "name": "Sanji (Chopper)"},
       "Marcas: Personajes que han usado máscara o antifaz": "imagenes/SanjiGerma66.webp",
       "Adicciones: Pervertidos": "imagenes/SanjiPervertido.webp",
       "Banda: Trabajadores del Baratie": "imagenes/SanjiBaratie.webp",
@@ -422,7 +427,7 @@
       "Banda: Piratas de Foxy": "imagenes/ChopperFoxy.webp",
       "Banda: Reino de Sakura": "imagenes/ChopperSakura.webp",
       "Origen: Origen: Grand Line": "imagenes/ChopperSakura.webp",
-      "Marcas: Personajes modificados por Law": "imagenes/ChopperLaw.webp"
+      "Marcas: Personajes modificados por Law": {"img": "imagenes/ChopperLaw.webp", "name": "Chopper (Franky)"}
     }
   },
   {
@@ -626,6 +631,10 @@
         {
           "val": "Personajes modificados por Law",
           "dif": "dificil"
+        },
+        {
+          "val": "Centauros",
+          "dif": "dificil"
         }
       ],
       "Adicciones": [
@@ -661,7 +670,8 @@
       "Banda: Tom's Workers": "imagenes/FrankyTom.webp",
       "Adicciones: Pervertidos": "imagenes/FrankyPervertido.webp",
       "Origen: Origen: South Blue": "imagenes/FrankyTom.webp",
-      "Marcas: Personajes modificados por Law": "imagenes/FrankyLaw.webp"
+      "Marcas: Centauros": "imagenes/FrankyCentauro.webp",
+      "Marcas: Personajes modificados por Law": {"img": "imagenes/FrankyLaw.webp", "name": "Franky (Nami)"}
     }
   },
   {
@@ -1533,6 +1543,7 @@
       ]
     },
     "imgAlt": {
+      "Marcas: Personajes modificados por Law": {"img": "imagenes/Law.webp", "name": "Law (Corazón)"},
       "Origen: Originarios de islas desaparecidas": {
         "img": "imagenes/LawFlevance.webp",
         "name": "Law (Flevance)"
@@ -1752,7 +1763,7 @@
       ]
     },
     "imgAlt": {
-      "Marcas: Personajes modificados por Law": "imagenes/SmokerLaw.webp"
+      "Marcas: Personajes modificados por Law": {"img": "imagenes/SmokerLaw.webp", "name": "Smoker (Tashigi)"}
     }
   },
   {
@@ -1795,7 +1806,7 @@
       ]
     },
     "imgAlt": {
-      "Marcas: Personajes modificados por Law": "imagenes/TashigiLaw.webp"
+      "Marcas: Personajes modificados por Law": {"img": "imagenes/TashigiLaw.webp", "name": "Tashigi (Smoker)"}
     }
   },
   {
@@ -4893,8 +4904,13 @@
       "Peleas": [
         {"val": "Peleas de Robin", "dif": "dificil"}
       ],
+      "Especialidad": [
+        {"val": "Músicos", "dif": "media"}
+      ],
       "Marcas": [
-        {"val": "Personajes con cuernos", "dif": "dificil"}
+        {"val": "Personajes con cuernos", "dif": "dificil"},
+        {"val": "Personajes con tatuajes", "dif": "dificil"},
+        {"val": "Centauros", "dif": "dificil"}
       ],
       "Adicciones": [
         {"val": "Personajes que fuman", "dif": "dificil"}
@@ -4902,6 +4918,10 @@
       "Color": [
         {"val": "Personajes con pelo rubio", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Fruta: Fruta del diablo: Zoan prehistórica": "imagenes/BlackMariaArana.webp",
+      "Marcas: Centauros": {"img": "imagenes/BlackMariaArana.webp", "name": "Black Maria (Centauro-araña prehistórica)"}
     }
   },
   {
@@ -5056,7 +5076,8 @@
       "Marcas": [
         {"val": "Personajes con gafas", "dif": "dificil"},
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
-        {"val": "Personajes con tatuajes", "dif": "dificil"}
+        {"val": "Personajes con tatuajes", "dif": "dificil"},
+        {"val": "Centauros", "dif": "dificil"}
       ],
       "Titulo": [
         {"val": "Caballeros de Dios", "dif": "dificil"}
@@ -5427,7 +5448,8 @@
       ],
       "Marcas": [
         {"val": "Personajes con gafas", "dif": "dificil"},
-        {"val": "Personajes con tatuajes", "dif": "dificil"}
+        {"val": "Personajes con tatuajes", "dif": "dificil"},
+        {"val": "Centauros", "dif": "dificil"}
       ],
       "Color": [
         {"val": "Personajes calvos", "dif": "media"}
@@ -7079,6 +7101,7 @@
       ]
     },
     "imgAlt": {
+      "Marcas: Personajes modificados por Law": {"img": "imagenes/Caesar.webp", "name": "Caesar Clown (Corazón)"},
       "Fruta: Fruta del diablo: Logia": "imagenes/CaesarLogia.webp"
     }
   },
@@ -9214,10 +9237,12 @@
         {"val": "Personajes con pelo rojo", "dif": "media"}
       ],
       "Marcas": [
-        {"val": "Personajes con cicatrices", "dif": "dificil"}
+        {"val": "Personajes con cicatrices", "dif": "dificil"},
+        {"val": "Centauros", "dif": "dificil"}
       ]
     },
     "imgAlt": {
+      "Marcas: Centauros": {"img": "imagenes/GanzuiAlt.webp", "name": "Ganzui (Centauro-elefante)"},
       "Banda: Piratas de Thriller Bark": "imagenes/GanzuiAlt.webp",
       "Marcas: Personajes con cicatrices": "imagenes/GanzuiAlt.webp",
       "Raza: Zombies": "imagenes/GanzuiAlt.webp"
@@ -11665,11 +11690,16 @@
       ],
       "Marcas": [
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
-        {"val": "Personajes modificados por Law", "dif": "dificil"}
+        {"val": "Personajes modificados por Law", "dif": "dificil"},
+        {"val": "Centauros", "dif": "dificil"}
       ],
       "Color": [
         {"val": "Personajes con pelo rubio", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Marcas: Centauros": {"img": "imagenes/Hyoutauros.webp", "name": "Hyoutauros (Centauro-jaguar)"},
+      "Marcas: Personajes modificados por Law": {"img": "imagenes/Hyoutauros.webp", "name": "Hyoutauros (Centauro-jaguar)"}
     }
   },
   {
@@ -12548,7 +12578,8 @@
         {"val": "Consumidores de una fruta del diablo artificial", "dif": "media"}
       ],
       "Marcas": [
-        {"val": "Personajes con cuernos", "dif": "dificil"}
+        {"val": "Personajes con cuernos", "dif": "dificil"},
+        {"val": "Centauros", "dif": "dificil"}
       ],
       "Titulo": [
         {"val": "Numbers de los Piratas Bestia", "dif": "facil"}
@@ -12860,7 +12891,8 @@
         {"val": "Personajes con pelo moreno", "dif": "media"}
       ],
       "Marcas": [
-        {"val": "Personajes con gafas", "dif": "dificil"}
+        {"val": "Personajes con gafas", "dif": "dificil"},
+        {"val": "Centauros", "dif": "dificil"}
       ]
     }
   },
@@ -15126,6 +15158,7 @@
       ]
     },
     "imgAlt": {
+      "Marcas: Personajes modificados por Law": {"img": "imagenes/Monet.webp", "name": "Monet (Harpía)"},
       "Fruta: Fruta del diablo: Logia": "imagenes/MonetLogia.webp",
       "Marcas: Personajes con gafas": "imagenes/MonetGafas.webp"
     }
@@ -19799,8 +19832,13 @@
       ],
       "Marcas": [
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
-        {"val": "Personajes modificados por Law", "dif": "dificil"}
+        {"val": "Personajes modificados por Law", "dif": "dificil"},
+        {"val": "Centauros", "dif": "dificil"}
       ]
+    },
+    "imgAlt": {
+      "Marcas: Centauros": {"img": "imagenes/Barbamarron.webp", "name": "Barbamarrón (Centauro-cocodrilo)"},
+      "Marcas: Personajes modificados por Law": {"img": "imagenes/Barbamarron.webp", "name": "Barbamarrón (Centauro-cocodrilo)"}
     }
   },
   {
@@ -21801,6 +21839,80 @@
     },
     "imgAlt": {
       "Banda: Nuevos Piratas Gigantes Guerreros": {"img": "imagenes/NashGoldberg.webp", "name": "Nash (Escudo de Goldberg)"}
+    }
+  },
+  {
+    "id": "smooge",
+    "name": "Smooge",
+    "img": "imagenes/Smooge.webp",
+    "tags": {
+      "Marcas": [
+        {"val": "Centauros", "dif": "dificil"},
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
+        {"val": "Personajes modificados por Law", "dif": "dificil"}
+      ],
+      "Color": [
+        {"val": "Personajes con pelo castaño", "dif": "media"}
+      ]
+    },
+    "imgAlt": {
+      "Marcas: Centauros": {"img": "imagenes/Smooge.webp", "name": "Smooge (Centauro-caballo)"},
+      "Marcas: Personajes modificados por Law": {"img": "imagenes/Smooge.webp", "name": "Smooge (Centauro-caballo)"}
+    }
+  },
+  {
+    "id": "chappe",
+    "name": "Chappe",
+    "img": "imagenes/Chappe.webp",
+    "tags": {
+      "Marcas": [
+        {"val": "Centauros", "dif": "dificil"},
+        {"val": "Personajes modificados por Law", "dif": "dificil"}
+      ],
+      "Color": [
+        {"val": "Personajes con pelo rubio", "dif": "media"}
+      ]
+    },
+    "imgAlt": {
+      "Marcas: Centauros": {"img": "imagenes/Chappe.webp", "name": "Chappe (Centauro-toro)"},
+      "Marcas: Personajes modificados por Law": {"img": "imagenes/Chappe.webp", "name": "Chappe (Centauro-toro)"}
+    }
+  },
+  {
+    "id": "run",
+    "name": "Run (El Machete)",
+    "img": "imagenes/Run.webp",
+    "tags": {
+      "Marcas": [
+        {"val": "Centauros", "dif": "dificil"},
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
+        {"val": "Personajes modificados por Law", "dif": "dificil"}
+      ]
+    },
+    "imgAlt": {
+      "Marcas: Centauros": {"img": "imagenes/Run.webp", "name": "Run (Centauro-araña)"},
+      "Marcas: Personajes modificados por Law": {"img": "imagenes/Run.webp", "name": "Run (Centauro-araña)"}
+    }
+  },
+  {
+    "id": "kirintauros",
+    "name": "Kirintauros",
+    "img": "imagenes/Kirintauros.webp",
+    "tags": {
+      "Marcas": [
+        {"val": "Centauros", "dif": "dificil"},
+        {"val": "Personajes modificados por Law", "dif": "dificil"}
+      ],
+      "Especialidad": [
+        {"val": "Espadachines", "dif": "dificil"}
+      ],
+      "Color": [
+        {"val": "Personajes con pelo moreno", "dif": "media"}
+      ]
+    },
+    "imgAlt": {
+      "Marcas: Centauros": {"img": "imagenes/Kirintauros.webp", "name": "Kirintauros (Centauro-jirafa)"},
+      "Marcas: Personajes modificados por Law": {"img": "imagenes/Kirintauros.webp", "name": "Kirintauros (Centauro-jirafa)"}
     }
   }
 ]

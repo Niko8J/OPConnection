@@ -7625,7 +7625,6 @@
     "imagenes/Smiley.webp": 80,
     "imagenes/Bunbuku.webp": 40,
     "imagenes/Saturn.webp": 40,
-    "imagenes/Nusjuro.webp": 40,
     "imagenes/Juki.webp": 100,
     "imagenes/TenjoSagari.webp": 40,
     "imagenes/Caucasusman.webp": 75,
@@ -7653,7 +7652,8 @@
     "imagenes/SanjiLaw.webp": 10,
     "imagenes/KinemonLaw.webp": 0,
     "imagenes/HancockCorazon.webp": 0,
-    "imagenes/NashGoldberg.webp": 35
+    "imagenes/NashGoldberg.webp": 35,
+    "imagenes/Kirintauros.webp": 45
   };
   function aplicarEncuadre(im, src) {
     const y = FOTO_ENCUADRE[src];
@@ -7671,11 +7671,31 @@
   const FOTO_ENCUADRE_X_TABLERO = {
     "imagenes/Megalo.webp": 100
   };
+  // Zoom en las cartas del tablero: zoom = factor, x e y = punto fijo del zoom en % (y 0 = corta solo por abajo; y mayor = corta también por arriba).
+  const FOTO_ZOOM_TABLERO = {
+    "imagenes/Nusjuro.webp": { zoom: 1.3, x: 60 },
+    "imagenes/Fuga.webp": { zoom: 1.35, x: 50, y: 40 }
+  };
   function aplicarEncuadreTablero(im, src) {
     const x = FOTO_ENCUADRE_X_TABLERO[src];
     if (x !== undefined) im.style.objectPosition = x + "% top";
+    const z = FOTO_ZOOM_TABLERO[src];
+    if (z) { im.style.transformOrigin = z.x + "% " + (z.y || 0) + "%"; im.style.transform = "scale(" + z.zoom + ")"; }
   }
 
+  // Zoom para la categoría resuelta y la pantalla de resultados: zoom = factor (1.3 = 130 %), x e y = posición del recorte en %.
+  // Zoom solo para el modal de resultados (la categoría resuelta no lo usa).
+  const FOTO_ZOOM_MODAL = {
+    "imagenes/FrankyCentauro.webp": { zoom: 1.45, x: 100, y: 0 },
+    "imagenes/BlackMariaArana.webp": { zoom: 1.6, x: 50, y: 0 },
+    "imagenes/Nusjuro.webp": { zoom: 1.75, x: 80, y: 12 }
+  };
+  const FOTO_ZOOM_RESULTADOS = {
+    "imagenes/Hyoutauros.webp": { zoom: 1.3, x: 6.5, y: 0 },
+    "imagenes/Nusjuro.webp": { zoom: 1.4, x: 80, y: 12 },
+    "imagenes/Fuga.webp": { zoom: 1.5, x: 50, y: 50 },
+    "imagenes/BlackMariaArana.webp": { zoom: 1.45, x: 50, y: 0 }
+  };
   // Encuadre vertical solo para la pantalla de resultados (casilla cuadrada), si debe ser distinto al de la categoría resuelta.
   const FOTO_ENCUADRE_Y_RESULTADOS = {
     "imagenes/NashGoldberg.webp": 55
@@ -9919,6 +9939,19 @@
       // voltearFotosAlternativas() la gira. Al terminar queda solo la foto alternativa.
       const conCambio = animar && alt.img !== item.img;
       const mkImg = src => {
+        const zoomRes = FOTO_ZOOM_RESULTADOS[src];
+        if (zoomRes) {
+          // Foto con zoom (misma que en resultados): se pinta como fondo para centrar la cara sin tocar el archivo.
+          const dz = document.createElement("div");
+          dz.className = "solved-img";
+          dz.title = alt.name;
+          dz.style.backgroundImage = "url(" + src + ")";
+          dz.style.backgroundRepeat = "no-repeat";
+          dz.style.backgroundSize = (zoomRes.zoom * 100) + "%";
+          dz.style.backgroundPosition = zoomRes.x + "% " + zoomRes.y + "%";
+          dz.oncontextmenu = () => false;
+          return dz;
+        }
         const im = document.createElement("img");
         im.decoding = "sync"; // pinta la foto ya decodificada en el mismo instante (sin el "parpadeo" vacío que se rellena después)
         im.src = src;
@@ -10560,6 +10593,22 @@
         }
         if (item.id === PANDAMAN_ID) wrap.classList.add("wrap-especial");
         const alt = getSolvedAlt(item, cat.name);
+        const zoomRes = FOTO_ZOOM_MODAL[alt.img] || FOTO_ZOOM_RESULTADOS[alt.img];
+        if (zoomRes) {
+          // Foto con zoom solo en la pantalla de resultados: se pinta como fondo para que el borde de la casilla no se escale.
+          const dz = document.createElement("div");
+          dz.className = "solution-img";
+          dz.title = alt.name;
+          dz.style.backgroundImage = "url(" + alt.img + ")";
+          dz.style.backgroundRepeat = "no-repeat";
+          dz.style.backgroundSize = (zoomRes.zoom * 100) + "%";
+          dz.style.backgroundPosition = zoomRes.x + "% " + zoomRes.y + "%";
+          dz.oncontextmenu = () => false;
+          wrap.appendChild(dz);
+          attachLongPressName(wrap, alt.name, null);
+          itemsEl.appendChild(wrap);
+          return;
+        }
         const img = document.createElement("img");
         img.decoding = "sync"; // igual que en el tablero: sin hueco vacío antes de pintar la foto
         img.src = alt.img;
