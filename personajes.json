@@ -4838,6 +4838,9 @@
       "Color": [
         {"val": "Personajes con pelo morado", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Fruta: Fruta del diablo: Zoan prehistórica": "imagenes/PageOneZoan.webp"
     }
   },
   {
@@ -5041,7 +5044,13 @@
       ],
       "Raza": [
         {"val": "Animales", "dif": "facil"}
+      ],
+      "Color": [
+        {"val": "Personajes con pelo blanco", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Fruta: Fruta del diablo: Zoan mitológica": "imagenes/OnimaruZoan.webp"
     }
   },
   {
