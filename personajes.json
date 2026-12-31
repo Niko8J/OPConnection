@@ -3269,7 +3269,8 @@
       ],
       "Marcas": [
         {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"},
-        {"val": "Personajes con cuernos", "dif": "dificil"}
+        {"val": "Personajes con cuernos", "dif": "dificil"},
+        {"val": "Personajes con tatuajes", "dif": "dificil"}
       ],
       "Adicciones": [
         {"val": "Personajes que fuman", "dif": "dificil"}
@@ -3277,6 +3278,9 @@
       "Color": [
         {"val": "Personajes con pelo rosa", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Fruta: Fruta del diablo: Zoan prehistórica": "imagenes/WhosWhoZoan.webp"
     }
   },
   {
@@ -4960,8 +4964,13 @@
         {"val": "Peleas de Franky", "dif": "dificil"}
       ],
       "Color": [
-        {"val": "Personajes con pelo verde", "dif": "media"}
+        {"val": "Personajes con pelo verde", "dif": "media"},
+        {"val": "Personajes con piel verde", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Fruta: Fruta del diablo: Zoan prehistórica": "imagenes/SasakiZoan.webp",
+      "Color: Personajes con piel verde": "imagenes/SasakiZoan.webp"
     }
   },
   {
@@ -9413,6 +9422,9 @@
       "Color": [
         {"val": "Personajes calvos", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Haki: Usuarios de haki de armadura": "imagenes/ChinjaoArmadura.webp"
     }
   },
   {
