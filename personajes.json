@@ -2021,7 +2021,8 @@
       "Banda: CP9": "imagenes/LucciCP9.webp",
       "Fruta: Fruta del diablo: Zoan": "imagenes/LucciZoan.webp",
       "Marcas: Personajes con cicatrices": "imagenes/LucciCicatrices.webp",
-      "Marcas: Personajes con tatuajes": "imagenes/LucciCicatrices.webp"
+      "Marcas: Personajes con tatuajes": "imagenes/LucciCicatrices.webp",
+      "Peleas: Peleas de Luffy": "imagenes/LucciZoan.webp"
     }
   },
   {
@@ -2548,8 +2549,6 @@
         {"val": "Shichibukais", "dif": "dificil"},
         {"val": "Emperatrices de Amazon Lilly", "dif": "media"}
       ],
-      "Origen": [
-      ],
       "Haki": [
         {"val": "Usuarios de haki del conquistador", "dif": "dificil"},
         {"val": "Usuarios de haki de armadura", "dif": "dificil"},
@@ -2863,7 +2862,8 @@
       "Marcas: Personajes que han usado máscara o antifaz": "imagenes/KakuMascara.webp",
       "Banda: Galley-La Company": "imagenes/KakuGalleyLa.webp",
       "Banda: CP9": "imagenes/KakuCP9.webp",
-      "Fruta: Fruta del diablo: Zoan": "imagenes/KakuZoan.webp"
+      "Fruta: Fruta del diablo: Zoan": "imagenes/KakuZoan.webp",
+      "Peleas: Peleas de Zoro": "imagenes/KakuZoan.webp"
     }
   },
   {
@@ -3041,7 +3041,8 @@
       "Marcas: Personajes que han usado máscara o antifaz": "imagenes/KalifaMascara.webp",
       "Banda: Galley-La Company": "imagenes/KalifaGalleyLa.webp",
       "Banda: CP9": "imagenes/KalifaCP9.webp",
-      "Fruta: Fruta del diablo: Paramecia": "imagenes/KalifaParamecia.webp"
+      "Fruta: Fruta del diablo: Paramecia": "imagenes/KalifaParamecia.webp",
+      "Peleas: Peleas de Sanji": "imagenes/KalifaCP9.webp"
     }
   },
   {
@@ -7644,8 +7645,6 @@
         {"val": "Piratas de Rocks", "dif": "media"},
         {"val": "Piratas Kuja", "dif": "facil"}
       ],
-      "Origen": [
-      ],
       "Haki": [
         {"val": "Usuarios de haki de armadura", "dif": "dificil"},
         {"val": "Usuarios de haki de observación", "dif": "dificil"}
@@ -8166,8 +8165,6 @@
     "tags": {
       "Banda": [
         {"val": "Piratas Kuja", "dif": "facil"}
-      ],
-      "Origen": [
       ],
       "Haki": [
         {"val": "Usuarios de haki de armadura", "dif": "dificil"}
@@ -10030,8 +10027,6 @@
       "Origen": [
         {"val": "Origen: Islas del Cielo", "dif": "facil"},
         {"val": "Originarios de islas desaparecidas", "dif": "dificil"}
-      ],
-      "Marcas": [
       ]
     },
     "imgAlt": {
@@ -10387,8 +10382,6 @@
       "Banda": [
         {"val": "Piratas Kuja", "dif": "facil"}
       ],
-      "Origen": [
-      ],
       "Fruta": [
         {"val": "Fruta del diablo: Zoan", "dif": "dificil"}
       ],
@@ -10414,8 +10407,6 @@
     "tags": {
       "Banda": [
         {"val": "Piratas Kuja", "dif": "facil"}
-      ],
-      "Origen": [
       ],
       "Fruta": [
         {"val": "Fruta del diablo: Zoan", "dif": "dificil"}
@@ -12415,8 +12406,6 @@
       "Banda": [
         {"val": "Piratas Kuja", "dif": "facil"}
       ],
-      "Origen": [
-      ],
       "Titulo": [
         {"val": "Emperatrices de Amazon Lilly", "dif": "media"}
       ],
@@ -13939,8 +13928,6 @@
       "Banda": [
         {"val": "Piratas Kuja", "dif": "facil"}
       ],
-      "Origen": [
-      ],
       "Haki": [
         {"val": "Usuarios de haki de armadura", "dif": "dificil"}
       ],
@@ -13962,8 +13949,6 @@
     "tags": {
       "Banda": [
         {"val": "Piratas Kuja", "dif": "facil"}
-      ],
-      "Origen": [
       ],
       "Haki": [
         {"val": "Usuarios de haki de armadura", "dif": "dificil"}
@@ -13990,8 +13975,6 @@
       "Banda": [
         {"val": "Piratas Kuja", "dif": "facil"}
       ],
-      "Origen": [
-      ],
       "Haki": [
         {"val": "Usuarios de haki de armadura", "dif": "dificil"}
       ],
@@ -14010,8 +13993,6 @@
     "tags": {
       "Banda": [
         {"val": "Piratas Kuja", "dif": "facil"}
-      ],
-      "Origen": [
       ],
       "Haki": [
         {"val": "Usuarios de haki de armadura", "dif": "dificil"}
@@ -14035,8 +14016,6 @@
       "Banda": [
         {"val": "Piratas Kuja", "dif": "facil"}
       ],
-      "Origen": [
-      ],
       "Haki": [
         {"val": "Usuarios de haki de armadura", "dif": "dificil"}
       ],
@@ -14058,8 +14037,6 @@
     "tags": {
       "Banda": [
         {"val": "Piratas Kuja", "dif": "facil"}
-      ],
-      "Origen": [
       ],
       "Raza": [
         {"val": "Animales", "dif": "facil"}
@@ -20937,6 +20914,17 @@
     "tags": {
       "Recompensa": [
         {"val": "Recompensa: tres mil millones o más", "dif": "dificil"}
+      ]
+    }
+  },
+  {
+    "id": "pandawoman",
+    "name": "Pandawoman",
+    "img": "imagenes/Pandawoman.webp",
+    "especial": true,
+    "tags": {
+      "Banda": [
+        {"val": "Piratas Kuja", "dif": "facil"}
       ]
     }
   },

@@ -4219,7 +4219,7 @@
       coins: 1000,
       name: "Encuentra a Pandaman",
       nameLines: ["Encuentra a", "Pandaman"],
-      description: "Supera un panel de Infinito en el que haya aparecido Pandaman",
+      description: "Supera un panel de Infinito en el que haya aparecido Pandaman o Pandawoman",
       check: profile => !!profile.pandamanFound,
       progress: profile => ({ current: profile.pandamanFound ? 1 : 0, target: 1 })
     }, {
@@ -7882,8 +7882,8 @@
     // Solo a usuarios registrados (los invitados no lo ven). Si ya lo has encontrado (y tienes su
     // título), sale más: de 1 de cada 10 pasa a 1 de cada 5 (se reduce a la mitad el "1 de cada").
     const pandamanChance = (currentUserProfile && currentUserProfile.pandamanFound) ? PANDAMAN_CHANCE * 2 : PANDAMAN_CHANCE;
-    if (currentUser && isInfinite && groupName === PANDAMAN_GROUP && Math.random() < pandamanChance) {
-      const pandaman = database.find(c => c.id === PANDAMAN_ID);
+    if (currentUser && isInfinite && (groupName === PANDAMAN_GROUP || groupName === PANDAWOMAN_GROUP) && Math.random() < pandamanChance) {
+      const pandaman = database.find(c => c.id === (groupName === PANDAMAN_GROUP ? PANDAMAN_ID : PANDAWOMAN_ID));
       if (pandaman) return shuffle([pandaman, ...shuffle(exclusiveChars).slice(0, 3)]);
     }
     const mustIncludeIds = (difficulty === "dificil" || difficulty === "media" || isInfinite)
@@ -8078,13 +8078,18 @@
   // "especial": true, para que cuente como personaje, pero el sorteo normal lo ignora (ver
   // buildBoardGroups).
   const PANDAMAN_ID = "pandaman";
+  // Pandawoman: misma mecánica que Pandaman (mismo 10 %, misma entrada y mismos contadores de
+  // logros y estadísticas), pero en su propio grupo: Piratas Kuja.
+  const PANDAWOMAN_ID = "pandawoman";
+  const PANDAWOMAN_GROUP = "Banda: Piratas Kuja";
+  function esEspecialPanda(id) { return id === PANDAMAN_ID || id === PANDAWOMAN_ID; }
   const PANDAMAN_GROUP = "Recompensa: Recompensa: tres mil millones o más";
   const PANDAMAN_CHANCE = 0.10; // 1 de cada 10 veces que sale ese grupo en Infinito
   const PANDAMAN_TITLE_ID = "amigo_pandaman";
   const PANDAMAN_REPEAT_COINS = 50; // Berries por resolver un panel con Pandaman cuando ya lo habías encontrado
 
   function panelHasPandaman() {
-    return currentCategories.some(cat => cat.items.some(item => item.id === PANDAMAN_ID));
+    return currentCategories.some(cat => cat.items.some(item => esEspecialPanda(item.id)));
   }
 
   // Al superar un panel de Infinito con Pandaman: marca que lo has encontrado, te da el título
@@ -8105,7 +8110,8 @@
       const owned = new Set(currentUserProfile.ownedTitles || []);
       owned.add(PANDAMAN_TITLE_ID);
       currentUserProfile.ownedTitles = [...owned];
-      if (!alreadyFound) showToast("🐼 ¡Has encontrado a Pandaman! Título «Amigo de Pandaman» desbloqueado", "toast-achievement", 4200);
+      const nombreEspecial = currentCategories.some(cat => cat.items.some(item => item.id === PANDAWOMAN_ID)) ? "Pandawoman" : "Pandaman";
+      if (!alreadyFound) showToast("🐼 ¡Has encontrado a " + nombreEspecial + "! Título «Amigo de Pandaman» desbloqueado", "toast-achievement", 4200);
       if (alreadyFound) awardPanelCoins(PANDAMAN_REPEAT_COINS);
       checkAndAwardAchievementCoinsWithToast();
     } catch (e) {
@@ -9925,7 +9931,7 @@
       wrap.className = "solved-img-wrap";
       wrap._itemId = item.id;
       if (item.ancho > 1) wrap.style.gridColumn = "span " + item.ancho;
-      if (item.id === PANDAMAN_ID) wrap.classList.add("wrap-especial");
+      if (esEspecialPanda(item.id)) wrap.classList.add("wrap-especial");
       if (conFusion && animar && conFusion.f.ids.includes(item.id)) {
         wrap.dataset.fusion = "1"; wrap.dataset.fusionId = conFusion.f.id;
         wrap.dataset.fusionNombre = conFusion.nombre; wrap.dataset.fusionImg = conFusion.img;
@@ -10069,7 +10075,7 @@
 
     cards.forEach((card, index) => {
       const cardEl = document.createElement("div");
-      const esPandaman = card.id === PANDAMAN_ID;
+      const esPandaman = esEspecialPanda(card.id);
       // La entrada de Pandaman (boca abajo y volteo) solo se hace la primera vez que se pinta un
       // panel recién generado; si se vuelve a pintar (al resolver otra categoría) o se restaura
       // un panel guardado (al recargar la página), ya sale boca arriba.
@@ -10590,7 +10596,7 @@
           itemsEl.appendChild(wrap);
           return;
         }
-        if (item.id === PANDAMAN_ID) wrap.classList.add("wrap-especial");
+        if (esEspecialPanda(item.id)) wrap.classList.add("wrap-especial");
         const alt = getSolvedAlt(item, cat.name);
         const zoomRes = FOTO_ZOOM_MODAL[alt.img] || FOTO_ZOOM_RESULTADOS[alt.img];
         if (zoomRes) {
