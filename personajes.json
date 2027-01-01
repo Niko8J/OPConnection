@@ -45,7 +45,8 @@
         {"val": "Personajes a los que Moriah robó su sombra", "dif": "dificil"},
         {"val": "Personajes que han llevado el sombrero de paja", "dif": "dificil"},
         {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"},
-        {"val": "Centauros", "dif": "dificil"}
+        {"val": "Centauros", "dif": "dificil"},
+        {"val": "Personajes que le deben dinero a Nami", "dif": "media"}
       ],
       "Adicciones": [
         {"val": "Personajes comilones", "dif": "dificil"},
@@ -82,7 +83,8 @@
       "Marcas: Centauros": {
         "img": "imagenes/LuffyCentauro.webp",
         "name": "Luffy (con las piernas de Kin'emon)"
-      }
+      },
+      "Marcas: Personajes que le deben dinero a Nami": {"img": "imagenes/Luffy.webp", "name": "Luffy (Por romperle su abrigo en la isla de Drum)"}
     }
   },
   {
@@ -150,7 +152,8 @@
         {
           "val": "Personajes a los que Moriah robó su sombra",
           "dif": "dificil"
-        }
+        },
+        {"val": "Personajes que le deben dinero a Nami", "dif": "media"}
       ],
       "Adicciones": [
         {"val": "Personajes alcohólicos", "dif": "dificil"},
@@ -190,7 +193,8 @@
       "Adicciones: Personajes alcohólicos": "imagenes/ZoroBorracho.webp",
       "Titulo: Cazarrecompensas": "imagenes/ZoroCazarrecompensas.webp",
       "Titulo: Supernovas": "imagenes/ZoroSupernova.webp",
-      "Origen: Origen: East Blue": "imagenes/ZoroEastBlue.webp"
+      "Origen: Origen: East Blue": "imagenes/ZoroEastBlue.webp",
+      "Marcas: Personajes que le deben dinero a Nami": {"img": "imagenes/Zoro.webp", "name": "Zoro (Por pedirle dinero para comprar espadas en Logue Town)"}
     }
   },
   {
@@ -297,7 +301,8 @@
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
         {"val": "Personajes con gafas", "dif": "dificil"},
         {"val": "Personajes que han llevado el sombrero de paja", "dif": "dificil"},
-        {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"}
+        {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"},
+        {"val": "Personajes que le deben dinero a Nami", "dif": "media"}
       ],
       "Adicciones": [
         {"val": "Personajes comilones", "dif": "dificil"},
@@ -320,7 +325,8 @@
         "name": "God Usopp"
       },
       "Origen: Origen: Villa Syrup": "imagenes/UsoppSyrup.webp",
-      "Origen: Origen: East Blue": "imagenes/UsoppSyrup.webp"
+      "Origen: Origen: East Blue": "imagenes/UsoppSyrup.webp",
+      "Marcas: Personajes que le deben dinero a Nami": {"img": "imagenes/Usopp.webp", "name": "Usopp (Por espiarla en los baños de Alabasta)"}
     }
   },
   {
@@ -356,7 +362,8 @@
       "Marcas": [
         {"val": "Personajes que han usado máscara o antifaz", "dif": "dificil"},
         {"val": "Personajes a los que Moriah robó su sombra", "dif": "dificil"},
-        {"val": "Personajes modificados por Law", "dif": "dificil"}
+        {"val": "Personajes modificados por Law", "dif": "dificil"},
+        {"val": "Personajes que le deben dinero a Nami", "dif": "media"}
       ],
       "Adicciones": [
         {"val": "Personajes que fuman", "dif": "dificil"},
@@ -379,7 +386,8 @@
       "Marcas: Personajes que han usado máscara o antifaz": "imagenes/SanjiGerma66.webp",
       "Adicciones: Pervertidos": "imagenes/SanjiPervertido.webp",
       "Banda: Trabajadores del Baratie": "imagenes/SanjiBaratie.webp",
-      "Origen: Origen: North Blue": "imagenes/SanjiBaratie.webp"
+      "Origen: Origen: North Blue": "imagenes/SanjiBaratie.webp",
+      "Marcas: Personajes que le deben dinero a Nami": {"img": "imagenes/NamiLaw.webp", "name": "Sanji (Por mirar y tocar su cuerpo en Punk Hazard)"}
     }
   },
   {
@@ -411,7 +419,8 @@
       "Marcas": [
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
         {"val": "Personajes con cuernos", "dif": "dificil"},
-        {"val": "Personajes modificados por Law", "dif": "dificil"}
+        {"val": "Personajes modificados por Law", "dif": "dificil"},
+        {"val": "Personajes que le deben dinero a Nami", "dif": "media"}
       ],
       "Edad": [
         {"val": "Menores de edad", "dif": "media"}
@@ -427,7 +436,8 @@
       "Banda: Piratas de Foxy": "imagenes/ChopperFoxy.webp",
       "Banda: Reino de Sakura": "imagenes/ChopperSakura.webp",
       "Origen: Origen: Grand Line": "imagenes/ChopperSakura.webp",
-      "Marcas: Personajes modificados por Law": {"img": "imagenes/ChopperLaw.webp", "name": "Chopper (Franky)"}
+      "Marcas: Personajes modificados por Law": {"img": "imagenes/ChopperLaw.webp", "name": "Chopper (Franky)"},
+      "Marcas: Personajes que le deben dinero a Nami": {"img": "imagenes/Chopper.webp", "name": "Chopper (Por espiarla en los baños de Alabasta)"}
     }
   },
   {
@@ -841,6 +851,9 @@
     "name": "Nefertari D. Vivi",
     "img": "imagenes/Vivi.webp",
     "tags": {
+      "Marcas": [
+        {"val": "Personajes que le deben dinero a Nami", "dif": "media"}
+      ],
       "Banda": [
         {"val": "Banda: Sombrero de Paja", "dif": "media"},
         {"val": "Agentes de Baroque Works", "dif": "media"},
@@ -869,7 +882,8 @@
     "imgAlt": {
       "Origen: Origen: Reino de Alabasta": "imagenes/ViviAlabasta.webp",
       "Banda: Agentes de Baroque Works": {"img": "imagenes/MissWednesday.webp", "name": "Miss Wednesday"},
-      "Origen: Origen: Grand Line": "imagenes/ViviAlabasta.webp"
+      "Origen: Origen: Grand Line": "imagenes/ViviAlabasta.webp",
+      "Marcas: Personajes que le deben dinero a Nami": {"img": "imagenes/Vivi.webp", "name": "Vivi (Por llevarla hasta Alabasta)"}
     }
   },
   {
@@ -952,6 +966,9 @@
     "name": "Nefertari D. Cobra",
     "img": "imagenes/Cobra.webp",
     "tags": {
+      "Marcas": [
+        {"val": "Personajes que le deben dinero a Nami", "dif": "media"}
+      ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"},
         {"val": "Origen: Reino de Alabasta", "dif": "facil"}
@@ -971,6 +988,9 @@
       "Banda": [
         {"val": "Familia Nefertari", "dif": "facil"}
       ]
+    },
+    "imgAlt": {
+      "Marcas: Personajes que le deben dinero a Nami": {"img": "imagenes/Cobra.webp", "name": "Cobra (Por espiarla en los baños de Alabasta)"}
     }
   },
   {
@@ -4287,6 +4307,9 @@
     "name": "Igaram",
     "img": "imagenes/Igaram.webp",
     "tags": {
+      "Marcas": [
+        {"val": "Personajes que le deben dinero a Nami", "dif": "media"}
+      ],
       "Banda": [
         {"val": "Agentes de Baroque Works", "dif": "media"}
       ],
@@ -4300,6 +4323,9 @@
       "Color": [
         {"val": "Personajes con pelo rubio", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Marcas: Personajes que le deben dinero a Nami": {"img": "imagenes/Igaram.webp", "name": "Igaram (Por espiarla en los baños de Alabasta)"}
     }
   },
   {
@@ -5227,6 +5253,9 @@
     "name": "Matsuge",
     "img": "imagenes/Matsuge.webp",
     "tags": {
+      "Marcas": [
+        {"val": "Personajes que le deben dinero a Nami", "dif": "media"}
+      ],
       "Banda": [
         {"val": "Escuadrón de Súper Patos", "dif": "media"}
       ],
@@ -5243,6 +5272,9 @@
       "Adicciones": [
         {"val": "Pervertidos", "dif": "dificil"}
       ]
+    },
+    "imgAlt": {
+      "Marcas: Personajes que le deben dinero a Nami": {"img": "imagenes/Matsuge.webp", "name": "Matsuge (Por espiarla en los baños de Alabasta)"}
     }
   },
   {
