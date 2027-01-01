@@ -1981,7 +1981,6 @@
       ],
       "Afiliacion": [
         {"val": "Gobierno Mundial", "dif": "dificil"},
-        {"val": "Brókers de los Bajos Fondos", "dif": "dificil"},
         {"val": "Miembros de los Bajos Fondos", "dif": "dificil"}
       ],
       "Origen": [
@@ -2653,7 +2652,6 @@
         {"val": "Peleas de Luffy", "dif": "dificil"}
       ],
       "Afiliacion": [
-        {"val": "Brókers de los Bajos Fondos", "dif": "dificil"},
         {"val": "Miembros de los Bajos Fondos", "dif": "dificil"},
         {"val": "Esclavistas", "dif": "dificil"}
       ],
@@ -7114,8 +7112,7 @@
         {"val": "Personajes modificados por Law", "dif": "dificil"}
       ],
       "Afiliacion": [
-        {"val": "Miembros de los Bajos Fondos", "dif": "dificil"},
-        {"val": "Proveedores de los Bajos Fondos", "dif": "dificil"}
+        {"val": "Miembros de los Bajos Fondos", "dif": "dificil"}
       ],
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
@@ -7483,8 +7480,7 @@
     "img": "imagenes/Duval.webp",
     "tags": {
       "Afiliacion": [
-        {"val": "Miembros de los Bajos Fondos", "dif": "dificil"},
-        {"val": "Proveedores de los Bajos Fondos", "dif": "dificil"}
+        {"val": "Miembros de los Bajos Fondos", "dif": "dificil"}
       ],
       "Origen": [
         {"val": "Origen: Grand Line", "dif": "dificil"}
@@ -8369,7 +8365,6 @@
         {"val": "Personajes con gafas", "dif": "dificil"}
       ],
       "Afiliacion": [
-        {"val": "Brókers de los Bajos Fondos", "dif": "dificil"},
         {"val": "Miembros de los Bajos Fondos", "dif": "dificil"}
       ],
       "Color": [
@@ -9354,8 +9349,7 @@
         {"val": "Participantes del Coliseo Corrida", "dif": "dificil"}
       ],
       "Afiliacion": [
-        {"val": "Miembros de los Bajos Fondos", "dif": "dificil"},
-        {"val": "Mercenarios de los Bajos Fondos", "dif": "dificil"}
+        {"val": "Miembros de los Bajos Fondos", "dif": "dificil"}
       ],
       "Color": [
         {"val": "Personajes con pelo rubio", "dif": "media"}
@@ -10933,7 +10927,6 @@
         {"val": "Personajes con alas", "dif": "dificil"}
       ],
       "Afiliacion": [
-        {"val": "Brókers de los Bajos Fondos", "dif": "dificil"},
         {"val": "Miembros de los Bajos Fondos", "dif": "dificil"}
       ]
     },
@@ -14307,7 +14300,6 @@
         {"val": "Personajes que fuman", "dif": "dificil"}
       ],
       "Afiliacion": [
-        {"val": "Brókers de los Bajos Fondos", "dif": "dificil"},
         {"val": "Miembros de los Bajos Fondos", "dif": "dificil"},
         {"val": "Esclavistas", "dif": "dificil"}
       ],
@@ -15080,8 +15072,7 @@
         {"val": "Participantes del Coliseo Corrida", "dif": "dificil"}
       ],
       "Afiliacion": [
-        {"val": "Miembros de los Bajos Fondos", "dif": "dificil"},
-        {"val": "Mercenarios de los Bajos Fondos", "dif": "dificil"}
+        {"val": "Miembros de los Bajos Fondos", "dif": "dificil"}
       ],
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
@@ -15114,8 +15105,7 @@
         {"val": "Participantes del Coliseo Corrida", "dif": "dificil"}
       ],
       "Afiliacion": [
-        {"val": "Miembros de los Bajos Fondos", "dif": "dificil"},
-        {"val": "Mercenarios de los Bajos Fondos", "dif": "dificil"}
+        {"val": "Miembros de los Bajos Fondos", "dif": "dificil"}
       ],
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
@@ -16878,7 +16868,8 @@
         {"val": "Piratas de Foxy", "dif": "media"}
       ],
       "Raza": [
-        {"val": "Animales", "dif": "facil"}
+        {"val": "Animales", "dif": "facil"},
+        {"val": "Tiburones", "dif": "media"}
       ],
       "Marcas": [
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
@@ -19140,8 +19131,7 @@
     "img": "imagenes/YetiCoolBrothers.webp",
     "tags": {
       "Afiliacion": [
-        {"val": "Miembros de los Bajos Fondos", "dif": "dificil"},
-        {"val": "Mercenarios de los Bajos Fondos", "dif": "dificil"}
+        {"val": "Miembros de los Bajos Fondos", "dif": "dificil"}
       ],
       "Marcas": [
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"}
@@ -19167,7 +19157,6 @@
       ],
       "Afiliacion": [
         {"val": "Miembros de los Bajos Fondos", "dif": "dificil"},
-        {"val": "Proveedores de los Bajos Fondos", "dif": "dificil"},
         {"val": "Esclavistas", "dif": "dificil"}
       ],
       "Origen": [
@@ -19188,8 +19177,7 @@
     "img": "imagenes/Ibusu.webp",
     "tags": {
       "Afiliacion": [
-        {"val": "Miembros de los Bajos Fondos", "dif": "dificil"},
-        {"val": "Proveedores de los Bajos Fondos", "dif": "dificil"}
+        {"val": "Miembros de los Bajos Fondos", "dif": "dificil"}
       ],
       "Especialidad": [
         {"val": "Capitanes pirata", "dif": "dificil"}
@@ -19209,7 +19197,6 @@
     "tags": {
       "Afiliacion": [
         {"val": "Miembros de los Bajos Fondos", "dif": "dificil"},
-        {"val": "Proveedores de los Bajos Fondos", "dif": "dificil"},
         {"val": "Esclavistas", "dif": "dificil"}
       ],
       "Especialidad": [
