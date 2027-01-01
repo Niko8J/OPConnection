@@ -1083,7 +1083,8 @@
     },
     "imgAlt": {
       "Cárcel: Presos de Impel Down": "imagenes/BuggyImpel.webp",
-      "Banda: Piratas de Roger": "imagenes/BuggyRoger.webp"
+      "Banda: Piratas de Roger": "imagenes/BuggyRoger.webp",
+      "Peleas: Peleas de Luffy": "imagenes/BuggyPeleas.webp"
     }
   },
   {
@@ -3777,6 +3778,10 @@
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Origen: Origen: East Blue": "imagenes/AlvidaEastBlue.webp",
+      "Peleas: Peleas de Luffy": "imagenes/AlvidaEastBlue.webp"
     }
   },
   {
