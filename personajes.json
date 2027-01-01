@@ -7068,7 +7068,8 @@
     "tags": {
       "Marcas": [
         {"val": "Personajes con tatuajes", "dif": "dificil"},
-        {"val": "Personajes con gafas", "dif": "dificil"}
+        {"val": "Personajes con gafas", "dif": "dificil"},
+        {"val": "Personajes con cicatrices", "dif": "dificil"}
       ],
       "Banda": [
         {"val": "Donquixote Family", "dif": "facil"}
@@ -7093,6 +7094,10 @@
       "Color": [
         {"val": "Personajes con pelo rubio", "dif": "media"}
       ]
+    },
+    "imgAlt": {
+      "Peleas: Peleas de Luffy": "imagenes/BellamyPeleas.webp",
+      "Origen: Origen: North Blue": "imagenes/BellamyPeleas.webp"
     }
   },
   {
