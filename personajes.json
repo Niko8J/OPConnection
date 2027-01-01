@@ -5103,6 +5103,9 @@
       "Despertar": [
         {"val": "Fruta despertada", "dif": "dificil"}
       ]
+    },
+    "imgAlt": {
+      "Fruta: Fruta del diablo: Zoan mitológica": "imagenes/KillinghamZoan.webp"
     }
   },
   {
@@ -15375,6 +15378,27 @@
       ],
       "Fruta": [
         {"val": "Fruta del diablo: Paramecia", "dif": "dificil"}
+      ],
+      "Marcas": [
+        {"val": "Personajes con alas", "dif": "dificil"},
+        {"val": "Personajes con gafas", "dif": "dificil"}
+      ]
+    }
+  },
+  {
+    "id": "piper",
+    "name": "Piper",
+    "img": "imagenes/Piper.webp",
+    "tags": {
+      "Banda": [
+        {"val": "Origen: Elbaf", "dif": "facil"},
+        {"val": "Nuevos Piratas Gigantes Guerreros", "dif": "media"}
+      ],
+      "Marcas": [
+        {"val": "Personajes con alas", "dif": "dificil"}
+      ],
+      "Raza": [
+        {"val": "Animales", "dif": "facil"}
       ]
     }
   },
