@@ -194,7 +194,7 @@
       "Titulo: Cazarrecompensas": "imagenes/ZoroCazarrecompensas.webp",
       "Titulo: Supernovas": "imagenes/ZoroSupernova.webp",
       "Origen: Origen: East Blue": "imagenes/ZoroEastBlue.webp",
-      "Marcas: Personajes que le deben dinero a Nami": {"img": "imagenes/Zoro.webp", "name": "Zoro (Por pedirle dinero para comprar espadas en Logue Town)"}
+      "Marcas: Personajes que le deben dinero a Nami": {"img": "imagenes/ZoroEastBlue.webp", "name": "Zoro (Por pedirle dinero para comprar espadas en Logue Town)"}
     }
   },
   {
@@ -326,7 +326,7 @@
       },
       "Origen: Origen: Villa Syrup": "imagenes/UsoppSyrup.webp",
       "Origen: Origen: East Blue": "imagenes/UsoppSyrup.webp",
-      "Marcas: Personajes que le deben dinero a Nami": {"img": "imagenes/Usopp.webp", "name": "Usopp (Por espiarla en los baños de Alabasta)"}
+      "Marcas: Personajes que le deben dinero a Nami": {"img": "imagenes/UsoppSyrup.webp", "name": "Usopp (Por espiarla en los baños de Alabasta)"}
     }
   },
   {
@@ -437,7 +437,7 @@
       "Banda: Reino de Sakura": "imagenes/ChopperSakura.webp",
       "Origen: Origen: Grand Line": "imagenes/ChopperSakura.webp",
       "Marcas: Personajes modificados por Law": {"img": "imagenes/ChopperLaw.webp", "name": "Chopper (Franky)"},
-      "Marcas: Personajes que le deben dinero a Nami": {"img": "imagenes/Chopper.webp", "name": "Chopper (Por espiarla en los baños de Alabasta)"}
+      "Marcas: Personajes que le deben dinero a Nami": {"img": "imagenes/ChopperSakura.webp", "name": "Chopper (Por espiarla en los baños de Alabasta)"}
     }
   },
   {
@@ -990,7 +990,9 @@
       ]
     },
     "imgAlt": {
-      "Marcas: Personajes que le deben dinero a Nami": {"img": "imagenes/Cobra.webp", "name": "Cobra (Por espiarla en los baños de Alabasta)"}
+      "Marcas: Personajes que le deben dinero a Nami": {"img": "imagenes/CobraAlt.webp", "name": "Cobra (Por espiarla en los baños de Alabasta)"},
+      "Origen: Origen: Reino de Alabasta": "imagenes/CobraAlt.webp",
+      "Origen: Origen: Grand Line": "imagenes/CobraAlt.webp"
     }
   },
   {
