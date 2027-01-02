@@ -4525,6 +4525,8 @@
     "name": "Wapol",
     "img": "imagenes/Wapol.webp",
     "imgAlt": {
+      "Banda: Reino de Sakura": "imagenes/WapolSakura.webp",
+      "Banda: Piratas Bliking": "imagenes/WapolSakura.webp",
       "Adicciones: Personajes comilones": "imagenes/WapolComilon.webp"
     },
     "tags": {
@@ -19052,6 +19054,28 @@
       ],
       "Marcas": [
         {"val": "Personajes con gafas", "dif": "dificil"}
+      ]
+    }
+  },
+  {
+    "id": "stainless",
+    "name": "Stainless",
+    "img": "imagenes/Stainless.webp",
+    "tags": {
+      "Banda": [
+        {"val": "Marines", "dif": "facil"}
+      ],
+      "Afiliacion": [
+        {"val": "Gobierno Mundial", "dif": "dificil"}
+      ],
+      "Titulo": [
+        {"val": "Vicealmirantes de la marina", "dif": "media"}
+      ],
+      "Color": [
+        {"val": "Personajes con pelo moreno", "dif": "media"}
+      ],
+      "Especialidad": [
+        {"val": "Espadachines", "dif": "dificil"}
       ]
     }
   },
