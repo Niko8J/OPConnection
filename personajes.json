@@ -2041,6 +2041,7 @@
     "imgAlt": {
       "Marcas: Personajes que han usado máscara o antifaz": "imagenes/LucciMascara.webp",
       "Banda: Galley-La Company": "imagenes/LucciGalleyLa.webp",
+      "Despertar: Fruta despertada": "imagenes/LucciDespertado.webp",
       "Banda: CP9": "imagenes/LucciCP9.webp",
       "Fruta: Fruta del diablo: Zoan": "imagenes/LucciZoan.webp",
       "Marcas: Personajes con cicatrices": "imagenes/LucciCicatrices.webp",
@@ -2884,6 +2885,7 @@
     "imgAlt": {
       "Marcas: Personajes que han usado máscara o antifaz": "imagenes/KakuMascara.webp",
       "Banda: Galley-La Company": "imagenes/KakuGalleyLa.webp",
+      "Despertar: Fruta despertada": "imagenes/KakuDespertado.webp",
       "Banda: CP9": "imagenes/KakuCP9.webp",
       "Fruta: Fruta del diablo: Zoan": "imagenes/KakuZoan.webp",
       "Peleas: Peleas de Zoro": "imagenes/KakuZoan.webp"
@@ -5692,6 +5694,9 @@
       ],
       "Color": [
         {"val": "Personajes con pelo rosa", "dif": "media"}
+      ],
+      "Marcas": [
+        {"val": "Personajes con alas", "dif": "dificil"}
       ]
     },
     "imgAlt": {
@@ -12042,6 +12047,10 @@
     "id": "denjiro",
     "name": "Denjiro",
     "img": "imagenes/Denjiro.webp",
+    "imgAlt": {
+      "Origen: Origen: Grand Line": "imagenes/DenjiroOrigen.webp",
+      "Origen: Origen: Wano": "imagenes/DenjiroOrigen.webp"
+    },
     "tags": {
       "Titulo": [
         {"val": "Vainas Rojas", "dif": "facil"}
