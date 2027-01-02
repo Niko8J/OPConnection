@@ -680,7 +680,10 @@
       "Banda: Tom's Workers": "imagenes/FrankyTom.webp",
       "Adicciones: Pervertidos": "imagenes/FrankyPervertido.webp",
       "Origen: Origen: South Blue": "imagenes/FrankyTom.webp",
-      "Marcas: Centauros": "imagenes/FrankyCentauro.webp",
+      "Marcas: Centauros": {
+        "img": "imagenes/FrankyCentauro.webp",
+        "name": "Franky centauro"
+      },
       "Inventos: Inventos de Franky": {
         "img": "imagenes/Franky.webp",
         "name": "Battle Franky 37"
@@ -3308,6 +3311,7 @@
       ]
     },
     "imgAlt": {
+      "Banda: CP9": "imagenes/WhosWhoCP9.webp",
       "Fruta: Fruta del diablo: Zoan prehistórica": "imagenes/WhosWhoZoan.webp"
     }
   },
@@ -5156,6 +5160,10 @@
       ]
     },
     "imgAlt": {
+      "Marcas: Centauros": {
+        "img": "imagenes/Killingham.webp",
+        "name": "Killingham (Centauro-Qilin)"
+      },
       "Fruta: Fruta del diablo: Zoan mitológica": "imagenes/KillinghamZoan.webp"
     }
   },
@@ -5540,6 +5548,10 @@
       ]
     },
     "imgAlt": {
+      "Marcas: Centauros": {
+        "img": "imagenes/Nusjuro.webp",
+        "name": "Nusjuro (Centauro-Bakotsu)"
+      },
       "Fruta: Fruta del diablo: Zoan mitológica": "imagenes/NusjuroZoan.webp"
     }
   },
@@ -12685,6 +12697,12 @@
     "id": "fuga",
     "name": "Fuga",
     "img": "imagenes/Fuga.webp",
+    "imgAlt": {
+      "Marcas: Centauros": {
+        "img": "imagenes/Fuga.webp",
+        "name": "Fuga (Centauro-caballo)"
+      }
+    },
     "tags": {
       "Banda": [
         {"val": "Piratas Bestia", "dif": "media"}
@@ -12996,6 +13014,12 @@
     "id": "speed",
     "name": "Speed",
     "img": "imagenes/Speed.webp",
+    "imgAlt": {
+      "Marcas: Centauros": {
+        "img": "imagenes/Speed.webp",
+        "name": "Speed (Centauro-caballo)"
+      }
+    },
     "tags": {
       "Banda": [
         {"val": "Piratas Bestia", "dif": "media"}
