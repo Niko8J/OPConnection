@@ -6090,7 +6090,8 @@
       ]
     },
     "imgAlt": {
-      "Peleas: Participantes del Coliseo Corrida": "imagenes/RebeccaColiseo.webp"
+      "Peleas: Participantes del Coliseo Corrida": "imagenes/RebeccaColiseo.webp",
+      "Origen: Origen: Grand Line": "imagenes/RebeccaOrigen.webp"
     }
   },
   {
@@ -14123,6 +14124,28 @@
     }
   },
   {
+    "id": "rindo",
+    "name": "Rindo",
+    "img": "imagenes/Rindo.webp",
+    "tags": {
+      "Banda": [
+        {"val": "Piratas Kuja", "dif": "facil"}
+      ],
+      "Haki": [
+        {"val": "Usuarios de haki de armadura", "dif": "dificil"}
+      ],
+      "Especialidad": [
+        {"val": "Tiradores", "dif": "dificil"}
+      ],
+      "Color": [
+        {"val": "Personajes con pelo moreno", "dif": "media"}
+      ],
+      "Adicciones": [
+        {"val": "Personajes que fuman", "dif": "dificil"}
+      ]
+    }
+  },
+  {
     "id": "belladonna",
     "name": "Belladonna",
     "img": "imagenes/Belladonna.webp",
@@ -18995,6 +19018,39 @@
         {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
         {"val": "Personajes con cuernos", "dif": "dificil"},
         {"val": "Personajes con alas", "dif": "dificil"},
+        {"val": "Personajes con gafas", "dif": "dificil"}
+      ]
+    }
+  },
+  {
+    "id": "tsunokkov",
+    "name": "Tsunokkov",
+    "img": "imagenes/Tsunokkov.webp",
+    "tags": {
+      "Afiliacion": [
+        {"val": "Okamas", "dif": "facil"}
+      ],
+      "Cárcel": [
+        {"val": "Presos de Impel Down", "dif": "dificil"}
+      ],
+      "Marcas": [
+        {"val": "Personajes con gafas", "dif": "dificil"},
+        {"val": "Personajes con cuernos", "dif": "dificil"}
+      ]
+    }
+  },
+  {
+    "id": "usakkov",
+    "name": "Usakkov",
+    "img": "imagenes/Usakkov.webp",
+    "tags": {
+      "Afiliacion": [
+        {"val": "Okamas", "dif": "facil"}
+      ],
+      "Cárcel": [
+        {"val": "Presos de Impel Down", "dif": "dificil"}
+      ],
+      "Marcas": [
         {"val": "Personajes con gafas", "dif": "dificil"}
       ]
     }
