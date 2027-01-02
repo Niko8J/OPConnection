@@ -7926,7 +7926,8 @@
     database.forEach(char => {
       // Los personajes "especiales" (Pandaman) no entran nunca en el sorteo normal: solo los
       // añade a mano generateNewBoard con su probabilidad propia (ver maybeInjectPandaman).
-      if (char.especial) return;
+      // Los personajes no canon ("noCanon": true) tampoco salen, de momento.
+      if (char.especial || char.noCanon) return;
       if (char.tags) {
         Object.entries(char.tags).forEach(([key, tagData]) => {
           const entries = parseTagEntries(tagData);

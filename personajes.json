@@ -3725,7 +3725,11 @@
     "id": "douglas_bullet",
     "name": "Douglas Bullet",
     "img": "imagenes/DouglasBullet.webp",
+    "noCanon": true,
     "tags": {
+      "Canon": [
+        {"val": "Personajes no canon", "dif": "dificil"}
+      ],
       "Banda": [
         {"val": "Piratas de Roger", "dif": "media"}
       ],
@@ -4332,7 +4336,9 @@
       ]
     },
     "imgAlt": {
-      "Marcas: Personajes que le deben dinero a Nami": {"img": "imagenes/Igaram.webp", "name": "Igaram (Por espiarla en los baños de Alabasta)"}
+      "Marcas: Personajes que le deben dinero a Nami": {"img": "imagenes/IgaramBaroque.webp", "name": "Igaram (Por espiarla en los baños de Alabasta)"},
+      "Origen: Origen: Reino de Alabasta": "imagenes/IgaramBaroque.webp",
+      "Origen: Origen: Grand Line": "imagenes/IgaramBaroque.webp"
     }
   },
   {
@@ -7046,7 +7052,11 @@
     "id": "baccarat",
     "name": "Baccarat",
     "img": "imagenes/Baccarat.webp",
+    "noCanon": true,
     "tags": {
+      "Canon": [
+        {"val": "Personajes no canon", "dif": "dificil"}
+      ],
       "Marcas": [
         {"val": "Personajes con tatuajes", "dif": "dificil"}
       ],
@@ -7253,7 +7263,11 @@
     "id": "carina",
     "name": "Carina",
     "img": "imagenes/Carina.webp",
+    "noCanon": true,
     "tags": {
+      "Canon": [
+        {"val": "Personajes no canon", "dif": "dificil"}
+      ],
       "Banda": [
         {"val": "Miembros de Gran Tesoro", "dif": "facil"}
       ],
@@ -7479,7 +7493,11 @@
     "id": "dice",
     "name": "Dice",
     "img": "imagenes/Dice.webp",
+    "noCanon": true,
     "tags": {
+      "Canon": [
+        {"val": "Personajes no canon", "dif": "dificil"}
+      ],
       "Banda": [
         {"val": "Miembros de Gran Tesoro", "dif": "facil"}
       ],
@@ -8225,7 +8243,11 @@
     "id": "mrtanaka",
     "name": "Mr. Tanaka",
     "img": "imagenes/MrTanaka.webp",
+    "noCanon": true,
     "tags": {
+      "Canon": [
+        {"val": "Personajes no canon", "dif": "dificil"}
+      ],
       "Banda": [
         {"val": "Miembros de Gran Tesoro", "dif": "facil"}
       ],
@@ -8735,7 +8757,11 @@
     "id": "tesoro",
     "name": "Guild Tesoro",
     "img": "imagenes/Tesoro.webp",
+    "noCanon": true,
     "tags": {
+      "Canon": [
+        {"val": "Personajes no canon", "dif": "dificil"}
+      ],
       "Afiliacion": [
         {"val": "Antiguos esclavos", "dif": "media"}
       ],
@@ -11023,6 +11049,24 @@
       "Color": [
         {"val": "Personajes con piel amarilla", "dif": "media"},
         {"val": "Personajes con pelo blanco", "dif": "media"}
+      ]
+    }
+  },
+  {
+    "id": "den",
+    "name": "Den",
+    "img": "imagenes/Den.webp",
+    "tags": {
+      "Especialidad": [
+        {"val": "Carpinteros", "dif": "dificil"}
+      ],
+      "Raza": [
+        {"val": "Sirenas y sirenos", "dif": "facil"}
+      ],
+      "Marcas": [
+        {"val": "Personajes que han llevado sombrero, gorro, corona...", "dif": "dificil"},
+        {"val": "Personajes con gafas", "dif": "dificil"},
+        {"val": "Personajes con tatuajes", "dif": "dificil"}
       ]
     }
   },
