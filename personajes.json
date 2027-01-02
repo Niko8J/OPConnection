@@ -681,6 +681,10 @@
       "Adicciones: Pervertidos": "imagenes/FrankyPervertido.webp",
       "Origen: Origen: South Blue": "imagenes/FrankyTom.webp",
       "Marcas: Centauros": "imagenes/FrankyCentauro.webp",
+      "Inventos: Inventos de Franky": {
+        "img": "imagenes/Franky.webp",
+        "name": "Battle Franky 37"
+      },
       "Marcas: Personajes modificados por Law": {"img": "imagenes/FrankyLaw.webp", "name": "Franky (Nami)"}
     }
   },
@@ -16418,6 +16422,9 @@
     "id": "hina",
     "name": "Hina",
     "img": "imagenes/Hina.webp",
+    "imgAlt": {
+      "Adicciones: Personajes que fuman": "imagenes/HinaFuma.webp"
+    },
     "tags": {
       "Banda": [
         {"val": "Marines", "dif": "facil"}
