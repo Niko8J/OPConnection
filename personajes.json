@@ -4757,6 +4757,10 @@
         {
           "val": "Espadachines",
           "dif": "dificil"
+        },
+        {
+          "val": "Cocineros",
+          "dif": "media"
         }
       ],
       "Raza": [
@@ -4805,7 +4809,8 @@
       ]
     },
     "imgAlt": {
-      "Especialidad: Espadachines": "imagenes/HachiEspadachin.webp"
+      "Especialidad: Espadachines": "imagenes/HachiEspadachin.webp",
+      "Especialidad: Cocineros": "imagenes/HachiCocinero.webp"
     }
   },
   {
@@ -10825,7 +10830,11 @@
     "id": "ain",
     "name": "Ain",
     "img": "imagenes/Ain.webp",
+    "noCanon": true,
     "tags": {
+      "Canon": [
+        {"val": "Personajes no canon", "dif": "dificil"}
+      ],
       "Fruta": [
         {"val": "Fruta del diablo: Paramecia", "dif": "dificil"}
       ],
@@ -10844,7 +10853,11 @@
     "id": "binz",
     "name": "Binz",
     "img": "imagenes/Binz.webp",
+    "noCanon": true,
     "tags": {
+      "Canon": [
+        {"val": "Personajes no canon", "dif": "dificil"}
+      ],
       "Habilidades": [
         {"val": "Usuarios de rokushiki", "dif": "dificil"}
       ],
@@ -13987,6 +14000,25 @@
     }
   },
   {
+    "id": "lapahn_adulto",
+    "name": "Lapahn adulto",
+    "img": "imagenes/LapahnAdulto.webp",
+    "tags": {
+      "Banda": [
+        {"val": "Reino de Sakura", "dif": "facil"}
+      ],
+      "Origen": [
+        {"val": "Origen: Grand Line", "dif": "dificil"}
+      ],
+      "Raza": [
+        {"val": "Animales", "dif": "facil"}
+      ],
+      "Color": [
+        {"val": "Personajes con pelo blanco", "dif": "media"}
+      ]
+    }
+  },
+  {
     "id": "surume",
     "name": "Surume",
     "img": "imagenes/Surume.webp",
@@ -14071,6 +14103,22 @@
       ],
       "Color": [
         {"val": "Personajes con pelo moreno", "dif": "media"}
+      ]
+    }
+  },
+  {
+    "id": "daisy",
+    "name": "Daisy",
+    "img": "imagenes/Daisy.webp",
+    "tags": {
+      "Banda": [
+        {"val": "Piratas Kuja", "dif": "facil"}
+      ],
+      "Haki": [
+        {"val": "Usuarios de haki de armadura", "dif": "dificil"}
+      ],
+      "Color": [
+        {"val": "Personajes con pelo rojo", "dif": "media"}
       ]
     }
   },
@@ -18608,7 +18656,11 @@
     "id": "indigo",
     "name": "Dr. Indigo",
     "img": "imagenes/Indigo.webp",
+    "noCanon": true,
     "tags": {
+      "Canon": [
+        {"val": "Personajes no canon", "dif": "dificil"}
+      ],
       "Especialidad": [
         {"val": "Científicos", "dif": "dificil"}
       ],
@@ -18624,7 +18676,11 @@
     "id": "scarlet",
     "name": "Scarlet",
     "img": "imagenes/Scarlet.webp",
+    "noCanon": true,
     "tags": {
+      "Canon": [
+        {"val": "Personajes no canon", "dif": "dificil"}
+      ],
       "Raza": [
         {"val": "Animales", "dif": "facil"}
       ],
